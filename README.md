@@ -165,7 +165,7 @@ configuration are not served.
   current seed are not part of the backup. **Reset progress** asks for a second
   click, archives the old log inside IndexedDB, then starts a fresh order. When
   signed in, import and reset also replace the remote log for that direction.
-- **Settings → Sync** is optional. Signed in, answers are pushed in the
+- **Sync** in the top bar is optional. Signed in, answers are pushed in the
   background and merged when you open the site, switch direction, or press
   **Sync now**. The sync name is the only credential.
 - The top bar shows the cumulative number of wrong answers in the current log
@@ -182,7 +182,7 @@ tooltip explaining that it is coming later.
 
 ## Optional sync across devices
 
-Sync is off until you sign in on the **Settings → Sync** panel. It uses this
+Sync is off until you sign in from the **Sync** button in the top bar. It uses this
 repository's Supabase project (`ydigowofiofjfzazeczf`) with the public
 publishable key embedded in `js/sync.js`. Row-level security keeps each account
 able to read and write only its own rows; the database connection string is
@@ -196,7 +196,7 @@ not used by the site and must never be committed.
 2. Open **Authentication → Providers → Email** and turn **Confirm email**
    off. Save. There is no mailbox verification in this design and no email is
    sent; the app uses a synthetic address at `sync.example.com`.
-3. Reload the site, open **Settings → Sync**, and enter a sync name.
+3. Reload the site, click **Sync** in the top bar, and enter a sync name.
 
 If step 1 is skipped, the panel reports that the sync table is missing. If
 step 2 is skipped, a new sync name is refused with a message pointing at the

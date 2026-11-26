@@ -786,16 +786,11 @@ body {
     letter-spacing: 0.3px;
 }
 
-.panel-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 6px;
+.top-sync-button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    border-radius: 999px;
 }
-
-.panel-heading h2 { margin: 0; }
-.panel-heading .ghost-button { flex: 0 0 auto; }
 
 .panel-note {
     margin: 0 0 16px;
@@ -1031,7 +1026,8 @@ html[data-theme="forest"] #theme-forest {
 
 @media (max-width: 520px) {
     #progress-bar-div { gap: 10px; padding: 12px 10px 0; }
-    #progress-bar-text { font-size: 14px; min-width: 165px; }
+    #progress-bar-text { font-size: 13px; min-width: 145px; }
+    .top-sync-button { padding: 7px 10px; font-size: 12px; }
 }
 
 @media (max-height: 700px) {
