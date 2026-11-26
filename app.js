@@ -130,6 +130,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
         requireAllRow: $("require-all-row"),
         requireAll: $("cfg-require-all"),
         modeMenu: $("mode-menu"),
+        themeButton: $("theme-button"),
+        themeMenu: $("theme-menu"),
     };
 
     const configFields = {
@@ -371,6 +373,15 @@ import { SchedulerConfig } from "./js/scheduler.js";
         const active = els.modeMenu.querySelector('[aria-checked="true"]');
         const first = active || els.modeMenu.firstElementChild;
         if (first) first.focus();
+    }
+
+    function setThemeMenu(open) {
+        els.themeMenu.hidden = !open;
+        els.themeButton.setAttribute("aria-expanded", String(Boolean(open)));
+        if (!open) return;
+        const active = els.themeMenu.querySelector(":target")
+            || els.themeMenu.firstElementChild;
+        if (active) active.focus();
     }
 
     function applyMode(nextMode) {
@@ -782,6 +793,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
     }
 
     function openSettings() {
+        setModeMenu(false);
+        setThemeMenu(false);
         els.settingsPanel.hidden = false;
         // The card payload already carries the current value, so the box
         // never flashes yesterday's state while get_config is in flight.
@@ -1040,6 +1053,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
                 if (!els.debugPanel.hidden) closeDebug();
                 else if (!els.settingsPanel.hidden) closeSettings();
                 else if (!els.modeMenu.hidden) setModeMenu(false);
+                else if (!els.themeMenu.hidden) setThemeMenu(false);
             }
         });
         els.input.addEventListener("input", () => {
@@ -1077,16 +1091,35 @@ import { SchedulerConfig } from "./js/scheduler.js";
         els.skip.addEventListener("click", skipCard);
         els.hintButton.addEventListener("click", revealHint);
         els.modeSwitch.addEventListener("click", () => {
+            setThemeMenu(false);
             setModeMenu(els.modeMenu.hidden);
         });
         els.modeMenu.addEventListener("click", (event) => {
             const option = event.target.closest(".mode-option");
             if (option) selectMode(option.dataset.mode);
         });
-        document.addEventListener("click", (event) => {
-            if (els.modeMenu.hidden) return;
-            if (event.target.closest("#mode-switch, #mode-menu")) return;
+        els.themeButton.addEventListener("click", () => {
             setModeMenu(false);
+            setThemeMenu(els.themeMenu.hidden);
+        });
+        els.themeMenu.addEventListener("click", (event) => {
+            if (!event.target.closest(".theme-option")) return;
+            setThemeMenu(false);
+            els.themeButton.focus();
+        });
+        document.addEventListener("click", (event) => {
+            if (
+                !els.modeMenu.hidden
+                && !event.target.closest("#mode-switch, #mode-menu")
+            ) {
+                setModeMenu(false);
+            }
+            if (
+                !els.themeMenu.hidden
+                && !event.target.closest("#theme-button, #theme-menu")
+            ) {
+                setThemeMenu(false);
+            }
         });
         els.settingsButton.addEventListener("click", openSettings);
         els.settingsClose.addEventListener("click", closeSettings);

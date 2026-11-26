@@ -73,6 +73,17 @@
         <span class="today-stat">Today <b id="stat-today">0 / 0</b></span>
     </div>
 
+    <button type="button" id="theme-button" class="theme-button" title="Theme"
+            aria-label="Choose theme" aria-haspopup="true" aria-expanded="false"
+            aria-controls="theme-menu">◐</button>
+
+    <div id="theme-menu" class="theme-menu" aria-label="Theme" hidden>
+        <a class="theme-option" id="theme-classic" href="#theme-classic">Classic</a>
+        <a class="theme-option" id="theme-midnight" href="#theme-midnight">Midnight</a>
+        <a class="theme-option" id="theme-paper" href="#theme-paper">Paper</a>
+        <a class="theme-option" id="theme-forest" href="#theme-forest">Forest</a>
+    </div>
+
     <button type="button" id="settings-button" title="Settings"
             aria-label="Open settings">⚙</button>
 
@@ -81,13 +92,6 @@
             <h2 id="settings-title">Settings</h2>
             <p class="panel-note">Changes apply immediately and are saved in this browser for the current direction.</p>
             <div class="settings-grid">
-                <div class="settings-themes" id="theme-choice">
-                    <span class="settings-themes-label">Theme</span>
-                    <a class="theme-option" id="theme-classic" href="#theme-classic">Classic</a>
-                    <a class="theme-option" id="theme-midnight" href="#theme-midnight">Midnight</a>
-                    <a class="theme-option" id="theme-paper" href="#theme-paper">Paper</a>
-                    <a class="theme-option" id="theme-forest" href="#theme-forest">Forest</a>
-                </div>
                 <label class="settings-toggle" id="require-all-row" for="cfg-require-all">
                     <span class="toggle-head">
                         <input id="cfg-require-all" type="checkbox">

@@ -13,3 +13,6 @@ data/error.log
 # Tooling
 node_modules/
 .DS_Store
+
+.tmp-edge-theme-btn
+.tmp-theme-shots

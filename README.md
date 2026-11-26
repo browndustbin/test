@@ -147,9 +147,10 @@ configuration are not served.
   gaps, the learning limit, new-card spacing, the daily-answer prior and the
   require-all choice. Every direction keeps its own values, saved under
   `vtp7:config:<mode>`; require-all is saved under `vtp7:require-all:<mode>`.
-- **Settings → Theme** switches between Classic (the original VTP6 palette),
-  Midnight, Paper and Forest. It is CSS-only and the choice lives in the URL
-  hash, so it survives reloads without a JavaScript setting.
+- **Theme** (the ◐ button next to Settings) switches between Classic (the
+  original VTP6 palette), Midnight, Paper and Forest. It is CSS-only and the
+  choice lives in the URL hash, so it survives reloads without a JavaScript
+  setting.
 - **Settings → Debug: next 100** shows the next 100 cards without changing the
   order. **Back up progress** downloads the active direction's binary log and
   timing sidecar. **Import backup** restores a downloaded `.bin` (with an
