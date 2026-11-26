@@ -139,8 +139,9 @@ configuration are not served.
 - **Hint** appears for lapsed learning cards at the start of their strong
   streak and shows the first and last letter of the primary answer.
 - **Settings** exposes target retention, strong streak, wrong/learning return
-  gaps, the learning limit, new-card spacing and the daily-answer prior. Every
-  direction keeps its own values, saved under `vtp7:config:<mode>`.
+  gaps, the learning limit, new-card spacing, the daily-answer prior and the
+  require-all choice. Every direction keeps its own values, saved under
+  `vtp7:config:<mode>`; require-all is saved under `vtp7:require-all:<mode>`.
 - **Settings → Debug: next 100** shows the next 100 cards without changing the
   order. **Back up progress** downloads the active direction's binary log and
   timing sidecar. **Reset progress** asks for a second click, archives the old

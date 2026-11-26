@@ -99,7 +99,7 @@ body {
     bottom: 10px;
     z-index: 6;
     appearance: none;
-    min-width: 132px;
+    min-width: 104px;
     height: 34px;
     padding: 0 14px;
     border: 1px solid #526767;
@@ -131,7 +131,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    min-width: 232px;
+    min-width: 208px;
     padding: 6px;
     border: 1px solid #526767;
     border-radius: 12px;
@@ -167,7 +167,7 @@ body {
 }
 
 .mode-option-label {
-    min-width: 92px;
+    min-width: 62px;
     font-weight: 700;
     letter-spacing: 0.4px;
 }
