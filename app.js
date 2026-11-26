@@ -15,6 +15,7 @@ import {
     signIn,
     signOut,
     syncMode,
+    toggleSuggestion,
 } from "./js/sync.js";
 
 (() => {
@@ -195,6 +196,9 @@ import {
     let syncTimer = null;
     let syncPending = false;
     let syncErrorText = "";
+    let suggestionContext = null;
+    let suggestionBusy = false;
+    let suggestionSaved = false;
 
     const safeText = (value) => (value == null ? "" : String(value));
 
@@ -219,15 +223,27 @@ import {
         feedbackKind = kind || null;
         els.feedback.className = "";
         if (kind) els.feedback.classList.add(`feedback-${kind}`);
-        // Suggestion collection is not implemented yet.  Keep the wrong
-        // answer styling, but do not present it as a working control.
+        // A wrong-answer line stays under the next prompt, so it can be
+        // clicked to flag this card for review.  Any other feedback replaces
+        // the previous wrong attempt and makes its suggestion target stale.
         const clickable = kind === "wrong";
+        if (kind !== "wrong") {
+            suggestionContext = null;
+            suggestionSaved = false;
+        }
         els.feedback.classList.toggle("feedback-clickable", clickable);
-        els.feedback.tabIndex = -1;
-        els.feedback.removeAttribute("role");
         if (clickable) {
-            els.feedback.title = "Suggestion collection is coming in a later version.";
+            els.feedback.tabIndex = 0;
+            els.feedback.setAttribute("role", "button");
+            els.feedback.setAttribute(
+                "aria-label", "Add or remove a suggestion for this wrong answer"
+            );
+            els.feedback.title = suggestionSaved
+                ? "Suggestion saved. Click again to remove it."
+                : "Click to add or remove a suggestion for this wrong answer.";
         } else {
+            els.feedback.tabIndex = -1;
+            els.feedback.removeAttribute("role");
             els.feedback.removeAttribute("title");
             els.feedback.removeAttribute("aria-label");
         }
@@ -247,6 +263,74 @@ import {
 
     function renderWrongFeedback(detail) {
         setFeedback("wrong", "Wrong:", detail);
+    }
+
+    function markSuggestionSaved(saved) {
+        suggestionSaved = Boolean(saved);
+        els.feedback.classList.toggle("feedback-saved", suggestionSaved);
+        if (feedbackKind === "wrong") {
+            els.feedback.title = suggestionSaved
+                ? "Suggestion saved. Click again to remove it."
+                : "Click to add or remove a suggestion for this wrong answer.";
+        }
+    }
+
+    function rememberSuggestion(result, typed) {
+        const card = result.card || currentCard;
+        if (!card) return;
+        const typedAnswers = (Array.isArray(typed) ? typed : [typed])
+            .map((value) => safeText(value).trim())
+            .filter(Boolean);
+        const acceptedAnswers = Array.isArray(result.correct_answers)
+            ? result.correct_answers.map((value) => safeText(value))
+            : [];
+        suggestionContext = {
+            mode: result.mode || mode,
+            wordId: card.id,
+            prompt: card.prompt || "",
+            typedAnswers,
+            acceptedAnswers,
+            details: {
+                displayAnswer: result.display_answer || "",
+                requireAll: Boolean(result.require_all ?? requireAllActive),
+                boxResults: Array.isArray(result.box_results)
+                    ? result.box_results.map((box) => ({
+                        text: safeText(box.text),
+                        right: Boolean(box.right),
+                    }))
+                    : null,
+            },
+        };
+        suggestionSaved = false;
+        els.feedback.classList.remove("feedback-saved");
+    }
+
+    async function toggleCurrentSuggestion() {
+        if (feedbackKind !== "wrong" || !suggestionContext) return;
+        if (!isSignedIn()) {
+            showToast(
+                "Sign in with the Sync button to save a suggestion.", true
+            );
+            return;
+        }
+        if (suggestionBusy) return;
+        const context = suggestionContext;
+        suggestionBusy = true;
+        try {
+            const result = await toggleSuggestion(context);
+            if (suggestionContext === context) {
+                markSuggestionSaved(!result.removed);
+            }
+            showToast(
+                result.removed
+                    ? "Suggestion removed."
+                    : "Suggestion saved. Click the wrong answer again to remove it."
+            );
+        } catch (error) {
+            showToast(error.message || String(error), true);
+        } finally {
+            suggestionBusy = false;
+        }
     }
 
     // VTP6-style line: red "Wrong:" followed by the entries in box order,
@@ -450,12 +534,15 @@ import {
         if (!progress) return;
         const total = Number(progress.total || 0);
         const wrong = Number(progress.wrong || 0);
-        const percent = Number(progress.percent || 0);
-        const accuracy = total ? ` · ${percent.toFixed(2)}% right` : "";
-        els.progressText.textContent = `${wrong} wrong all time${accuracy}`;
+        const right = Number(
+            progress.right ?? Math.max(0, total - wrong)
+        );
+        const percent = total ? Number(progress.percent || 0) : 0;
+        const accuracy = percent.toFixed(1);
+        els.progressText.textContent = `${right}/${total} (${accuracy}%)`;
         els.progressText.title = total
-            ? `${wrong} wrong answer${wrong === 1 ? "" : "s"} out of `
-                + `${total} all-time; ${percent.toFixed(2)}% right.`
+            ? `${right}/${total} correct all-time; ${wrong} wrong answer`
+                + `${wrong === 1 ? "" : "s"} (${accuracy}% right).`
             : "No answers yet.";
         // The bar is the dark cover over VTP6's red-to-green track.
         const covered = 100 - Math.max(0, Math.min(100, percent));
@@ -746,6 +833,12 @@ import {
                     els.input.value.length, els.input.value.length
                 );
                 return;
+            }
+            if (result.outcome === "wrong") {
+                rememberSuggestion(result, typed);
+            } else {
+                suggestionContext = null;
+                suggestionSaved = false;
             }
             busy = false;
             pendingNext = result.next_card;
@@ -1355,6 +1448,13 @@ import {
             if (feedbackKind === "typo" || feedbackKind === "error") {
                 setFeedback(null, "");
             }
+        });
+        els.feedback.addEventListener("click", toggleCurrentSuggestion);
+        els.feedback.addEventListener("keydown", (event) => {
+            if (event.key !== "Enter" && event.key !== " ") return;
+            event.preventDefault();
+            event.stopPropagation();
+            toggleCurrentSuggestion();
         });
         els.boxes.addEventListener("keydown", (event) => {
             if (event.key !== "Enter") return;

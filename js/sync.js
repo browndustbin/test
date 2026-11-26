@@ -1,4 +1,4 @@
-/* Username-only Supabase sync.
+/* Username-only Supabase sync and suggestion rows.
  *
  * The sync name is both the identifier and the secret.  It derives a
  * synthetic email and password, so there is no mailbox and no password field.
@@ -17,6 +17,7 @@ import {
 const SUPABASE_URL = "https://ydigowofiofjfzazeczf.supabase.co";
 const SUPABASE_KEY = "sb_publishable_6VwO1wzaOOhFfGrXEQdcYw_wj9gbXok";
 const TABLE = "progress_sync";
+const SUGGESTIONS_TABLE = "suggestions";
 const SESSION_KEY = "vtp7:sync-session";
 const LAST_SYNC_KEY = "vtp7:sync-last";
 const EMAIL_DOMAIN = "sync.example.com";
@@ -233,6 +234,7 @@ async function rest(path, options = {}) {
     const method = options.method || "GET";
     const body = options.body === undefined ? null : options.body;
     const extraHeaders = options.headers || {};
+    const table = options.table || TABLE;
     let session = await ensureSession();
     const run = () => fetch(`${SUPABASE_URL}/rest/v1${path}`, {
         method,
@@ -268,13 +270,18 @@ async function rest(path, options = {}) {
             payload.message || payload.hint || payload.details
         )) || `Sync request failed (HTTP ${response.status}).`;
         const code = (payload && payload.code) || "";
-        if (
-            code === "42P01" || code === "PGRST205"
-            || /progress_sync.*(does not exist|schema cache)/i.test(message)
-        ) {
+        const tableMissing = code === "42P01" || code === "PGRST205"
+            || (table === SUGGESTIONS_TABLE && response.status === 404)
+            || new RegExp(
+                `${table}.*(does not exist|schema cache)`, "i"
+            ).test(message);
+        if (tableMissing) {
+            const missing = table === TABLE
+                ? "The sync table is missing."
+                : "The suggestions table is missing.";
             throw new SyncError(
-                "The sync table is missing. Run supabase.sql in the Supabase "
-                + "SQL editor first.",
+                `${missing} Run the latest supabase.sql in the Supabase SQL `
+                + "editor first.",
                 { status: response.status, code }
             );
         }
@@ -282,9 +289,12 @@ async function rest(path, options = {}) {
             code === "42703"
             || /column .*sidecar.*does not exist/i.test(message)
         ) {
+            const outdated = table === TABLE
+                ? "The sync table needs updating."
+                : "The suggestions table needs updating.";
             throw new SyncError(
-                "The sync table needs updating. Run the latest supabase.sql "
-                + "in the Supabase SQL editor to add the timing/skip column.",
+                `${outdated} Run the latest supabase.sql in the Supabase SQL `
+                + "editor.",
                 { status: response.status, code }
             );
         }
@@ -967,6 +977,60 @@ export async function pushSettings(snapshot) {
     await updateRemote(snapshot.mode, row);
     markSynced();
     return { ok: true };
+}
+
+// Clicking the wrong-answer feedback toggles one review row for this user and
+// card.  The unique (user_id, mode, word_id) key makes repeated clicks safe.
+export async function toggleSuggestion(suggestion) {
+    const session = loadSession();
+    if (!session) {
+        throw new SyncError("Sign in from the Sync button to save suggestions.");
+    }
+    const mode = String(suggestion && suggestion.mode || "");
+    const wordId = Number(suggestion && suggestion.wordId);
+    if (!mode || !Number.isInteger(wordId) || wordId < 0) {
+        throw new SyncError("That card cannot be saved as a suggestion.");
+    }
+    const userFilter = session.user_id
+        ? `&user_id=eq.${encodeURIComponent(session.user_id)}` : "";
+    const rows = await rest(
+        `/${SUGGESTIONS_TABLE}?select=id`
+        + `&mode=eq.${encodeURIComponent(mode)}&word_id=eq.${wordId}`
+        + userFilter,
+        { table: SUGGESTIONS_TABLE },
+    );
+    if (Array.isArray(rows) && rows.length) {
+        await rest(
+            `/${SUGGESTIONS_TABLE}?id=eq.${encodeURIComponent(rows[0].id)}`,
+            {
+                table: SUGGESTIONS_TABLE,
+                method: "DELETE",
+                headers: { Prefer: "return=minimal" },
+            },
+        );
+        return { ok: true, removed: true };
+    }
+    const row = {
+        mode,
+        word_id: wordId,
+        prompt: String(suggestion.prompt || ""),
+        typed_answers: Array.isArray(suggestion.typedAnswers)
+            ? suggestion.typedAnswers.map(String) : [],
+        accepted_answers: Array.isArray(suggestion.acceptedAnswers)
+            ? suggestion.acceptedAnswers.map(String) : [],
+        details: suggestion.details
+            && typeof suggestion.details === "object"
+            && !Array.isArray(suggestion.details)
+            ? suggestion.details : {},
+    };
+    if (session.user_id) row.user_id = session.user_id;
+    await rest(`/${SUGGESTIONS_TABLE}`, {
+        table: SUGGESTIONS_TABLE,
+        method: "POST",
+        headers: { Prefer: "return=minimal" },
+        body: [row],
+    });
+    return { ok: true, removed: false };
 }
 
 // Reset and import are explicit replacements of the local log, so they also

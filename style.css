@@ -680,6 +680,12 @@ body {
     outline: 2px solid var(--ink);
     outline-offset: 3px;
 }
+#typo-text.feedback-saved::after {
+    content: " \2713 suggestion saved";
+    color: var(--good);
+    font-size: 12px;
+    font-style: normal;
+}
 
 /* ---- accents ----------------------------------------------------------- */
 #accents-label {
@@ -1021,12 +1027,25 @@ html[data-theme="forest"] #theme-forest {
         margin-top: 20px;
     }
     .start-button { padding: 2px 24px; }
-    #progress-bar-text { font-size: 16px; min-width: 190px; }
+    #progress-bar-text { font-size: 16px; min-width: 0; }
+}
+
+/* The fixed controls occupy the bottom-right corner.  On narrower screens
+   give the stats their own row above them so the labels can wrap without
+   running underneath the mode, theme or settings buttons. */
+@media (max-width: 720px) {
+    #stats-strip {
+        left: 10px;
+        right: 10px;
+        bottom: 56px;
+        gap: 4px 14px;
+        line-height: 1.35;
+    }
 }
 
 @media (max-width: 520px) {
     #progress-bar-div { gap: 10px; padding: 12px 10px 0; }
-    #progress-bar-text { font-size: 13px; min-width: 145px; }
+    #progress-bar-text { font-size: 13px; min-width: 0; }
     .top-sync-button { padding: 7px 10px; font-size: 12px; }
 }
 

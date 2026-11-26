@@ -7,6 +7,7 @@ import {
     pushProgress,
     signIn,
     syncMode,
+    toggleSuggestion,
 } from "../js/sync.js";
 import {
     RECORD_SIZE,
@@ -350,6 +351,92 @@ test("forcePush writes timing and skip data", async () => {
     );
     assert.equal(decoded.timings.get(1).latTotalMs, 700);
     assert.deepEqual(decoded.skips.map((skip) => skip.wordId), [2]);
+});
+
+const SUGGESTION = {
+    mode: "de_en",
+    wordId: 7,
+    prompt: "der Hund",
+    typedAnswers: ["the cat"],
+    acceptedAnswers: ["the dog"],
+    details: { requireAll: false },
+};
+
+test("toggleSuggestion inserts a review row for the current card", async () => {
+    useSession();
+    const calls = [];
+    globalThis.fetch = async (url, options = {}) => {
+        const method = options.method || "GET";
+        calls.push({ url: String(url), options: { ...options, method } });
+        if (method === "GET") {
+            return new Response(JSON.stringify([]), {
+                status: 200,
+                headers: { "Content-Type": "application/json" },
+            });
+        }
+        return new Response(null, { status: 204 });
+    };
+
+    const result = await toggleSuggestion(SUGGESTION);
+    assert.equal(result.removed, false);
+
+    const get = calls.find((call) => call.options.method === "GET");
+    assert.match(get.url, /\/rest\/v1\/suggestions\?/);
+    assert.match(get.url, /mode=eq\.de_en/);
+    assert.match(get.url, /word_id=eq\.7/);
+
+    const post = calls.find((call) => call.options.method === "POST");
+    assert.ok(post);
+    const body = JSON.parse(post.options.body)[0];
+    assert.deepEqual(body, {
+        mode: "de_en",
+        word_id: 7,
+        prompt: "der Hund",
+        typed_answers: ["the cat"],
+        accepted_answers: ["the dog"],
+        details: { requireAll: false },
+        user_id: SESSION.user_id,
+    });
+    assert.equal(post.options.headers.Prefer, "return=minimal");
+});
+
+test("toggleSuggestion removes the row when it already exists", async () => {
+    useSession();
+    const calls = [];
+    globalThis.fetch = async (url, options = {}) => {
+        const method = options.method || "GET";
+        calls.push({ url: String(url), options: { ...options, method } });
+        if (method === "GET") {
+            return new Response(JSON.stringify([{ id: 91 }]), {
+                status: 200,
+                headers: { "Content-Type": "application/json" },
+            });
+        }
+        return new Response(null, { status: 204 });
+    };
+
+    const result = await toggleSuggestion(SUGGESTION);
+    assert.equal(result.removed, true);
+    assert.equal(calls.some((call) => call.options.method === "POST"), false);
+    const remove = calls.find((call) => call.options.method === "DELETE");
+    assert.ok(remove);
+    assert.match(remove.url, /\/rest\/v1\/suggestions\?id=eq\.91$/);
+});
+
+test("toggleSuggestion explains a missing suggestions table", async () => {
+    useSession();
+    globalThis.fetch = async () => new Response(JSON.stringify({
+        code: "42P01",
+        message: 'relation "public.suggestions" does not exist',
+    }), {
+        status: 404,
+        headers: { "Content-Type": "application/json" },
+    });
+
+    await assert.rejects(
+        toggleSuggestion(SUGGESTION),
+        /suggestions table is missing/,
+    );
 });
 
 function sessionPayload(name) {

@@ -152,7 +152,8 @@ configuration are not served.
   a box that was accepted and red for one that was not.
 - **Right** shows green `Correct!` and moves on after a short pause. **Wrong**
   shows red `Wrong:` with the accepted definitions, or with your entries in
-  green/red when require-all is on.
+  green/red when require-all is on. The red line is clickable; see
+  [Suggestions](#suggestions).
 - A **typo** is not logged. It gives one retry on the same card. A second typo
   counts as wrong.
 - **Skip →** records a durable skip and moves the card back without treating it
@@ -185,17 +186,27 @@ configuration are not served.
 - **Sync** in the top bar is optional. Signed in, answers are pushed in the
   background and merged when you open the site, switch direction, or press
   **Sync now**. The sync name is the only credential.
-- The top bar shows the cumulative number of wrong answers in the current log
-  and all-time accuracy. It does not reset at midnight or when the page is
-  reloaded. The footer separately shows new / first try / learning / due /
-  strong / stale counts and today's right and wrong answers.
+- The top bar shows the current log's all-time score as
+  `right/total (percentage)` and does not reset at midnight or when the page
+  is reloaded; its tooltip includes the cumulative wrong count. The footer
+  separately shows new / first try / learning / due / strong / stale counts
+  and today's right and wrong answers. On narrow screens the footer wraps in
+  a full-width row above the bottom-right controls.
 
 ### Suggestions
 
-The wrong-answer feedback still has its clickable styling, but clicking it does
-nothing in this version. Suggestion collection needs a backend or an export
-step and is intentionally deferred; the UI keeps the place for it, with a
-tooltip explaining that it is coming later.
+Click the red **Wrong:** feedback to save that card for review. The red line
+stays under the next prompt until you answer again, so it remains clickable.
+Clicking the same feedback again removes your suggestion. The suggestion stores
+the question, your typed answer(s), the accepted answer(s), and box-level
+results in Supabase's `public.suggestions` table. This is a written review
+flag, not a correction that changes the deck automatically.
+
+Suggestions use the same sync account as progress, so you must be signed in
+(the top-bar **Sync** button); signed-out clicks show a sign-in reminder. Each
+user can only read and delete their own suggestion rows. The project owner can
+review all rows in the Supabase table editor or with a service-role query; no
+private key is needed in the browser.
 
 ## Optional sync across devices
 
@@ -213,11 +224,11 @@ The public deployment already uses its configured project.
 
 1. Open the **SQL Editor** of the Supabase project configured in
    `js/sync.js` and run the latest [`supabase.sql`](supabase.sql). This creates
-   or updates
-   `public.progress_sync` (one row per account and direction, including the
-   `sidecar` timing/skip column), enables row-level security, and grants
-   access to signed-in users. Re-run it after updating the site if you
-   already created the table.
+   or updates `public.progress_sync` (one row per account and direction,
+   including the `sidecar` timing/skip column) and
+   `public.suggestions` (one review row per account, direction and word).
+   It enables row-level security and grants access to signed-in users.
+   Re-run it after updating the site if you already created the tables.
 2. Open **Authentication → Sign In / Providers → Email** and turn
    **Confirm email** off. Save. There is no mailbox verification in this design
    and no email is sent; the app uses a synthetic address at
@@ -245,12 +256,13 @@ For independent storage, create your own Supabase project:
 Never commit the database password or a service-role key. The publishable key
 is the only Supabase credential that belongs in the browser.
 
-If the SQL step is skipped, the panel reports that the sync table is missing.
-If only the timing/skip column is missing from an older table, it reports that
-the schema needs updating and asks you to re-run `supabase.sql`. If Confirm
-email is left on, a new sync name is refused with a message pointing at the
-setting; no account is created in that case. Existing names can still sign in,
-but the site never sends a confirmation email.
+If the SQL step is skipped, the panel reports that the sync table is missing;
+clicking a suggestion reports that the suggestions table is missing. If only
+the timing/skip column is missing from an older table, it reports that the
+schema needs updating and asks you to re-run `supabase.sql`. If Confirm email
+is left on, a new sync name is refused with a message pointing at the setting;
+no account is created in that case. Existing names can still sign in, but the
+site never sends a confirmation email.
 
 ### How the sync name works
 
@@ -287,10 +299,11 @@ button; it is visible only inside the Sync panel while signed in.
 
 Signed out, nothing is sent anywhere; the site only loads its own static files.
 Signed in, the answer log, timing/skip sidecar and scheduler settings for each
-direction are sent to the Supabase project configured in `js/sync.js`. The sync
-name becomes part of a synthetic email address, and the access token and
-last-sync time are kept in this browser. There is no tracking, advertising or
-email.
+direction are sent to the Supabase project configured in `js/sync.js`. Clicking
+a wrong-answer feedback also sends that attempt, including the prompt, typed
+answers, accepted answers and box results, as a suggestion row. The sync name
+becomes part of a synthetic email address, and the access token and last-sync
+time are kept in this browser. There is no tracking, advertising or email.
 
 `<mode>` is one of `de_en`, `en_de`, `fr_en` or `la_en`.
 
@@ -306,6 +319,7 @@ email.
 | Sync session (removed on sign-out) | localStorage | `vtp7:sync-session` |
 | Last sync time | localStorage | `vtp7:sync-last` |
 | Synced answer log + timing/skip + settings | Supabase `public.progress_sync` | one row per account and `<mode>` |
+| Wrong-answer suggestions | Supabase `public.suggestions` | one row per account, `<mode>` and word id |
 
 - Progress is per browser and per origin when signed out. Clearing site data,
   using private browsing, or changing the Pages URL origin (for example from a
@@ -398,9 +412,9 @@ js/sha256.js               synchronous SHA-256 for deterministic scheduling
 js/scheduler.js            Barrier Slot Queue and settings
 js/checker.js              answer normalization and typo tolerance
 js/store.js                binary codecs, IndexedDB files, localStorage settings
-js/sync.js                 optional Supabase auth and progress sync
+js/sync.js                 optional Supabase auth, progress sync and suggestions
 js/trainer.js              trainer, direction router and UI API
-supabase.sql               sync table schema, RLS policy and grants
+supabase.sql               sync and suggestion schemas, RLS policies and grants
 data/de_en/words.json      German → English deck
 data/en_de/words.json      English → German deck
 data/fr_en/words.json      French → English deck
