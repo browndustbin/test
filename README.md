@@ -147,10 +147,18 @@ configuration are not served.
   gaps, the learning limit, new-card spacing, the daily-answer prior and the
   require-all choice. Every direction keeps its own values, saved under
   `vtp7:config:<mode>`; require-all is saved under `vtp7:require-all:<mode>`.
+- **Settings → Theme** switches between Classic (the original VTP6 palette),
+  Midnight, Paper and Forest. It is CSS-only and the choice lives in the URL
+  hash, so it survives reloads without a JavaScript setting.
 - **Settings → Debug: next 100** shows the next 100 cards without changing the
   order. **Back up progress** downloads the active direction's binary log and
-  timing sidecar. **Reset progress** asks for a second click, archives the old
-  log inside IndexedDB, then starts a fresh order.
+  timing sidecar. **Import backup** restores a downloaded `.bin` (with an
+  optional `.tsc`) or an old desktop `progress.bin` / `progress.bin.tsc` pair
+  into the current direction; switch direction first if the backup belongs to
+  another deck. Import validates the word ids, archives the existing log as
+  `progress-import-...`, then rebuilds the order. Scheduler settings and the
+  current seed are not part of the backup. **Reset progress** asks for a second
+  click, archives the old log inside IndexedDB, then starts a fresh order.
 - The footer shows new / first try / learning / due / strong / stale counts and
   today's right and wrong answers. The progress bar shows today's accuracy.
 
@@ -172,6 +180,7 @@ Nothing is sent anywhere. The site only loads its own static files.
 | Answer log | IndexedDB `vtp7` → `files` | `<mode>/progress.bin` |
 | Timing/skip sidecar | IndexedDB `vtp7` → `files` | `<mode>/progress.bin.tsc` |
 | Reset archives | IndexedDB `vtp7` → `backups` | `<mode>/progress-reset-...` |
+| Import archives | IndexedDB `vtp7` → `backups` | `<mode>/progress-import-...` |
 | Settings | localStorage | `vtp7:config:<mode>` |
 | Require all definitions | localStorage | `vtp7:require-all:<mode>` |
 | Last direction used | localStorage | `vtp7:mode` |
@@ -184,6 +193,9 @@ Nothing is sent anywhere. The site only loads its own static files.
   published. The old desktop files are left in place locally but are not used.
 - Backups are ordinary downloads named
   `progress-YYYYMMDD-HHMMSS.bin` and `progress-YYYYMMDD-HHMMSS.bin.tsc`.
+  Import accepts those names, the old desktop `progress.bin` /
+  `progress.bin.tsc` names, or any other name ending in `.bin` / `.tsc`; it
+  uses the currently selected direction, not a direction stored in the file.
 
 ### Binary formats
 
@@ -253,7 +265,7 @@ same order in the browser.
 
 ```text
 index.html                 page shell
-style.css                  VTP6 classic dark theme
+style.css                  Classic VTP6 theme + Midnight, Paper and Forest palettes
 app.js                     UI controller
 js/sha256.js               synchronous SHA-256 for deterministic scheduling
 js/scheduler.js            Barrier Slot Queue and settings

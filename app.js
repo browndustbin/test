@@ -120,6 +120,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
         debugList: $("debug-list"),
         debugSummary: $("debug-summary"),
         backup: $("backup-button"),
+        importButton: $("import-button"),
+        importInput: $("import-input"),
         reset: $("reset-button"),
         dataHint: $("data-hint"),
         toast: $("toast"),
@@ -384,7 +386,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
         els.input.setAttribute("aria-label", info.promptAria);
         els.dataHint.textContent =
             `Progress and timing for ${info.label} are stored in this browser `
-            + "(IndexedDB). Back up downloads a copy; reset archives the old log first.";
+            + "(IndexedDB). Back up downloads a copy, import restores one here, "
+            + "and reset archives the old log first.";
         document.body.dataset.mode = mode;
         els.requireAllRow.hidden = !info.definitions;
         renderAccents(info.accents);
@@ -915,6 +918,77 @@ import { SchedulerConfig } from "./js/scheduler.js";
         }
     }
 
+    async function importBackup(fileList) {
+        const files = Array.from(fileList || []);
+        els.importInput.value = "";
+        if (!files.length) return;
+        if (busy) {
+            showToast("Wait for the current card to finish.", true);
+            return;
+        }
+        els.importButton.disabled = true;
+        try {
+            let progressFile = null;
+            let sidecarFile = null;
+            for (const file of files) {
+                const name = String(file.name || "").toLowerCase();
+                if (name.endsWith(".tsc")) {
+                    if (sidecarFile) {
+                        throw new Error("Choose only one timing .tsc file.");
+                    }
+                    sidecarFile = file;
+                } else if (name.endsWith(".bin")) {
+                    if (progressFile) {
+                        throw new Error("Choose only one progress .bin file.");
+                    }
+                    progressFile = file;
+                } else {
+                    throw new Error(
+                        `Unsupported file: ${file.name}. Choose the .bin log `
+                        + "and the optional .bin.tsc timing file."
+                    );
+                }
+            }
+            if (!progressFile) {
+                throw new Error(
+                    "Choose the progress .bin file (the .tsc timing file is optional)."
+                );
+            }
+            const [progressBuffer, sidecarBuffer] = await Promise.all([
+                progressFile.arrayBuffer(),
+                sidecarFile ? sidecarFile.arrayBuffer() : Promise.resolve(null),
+            ]);
+            const result = await bridgeCall(
+                "import_backup",
+                new Uint8Array(progressBuffer),
+                sidecarBuffer ? new Uint8Array(sidecarBuffer) : null,
+            );
+            if (!result || result.ok === false) {
+                throw new Error((result && result.error) || "Import failed.");
+            }
+            cancelAdvance();
+            pendingNext = undefined;
+            renderResult(result);
+            setFeedback(null, "");
+            closeSettings();
+            const count = Number(result.imported) || 0;
+            const suffix = result.archived
+                ? "; the previous log was archived." : ".";
+            els.dataHint.textContent =
+                `Imported ${count} answer${count === 1 ? "" : "s"} from `
+                + `${progressFile.name} into ${modeInfo().label}${suffix}`;
+            showToast(
+                `Imported ${count} answer${count === 1 ? "" : "s"} into `
+                + `${modeInfo().label}${suffix}`
+            );
+            showCard(result.card);
+        } catch (error) {
+            showToast(error.message || String(error), true);
+        } finally {
+            els.importButton.disabled = false;
+        }
+    }
+
     function armReset() {
         if (!resetArmed) {
             resetArmed = true;
@@ -1020,6 +1094,12 @@ import { SchedulerConfig } from "./js/scheduler.js";
         els.debugButton.addEventListener("click", openDebug);
         els.debugClose.addEventListener("click", closeDebug);
         els.backup.addEventListener("click", backupProgress);
+        els.importButton.addEventListener("click", () => {
+            if (!els.importButton.disabled) els.importInput.click();
+        });
+        els.importInput.addEventListener("change", () => {
+            importBackup(els.importInput.files);
+        });
         els.reset.addEventListener("click", armReset);
         els.settingsPanel.addEventListener("click", (event) => {
             if (event.target === els.settingsPanel) closeSettings();

@@ -12,6 +12,7 @@ import {
     SIDECAR_HEADER_SIZE,
     decodeRecords,
     encodeRecord,
+    encodeTiming,
     loadConfig,
     sidecarHeader,
 } from "../js/store.js";
@@ -59,6 +60,16 @@ class MemoryStore {
 
     async backupFiles() {
         return { progress: this.progress, sidecar: this.sidecar };
+    }
+
+    async importFiles(progress, sidecar, stamp) {
+        const archived = this.progress || this.sidecar
+            ? `progress-import-${stamp}` : null;
+        if (this.progress) this.archived.push(`progress-import-${stamp}.bin`);
+        if (this.sidecar) this.archived.push(`progress-import-${stamp}.bin.tsc`);
+        this.progress = progress;
+        this.sidecar = sidecar;
+        return archived;
     }
 
     async archiveSidecar(stamp) {
@@ -187,4 +198,57 @@ test("backup returns the binary files for download", async () => {
     assert.match(result.files[1].name, /^progress-.*\.bin\.tsc$/);
     assert.ok(result.files[0].bytes instanceof Uint8Array);
     assert.ok(result.files[1].bytes instanceof Uint8Array);
+});
+
+test("an imported log replaces the current progress", async () => {
+    const store = new MemoryStore("de_en");
+    const trainer = await makeTrainer(store);
+    const card = trainer.start().card;
+    await trainer.submit(card.id, answerFor(card), 700, 900, 0);
+
+    const bytes = new Uint8Array(RECORD_SIZE * 2);
+    bytes.set(encodeRecord(100, 0, true), 0);
+    bytes.set(encodeRecord(101, 1, false), RECORD_SIZE);
+    const result = await trainer.importBackup(bytes);
+
+    assert.equal(result.ok, true);
+    assert.equal(result.imported, 2);
+    assert.match(result.archived, /^progress-import-/);
+    assert.equal(trainer.records.length, 2);
+    assert.deepEqual(trainer.records[1], { ts: 101, wordId: 1, right: false });
+    assert.equal(store.progress, bytes);
+    assert.ok(store.archived.includes(`${result.archived}.bin`));
+    assert.equal(trainer.engine.order.length, WORDS.length);
+});
+
+test("an imported timing sidecar is decoded", async () => {
+    const store = new MemoryStore("de_en");
+    const trainer = await makeTrainer(store);
+    const progress = encodeRecord(100, 0, true);
+    const sidecar = new Uint8Array(SIDECAR_HEADER_SIZE + SIDECAR_RECORD_SIZE);
+    sidecar.set(sidecarHeader(100), 0);
+    sidecar.set(
+        encodeTiming(0, { ts: 100, wordId: 0, right: true }, 500, 700),
+        SIDECAR_HEADER_SIZE,
+    );
+
+    const result = await trainer.importBackup(progress, sidecar);
+    assert.equal(result.ok, true);
+    assert.equal(trainer.sidecar.timings.size, 1);
+    assert.equal(trainer.sidecar.timings.get(0).latTotalMs, 700);
+});
+
+test("an import from another deck is rejected without touching progress", async () => {
+    const store = new MemoryStore("de_en");
+    const trainer = await makeTrainer(store);
+    const before = trainer.records.length;
+
+    const result = await trainer.importBackup(encodeRecord(10, 99, true));
+    assert.equal(result.ok, false);
+    assert.match(result.error, /different direction|deck/);
+
+    const partial = await trainer.importBackup(new Uint8Array([1, 2, 3]));
+    assert.equal(partial.ok, false);
+    assert.equal(trainer.records.length, before);
+    assert.equal(store.progress, null);
 });

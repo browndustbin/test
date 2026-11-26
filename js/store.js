@@ -18,6 +18,7 @@ export const SIDECAR_RECORD_SIZE = 20;
 export const SIDECAR_TYPE_TIMING = 1;
 export const SIDECAR_TYPE_SKIP = 2;
 export const MAX_LATENCY_MS = 0xffff;
+export const MAX_IMPORT_BYTES = 16 * 1024 * 1024;
 
 export const FLAG_RETRY = 1 << 0;
 export const FLAG_HIDDEN = 1 << 1;
@@ -462,6 +463,52 @@ export class BrowserStore {
     async backupFiles() {
         const { progress, sidecar } = await this.readAll();
         return { progress, sidecar };
+    }
+
+    // Replace the active log with imported bytes.  Whatever was there is
+    // archived first in the same transaction, so an import never destroys the
+    // previous log outright.
+    async importFiles(progress, sidecar, stamp) {
+        const nextProgress = toBytes(progress);
+        if (!nextProgress || !nextProgress.length) {
+            throw new StoreError("There is no progress file to import.");
+        }
+        const nextSidecar = toBytes(sidecar);
+        return withTransaction(
+            [FILE_STORE, BACKUP_STORE], "readwrite", async (transaction) => {
+                const files = transaction.objectStore(FILE_STORE);
+                const backups = transaction.objectStore(BACKUP_STORE);
+                const previousProgress = toBytes(
+                    await requestPromise(files.get(this.progressKey))
+                );
+                const previousSidecar = toBytes(
+                    await requestPromise(files.get(this.sidecarKey))
+                );
+                let archived = null;
+                if (previousProgress || previousSidecar) {
+                    archived = `progress-import-${stamp}`;
+                    if (previousProgress) {
+                        await requestPromise(backups.put(
+                            previousProgress,
+                            `${this.mode}/${archived}.bin`,
+                        ));
+                    }
+                    if (previousSidecar) {
+                        await requestPromise(backups.put(
+                            previousSidecar,
+                            `${this.mode}/${archived}.bin.tsc`,
+                        ));
+                    }
+                }
+                await requestPromise(files.put(nextProgress, this.progressKey));
+                if (nextSidecar) {
+                    await requestPromise(files.put(nextSidecar, this.sidecarKey));
+                } else {
+                    await requestPromise(files.delete(this.sidecarKey));
+                }
+                return archived;
+            },
+        );
     }
 
     async archiveSidecar(stamp) {

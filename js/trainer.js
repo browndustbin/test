@@ -13,6 +13,8 @@ import {
     rebuild,
 } from "./scheduler.js";
 import {
+    MAX_IMPORT_BYTES,
+    RECORD_SIZE,
     decodeRecords,
     decodeSidecar,
     encodeSkip,
@@ -25,6 +27,15 @@ export const FLAG_HIDDEN = 1 << 1;
 
 function emptySidecar() {
     return { timings: new Map(), skips: [], invalid: 0, stale: false };
+}
+
+function asBytes(value) {
+    if (value instanceof Uint8Array) return value;
+    if (value instanceof ArrayBuffer) return new Uint8Array(value);
+    if (ArrayBuffer.isView(value)) {
+        return new Uint8Array(value.buffer, value.byteOffset, value.byteLength);
+    }
+    return null;
 }
 
 export function snapToTenMinutes(value) {
@@ -588,6 +599,74 @@ export class Trainer {
         };
     }
 
+    async importBackup(progressRaw, sidecarRaw = null) {
+        const progress = asBytes(progressRaw);
+        const sidecar = sidecarRaw === null || sidecarRaw === undefined
+            ? null : asBytes(sidecarRaw);
+        if (!progress || !progress.length) {
+            return { ok: false, error: "Choose a progress .bin file with answers in it." };
+        }
+        if (progress.length > MAX_IMPORT_BYTES) {
+            return { ok: false, error: "That progress file is too large to import." };
+        }
+        if (progress.length % RECORD_SIZE !== 0) {
+            return {
+                ok: false,
+                error: "That progress file ends in a partial answer record.",
+            };
+        }
+        const records = decodeRecords(progress);
+        if (!records.length) {
+            return { ok: false, error: "That progress file has no answers." };
+        }
+        if (records.some((record) => !this.byId.has(record.wordId))) {
+            return {
+                ok: false,
+                error: "That backup belongs to a different direction or deck.",
+            };
+        }
+        let decoded = emptySidecar();
+        if (sidecar !== null) {
+            if (!sidecar.length) {
+                return { ok: false, error: "The timing file is empty." };
+            }
+            if (sidecar.length > MAX_IMPORT_BYTES) {
+                return { ok: false, error: "That timing file is too large to import." };
+            }
+            decoded = decodeSidecar(sidecar, records, [...this.byId.keys()]);
+            if (decoded.stale) {
+                return {
+                    ok: false,
+                    error: "The timing file does not match this answer log.",
+                };
+            }
+            if (decoded.invalid) {
+                return {
+                    ok: false,
+                    error: "The timing file has damaged records. Import the .bin alone to skip timing.",
+                };
+            }
+        }
+        let archived = null;
+        try {
+            // Two imports in the same second must not overwrite one archive.
+            const stamp = `${timestamp()}-${
+                Math.random().toString(36).slice(2, 6)
+            }`;
+            archived = await this.store.importFiles(progress, sidecar, stamp);
+        } catch (error) {
+            return { ok: false, error: String(error.message || error) };
+        }
+        this.records = records;
+        this.sidecar = decoded;
+        this.engine = this._rebuildEngine();
+        this.typoUsedFor = null;
+        const payload = this._payload(this._nextCard());
+        payload.archived = archived;
+        payload.imported = records.length;
+        return payload;
+    }
+
     async reset() {
         const previous = this.config;
         let newSeed = randomSeed64();
@@ -711,6 +790,10 @@ export class ModeTrainer {
         return this.current.backup();
     }
 
+    importBackup(...args) {
+        return this.current.importBackup(...args);
+    }
+
     reset() {
         return this._payload(this.current.reset());
     }
@@ -754,6 +837,10 @@ export class Api {
     stats() { return this._call("stats"); }
 
     backup() { return this._call("backup"); }
+
+    import_backup(progress, sidecar) {
+        return this._call("importBackup", progress, sidecar);
+    }
 
     reset() { return this._call("reset"); }
 

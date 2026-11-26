@@ -81,6 +81,13 @@
             <h2 id="settings-title">Settings</h2>
             <p class="panel-note">Changes apply immediately and are saved in this browser for the current direction.</p>
             <div class="settings-grid">
+                <div class="settings-themes" id="theme-choice">
+                    <span class="settings-themes-label">Theme</span>
+                    <a class="theme-option" id="theme-classic" href="#theme-classic">Classic</a>
+                    <a class="theme-option" id="theme-midnight" href="#theme-midnight">Midnight</a>
+                    <a class="theme-option" id="theme-paper" href="#theme-paper">Paper</a>
+                    <a class="theme-option" id="theme-forest" href="#theme-forest">Forest</a>
+                </div>
                 <label class="settings-toggle" id="require-all-row" for="cfg-require-all">
                     <span class="toggle-head">
                         <input id="cfg-require-all" type="checkbox">
@@ -128,9 +135,12 @@
             <div class="data-actions">
                 <button type="button" class="ghost-button" id="debug-button">Debug: next 100</button>
                 <button type="button" class="ghost-button" id="backup-button">Back up progress</button>
+                <button type="button" class="ghost-button" id="import-button">Import backup</button>
                 <button type="button" class="ghost-button danger" id="reset-button">Reset progress</button>
+                <input type="file" id="import-input"
+                       accept=".bin,.tsc,application/octet-stream" multiple hidden>
             </div>
-            <p class="panel-note" id="data-hint">Progress and timing for DE → EN are stored in this browser (IndexedDB). Back up downloads a copy; reset archives the old log in this browser first.</p>
+            <p class="panel-note" id="data-hint">Progress and timing for DE → EN are stored in this browser (IndexedDB). Back up downloads a copy, import restores one here, and reset archives the old log in this browser first.</p>
         </section>
     </div>
 
