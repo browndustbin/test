@@ -132,10 +132,11 @@ configuration are not served.
   box. The boxes can be filled in any order, and a definition cannot be reused
   unless the card lists it twice. **Enter** moves to the next box and only
   submits from the last one, once every box is filled. A wrong attempt keeps
-  VTP6's italic red `Wrong:` line, shows the accepted definitions after it, then
-  adds a green ✓ or red ✗ for each box.
+  VTP6's italic red `Wrong:` line and lists your entries in box order, green for
+  a box that was accepted and red for one that was not.
 - **Right** shows green `Correct!` and moves on after a short pause. **Wrong**
-  shows red `Wrong:` with the accepted definitions.
+  shows red `Wrong:` with the accepted definitions, or with your entries in
+  green/red when require-all is on.
 - A **typo** is not logged. It gives one retry on the same card. A second typo
   counts as wrong.
 - **Skip →** records a durable skip and moves the card back without treating it

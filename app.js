@@ -217,24 +217,21 @@ import { SchedulerConfig } from "./js/scheduler.js";
         setFeedback("wrong", "Wrong:", detail);
     }
 
-    // Match VTP6's wrong-answer line: red "Wrong:" and the accepted
-    // definitions in normal ink.  The tick/cross marks are inline so each box
-    // still shows whether it was right, without turning the line into chips.
+    // VTP6-style line: red "Wrong:" followed by the entries in box order,
+    // green where the box matched a definition and red where it did not.
     function renderBoxFeedback(result) {
-        setFeedback("wrong", "Wrong:", result.display_answer || "");
+        setFeedback("wrong", "Wrong:");
         const boxes = Array.isArray(result.box_results) ? result.box_results : [];
         const wrap = document.createElement("span");
         wrap.className = "feedback-boxes";
-        for (const box of boxes) {
+        boxes.forEach((box, index) => {
+            if (index > 0) wrap.append(document.createTextNode(", "));
             const chip = document.createElement("span");
             chip.className = `feedback-box ${box.right ? "right" : "wrong"}`;
-            const mark = document.createElement("span");
-            mark.className = "feedback-mark";
-            mark.textContent = box.right ? "✓" : "✗";
-            chip.append(mark, document.createTextNode(` ${safeText(box.text)}`));
+            chip.textContent = safeText(box.text);
             wrap.append(chip);
-        }
-        els.feedback.append(wrap);
+        });
+        els.feedback.append(document.createTextNode(" "), wrap);
     }
 
     function answerBoxes() {
