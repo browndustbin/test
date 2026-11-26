@@ -7,12 +7,18 @@ The word decks are loaded from this repository; review progress is kept as
 binary `progress.bin` data in the browser's IndexedDB, and can optionally be
 synced with a sync name.
 
+This is a public repository. Personal progress stays in your browser, your
+sync account, or backups you download; the repository tracks none, and no
+private credentials are tracked. The publishable Supabase key in `js/sync.js`
+is intended to be visible in client code; it is not a service-role key.
+
 ## How it works
 
 - `index.html`, `app.js` and `js/` are plain ES modules. No build step.
 - `data/de_en/words.json`, `data/en_de/words.json`, `data/fr_en/words.json` and
   `data/la_en/words.json` are fetched when the page opens. They are the only
-  files the browser reads from the repository.
+  data files the page fetches; the HTML, modules, styles and fonts are static
+  assets.
 - Each practice direction has its own answer log and timing sidecar in
   IndexedDB, plus its own settings in localStorage. Switching direction never
   mixes learning history.
@@ -45,36 +51,37 @@ npm test
 
 The tests need no dependencies.
 
-## Host it on GitHub Pages (first time)
+## Deploy your own copy (optional)
 
-This folder is already a git repository with one commit. You need a GitHub
-account and Git for Windows.
+The project is already a public repository, so you do not need to create it
+again. If you want your own deployment, fork it on GitHub (or clone it) and
+deploy the fork. The front-end deployments are independent; the default sync
+backend is shared unless you replace it (see [Using your own Supabase
+project](#using-your-own-supabase-project)).
 
-1. **Verify your email address** if GitHub asks. New accounts must confirm it
-   before some features work.
-2. **Create the repository.** Sign in at <https://github.com>, click the **+**
-   in the top-right corner and choose **New repository**. Pick a name such as
-   `vtp7`, choose **Public** (free GitHub Pages needs a public repository),
-   leave **Add a README file**, **.gitignore** and **license** unchecked, and
-   click **Create repository**.
-3. **Turn on Pages once.** In the new repository open **Settings → Pages**.
-   Under **Build and deployment**, set **Source** to **GitHub Actions**.
-   (This one-time toggle cannot be done by the workflow's automatic token.)
-4. **Deploy from this folder.** Double-click **`start.bat`**.
-   - It opens <https://github.com/new> if no repository is connected yet and
-     asks you to paste its URL. Use the URL from step 2, for example
+If GitHub asks you to verify your email address, do that first. You need a
+GitHub account and Git for Windows for these steps.
+
+1. **Fork the repository.** On the public repository page, click **Fork** and
+   choose your account. A public fork is enough for free GitHub Pages.
+2. **Turn on Pages once.** In your fork open **Settings → Pages**. Under
+   **Build and deployment**, set **Source** to **GitHub Actions**. (This
+   one-time toggle cannot be done by the workflow's automatic token.)
+3. **Deploy from your clone.** Double-click **`start.bat`**.
+   - It checks the `origin` remote and that you can push. A browser window may
+     open for Git Credential Manager, which ships with Git for Windows. Sign
+     in to GitHub and approve the request.
+   - If no repository is connected, it opens <https://github.com/new> and asks
+     for the URL. Point it at your fork, for example
      `https://github.com/YOUR-USERNAME/vtp7.git`.
-   - Next it checks that you can push. This is where the sign-in happens: a
-     browser window opens for Git Credential Manager, which ships with Git for
-     Windows. Sign in to GitHub and approve the request.
    - The first run asks for your name and GitHub email, saves them for this
      repository, and remembers them afterwards.
    - It runs the tests (when Node is installed), commits any changes and
      pushes the current branch.
-5. **Watch the deploy.** Open the repository's **Actions** tab. The
-   **Deploy vtp7 to GitHub Pages** run should go green in a minute or two.
-   Then open `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
-6. **Later deploys:** double-click `start.bat` again. It commits and pushes;
+4. **Watch the deploy.** Open your fork's **Actions** tab. The **Deploy vtp7
+   to GitHub Pages** run should go green in a minute or two. Then open
+   `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
+5. **Later deploys:** double-click `start.bat` again. It commits and pushes;
    Actions redeploys automatically.
 
 GitHub Pages itself is always hosted, so there is no local process to stop and
@@ -82,7 +89,10 @@ no `stop.bat`.
 
 ### If the first deploy fails
 
-- **"Get Pages site failed" / "Pages is not enabled"** — do step 3, then open
+- **"This folder is not a git repository"** — clone your fork with Git rather
+  than downloading a ZIP, or run `git init` in this folder and connect an
+  `origin`.
+- **"Get Pages site failed" / "Pages is not enabled"** — do step 2, then open
   **Actions → Deploy vtp7 to GitHub Pages → Re-run all jobs**.
 - **"does not appear to be a git repository"** — the stored `origin` URL is
   empty, so Git stops before it ever asks you to sign in. `start.bat` treats a
@@ -92,9 +102,9 @@ no `stop.bat`.
   `git credential-manager github logout` and run `start.bat` again. If Git
   still asks for a username and password in the terminal, use a personal
   access token (next bullet).
-- **Push rejected because the remote has work** — the new repository was
-  created with a README or license. Either create a new empty repository, or
-  run `git pull --rebase origin main` and then `start.bat` again.
+- **Push rejected because the remote has work** — your fork has commits that
+  are not in your clone. Run `git pull --rebase origin main` and then
+  `start.bat` again.
 - **Git asks for a password in the terminal** — GitHub no longer accepts
   account passwords. Create a personal access token at **GitHub → Settings →
   Developer settings → Personal access tokens → Tokens (classic)**, tick
@@ -103,13 +113,15 @@ no `stop.bat`.
 
 ### Manual alternative
 
-If you prefer a terminal to `start.bat`:
+If you prefer a terminal to `start.bat`, run these commands from your fork's
+clone:
 
 ```bash
 git config user.name "Your Name"
 git config user.email "the-email-on-your-github-account"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
-git push -u origin main
+git add -A
+git commit -m "Deploy vtp7 site"
+git push
 ```
 
 The workflow stages only the site files (`index.html`, `style.css`, `app.js`,
@@ -187,31 +199,58 @@ tooltip explaining that it is coming later.
 
 ## Optional sync across devices
 
-Sync is off until you sign in from the **Sync** button in the top bar. It uses this
-repository's Supabase project (`ydigowofiofjfzazeczf`) with the public
-publishable key embedded in `js/sync.js`. Row-level security keeps each account
-able to read and write only its own rows; the database connection string is
-not used by the site and must never be committed.
+Sync is off until you sign in from the **Sync** button in the top bar. It uses
+the Supabase URL and publishable key configured in `js/sync.js`. The publishable
+key is intended to be visible in client code. Row-level security keeps each
+account able to read and write only its own rows; the database password and any
+service-role key must never be committed.
 
 ### One-time Supabase setup
 
-1. Open the project's **SQL Editor** and run the latest
-   [`supabase.sql`](supabase.sql). This creates or updates
+For a fork, first create your own project and replace the URL and key in
+`js/sync.js` (see [Using your own Supabase project](#using-your-own-supabase-project)).
+The public deployment already uses its configured project.
+
+1. Open the **SQL Editor** of the Supabase project configured in
+   `js/sync.js` and run the latest [`supabase.sql`](supabase.sql). This creates
+   or updates
    `public.progress_sync` (one row per account and direction, including the
    `sidecar` timing/skip column), enables row-level security, and grants
    access to signed-in users. Re-run it after updating the site if you
    already created the table.
-2. Open **Authentication → Providers → Email** and turn **Confirm email**
-   off. Save. There is no mailbox verification in this design and no email is
-   sent; the app uses a synthetic address at `sync.example.com`.
+2. Open **Authentication → Sign In / Providers → Email** and turn
+   **Confirm email** off. Save. There is no mailbox verification in this design
+   and no email is sent; the app uses a synthetic address at
+   `sync.example.com`.
 3. Reload the site, click **Sync** in the top bar, and enter a sync name.
 
-If step 1 is skipped, the panel reports that the sync table is missing. If
-only the timing/skip column is missing from an older table, it reports that
-the schema needs updating and asks you to re-run `supabase.sql`. If step 2 is
-skipped, a new sync name is refused with a message pointing at the setting; no
-account is created in that case. Existing names can still sign in, but the
-site never sends a confirmation email.
+Because sign-up is open by design, a public deployment lets anyone create a
+sync name. Row-level security isolates their row, but it uses the project's
+quota. If that matters, create your own sync name first, then disable
+**Allow new users to sign up** under **Authentication → Sign In / Providers**
+(or use your own Supabase project).
+
+### Using your own Supabase project
+
+A fork that keeps the repository's values will use the deployment's backend.
+For independent storage, create your own Supabase project:
+
+1. Create a Supabase project.
+2. Run the latest [`supabase.sql`](supabase.sql) in its **SQL Editor**.
+3. Replace `SUPABASE_URL` and `SUPABASE_KEY` in `js/sync.js` with your project's
+   URL and **publishable** key.
+4. Sign in once, then disable **Allow new users to sign up** under
+   **Authentication → Sign In / Providers** if the deployment is public.
+
+Never commit the database password or a service-role key. The publishable key
+is the only Supabase credential that belongs in the browser.
+
+If the SQL step is skipped, the panel reports that the sync table is missing.
+If only the timing/skip column is missing from an older table, it reports that
+the schema needs updating and asks you to re-run `supabase.sql`. If Confirm
+email is left on, a new sync name is refused with a message pointing at the
+setting; no account is created in that case. Existing names can still sign in,
+but the site never sends a confirmation email.
 
 ### How the sync name works
 
@@ -235,9 +274,9 @@ button; it is visible only inside the Sync panel while signed in.
   the next **Sync now**, reload or direction switch merges both sides instead
   of overwriting the newer log.
 - **Import backup** and **Reset progress** are explicit replacements: while
-  signed in they force the new local state to the remote row for the current
-  direction. **Save** in Settings pushes the new settings without touching
-  remote answers.
+  signed in they force the new local row (answers, timing/skip data and
+  settings) to the remote row for the current direction. **Save** in Settings
+  pushes the new settings without touching remote answers.
 - Timing and skip data (`.tsc`) is stored in the same Supabase row, so a
   device that signs in restores both the answer log and its timings/skips.
 - Signing out does not delete local progress. A different sync name on the same
@@ -248,9 +287,10 @@ button; it is visible only inside the Sync panel while signed in.
 
 Signed out, nothing is sent anywhere; the site only loads its own static files.
 Signed in, the answer log, timing/skip sidecar and scheduler settings for each
-direction are sent to the Supabase project above. The sync name becomes part of
-a synthetic email address, and the access token and last-sync time are kept in
-this browser. There is no tracking, advertising or email.
+direction are sent to the Supabase project configured in `js/sync.js`. The sync
+name becomes part of a synthetic email address, and the access token and
+last-sync time are kept in this browser. There is no tracking, advertising or
+email.
 
 `<mode>` is one of `de_en`, `en_de`, `fr_en` or `la_en`.
 
@@ -275,7 +315,8 @@ this browser. There is no tracking, advertising or email.
   replacing a log you may want on another device.
 - `data/*/progress.bin`, `.tsc`, `config.json`, `suggestions.txt` and backups
   are listed in `.gitignore`, so personal progress is never committed or
-  published. The old desktop files are left in place locally but are not used.
+  published. If old desktop files are present locally, the site does not read
+  them unless you select them for an import.
 - Backups are ordinary downloads named
   `progress-YYYYMMDD-HHMMSS.bin` and `progress-YYYYMMDD-HHMMSS.bin.tsc`.
   Import accepts those names, the old desktop `progress.bin` /
@@ -359,7 +400,7 @@ js/checker.js              answer normalization and typo tolerance
 js/store.js                binary codecs, IndexedDB files, localStorage settings
 js/sync.js                 optional Supabase auth and progress sync
 js/trainer.js              trainer, direction router and UI API
-supabase.sql               one-time sync table, RLS policy and grants
+supabase.sql               sync table schema, RLS policy and grants
 data/de_en/words.json      German → English deck
 data/en_de/words.json      English → German deck
 data/fr_en/words.json      French → English deck
@@ -374,5 +415,5 @@ start.bat                  test, commit and push the site
 
 A current Chrome, Edge, Firefox or Safari with ES modules, IndexedDB and
 `fetch`. The site is served over HTTPS by GitHub Pages; localhost is also a
-secure origin for local testing. Optional sync needs `fetch` access to
-`https://ydigowofiofjfzazeczf.supabase.co`.
+secure origin for local testing. Optional sync needs `fetch` access to the
+Supabase URL configured in `js/sync.js`.
