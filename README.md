@@ -2,9 +2,10 @@
 
 An offline-first vocabulary trainer built to run as a static site on GitHub
 Pages. It carries the original VTP6 German GCSE list plus French and Latin
-decks. There is no server, no Python and no account. The word decks are loaded
-from this repository; review progress is kept as binary `progress.bin` data in
-the browser's IndexedDB.
+decks. There is no server-side application, no Python and sync is optional.
+The word decks are loaded from this repository; review progress is kept as
+binary `progress.bin` data in the browser's IndexedDB, and can optionally be
+synced with a sync name.
 
 ## How it works
 
@@ -20,6 +21,9 @@ the browser's IndexedDB.
   and statistics were verified against the desktop implementation.
 - The desktop application and its Python build/test scripts are no longer part
   of this repository.
+- Sync is optional and off by default. Signed out, the trainer behaves exactly
+  as before: progress and settings stay on this device. See
+  [Optional sync across devices](#optional-sync-across-devices).
 
 ## Run it locally
 
@@ -159,7 +163,11 @@ configuration are not served.
   another deck. Import validates the word ids, archives the existing log as
   `progress-import-...`, then rebuilds the order. Scheduler settings and the
   current seed are not part of the backup. **Reset progress** asks for a second
-  click, archives the old log inside IndexedDB, then starts a fresh order.
+  click, archives the old log inside IndexedDB, then starts a fresh order. When
+  signed in, import and reset also replace the remote log for that direction.
+- **Settings → Sync** is optional. Signed in, answers are pushed in the
+  background and merged when you open the site, switch direction, or press
+  **Sync now**. The sync name is the only credential.
 - The footer shows new / first try / learning / due / strong / stale counts and
   today's right and wrong answers. The progress bar shows today's accuracy.
 
@@ -170,9 +178,65 @@ nothing in this version. Suggestion collection needs a backend or an export
 step and is intentionally deferred; the UI keeps the place for it, with a
 tooltip explaining that it is coming later.
 
+## Optional sync across devices
+
+Sync is off until you sign in on the **Settings → Sync** panel. It uses this
+repository's Supabase project (`ydigowofiofjfzazeczf`) with the public
+publishable key embedded in `js/sync.js`. Row-level security keeps each account
+able to read and write only its own rows; the database connection string is
+not used by the site and must never be committed.
+
+### One-time Supabase setup
+
+1. Open the project's **SQL Editor** and run [`supabase.sql`](supabase.sql).
+   This creates `public.progress_sync` (one row per account and direction),
+   enables row-level security, and grants access to signed-in users.
+2. Open **Authentication → Providers → Email** and turn **Confirm email**
+   off. Save. There is no mailbox verification in this design and no email is
+   sent; the app uses a synthetic address at `sync.example.com`.
+3. Reload the site, open **Settings → Sync**, and enter a sync name.
+
+If step 1 is skipped, the panel reports that the sync table is missing. If
+step 2 is skipped, a new sync name is refused with a message pointing at the
+setting; no account is created in that case. Existing names can still sign in,
+but the site never sends a confirmation email.
+
+### How the sync name works
+
+The name is both the account identifier and the password. It must be 4–32
+characters from `a-z`, `0-9`, dot, dash and underscore, starting and ending
+with a letter or number (case is folded to lower case). The first use creates
+an account; entering the same name on another device signs in. There is no
+email reset, so keep the name safe. Anyone who knows it can read and change
+that progress. Do not use a sensitive password as the sync name. The sync name
+is not kept in localStorage after signing out and is not shown on the Sync
+button; it is visible only inside the Sync panel while signed in.
+
+- Signed out, nothing is uploaded and the app behaves as it did before.
+- Signed in, the answer log and scheduler settings for each direction sync.
+  The first sign-in merges local and remote answers; exact duplicate answers
+  are not duplicated. Remote settings win when signing in.
+- Each answer schedules a background push. If another device has answers this
+  device has not seen, the push is skipped and the Sync button gets a `•`;
+  the next **Sync now**, reload or direction switch merges both sides instead
+  of overwriting the newer log.
+- **Import backup** and **Reset progress** are explicit replacements: while
+  signed in they force the new local state to the remote row for the current
+  direction. **Save** in Settings pushes the new settings without touching
+  remote answers.
+- Timing and skip data (`.tsc`) is not synced. Applying a merged log drops the
+  local timing sidecar so stale timings are not attached to a different order.
+- Signing out does not delete local progress. A different sync name on the same
+  browser would merge that local progress into the new account, so use a
+  private window or clear site data before handing the browser to someone else.
+
 ## Data and privacy
 
-Nothing is sent anywhere. The site only loads its own static files.
+Signed out, nothing is sent anywhere; the site only loads its own static files.
+Signed in, the answer log and scheduler settings for each direction are sent to
+the Supabase project above. The sync name becomes part of a synthetic email
+address, and the access token and last-sync time are kept in this browser.
+Timing and skip data stays local. There is no tracking, advertising or email.
 
 `<mode>` is one of `de_en`, `en_de`, `fr_en` or `la_en`.
 
@@ -185,10 +249,16 @@ Nothing is sent anywhere. The site only loads its own static files.
 | Settings | localStorage | `vtp7:config:<mode>` |
 | Require all definitions | localStorage | `vtp7:require-all:<mode>` |
 | Last direction used | localStorage | `vtp7:mode` |
+| Sync session (removed on sign-out) | localStorage | `vtp7:sync-session` |
+| Last sync time | localStorage | `vtp7:sync-last` |
+| Synced answer log + settings | Supabase `public.progress_sync` | one row per account and `<mode>` |
 
-- Progress is per browser and per origin. Clearing site data, using private
-  browsing, or changing the Pages URL origin (for example from a custom domain
-  back to `github.io`) starts a new log. Download a backup first.
+- Progress is per browser and per origin when signed out. Clearing site data,
+  using private browsing, or changing the Pages URL origin (for example from a
+  custom domain back to `github.io`) starts a new local log. Download a backup
+  first. Synced data can be restored by signing in again with the same name.
+- While signed in, import/reset replace the remote row, so use a backup before
+  replacing a log you may want on another device.
 - `data/*/progress.bin`, `.tsc`, `config.json`, `suggestions.txt` and backups
   are listed in `.gitignore`, so personal progress is never committed or
   published. The old desktop files are left in place locally but are not used.
@@ -272,7 +342,9 @@ js/sha256.js               synchronous SHA-256 for deterministic scheduling
 js/scheduler.js            Barrier Slot Queue and settings
 js/checker.js              answer normalization and typo tolerance
 js/store.js                binary codecs, IndexedDB files, localStorage settings
+js/sync.js                 optional Supabase auth and progress sync
 js/trainer.js              trainer, direction router and UI API
+supabase.sql               one-time sync table, RLS policy and grants
 data/de_en/words.json      German → English deck
 data/en_de/words.json      English → German deck
 data/fr_en/words.json      French → English deck
@@ -287,4 +359,5 @@ start.bat                  test, commit and push the site
 
 A current Chrome, Edge, Firefox or Safari with ES modules, IndexedDB and
 `fetch`. The site is served over HTTPS by GitHub Pages; localhost is also a
-secure origin for local testing.
+secure origin for local testing. Optional sync needs `fetch` access to
+`https://ydigowofiofjfzazeczf.supabase.co`.

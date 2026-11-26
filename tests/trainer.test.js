@@ -36,6 +36,11 @@ class MemoryStore {
         return { progress: this.progress, sidecar: this.sidecar };
     }
 
+    async writeFiles(progress, sidecar = null) {
+        this.progress = progress;
+        this.sidecar = sidecar;
+    }
+
     async appendRecord(record) {
         const existing = this.progress || new Uint8Array(0);
         const usable = existing.length - (existing.length % RECORD_SIZE);
@@ -198,6 +203,59 @@ test("backup returns the binary files for download", async () => {
     assert.match(result.files[1].name, /^progress-.*\.bin\.tsc$/);
     assert.ok(result.files[0].bytes instanceof Uint8Array);
     assert.ok(result.files[1].bytes instanceof Uint8Array);
+});
+
+test("a sync snapshot carries records, config and require-all", async () => {
+    const store = new MemoryStore("de_en");
+    const trainer = await makeTrainer(store);
+    const card = trainer.start().card;
+    await trainer.submit(card.id, answerFor(card), 700, 900, 0);
+    trainer.setConfig({ s_new: 7 });
+
+    const snapshot = trainer.syncSnapshot();
+    assert.equal(snapshot.ok, true);
+    assert.equal(snapshot.mode, "de_en");
+    assert.equal(snapshot.records.length, 1);
+    assert.equal(snapshot.records[0].wordId, card.id);
+    assert.equal(snapshot.config.s_new, 7);
+    assert.equal(typeof snapshot.config.seed, "string");
+    assert.equal(snapshot.require_all, false);
+});
+
+test("synced progress replaces the log and applies remote settings", async () => {
+    const store = new MemoryStore("de_en");
+    const trainer = await makeTrainer(store);
+    const bytes = new Uint8Array(RECORD_SIZE * 2);
+    bytes.set(encodeRecord(100, 0, true), 0);
+    bytes.set(encodeRecord(101, 1, false), RECORD_SIZE);
+
+    const result = await trainer.applySyncedProgress(bytes, {
+        config: { ...trainer.getConfig().config, s_new: 9 },
+        require_all: true,
+    });
+    assert.equal(result.ok, true);
+    assert.equal(trainer.records.length, 2);
+    assert.deepEqual(decodeRecords(store.progress), [
+        { ts: 100, wordId: 0, right: true },
+        { ts: 101, wordId: 1, right: false },
+    ]);
+    assert.equal(store.sidecar, null);
+    assert.equal(trainer.config.s_new, 9);
+    assert.equal(trainer.multi, true);
+    assert.equal(result.card.box_count, 1);
+});
+
+test("a synced log from another deck is rejected", async () => {
+    const store = new MemoryStore("de_en");
+    const trainer = await makeTrainer(store);
+    const before = trainer.records.length;
+    const result = await trainer.applySyncedProgress(
+        encodeRecord(100, 99, true), null
+    );
+    assert.equal(result.ok, false);
+    assert.match(result.error, /different deck/);
+    assert.equal(trainer.records.length, before);
+    assert.equal(store.progress, null);
 });
 
 test("an imported log replaces the current progress", async () => {

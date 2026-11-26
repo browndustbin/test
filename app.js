@@ -5,6 +5,17 @@
 import { AppClock, Api, ModeTrainer, Trainer, resolveConfig } from "./js/trainer.js";
 import { BrowserStore, loadConfig, loadRequireAll } from "./js/store.js";
 import { SchedulerConfig } from "./js/scheduler.js";
+import {
+    forcePush,
+    getLastSync,
+    getSyncName,
+    isSignedIn,
+    pushProgress,
+    pushSettings,
+    signIn,
+    signOut,
+    syncMode,
+} from "./js/sync.js";
 
 (() => {
     "use strict";
@@ -132,6 +143,18 @@ import { SchedulerConfig } from "./js/scheduler.js";
         modeMenu: $("mode-menu"),
         themeButton: $("theme-button"),
         themeMenu: $("theme-menu"),
+        syncButton: $("sync-button"),
+        syncPanel: $("sync-panel"),
+        syncSignedOut: $("sync-signed-out"),
+        syncSignedIn: $("sync-signed-in"),
+        syncName: $("sync-name"),
+        syncSignin: $("sync-signin"),
+        syncSignout: $("sync-signout"),
+        syncNow: $("sync-now"),
+        syncClose: $("sync-close"),
+        syncAccount: $("sync-account"),
+        syncStatus: $("sync-status"),
+        syncError: $("sync-error"),
     };
 
     const configFields = {
@@ -167,6 +190,10 @@ import { SchedulerConfig } from "./js/scheduler.js";
     let cardTimerFrame = null;
     let cardFocusTimer = null;
     let questionFitFrame = null;
+    let syncing = false;
+    let syncTimer = null;
+    let syncPending = false;
+    let syncErrorText = "";
 
     const safeText = (value) => (value == null ? "" : String(value));
 
@@ -704,6 +731,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             }
             busy = false;
             pendingNext = result.next_card;
+            scheduleProgressSync();
             if (multiCard) {
                 for (const box of answerBoxes()) box.value = "";
             } else {
@@ -748,6 +776,9 @@ import { SchedulerConfig } from "./js/scheduler.js";
             setFeedback(null, "");
             renderResult(result);
             showCard(result.card);
+            if (isSignedIn()) {
+                setTimeout(() => syncActive({ silent: true }), 400);
+            }
         } catch (error) {
             setAnswerEnabled(true);
             focusAnswer();
@@ -826,6 +857,235 @@ import { SchedulerConfig } from "./js/scheduler.js";
         els.debugPanel.hidden = true;
     }
 
+    function updateSyncButton() {
+        const signedIn = isSignedIn();
+        els.syncButton.textContent = signedIn
+            ? `Sync: On${syncPending ? " •" : ""}`
+            : "Sync: Off";
+        els.syncButton.title = !signedIn
+            ? "Sign in to sync across devices"
+            : syncPending
+                ? "Another device has newer answers. Open Sync and press Sync now."
+                : "Sync is on for this browser";
+    }
+
+    function renderSyncPanel() {
+        const signedIn = isSignedIn();
+        const name = getSyncName();
+        els.syncSignedOut.hidden = signedIn;
+        els.syncSignedIn.hidden = !signedIn;
+        els.syncError.hidden = true;
+        els.syncError.textContent = "";
+        if (signedIn) {
+            els.syncAccount.textContent = name
+                ? `Signed in as ${name}.`
+                : "Sync is on for this browser.";
+            const last = getLastSync();
+            els.syncStatus.textContent = last
+                ? `Last synced ${last.toLocaleString()}.`
+                : "Progress syncs automatically after answers.";
+            els.syncName.value = name;
+            if (syncErrorText) {
+                els.syncError.hidden = false;
+                els.syncError.textContent = syncErrorText;
+            }
+        } else {
+            els.syncName.value = "";
+            els.syncStatus.textContent = "";
+        }
+    }
+
+    function openSyncPanel() {
+        closeSettings();
+        closeDebug();
+        setModeMenu(false);
+        setThemeMenu(false);
+        renderSyncPanel();
+        els.syncPanel.hidden = false;
+        setTimeout(() => {
+            if (isSignedIn()) els.syncNow.focus();
+            else els.syncName.focus();
+        }, 0);
+    }
+
+    function closeSyncPanel() {
+        els.syncPanel.hidden = true;
+    }
+
+    function setSyncBusy(value) {
+        els.syncSignin.disabled = value;
+        els.syncNow.disabled = value;
+        els.syncSignout.disabled = value;
+    }
+
+    async function syncActive({ silent = false } = {}) {
+        if (!isSignedIn() || syncing) return null;
+        syncing = true;
+        try {
+            const snapshot = await bridgeCall("sync_snapshot");
+            if (!snapshot || snapshot.ok === false) {
+                throw new Error(
+                    (snapshot && snapshot.error)
+                    || "Could not read the local progress."
+                );
+            }
+            const result = await syncMode(snapshot);
+            if (!result || result.ok === false) {
+                throw new Error(
+                    (result && result.error) || "Sync failed."
+                );
+            }
+            if (result.needsPull) {
+                syncPending = true;
+                updateSyncButton();
+                return result;
+            }
+            if (result.changed) {
+                cancelAdvance();
+                pendingNext = undefined;
+                const payload = await bridgeCall(
+                    "apply_synced_progress",
+                    result.progress,
+                    result.settings,
+                );
+                if (!payload || payload.ok === false) {
+                    throw new Error(
+                        (payload && payload.error)
+                        || "Could not apply the synced progress."
+                    );
+                }
+                renderResult(payload);
+                setFeedback(null, "");
+                showCard(payload.card);
+            }
+            syncPending = false;
+            syncErrorText = "";
+            updateSyncButton();
+            const last = getLastSync();
+            if (!silent) {
+                els.syncStatus.textContent = last
+                    ? `Last synced ${last.toLocaleString()}.`
+                    : "Synced.";
+                showToast("Progress synced.");
+            }
+            return result;
+        } catch (error) {
+            const message = error.message || String(error);
+            syncErrorText = message;
+            if (!silent) {
+                els.syncError.hidden = false;
+                els.syncError.textContent = message;
+                showToast(message, true);
+            }
+            updateSyncButton();
+            return { ok: false, error: message };
+        } finally {
+            syncing = false;
+        }
+    }
+
+    function scheduleProgressSync() {
+        if (!isSignedIn()) return;
+        clearTimeout(syncTimer);
+        syncTimer = setTimeout(async () => {
+            if (syncing || !isSignedIn()) return;
+            try {
+                const snapshot = await bridgeCall("sync_snapshot");
+                if (!snapshot || snapshot.ok === false) return;
+                const result = await pushProgress(snapshot);
+                syncPending = Boolean(result.needsPull);
+                if (!syncPending) syncErrorText = "";
+                updateSyncButton();
+            } catch (error) {
+                syncErrorText = error.message || String(error);
+                updateSyncButton();
+            }
+        }, 1200);
+    }
+
+    async function pushSettingsNow() {
+        if (!isSignedIn()) return;
+        try {
+            const snapshot = await bridgeCall("sync_snapshot");
+            if (!snapshot || snapshot.ok === false) return;
+            await pushSettings(snapshot);
+            syncErrorText = "";
+            updateSyncButton();
+        } catch (error) {
+            syncErrorText = error.message || String(error);
+            showToast(`Settings saved locally; sync failed: ${syncErrorText}`, true);
+            updateSyncButton();
+        }
+    }
+
+    async function forcePushCurrent(label = "Progress") {
+        if (!isSignedIn()) return;
+        try {
+            const snapshot = await bridgeCall("sync_snapshot");
+            if (!snapshot || snapshot.ok === false) return;
+            await forcePush(snapshot);
+            syncPending = false;
+            syncErrorText = "";
+            updateSyncButton();
+            showToast(`${label} synced to your account.`);
+        } catch (error) {
+            syncErrorText = error.message || String(error);
+            showToast(
+                `${label} changed locally; sync failed: ${syncErrorText}`,
+                true,
+            );
+            updateSyncButton();
+        }
+    }
+
+    async function doSignIn() {
+        const name = els.syncName.value.trim();
+        if (!name) {
+            els.syncError.hidden = false;
+            els.syncError.textContent = "Enter a sync name first.";
+            els.syncName.focus();
+            return;
+        }
+        els.syncError.hidden = true;
+        setSyncBusy(true);
+        try {
+            await signIn(name);
+            syncErrorText = "";
+            updateSyncButton();
+            renderSyncPanel();
+            const result = await syncActive();
+            if (!result || result.ok === false) return;
+            closeSyncPanel();
+            showToast("Sync is on.");
+        } catch (error) {
+            syncErrorText = error.message || String(error);
+            els.syncError.hidden = false;
+            els.syncError.textContent = syncErrorText;
+            showToast(syncErrorText, true);
+        } finally {
+            setSyncBusy(false);
+        }
+    }
+
+    async function doSyncNow() {
+        els.syncError.hidden = true;
+        setSyncBusy(true);
+        const result = await syncActive();
+        setSyncBusy(false);
+        if (!result || result.ok === false) return;
+        renderSyncPanel();
+    }
+
+    function doSignOut() {
+        clearTimeout(syncTimer);
+        signOut();
+        syncPending = false;
+        syncErrorText = "";
+        updateSyncButton();
+        renderSyncPanel();
+        showToast("Signed out. Progress stays on this device.");
+    }
+
     function renderDebugList(result) {
         const cards = Array.isArray(result.cards) ? result.cards : [];
         const direction = modeInfo(result.mode).label;
@@ -893,6 +1153,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
                 renderResult(started);
                 showCard(started.card);
             }
+            pushSettingsNow();
         } catch (error) {
             showToast(error.message || String(error), true);
         }
@@ -995,6 +1256,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
                 + `${modeInfo().label}${suffix}`
             );
             showCard(result.card);
+            forcePushCurrent("Imported progress");
         } catch (error) {
             showToast(error.message || String(error), true);
         } finally {
@@ -1033,6 +1295,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
                     : "Progress reset."
             );
             showCard(result.card);
+            forcePushCurrent("Reset");
         } catch (error) {
             showToast(error.message || String(error), true);
         }
@@ -1050,7 +1313,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
                 event.preventDefault();
                 advance();
             } else if (event.key === "Escape") {
-                if (!els.debugPanel.hidden) closeDebug();
+                if (!els.syncPanel.hidden) closeSyncPanel();
+                else if (!els.debugPanel.hidden) closeDebug();
                 else if (!els.settingsPanel.hidden) closeSettings();
                 else if (!els.modeMenu.hidden) setModeMenu(false);
                 else if (!els.themeMenu.hidden) setThemeMenu(false);
@@ -1134,6 +1398,20 @@ import { SchedulerConfig } from "./js/scheduler.js";
             importBackup(els.importInput.files);
         });
         els.reset.addEventListener("click", armReset);
+        els.syncButton.addEventListener("click", openSyncPanel);
+        els.syncClose.addEventListener("click", closeSyncPanel);
+        els.syncSignin.addEventListener("click", doSignIn);
+        els.syncSignout.addEventListener("click", doSignOut);
+        els.syncNow.addEventListener("click", doSyncNow);
+        els.syncName.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                doSignIn();
+            }
+        });
+        els.syncPanel.addEventListener("click", (event) => {
+            if (event.target === els.syncPanel) closeSyncPanel();
+        });
         els.settingsPanel.addEventListener("click", (event) => {
             if (event.target === els.settingsPanel) closeSettings();
         });
@@ -1205,6 +1483,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             }));
             api = new Api(new ModeTrainer(Object.fromEntries(pairs), mode));
             wireEvents();
+            updateSyncButton();
             const [started, config] = await Promise.all([
                 bridgeCall("start"),
                 bridgeCall("get_config"),
@@ -1220,6 +1499,9 @@ import { SchedulerConfig } from "./js/scheduler.js";
             }
             renderResult(started);
             showCard(started.card);
+            if (isSignedIn()) {
+                setTimeout(() => syncActive({ silent: true }), 600);
+            }
         } catch (error) {
             els.question.textContent = "vtp7";
             fitQuestionText();

@@ -141,6 +141,7 @@
                 <button type="button" class="ghost-button" id="backup-button">Back up progress</button>
                 <button type="button" class="ghost-button" id="import-button">Import backup</button>
                 <button type="button" class="ghost-button danger" id="reset-button">Reset progress</button>
+                <button type="button" class="ghost-button" id="sync-button">Sync: Off</button>
                 <input type="file" id="import-input"
                        accept=".bin,.tsc,application/octet-stream" multiple hidden>
             </div>
@@ -148,6 +149,36 @@
         </section>
     </div>
 
+
+    <div id="sync-panel" class="overlay" hidden>
+        <section class="panel sync-panel" role="dialog" aria-modal="true" aria-labelledby="sync-title">
+            <h2 id="sync-title">Sync progress</h2>
+            <p class="panel-note">Use the same sync name on every device. It works like a password, so keep it to yourself.</p>
+            <div id="sync-signed-out">
+                <label class="sync-name-label" for="sync-name">Sync name
+                    <input id="sync-name" type="text" autocomplete="username"
+                           autocapitalize="off" spellcheck="false" maxlength="32">
+                    <small>4–32 characters: a-z, 0-9, dot, dash or underscore; start and end with a letter or number.</small>
+                </label>
+                <div class="panel-actions">
+                    <button type="button" class="start-button small" id="sync-signin">Sync</button>
+                </div>
+            </div>
+            <div id="sync-signed-in" hidden>
+                <p class="sync-account" id="sync-account"></p>
+                <p class="panel-note" id="sync-status"></p>
+                <div class="panel-actions">
+                    <button type="button" class="start-button small" id="sync-now">Sync now</button>
+                    <button type="button" class="ghost-button danger" id="sync-signout">Sign out</button>
+                </div>
+            </div>
+            <p class="panel-note sync-error" id="sync-error" hidden></p>
+            <div class="panel-actions">
+                <button type="button" class="ghost-button" id="sync-close">Close</button>
+            </div>
+            <p class="panel-note" id="sync-note">Signed in, answers sync in the background. Backup import and reset replace the remote copy for this direction. Timing and skip data stays on this device.</p>
+        </section>
+    </div>
 
     <div id="debug-panel" class="overlay" hidden>
         <section class="panel debug-panel" role="dialog" aria-modal="true" aria-labelledby="debug-title">

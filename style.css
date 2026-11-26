@@ -903,6 +903,51 @@ body:not(:has(.theme-option:target)) #theme-classic {
 .data-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .data-actions + .panel-note { margin-top: 12px; margin-bottom: 0; }
 
+.sync-panel { width: min(500px, 94vw); }
+
+.sync-name-label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: var(--settings-label);
+    font-size: 13px;
+}
+
+.sync-name-label input {
+    width: 100%;
+    padding: 8px 9px;
+    border: 1px solid var(--line-input);
+    border-radius: 7px;
+    background: var(--bg);
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.sync-name-label input:focus { border-color: var(--teal-bright); }
+.sync-name-label small {
+    color: var(--small-ink);
+    font-size: 11px;
+    line-height: 1.35;
+}
+
+.sync-account {
+    margin: 0 0 4px;
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.sync-error {
+    margin: 10px 0 0;
+    color: var(--danger-soft);
+}
+
+.sync-panel #sync-note {
+    margin: 14px 0 0;
+    font-size: 12px;
+}
+
 .debug-panel { width: min(760px, 94vw); }
 
 .debug-list {

@@ -430,6 +430,26 @@ export class BrowserStore {
         });
     }
 
+    // Used by sync: replace the log with an already-merged one.  The sidecar
+    // is deliberately dropped, because timing records refer to a local log.
+    async writeFiles(progress, sidecar = null) {
+        const nextProgress = toBytes(progress);
+        const nextSidecar = toBytes(sidecar);
+        return withTransaction([FILE_STORE], "readwrite", async (transaction) => {
+            const store = transaction.objectStore(FILE_STORE);
+            if (nextProgress && nextProgress.length) {
+                await requestPromise(store.put(nextProgress, this.progressKey));
+            } else {
+                await requestPromise(store.delete(this.progressKey));
+            }
+            if (nextSidecar && nextSidecar.length) {
+                await requestPromise(store.put(nextSidecar, this.sidecarKey));
+            } else {
+                await requestPromise(store.delete(this.sidecarKey));
+            }
+        });
+    }
+
     async appendRecord(record) {
         return withTransaction([FILE_STORE], "readwrite", async (transaction) => {
             const store = transaction.objectStore(FILE_STORE);

@@ -599,6 +599,56 @@ export class Trainer {
         };
     }
 
+    // -- sync -----------------------------------------------------------------
+    syncSnapshot() {
+        return {
+            ok: true,
+            mode: this.mode,
+            records: this.records.map((record) => ({
+                ts: record.ts,
+                wordId: record.wordId,
+                right: record.right,
+            })),
+            config: this.config.toDict(),
+            require_all: this.multi,
+        };
+    }
+
+    async applySyncedProgress(progressRaw, settings = null) {
+        const progress = asBytes(progressRaw);
+        if (!progress || progress.length % RECORD_SIZE !== 0) {
+            return { ok: false, error: "The synced answer log is damaged." };
+        }
+        if (progress.length > MAX_IMPORT_BYTES) {
+            return { ok: false, error: "The synced answer log is too large." };
+        }
+        const records = decodeRecords(progress);
+        if (records.some((record) => !this.byId.has(record.wordId))) {
+            return {
+                ok: false,
+                error: "The synced progress belongs to a different deck.",
+            };
+        }
+        if (settings && settings.config) {
+            const values = { ...settings.config };
+            if (settings.require_all !== undefined) {
+                values.require_all = settings.require_all ? 1 : 0;
+            }
+            const applied = this.setConfig(values);
+            if (!applied.ok) return applied;
+        }
+        try {
+            await this.store.writeFiles(progress, null);
+        } catch (error) {
+            return { ok: false, error: String(error.message || error) };
+        }
+        this.records = records;
+        this.sidecar = emptySidecar();
+        this.engine = this._rebuildEngine();
+        this.typoUsedFor = null;
+        return this._payload(this._nextCard());
+    }
+
     async importBackup(progressRaw, sidecarRaw = null) {
         const progress = asBytes(progressRaw);
         const sidecar = sidecarRaw === null || sidecarRaw === undefined
@@ -794,6 +844,14 @@ export class ModeTrainer {
         return this.current.importBackup(...args);
     }
 
+    syncSnapshot() {
+        return this.current.syncSnapshot();
+    }
+
+    applySyncedProgress(...args) {
+        return this.current.applySyncedProgress(...args);
+    }
+
     reset() {
         return this._payload(this.current.reset());
     }
@@ -840,6 +898,12 @@ export class Api {
 
     import_backup(progress, sidecar) {
         return this._call("importBackup", progress, sidecar);
+    }
+
+    sync_snapshot() { return this._call("syncSnapshot"); }
+
+    apply_synced_progress(progress, settings) {
+        return this._call("applySyncedProgress", progress, settings);
     }
 
     reset() { return this._call("reset"); }
