@@ -20,8 +20,9 @@ if errorlevel 1 (
     exit /b 1
 )
 
-git remote get-url origin >nul 2>&1
-if errorlevel 1 (
+set "ORIGIN_URL="
+for /f "delims=" %%u in ('git config --get remote.origin.url 2^>nul') do set "ORIGIN_URL=%%u"
+if not defined ORIGIN_URL (
     echo No "origin" remote is configured yet.
     echo Opening https://github.com/new so you can create an empty repository.
     echo Use any name you like, leave README/.gitignore/license unchecked, and click Create.
@@ -33,6 +34,7 @@ if errorlevel 1 (
         pause
         exit /b 1
     )
+    git remote remove origin >nul 2>&1
     git remote add origin "%REPO_URL%"
     if errorlevel 1 (
         echo Could not add that remote. Check the URL and try again.
