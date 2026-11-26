@@ -451,7 +451,7 @@ import {
         const total = Number(progress.total || 0);
         const wrong = Number(progress.wrong || 0);
         const percent = Number(progress.percent || 0);
-        const accuracy = total ? ` · ${percent.toFixed(2)}%` : "";
+        const accuracy = total ? ` · ${percent.toFixed(2)}% right` : "";
         els.progressText.textContent = `${wrong} wrong all time${accuracy}`;
         els.progressText.title = total
             ? `${wrong} wrong answer${wrong === 1 ? "" : "s"} out of `
