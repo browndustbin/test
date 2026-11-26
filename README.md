@@ -1,15 +1,17 @@
 # vtp7
 
-An offline-first vocabulary trainer for the original VTP6 German GCSE list,
-built to run as a static site on GitHub Pages. There is no server, no Python
-and no account. The word decks are loaded from this repository; review progress
-is kept as binary `progress.bin` data in the browser's IndexedDB.
+An offline-first vocabulary trainer built to run as a static site on GitHub
+Pages. It carries the original VTP6 German GCSE list plus French and Latin
+decks. There is no server, no Python and no account. The word decks are loaded
+from this repository; review progress is kept as binary `progress.bin` data in
+the browser's IndexedDB.
 
 ## How it works
 
 - `index.html`, `app.js` and `js/` are plain ES modules. No build step.
-- `data/de_en/words.json` and `data/en_de/words.json` are fetched when the page
-  opens. They are the only files the browser reads from the repository.
+- `data/de_en/words.json`, `data/en_de/words.json`, `data/fr_en/words.json` and
+  `data/la_en/words.json` are fetched when the page opens. They are the only
+  files the browser reads from the repository.
 - Each practice direction has its own answer log and timing sidecar in
   IndexedDB, plus its own settings in localStorage. Switching direction never
   mixes learning history.
@@ -55,15 +57,16 @@ account and Git for Windows.
    Under **Build and deployment**, set **Source** to **GitHub Actions**.
    (This one-time toggle cannot be done by the workflow's automatic token.)
 4. **Deploy from this folder.** Double-click **`start.bat`**.
-   - It opens <https://github.com/new> if no `origin` remote exists and asks
-     you to paste the repository URL. Use the URL from step 2, for example
+   - It opens <https://github.com/new> if no repository is connected yet and
+     asks you to paste its URL. Use the URL from step 2, for example
      `https://github.com/YOUR-USERNAME/vtp7.git`.
+   - Next it checks that you can push. This is where the sign-in happens: a
+     browser window opens for Git Credential Manager, which ships with Git for
+     Windows. Sign in to GitHub and approve the request.
    - The first run asks for your name and GitHub email, saves them for this
      repository, and remembers them afterwards.
    - It runs the tests (when Node is installed), commits any changes and
      pushes the current branch.
-   - A browser window opens so you can sign in to GitHub. Approve it. This is
-     Git Credential Manager, which comes with Git for Windows.
 5. **Watch the deploy.** Open the repository's **Actions** tab. The
    **Deploy vtp7 to GitHub Pages** run should go green in a minute or two.
    Then open `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
@@ -77,6 +80,14 @@ no `stop.bat`.
 
 - **"Get Pages site failed" / "Pages is not enabled"** — do step 3, then open
   **Actions → Deploy vtp7 to GitHub Pages → Re-run all jobs**.
+- **"does not appear to be a git repository"** — the stored `origin` URL is
+  empty, so Git stops before it ever asks you to sign in. `start.bat` treats a
+  blank URL as unset and asks for it again. By hand, run
+  `git remote set-url origin https://github.com/YOUR-USERNAME/YOUR-REPO.git`.
+- **No sign-in window appears** — clear any stale sign-in with
+  `git credential-manager github logout` and run `start.bat` again. If Git
+  still asks for a username and password in the terminal, use a personal
+  access token (next bullet).
 - **Push rejected because the remote has work** — the new repository was
   created with a README or license. Either create a new empty repository, or
   run `git pull --rebase origin main` and then `start.bat` again.
@@ -103,8 +114,13 @@ configuration are not served.
 
 ## Using the trainer
 
-- Use the **DE → EN / EN → DE** button at the bottom right to switch direction.
+- Use the direction button at the bottom right to open the menu and pick a
+  practice direction: **DE → EN**, **EN → DE**, **FR → EN** or **LA → EN**.
+  The last direction you picked is remembered the next time you open the site.
   Each direction has its own word deck, progress log and settings.
+- The accent buttons above the input follow the language being typed: German
+  umlauts for the German directions, French accents for FR → EN, and none for
+  Latin.
 - Read the German word and type its English definition. **Enter** submits.
   In EN → DE mode, read the English prompt and type the German word or phrase;
   every German translation stored for that prompt is accepted.
@@ -117,7 +133,8 @@ configuration are not served.
 - **Hint** appears for lapsed learning cards at the start of their strong
   streak and shows the first and last letter of the primary answer.
 - **Settings** exposes target retention, strong streak, wrong/learning return
-  gaps, the learning limit, new-card spacing and the daily-answer prior.
+  gaps, the learning limit, new-card spacing and the daily-answer prior. Every
+  direction keeps its own values, saved under `vtp7:config:<mode>`.
 - **Settings → Debug: next 100** shows the next 100 cards without changing the
   order. **Back up progress** downloads the active direction's binary log and
   timing sidecar. **Reset progress** asks for a second click, archives the old
@@ -136,12 +153,15 @@ tooltip explaining that it is coming later.
 
 Nothing is sent anywhere. The site only loads its own static files.
 
+`<mode>` is one of `de_en`, `en_de`, `fr_en` or `la_en`.
+
 | What | Where | Key |
 | --- | --- | --- |
-| Answer log | IndexedDB `vtp7` → `files` | `de_en/progress.bin`, `en_de/progress.bin` |
-| Timing/skip sidecar | IndexedDB `vtp7` → `files` | `de_en/progress.bin.tsc`, `en_de/progress.bin.tsc` |
-| Reset archives | IndexedDB `vtp7` → `backups` | `de_en/progress-reset-...` |
-| Settings | localStorage | `vtp7:config:de_en`, `vtp7:config:en_de` |
+| Answer log | IndexedDB `vtp7` → `files` | `<mode>/progress.bin` |
+| Timing/skip sidecar | IndexedDB `vtp7` → `files` | `<mode>/progress.bin.tsc` |
+| Reset archives | IndexedDB `vtp7` → `backups` | `<mode>/progress-reset-...` |
+| Settings | localStorage | `vtp7:config:<mode>` |
+| Last direction used | localStorage | `vtp7:mode` |
 
 - Progress is per browser and per origin. Clearing site data, using private
   browsing, or changing the Pages URL origin (for example from a custom domain
@@ -179,10 +199,21 @@ never corrupts the answer log.
 [{ "id": 0, "prompt": "house", "answers": ["Haus"], "source_ids": [0] }]
 ```
 
+`data/fr_en/words.json` and `data/la_en/words.json` follow the German → English
+shape, with `fr` or `la` in place of `de`:
+
+```json
+[{ "id": 0, "fr": "la maison", "en": ["the house"] }]
+```
+
 The decks are static, canonical data in this repository. The Python converters
 from the desktop version were removed with that application, so edit the JSON
-directly if you add or correct entries. Keep `id` values unique and below
-32768; both directions keep their own ordering.
+directly if you add or correct entries. Keep `id` values unique, sequential
+from `0`, and below 32768; each direction keeps its own ordering. Files are
+UTF-8 with CRLF line endings and one-space indentation.
+
+`npm test` checks that every deck parses, that ids run from `0` without gaps,
+and that each entry has a prompt and at least one non-empty answer.
 
 ## Scheduling summary
 
@@ -218,6 +249,8 @@ js/store.js                binary codecs, IndexedDB files, localStorage settings
 js/trainer.js              trainer, direction router and UI API
 data/de_en/words.json      German → English deck
 data/en_de/words.json      English → German deck
+data/fr_en/words.json      French → English deck
+data/la_en/words.json      Latin → English deck
 fonts/                     bundled Manrope and Metropolis font files
 tests/                     Node test runner suite + Python-generated fixture
 .github/workflows/pages.yml GitHub Pages deployment

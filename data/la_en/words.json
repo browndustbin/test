@@ -1,0 +1,3128 @@
+[
+ {
+  "id": 0,
+  "la": "a, ab",
+  "en": [
+   "from, away from, by (as prefix = away)"
+  ]
+ },
+ {
+  "id": 1,
+  "la": "absum",
+  "en": [
+   "be absent, be away, be distant from"
+  ]
+ },
+ {
+  "id": 2,
+  "la": "ac, atque",
+  "en": [
+   "and"
+  ]
+ },
+ {
+  "id": 3,
+  "la": "accido",
+  "en": [
+   "happen"
+  ]
+ },
+ {
+  "id": 4,
+  "la": "accipio",
+  "en": [
+   "accept, take in, receive"
+  ]
+ },
+ {
+  "id": 5,
+  "la": "ad",
+  "en": [
+   "to, towards, at"
+  ]
+ },
+ {
+  "id": 6,
+  "la": "adeo",
+  "en": [
+   "so much, so greatly, to such an extent"
+  ]
+ },
+ {
+  "id": 7,
+  "la": "adsum",
+  "en": [
+   "be here, be present"
+  ]
+ },
+ {
+  "id": 8,
+  "la": "advenio",
+  "en": [
+   "arrive"
+  ]
+ },
+ {
+  "id": 9,
+  "la": "aedifico",
+  "en": [
+   "build"
+  ]
+ },
+ {
+  "id": 10,
+  "la": "ager (m)",
+  "en": [
+   "field"
+  ]
+ },
+ {
+  "id": 11,
+  "la": "ago",
+  "en": [
+   "do, act, drive"
+  ]
+ },
+ {
+  "id": 12,
+  "la": "alii … alii",
+  "en": [
+   "some … others"
+  ]
+ },
+ {
+  "id": 13,
+  "la": "alius",
+  "en": [
+   "other, another, else"
+  ]
+ },
+ {
+  "id": 14,
+  "la": "alter",
+  "en": [
+   "the other, another, one (of two), the second (of two)"
+  ]
+ },
+ {
+  "id": 15,
+  "la": "altus",
+  "en": [
+   "high, deep"
+  ]
+ },
+ {
+  "id": 16,
+  "la": "ambulo",
+  "en": [
+   "walk"
+  ]
+ },
+ {
+  "id": 17,
+  "la": "amicus (m)",
+  "en": [
+   "friend"
+  ]
+ },
+ {
+  "id": 18,
+  "la": "amo",
+  "en": [
+   "love, like"
+  ]
+ },
+ {
+  "id": 19,
+  "la": "amor (m)",
+  "en": [
+   "love"
+  ]
+ },
+ {
+  "id": 20,
+  "la": "ancilla (f)",
+  "en": [
+   "slave-girl, slave-woman"
+  ]
+ },
+ {
+  "id": 21,
+  "la": "animus (m)",
+  "en": [
+   "spirit, soul, mind"
+  ]
+ },
+ {
+  "id": 22,
+  "la": "annus (m)",
+  "en": [
+   "year"
+  ]
+ },
+ {
+  "id": 23,
+  "la": "antea",
+  "en": [
+   "before"
+  ]
+ },
+ {
+  "id": 24,
+  "la": "appropinquo",
+  "en": [
+   "approach, come near to"
+  ]
+ },
+ {
+  "id": 25,
+  "la": "aqua (f)",
+  "en": [
+   "water"
+  ]
+ },
+ {
+  "id": 26,
+  "la": "arma (n pl)",
+  "en": [
+   "arms, weapons"
+  ]
+ },
+ {
+  "id": 27,
+  "la": "ars (f)",
+  "en": [
+   "art, skill"
+  ]
+ },
+ {
+  "id": 28,
+  "la": "ascendo",
+  "en": [
+   "climb"
+  ]
+ },
+ {
+  "id": 29,
+  "la": "audax",
+  "en": [
+   "bold, daring"
+  ]
+ },
+ {
+  "id": 30,
+  "la": "audeo",
+  "en": [
+   "dare"
+  ]
+ },
+ {
+  "id": 31,
+  "la": "audio",
+  "en": [
+   "hear, listen to"
+  ]
+ },
+ {
+  "id": 32,
+  "la": "aufero",
+  "en": [
+   "take away, carry off, steal"
+  ]
+ },
+ {
+  "id": 33,
+  "la": "auxilium (n)",
+  "en": [
+   "help"
+  ]
+ },
+ {
+  "id": 34,
+  "la": "bellum (n)",
+  "en": [
+   "war"
+  ]
+ },
+ {
+  "id": 35,
+  "la": "bene",
+  "en": [
+   "well"
+  ]
+ },
+ {
+  "id": 36,
+  "la": "bibo",
+  "en": [
+   "drink"
+  ]
+ },
+ {
+  "id": 37,
+  "la": "bonus",
+  "en": [
+   "good"
+  ]
+ },
+ {
+  "id": 38,
+  "la": "brevis",
+  "en": [
+   "short, brief"
+  ]
+ },
+ {
+  "id": 39,
+  "la": "cado",
+  "en": [
+   "fall"
+  ]
+ },
+ {
+  "id": 40,
+  "la": "caelum (n)",
+  "en": [
+   "sky, heaven"
+  ]
+ },
+ {
+  "id": 41,
+  "la": "capio",
+  "en": [
+   "take, catch, capture, make (a plan)"
+  ]
+ },
+ {
+  "id": 42,
+  "la": "captivus (m)",
+  "en": [
+   "captive, prisoner"
+  ]
+ },
+ {
+  "id": 43,
+  "la": "caput (n)",
+  "en": [
+   "head"
+  ]
+ },
+ {
+  "id": 44,
+  "la": "castra (n pl)",
+  "en": [
+   "camp"
+  ]
+ },
+ {
+  "id": 45,
+  "la": "celer",
+  "en": [
+   "quick, fast"
+  ]
+ },
+ {
+  "id": 46,
+  "la": "celo",
+  "en": [
+   "hide"
+  ]
+ },
+ {
+  "id": 47,
+  "la": "cena (f)",
+  "en": [
+   "dinner, meal"
+  ]
+ },
+ {
+  "id": 48,
+  "la": "ceteri",
+  "en": [
+   "the rest, the others"
+  ]
+ },
+ {
+  "id": 49,
+  "la": "cibus (m)",
+  "en": [
+   "food"
+  ]
+ },
+ {
+  "id": 50,
+  "la": "circum",
+  "en": [
+   "around"
+  ]
+ },
+ {
+  "id": 51,
+  "la": "civis (m)",
+  "en": [
+   "citizen"
+  ]
+ },
+ {
+  "id": 52,
+  "la": "clamo",
+  "en": [
+   "shout"
+  ]
+ },
+ {
+  "id": 53,
+  "la": "clamor (m)",
+  "en": [
+   "shout, shouting, noise"
+  ]
+ },
+ {
+  "id": 54,
+  "la": "clarus",
+  "en": [
+   "famous, clear"
+  ]
+ },
+ {
+  "id": 55,
+  "la": "coepi",
+  "en": [
+   "began"
+  ]
+ },
+ {
+  "id": 56,
+  "la": "cogito",
+  "en": [
+   "think, consider"
+  ]
+ },
+ {
+  "id": 57,
+  "la": "cognosco",
+  "en": [
+   "get to know, find out"
+  ]
+ },
+ {
+  "id": 58,
+  "la": "cogo",
+  "en": [
+   "force, compel"
+  ]
+ },
+ {
+  "id": 59,
+  "la": "comes (m)",
+  "en": [
+   "comrade, companion"
+  ]
+ },
+ {
+  "id": 60,
+  "la": "conficio",
+  "en": [
+   "finish, wear out"
+  ]
+ },
+ {
+  "id": 61,
+  "la": "conor",
+  "en": [
+   "try"
+  ]
+ },
+ {
+  "id": 62,
+  "la": "consilium (n)",
+  "en": [
+   "plan, idea, advice"
+  ]
+ },
+ {
+  "id": 63,
+  "la": "conspicio",
+  "en": [
+   "catch sight of, notice"
+  ]
+ },
+ {
+  "id": 64,
+  "la": "constituo",
+  "en": [
+   "decide"
+  ]
+ },
+ {
+  "id": 65,
+  "la": "consul (m)",
+  "en": [
+   "consul"
+  ]
+ },
+ {
+  "id": 66,
+  "la": "consumo",
+  "en": [
+   "eat"
+  ]
+ },
+ {
+  "id": 67,
+  "la": "contra",
+  "en": [
+   "against"
+  ]
+ },
+ {
+  "id": 68,
+  "la": "convenio",
+  "en": [
+   "come together, gather, meet"
+  ]
+ },
+ {
+  "id": 69,
+  "la": "copiae (f pl)",
+  "en": [
+   "forces, troops"
+  ]
+ },
+ {
+  "id": 70,
+  "la": "corpus (n)",
+  "en": [
+   "body"
+  ]
+ },
+ {
+  "id": 71,
+  "la": "cras",
+  "en": [
+   "tomorrow"
+  ]
+ },
+ {
+  "id": 72,
+  "la": "credo",
+  "en": [
+   "believe, trust"
+  ]
+ },
+ {
+  "id": 73,
+  "la": "crudelis",
+  "en": [
+   "cruel"
+  ]
+ },
+ {
+  "id": 74,
+  "la": "cum",
+  "en": [
+   "with",
+   "when, since"
+  ]
+ },
+ {
+  "id": 75,
+  "la": "cupio",
+  "en": [
+   "want, desire"
+  ]
+ },
+ {
+  "id": 76,
+  "la": "cur?",
+  "en": [
+   "why?"
+  ]
+ },
+ {
+  "id": 77,
+  "la": "cura (f)",
+  "en": [
+   "care, worry"
+  ]
+ },
+ {
+  "id": 78,
+  "la": "curro",
+  "en": [
+   "run"
+  ]
+ },
+ {
+  "id": 79,
+  "la": "custodio",
+  "en": [
+   "guard"
+  ]
+ },
+ {
+  "id": 80,
+  "la": "custos (m)",
+  "en": [
+   "guard"
+  ]
+ },
+ {
+  "id": 81,
+  "la": "de",
+  "en": [
+   "from, down from, about"
+  ]
+ },
+ {
+  "id": 82,
+  "la": "dea (f)",
+  "en": [
+   "goddess"
+  ]
+ },
+ {
+  "id": 83,
+  "la": "debeo",
+  "en": [
+   "owe, ought, should, must"
+  ]
+ },
+ {
+  "id": 84,
+  "la": "defendo",
+  "en": [
+   "defend"
+  ]
+ },
+ {
+  "id": 85,
+  "la": "deinde",
+  "en": [
+   "then"
+  ]
+ },
+ {
+  "id": 86,
+  "la": "deleo",
+  "en": [
+   "destroy"
+  ]
+ },
+ {
+  "id": 87,
+  "la": "descendo",
+  "en": [
+   "go down, come down"
+  ]
+ },
+ {
+  "id": 88,
+  "la": "deus (m)",
+  "en": [
+   "god"
+  ]
+ },
+ {
+  "id": 89,
+  "la": "dico",
+  "en": [
+   "say, speak, tell"
+  ]
+ },
+ {
+  "id": 90,
+  "la": "dies (m)",
+  "en": [
+   "day"
+  ]
+ },
+ {
+  "id": 91,
+  "la": "difficilis",
+  "en": [
+   "difficult"
+  ]
+ },
+ {
+  "id": 92,
+  "la": "diligens",
+  "en": [
+   "careful"
+  ]
+ },
+ {
+  "id": 93,
+  "la": "dirus",
+  "en": [
+   "dreadful"
+  ]
+ },
+ {
+  "id": 94,
+  "la": "discedo",
+  "en": [
+   "depart, leave"
+  ]
+ },
+ {
+  "id": 95,
+  "la": "diu",
+  "en": [
+   "for a long time"
+  ]
+ },
+ {
+  "id": 96,
+  "la": "do",
+  "en": [
+   "give"
+  ]
+ },
+ {
+  "id": 97,
+  "la": "doceo",
+  "en": [
+   "teach"
+  ]
+ },
+ {
+  "id": 98,
+  "la": "domina (f)",
+  "en": [
+   "mistress"
+  ]
+ },
+ {
+  "id": 99,
+  "la": "dominus (m)",
+  "en": [
+   "master"
+  ]
+ },
+ {
+  "id": 100,
+  "la": "domus (f)",
+  "en": [
+   "home"
+  ]
+ },
+ {
+  "id": 101,
+  "la": "donum (n)",
+  "en": [
+   "gift, present"
+  ]
+ },
+ {
+  "id": 102,
+  "la": "dormio",
+  "en": [
+   "sleep"
+  ]
+ },
+ {
+  "id": 103,
+  "la": "duco",
+  "en": [
+   "lead, take"
+  ]
+ },
+ {
+  "id": 104,
+  "la": "dum",
+  "en": [
+   "while, until"
+  ]
+ },
+ {
+  "id": 105,
+  "la": "dux (m)",
+  "en": [
+   "leader"
+  ]
+ },
+ {
+  "id": 106,
+  "la": "e, ex",
+  "en": [
+   "from, out of, out"
+  ]
+ },
+ {
+  "id": 107,
+  "la": "ecce!",
+  "en": [
+   "look!"
+  ]
+ },
+ {
+  "id": 108,
+  "la": "effugio",
+  "en": [
+   "escape"
+  ]
+ },
+ {
+  "id": 109,
+  "la": "ego",
+  "en": [
+   "I, me"
+  ]
+ },
+ {
+  "id": 110,
+  "la": "egredior",
+  "en": [
+   "go out"
+  ]
+ },
+ {
+  "id": 111,
+  "la": "emo",
+  "en": [
+   "buy"
+  ]
+ },
+ {
+  "id": 112,
+  "la": "enim",
+  "en": [
+   "for"
+  ]
+ },
+ {
+  "id": 113,
+  "la": "eo",
+  "en": [
+   "go"
+  ]
+ },
+ {
+  "id": 114,
+  "la": "epistula (f)",
+  "en": [
+   "letter"
+  ]
+ },
+ {
+  "id": 115,
+  "la": "equus (m)",
+  "en": [
+   "horse"
+  ]
+ },
+ {
+  "id": 116,
+  "la": "et",
+  "en": [
+   "and, even"
+  ]
+ },
+ {
+  "id": 117,
+  "la": "et ... et",
+  "en": [
+   "both ... and"
+  ]
+ },
+ {
+  "id": 118,
+  "la": "etiam",
+  "en": [
+   "also, even"
+  ]
+ },
+ {
+  "id": 119,
+  "la": "exercitus (m)",
+  "en": [
+   "army"
+  ]
+ },
+ {
+  "id": 120,
+  "la": "exspecto",
+  "en": [
+   "wait for, expect"
+  ]
+ },
+ {
+  "id": 121,
+  "la": "facilis",
+  "en": [
+   "easy"
+  ]
+ },
+ {
+  "id": 122,
+  "la": "facio",
+  "en": [
+   "make, do"
+  ]
+ },
+ {
+  "id": 123,
+  "la": "faveo",
+  "en": [
+   "favour, support"
+  ]
+ },
+ {
+  "id": 124,
+  "la": "felix",
+  "en": [
+   "fortunate, happy"
+  ]
+ },
+ {
+  "id": 125,
+  "la": "femina (f)",
+  "en": [
+   "woman"
+  ]
+ },
+ {
+  "id": 126,
+  "la": "fero",
+  "en": [
+   "bring, carry, bear"
+  ]
+ },
+ {
+  "id": 127,
+  "la": "ferox",
+  "en": [
+   "fierce, ferocious"
+  ]
+ },
+ {
+  "id": 128,
+  "la": "festino",
+  "en": [
+   "hurry"
+  ]
+ },
+ {
+  "id": 129,
+  "la": "fidelis",
+  "en": [
+   "faithful, loyal"
+  ]
+ },
+ {
+  "id": 130,
+  "la": "filia (f)",
+  "en": [
+   "daughter"
+  ]
+ },
+ {
+  "id": 131,
+  "la": "filius (m)",
+  "en": [
+   "son"
+  ]
+ },
+ {
+  "id": 132,
+  "la": "flumen (n)",
+  "en": [
+   "river"
+  ]
+ },
+ {
+  "id": 133,
+  "la": "forte",
+  "en": [
+   "by chance"
+  ]
+ },
+ {
+  "id": 134,
+  "la": "fortis",
+  "en": [
+   "brave"
+  ]
+ },
+ {
+  "id": 135,
+  "la": "forum (n)",
+  "en": [
+   "forum, market place"
+  ]
+ },
+ {
+  "id": 136,
+  "la": "frater (m)",
+  "en": [
+   "brother"
+  ]
+ },
+ {
+  "id": 137,
+  "la": "frustra",
+  "en": [
+   "in vain"
+  ]
+ },
+ {
+  "id": 138,
+  "la": "fugio",
+  "en": [
+   "run away, flee"
+  ]
+ },
+ {
+  "id": 139,
+  "la": "gaudeo",
+  "en": [
+   "be pleased, rejoice"
+  ]
+ },
+ {
+  "id": 140,
+  "la": "gaudium (n)",
+  "en": [
+   "joy, pleasure"
+  ]
+ },
+ {
+  "id": 141,
+  "la": "gens (f)",
+  "en": [
+   "family, tribe, race, people"
+  ]
+ },
+ {
+  "id": 142,
+  "la": "gero",
+  "en": [
+   "wear (clothes), wage (war)"
+  ]
+ },
+ {
+  "id": 143,
+  "la": "gladius (m)",
+  "en": [
+   "sword"
+  ]
+ },
+ {
+  "id": 144,
+  "la": "gravis",
+  "en": [
+   "heavy, serious"
+  ]
+ },
+ {
+  "id": 145,
+  "la": "habeo",
+  "en": [
+   "have, hold"
+  ]
+ },
+ {
+  "id": 146,
+  "la": "habito",
+  "en": [
+   "live"
+  ]
+ },
+ {
+  "id": 147,
+  "la": "heri",
+  "en": [
+   "yesterday"
+  ]
+ },
+ {
+  "id": 148,
+  "la": "hic",
+  "en": [
+   "this, he, she, it"
+  ]
+ },
+ {
+  "id": 149,
+  "la": "hodie",
+  "en": [
+   "today"
+  ]
+ },
+ {
+  "id": 150,
+  "la": "homo (m)",
+  "en": [
+   "man, human being"
+  ]
+ },
+ {
+  "id": 151,
+  "la": "hora (f)",
+  "en": [
+   "hour"
+  ]
+ },
+ {
+  "id": 152,
+  "la": "hortor",
+  "en": [
+   "encourage, urge"
+  ]
+ },
+ {
+  "id": 153,
+  "la": "hortus (m)",
+  "en": [
+   "garden"
+  ]
+ },
+ {
+  "id": 154,
+  "la": "hostis (m)",
+  "en": [
+   "enemy"
+  ]
+ },
+ {
+  "id": 155,
+  "la": "iaceo",
+  "en": [
+   "lie"
+  ]
+ },
+ {
+  "id": 156,
+  "la": "iacio",
+  "en": [
+   "throw"
+  ]
+ },
+ {
+  "id": 157,
+  "la": "iam",
+  "en": [
+   "now, already"
+  ]
+ },
+ {
+  "id": 158,
+  "la": "ianua (f)",
+  "en": [
+   "door"
+  ]
+ },
+ {
+  "id": 159,
+  "la": "ibi",
+  "en": [
+   "there"
+  ]
+ },
+ {
+  "id": 160,
+  "la": "idem",
+  "en": [
+   "the same"
+  ]
+ },
+ {
+  "id": 161,
+  "la": "igitur",
+  "en": [
+   "therefore, and so"
+  ]
+ },
+ {
+  "id": 162,
+  "la": "ille",
+  "en": [
+   "that, he, she, it"
+  ]
+ },
+ {
+  "id": 163,
+  "la": "imperator (m)",
+  "en": [
+   "emperor, general, leader"
+  ]
+ },
+ {
+  "id": 164,
+  "la": "imperium (n)",
+  "en": [
+   "empire, power, command"
+  ]
+ },
+ {
+  "id": 165,
+  "la": "impero",
+  "en": [
+   "order, command"
+  ]
+ },
+ {
+  "id": 166,
+  "la": "in",
+  "en": [
+   "in, on",
+   "into, onto"
+  ]
+ },
+ {
+  "id": 167,
+  "la": "incendo",
+  "en": [
+   "burn, set on fire"
+  ]
+ },
+ {
+  "id": 168,
+  "la": "infelix",
+  "en": [
+   "unlucky, unhappy"
+  ]
+ },
+ {
+  "id": 169,
+  "la": "ingens",
+  "en": [
+   "huge"
+  ]
+ },
+ {
+  "id": 170,
+  "la": "ingredior",
+  "en": [
+   "enter"
+  ]
+ },
+ {
+  "id": 171,
+  "la": "inimicus (m)",
+  "en": [
+   "enemy"
+  ]
+ },
+ {
+  "id": 172,
+  "la": "inquit",
+  "en": [
+   "he/she says, he/she said"
+  ]
+ },
+ {
+  "id": 173,
+  "la": "insula (f)",
+  "en": [
+   "island, block of flats"
+  ]
+ },
+ {
+  "id": 174,
+  "la": "intellego",
+  "en": [
+   "understand, realise"
+  ]
+ },
+ {
+  "id": 175,
+  "la": "inter",
+  "en": [
+   "among, between"
+  ]
+ },
+ {
+  "id": 176,
+  "la": "interea",
+  "en": [
+   "meanwhile"
+  ]
+ },
+ {
+  "id": 177,
+  "la": "interficio",
+  "en": [
+   "kill"
+  ]
+ },
+ {
+  "id": 178,
+  "la": "intro",
+  "en": [
+   "enter"
+  ]
+ },
+ {
+  "id": 179,
+  "la": "invenio",
+  "en": [
+   "find"
+  ]
+ },
+ {
+  "id": 180,
+  "la": "invito",
+  "en": [
+   "invite"
+  ]
+ },
+ {
+  "id": 181,
+  "la": "ipse",
+  "en": [
+   "himself, herself, itself, themselves"
+  ]
+ },
+ {
+  "id": 182,
+  "la": "ira (f)",
+  "en": [
+   "anger"
+  ]
+ },
+ {
+  "id": 183,
+  "la": "iratus",
+  "en": [
+   "angry"
+  ]
+ },
+ {
+  "id": 184,
+  "la": "is",
+  "en": [
+   "this, that, he, she, it, them"
+  ]
+ },
+ {
+  "id": 185,
+  "la": "ita",
+  "en": [
+   "in this way, to such an extent, so"
+  ]
+ },
+ {
+  "id": 186,
+  "la": "itaque",
+  "en": [
+   "and so, therefore"
+  ]
+ },
+ {
+  "id": 187,
+  "la": "iter (n)",
+  "en": [
+   "journey"
+  ]
+ },
+ {
+  "id": 188,
+  "la": "iterum",
+  "en": [
+   "again"
+  ]
+ },
+ {
+  "id": 189,
+  "la": "iubeo",
+  "en": [
+   "order"
+  ]
+ },
+ {
+  "id": 190,
+  "la": "iuvenis (m)",
+  "en": [
+   "young man"
+  ]
+ },
+ {
+  "id": 191,
+  "la": "labor (m)",
+  "en": [
+   "work, toil"
+  ]
+ },
+ {
+  "id": 192,
+  "la": "laboro",
+  "en": [
+   "work, toil"
+  ]
+ },
+ {
+  "id": 193,
+  "la": "lacrimo",
+  "en": [
+   "weep, cry"
+  ]
+ },
+ {
+  "id": 194,
+  "la": "laetus",
+  "en": [
+   "happy"
+  ]
+ },
+ {
+  "id": 195,
+  "la": "laudo",
+  "en": [
+   "praise"
+  ]
+ },
+ {
+  "id": 196,
+  "la": "legio (f)",
+  "en": [
+   "legion"
+  ]
+ },
+ {
+  "id": 197,
+  "la": "lego",
+  "en": [
+   "read, choose"
+  ]
+ },
+ {
+  "id": 198,
+  "la": "lentus",
+  "en": [
+   "slow"
+  ]
+ },
+ {
+  "id": 199,
+  "la": "libenter",
+  "en": [
+   "willingly, gladly"
+  ]
+ },
+ {
+  "id": 200,
+  "la": "liber (m)",
+  "en": [
+   "book"
+  ]
+ },
+ {
+  "id": 201,
+  "la": "liberi (m pl)",
+  "en": [
+   "children"
+  ]
+ },
+ {
+  "id": 202,
+  "la": "libero",
+  "en": [
+   "set free"
+  ]
+ },
+ {
+  "id": 203,
+  "la": "libertus (m)",
+  "en": [
+   "freedman, ex-slave"
+  ]
+ },
+ {
+  "id": 204,
+  "la": "locus (m)",
+  "en": [
+   "place"
+  ]
+ },
+ {
+  "id": 205,
+  "la": "longus",
+  "en": [
+   "long"
+  ]
+ },
+ {
+  "id": 206,
+  "la": "loquor",
+  "en": [
+   "speak, talk"
+  ]
+ },
+ {
+  "id": 207,
+  "la": "lux (f)",
+  "en": [
+   "light, daylight"
+  ]
+ },
+ {
+  "id": 208,
+  "la": "magnus",
+  "en": [
+   "big, large, great"
+  ]
+ },
+ {
+  "id": 209,
+  "la": "malo",
+  "en": [
+   "prefer"
+  ]
+ },
+ {
+  "id": 210,
+  "la": "malus",
+  "en": [
+   "evil, bad"
+  ]
+ },
+ {
+  "id": 211,
+  "la": "maneo",
+  "en": [
+   "remain, stay"
+  ]
+ },
+ {
+  "id": 212,
+  "la": "manus (f)",
+  "en": [
+   "hand, group of people"
+  ]
+ },
+ {
+  "id": 213,
+  "la": "mare (n)",
+  "en": [
+   "sea"
+  ]
+ },
+ {
+  "id": 214,
+  "la": "maritus (m)",
+  "en": [
+   "husband"
+  ]
+ },
+ {
+  "id": 215,
+  "la": "mater (f)",
+  "en": [
+   "mother"
+  ]
+ },
+ {
+  "id": 216,
+  "la": "maxime",
+  "en": [
+   "very greatly"
+  ]
+ },
+ {
+  "id": 217,
+  "la": "medius",
+  "en": [
+   "middle"
+  ]
+ },
+ {
+  "id": 218,
+  "la": "meus",
+  "en": [
+   "my"
+  ]
+ },
+ {
+  "id": 219,
+  "la": "miles (m)",
+  "en": [
+   "soldier"
+  ]
+ },
+ {
+  "id": 220,
+  "la": "minime",
+  "en": [
+   "very little, least, no"
+  ]
+ },
+ {
+  "id": 221,
+  "la": "miror",
+  "en": [
+   "wonder at, admire"
+  ]
+ },
+ {
+  "id": 222,
+  "la": "miser",
+  "en": [
+   "miserable, wretched, sad"
+  ]
+ },
+ {
+  "id": 223,
+  "la": "mitto",
+  "en": [
+   "send"
+  ]
+ },
+ {
+  "id": 224,
+  "la": "modus (m)",
+  "en": [
+   "manner, way, kind"
+  ]
+ },
+ {
+  "id": 225,
+  "la": "moneo",
+  "en": [
+   "warn, advise"
+  ]
+ },
+ {
+  "id": 226,
+  "la": "mons (m)",
+  "en": [
+   "mountain"
+  ]
+ },
+ {
+  "id": 227,
+  "la": "morior",
+  "en": [
+   "die"
+  ]
+ },
+ {
+  "id": 228,
+  "la": "mors (f)",
+  "en": [
+   "death"
+  ]
+ },
+ {
+  "id": 229,
+  "la": "moveo",
+  "en": [
+   "move"
+  ]
+ },
+ {
+  "id": 230,
+  "la": "mox",
+  "en": [
+   "soon"
+  ]
+ },
+ {
+  "id": 231,
+  "la": "multo",
+  "en": [
+   "much"
+  ]
+ },
+ {
+  "id": 232,
+  "la": "multus",
+  "en": [
+   "much, many"
+  ]
+ },
+ {
+  "id": 233,
+  "la": "murus (m)",
+  "en": [
+   "wall"
+  ]
+ },
+ {
+  "id": 234,
+  "la": "nam",
+  "en": [
+   "for"
+  ]
+ },
+ {
+  "id": 235,
+  "la": "narro",
+  "en": [
+   "tell, relate"
+  ]
+ },
+ {
+  "id": 236,
+  "la": "nauta (m)",
+  "en": [
+   "sailor"
+  ]
+ },
+ {
+  "id": 237,
+  "la": "navigo",
+  "en": [
+   "sail"
+  ]
+ },
+ {
+  "id": 238,
+  "la": "navis (f)",
+  "en": [
+   "ship"
+  ]
+ },
+ {
+  "id": 239,
+  "la": "-ne",
+  "en": [
+   "(introduces question)"
+  ]
+ },
+ {
+  "id": 240,
+  "la": "ne",
+  "en": [
+   "that ... not, so that ... not, that, lest"
+  ]
+ },
+ {
+  "id": 241,
+  "la": "nec, neque",
+  "en": [
+   "and not, nor, neither"
+  ]
+ },
+ {
+  "id": 242,
+  "la": "neco",
+  "en": [
+   "kill"
+  ]
+ },
+ {
+  "id": 243,
+  "la": "nemo",
+  "en": [
+   "no one, nobody"
+  ]
+ },
+ {
+  "id": 244,
+  "la": "nescio",
+  "en": [
+   "not know"
+  ]
+ },
+ {
+  "id": 245,
+  "la": "nihil",
+  "en": [
+   "nothing"
+  ]
+ },
+ {
+  "id": 246,
+  "la": "nisi",
+  "en": [
+   "unless, except"
+  ]
+ },
+ {
+  "id": 247,
+  "la": "nolo",
+  "en": [
+   "not want, refuse"
+  ]
+ },
+ {
+  "id": 248,
+  "la": "nomen (n)",
+  "en": [
+   "name"
+  ]
+ },
+ {
+  "id": 249,
+  "la": "non",
+  "en": [
+   "not"
+  ]
+ },
+ {
+  "id": 250,
+  "la": "nonne …?",
+  "en": [
+   "surely ... ?"
+  ]
+ },
+ {
+  "id": 251,
+  "la": "nonnulli",
+  "en": [
+   "some, several"
+  ]
+ },
+ {
+  "id": 252,
+  "la": "nos",
+  "en": [
+   "we, us"
+  ]
+ },
+ {
+  "id": 253,
+  "la": "noster",
+  "en": [
+   "our"
+  ]
+ },
+ {
+  "id": 254,
+  "la": "novus",
+  "en": [
+   "new"
+  ]
+ },
+ {
+  "id": 255,
+  "la": "nox (f)",
+  "en": [
+   "night"
+  ]
+ },
+ {
+  "id": 256,
+  "la": "nullus",
+  "en": [
+   "not any, no"
+  ]
+ },
+ {
+  "id": 257,
+  "la": "num",
+  "en": [
+   "whether"
+  ]
+ },
+ {
+  "id": 258,
+  "la": "num ... ?",
+  "en": [
+   "surely … not?"
+  ]
+ },
+ {
+  "id": 259,
+  "la": "numquam",
+  "en": [
+   "never"
+  ]
+ },
+ {
+  "id": 260,
+  "la": "nunc",
+  "en": [
+   "now"
+  ]
+ },
+ {
+  "id": 261,
+  "la": "nuntio",
+  "en": [
+   "announce, report"
+  ]
+ },
+ {
+  "id": 262,
+  "la": "nuntius (m)",
+  "en": [
+   "messenger, message, news"
+  ]
+ },
+ {
+  "id": 263,
+  "la": "occido",
+  "en": [
+   "kill"
+  ]
+ },
+ {
+  "id": 264,
+  "la": "offero",
+  "en": [
+   "offer"
+  ]
+ },
+ {
+  "id": 265,
+  "la": "olim",
+  "en": [
+   "once, some time ago"
+  ]
+ },
+ {
+  "id": 266,
+  "la": "omnis",
+  "en": [
+   "all, every"
+  ]
+ },
+ {
+  "id": 267,
+  "la": "opprimo",
+  "en": [
+   "crush, overwhelm"
+  ]
+ },
+ {
+  "id": 268,
+  "la": "oppugno",
+  "en": [
+   "attack"
+  ]
+ },
+ {
+  "id": 269,
+  "la": "oro",
+  "en": [
+   "beg"
+  ]
+ },
+ {
+  "id": 270,
+  "la": "ostendo",
+  "en": [
+   "show"
+  ]
+ },
+ {
+  "id": 271,
+  "la": "paene",
+  "en": [
+   "almost, nearly"
+  ]
+ },
+ {
+  "id": 272,
+  "la": "paro",
+  "en": [
+   "prepare, provide"
+  ]
+ },
+ {
+  "id": 273,
+  "la": "pars (f)",
+  "en": [
+   "part"
+  ]
+ },
+ {
+  "id": 274,
+  "la": "parvus",
+  "en": [
+   "small"
+  ]
+ },
+ {
+  "id": 275,
+  "la": "pater (m)",
+  "en": [
+   "father"
+  ]
+ },
+ {
+  "id": 276,
+  "la": "patior",
+  "en": [
+   "suffer, endure"
+  ]
+ },
+ {
+  "id": 277,
+  "la": "patria (f)",
+  "en": [
+   "country, homeland"
+  ]
+ },
+ {
+  "id": 278,
+  "la": "pauci",
+  "en": [
+   "few, a few"
+  ]
+ },
+ {
+  "id": 279,
+  "la": "pax (f)",
+  "en": [
+   "peace"
+  ]
+ },
+ {
+  "id": 280,
+  "la": "pecunia (f)",
+  "en": [
+   "money"
+  ]
+ },
+ {
+  "id": 281,
+  "la": "pello",
+  "en": [
+   "drive"
+  ]
+ },
+ {
+  "id": 282,
+  "la": "per",
+  "en": [
+   "through, along"
+  ]
+ },
+ {
+  "id": 283,
+  "la": "pereo",
+  "en": [
+   "die, perish"
+  ]
+ },
+ {
+  "id": 284,
+  "la": "periculum (n)",
+  "en": [
+   "danger"
+  ]
+ },
+ {
+  "id": 285,
+  "la": "persuadeo",
+  "en": [
+   "persuade"
+  ]
+ },
+ {
+  "id": 286,
+  "la": "perterritus",
+  "en": [
+   "terrified"
+  ]
+ },
+ {
+  "id": 287,
+  "la": "pes (m)",
+  "en": [
+   "foot"
+  ]
+ },
+ {
+  "id": 288,
+  "la": "peto",
+  "en": [
+   "make for, seek, beg/ask for"
+  ]
+ },
+ {
+  "id": 289,
+  "la": "poena (f)",
+  "en": [
+   "punishment"
+  ]
+ },
+ {
+  "id": 290,
+  "la": "poenas do",
+  "en": [
+   "pay the penalty, be punished"
+  ]
+ },
+ {
+  "id": 291,
+  "la": "pono",
+  "en": [
+   "put, place, set up"
+  ]
+ },
+ {
+  "id": 292,
+  "la": "porta (f)",
+  "en": [
+   "gate"
+  ]
+ },
+ {
+  "id": 293,
+  "la": "porto",
+  "en": [
+   "carry, bear, take"
+  ]
+ },
+ {
+  "id": 294,
+  "la": "possum",
+  "en": [
+   "can, be able"
+  ]
+ },
+ {
+  "id": 295,
+  "la": "post",
+  "en": [
+   "after, behind"
+  ]
+ },
+ {
+  "id": 296,
+  "la": "postea",
+  "en": [
+   "afterwards"
+  ]
+ },
+ {
+  "id": 297,
+  "la": "postquam",
+  "en": [
+   "after, when"
+  ]
+ },
+ {
+  "id": 298,
+  "la": "postridie",
+  "en": [
+   "on the next day"
+  ]
+ },
+ {
+  "id": 299,
+  "la": "praemium (n)",
+  "en": [
+   "prize, reward, profit"
+  ]
+ },
+ {
+  "id": 300,
+  "la": "primo",
+  "en": [
+   "at first"
+  ]
+ },
+ {
+  "id": 301,
+  "la": "primus",
+  "en": [
+   "first"
+  ]
+ },
+ {
+  "id": 302,
+  "la": "princeps (m)",
+  "en": [
+   "chief, emperor"
+  ]
+ },
+ {
+  "id": 303,
+  "la": "pro",
+  "en": [
+   "in front of, for, in return for"
+  ]
+ },
+ {
+  "id": 304,
+  "la": "procedo",
+  "en": [
+   "advance, proceed"
+  ]
+ },
+ {
+  "id": 305,
+  "la": "proelium (n)",
+  "en": [
+   "battle"
+  ]
+ },
+ {
+  "id": 306,
+  "la": "proficiscor",
+  "en": [
+   "set out"
+  ]
+ },
+ {
+  "id": 307,
+  "la": "progredior",
+  "en": [
+   "advance"
+  ]
+ },
+ {
+  "id": 308,
+  "la": "promitto",
+  "en": [
+   "promise"
+  ]
+ },
+ {
+  "id": 309,
+  "la": "prope",
+  "en": [
+   "near"
+  ]
+ },
+ {
+  "id": 310,
+  "la": "propter",
+  "en": [
+   "on account of, because of"
+  ]
+ },
+ {
+  "id": 311,
+  "la": "proximus",
+  "en": [
+   "nearest, next to"
+  ]
+ },
+ {
+  "id": 312,
+  "la": "puella (f)",
+  "en": [
+   "girl"
+  ]
+ },
+ {
+  "id": 313,
+  "la": "puer (m)",
+  "en": [
+   "boy"
+  ]
+ },
+ {
+  "id": 314,
+  "la": "pugno",
+  "en": [
+   "fight"
+  ]
+ },
+ {
+  "id": 315,
+  "la": "pulcher",
+  "en": [
+   "beautiful, handsome"
+  ]
+ },
+ {
+  "id": 316,
+  "la": "punio",
+  "en": [
+   "punish"
+  ]
+ },
+ {
+  "id": 317,
+  "la": "puto",
+  "en": [
+   "think"
+  ]
+ },
+ {
+  "id": 318,
+  "la": "quaero",
+  "en": [
+   "search for, look for, ask"
+  ]
+ },
+ {
+  "id": 319,
+  "la": "qualis?",
+  "en": [
+   "what sort of?"
+  ]
+ },
+ {
+  "id": 320,
+  "la": "quam",
+  "en": [
+   "as … as possible",
+   "than, how … ? how … !"
+  ]
+ },
+ {
+  "id": 321,
+  "la": "quamquam",
+  "en": [
+   "although"
+  ]
+ },
+ {
+  "id": 322,
+  "la": "quando?",
+  "en": [
+   "when?"
+  ]
+ },
+ {
+  "id": 323,
+  "la": "quantus?",
+  "en": [
+   "how big? how much?"
+  ]
+ },
+ {
+  "id": 324,
+  "la": "-que",
+  "en": [
+   "and"
+  ]
+ },
+ {
+  "id": 325,
+  "la": "qui",
+  "en": [
+   "who, which"
+  ]
+ },
+ {
+  "id": 326,
+  "la": "quidam",
+  "en": [
+   "one, a certain, some"
+  ]
+ },
+ {
+  "id": 327,
+  "la": "quis?",
+  "en": [
+   "who? what?"
+  ]
+ },
+ {
+  "id": 328,
+  "la": "quo?",
+  "en": [
+   "to where?"
+  ]
+ },
+ {
+  "id": 329,
+  "la": "quod",
+  "en": [
+   "because"
+  ]
+ },
+ {
+  "id": 330,
+  "la": "quomodo?",
+  "en": [
+   "how?"
+  ]
+ },
+ {
+  "id": 331,
+  "la": "quoque",
+  "en": [
+   "also, too"
+  ]
+ },
+ {
+  "id": 332,
+  "la": "quot?",
+  "en": [
+   "how many?"
+  ]
+ },
+ {
+  "id": 333,
+  "la": "rapio",
+  "en": [
+   "seize, grab"
+  ]
+ },
+ {
+  "id": 334,
+  "la": "re-",
+  "en": [
+   "- back"
+  ]
+ },
+ {
+  "id": 335,
+  "la": "reddo",
+  "en": [
+   "give back, restore"
+  ]
+ },
+ {
+  "id": 336,
+  "la": "redeo",
+  "en": [
+   "go back, come back, return"
+  ]
+ },
+ {
+  "id": 337,
+  "la": "refero",
+  "en": [
+   "bring/carry back, report, tell"
+  ]
+ },
+ {
+  "id": 338,
+  "la": "regina (f)",
+  "en": [
+   "queen"
+  ]
+ },
+ {
+  "id": 339,
+  "la": "regnum (n)",
+  "en": [
+   "kingdom"
+  ]
+ },
+ {
+  "id": 340,
+  "la": "rego",
+  "en": [
+   "rule"
+  ]
+ },
+ {
+  "id": 341,
+  "la": "regredior",
+  "en": [
+   "go back, return"
+  ]
+ },
+ {
+  "id": 342,
+  "la": "relinquo",
+  "en": [
+   "leave, leave behind"
+  ]
+ },
+ {
+  "id": 343,
+  "la": "res (f)",
+  "en": [
+   "thing, matter, event"
+  ]
+ },
+ {
+  "id": 344,
+  "la": "resisto",
+  "en": [
+   "resist"
+  ]
+ },
+ {
+  "id": 345,
+  "la": "respondeo",
+  "en": [
+   "reply"
+  ]
+ },
+ {
+  "id": 346,
+  "la": "rex (m)",
+  "en": [
+   "king"
+  ]
+ },
+ {
+  "id": 347,
+  "la": "rideo",
+  "en": [
+   "laugh, smile"
+  ]
+ },
+ {
+  "id": 348,
+  "la": "rogo",
+  "en": [
+   "ask, ask for"
+  ]
+ },
+ {
+  "id": 349,
+  "la": "Roma (f)",
+  "en": [
+   "Rome"
+  ]
+ },
+ {
+  "id": 350,
+  "la": "Romanus",
+  "en": [
+   "Roman"
+  ]
+ },
+ {
+  "id": 351,
+  "la": "sacer",
+  "en": [
+   "sacred"
+  ]
+ },
+ {
+  "id": 352,
+  "la": "saepe",
+  "en": [
+   "often"
+  ]
+ },
+ {
+  "id": 353,
+  "la": "saevus",
+  "en": [
+   "savage, cruel"
+  ]
+ },
+ {
+  "id": 354,
+  "la": "saluto",
+  "en": [
+   "greet"
+  ]
+ },
+ {
+  "id": 355,
+  "la": "sanguis (m)",
+  "en": [
+   "blood"
+  ]
+ },
+ {
+  "id": 356,
+  "la": "scelestus",
+  "en": [
+   "wicked"
+  ]
+ },
+ {
+  "id": 357,
+  "la": "scelus (n)",
+  "en": [
+   "crime"
+  ]
+ },
+ {
+  "id": 358,
+  "la": "scio",
+  "en": [
+   "know"
+  ]
+ },
+ {
+  "id": 359,
+  "la": "scribo",
+  "en": [
+   "write"
+  ]
+ },
+ {
+  "id": 360,
+  "la": "se",
+  "en": [
+   "himself, herself, itself, themselves"
+  ]
+ },
+ {
+  "id": 361,
+  "la": "sed",
+  "en": [
+   "but"
+  ]
+ },
+ {
+  "id": 362,
+  "la": "sedeo",
+  "en": [
+   "sit"
+  ]
+ },
+ {
+  "id": 363,
+  "la": "semper",
+  "en": [
+   "always"
+  ]
+ },
+ {
+  "id": 364,
+  "la": "senator (m)",
+  "en": [
+   "senator"
+  ]
+ },
+ {
+  "id": 365,
+  "la": "senex (m)",
+  "en": [
+   "old man"
+  ]
+ },
+ {
+  "id": 366,
+  "la": "sentio",
+  "en": [
+   "feel, notice"
+  ]
+ },
+ {
+  "id": 367,
+  "la": "sequor",
+  "en": [
+   "follow"
+  ]
+ },
+ {
+  "id": 368,
+  "la": "servo",
+  "en": [
+   "save, protect, keep"
+  ]
+ },
+ {
+  "id": 369,
+  "la": "servus (m)",
+  "en": [
+   "slave"
+  ]
+ },
+ {
+  "id": 370,
+  "la": "si",
+  "en": [
+   "if"
+  ]
+ },
+ {
+  "id": 371,
+  "la": "sic",
+  "en": [
+   "thus, in this way"
+  ]
+ },
+ {
+  "id": 372,
+  "la": "silva (f)",
+  "en": [
+   "wood"
+  ]
+ },
+ {
+  "id": 373,
+  "la": "simul",
+  "en": [
+   "at the same time"
+  ]
+ },
+ {
+  "id": 374,
+  "la": "simulac, simulatque",
+  "en": [
+   "as soon as"
+  ]
+ },
+ {
+  "id": 375,
+  "la": "sine",
+  "en": [
+   "without"
+  ]
+ },
+ {
+  "id": 376,
+  "la": "soleo",
+  "en": [
+   "be accustomed"
+  ]
+ },
+ {
+  "id": 377,
+  "la": "solus",
+  "en": [
+   "alone, lonely, only, on one's own"
+  ]
+ },
+ {
+  "id": 378,
+  "la": "specto",
+  "en": [
+   "look at, watch"
+  ]
+ },
+ {
+  "id": 379,
+  "la": "spero",
+  "en": [
+   "hope, expect"
+  ]
+ },
+ {
+  "id": 380,
+  "la": "spes (f)",
+  "en": [
+   "hope"
+  ]
+ },
+ {
+  "id": 381,
+  "la": "statim",
+  "en": [
+   "at once, immediately"
+  ]
+ },
+ {
+  "id": 382,
+  "la": "sto",
+  "en": [
+   "stand"
+  ]
+ },
+ {
+  "id": 383,
+  "la": "stultus",
+  "en": [
+   "stupid, foolish"
+  ]
+ },
+ {
+  "id": 384,
+  "la": "sub",
+  "en": [
+   "under, beneath"
+  ]
+ },
+ {
+  "id": 385,
+  "la": "subito",
+  "en": [
+   "suddenly"
+  ]
+ },
+ {
+  "id": 386,
+  "la": "sum",
+  "en": [
+   "be"
+  ]
+ },
+ {
+  "id": 387,
+  "la": "summus",
+  "en": [
+   "highest, greatest, top (of)"
+  ]
+ },
+ {
+  "id": 388,
+  "la": "supero",
+  "en": [
+   "overcome, overpower"
+  ]
+ },
+ {
+  "id": 389,
+  "la": "surgo",
+  "en": [
+   "get up, stand up, rise"
+  ]
+ },
+ {
+  "id": 390,
+  "la": "suus",
+  "en": [
+   "his, her, its, their (own)"
+  ]
+ },
+ {
+  "id": 391,
+  "la": "taberna (f)",
+  "en": [
+   "shop, inn"
+  ]
+ },
+ {
+  "id": 392,
+  "la": "taceo",
+  "en": [
+   "be silent, be quiet"
+  ]
+ },
+ {
+  "id": 393,
+  "la": "talis",
+  "en": [
+   "such, of such a kind"
+  ]
+ },
+ {
+  "id": 394,
+  "la": "tam",
+  "en": [
+   "so"
+  ]
+ },
+ {
+  "id": 395,
+  "la": "tamen",
+  "en": [
+   "however"
+  ]
+ },
+ {
+  "id": 396,
+  "la": "tandem",
+  "en": [
+   "at last, finally"
+  ]
+ },
+ {
+  "id": 397,
+  "la": "tantus",
+  "en": [
+   "so great, such a great"
+  ]
+ },
+ {
+  "id": 398,
+  "la": "tempestas (f)",
+  "en": [
+   "storm"
+  ]
+ },
+ {
+  "id": 399,
+  "la": "templum (n)",
+  "en": [
+   "temple"
+  ]
+ },
+ {
+  "id": 400,
+  "la": "tempus (n)",
+  "en": [
+   "time"
+  ]
+ },
+ {
+  "id": 401,
+  "la": "teneo",
+  "en": [
+   "hold"
+  ]
+ },
+ {
+  "id": 402,
+  "la": "terra (f)",
+  "en": [
+   "ground, land, country"
+  ]
+ },
+ {
+  "id": 403,
+  "la": "terreo",
+  "en": [
+   "frighten"
+  ]
+ },
+ {
+  "id": 404,
+  "la": "timeo",
+  "en": [
+   "fear, be afraid"
+  ]
+ },
+ {
+  "id": 405,
+  "la": "tollo",
+  "en": [
+   "raise, lift up, hold up"
+  ]
+ },
+ {
+  "id": 406,
+  "la": "tot",
+  "en": [
+   "so many"
+  ]
+ },
+ {
+  "id": 407,
+  "la": "totus",
+  "en": [
+   "whole"
+  ]
+ },
+ {
+  "id": 408,
+  "la": "trado",
+  "en": [
+   "hand over, hand down"
+  ]
+ },
+ {
+  "id": 409,
+  "la": "traho",
+  "en": [
+   "drag"
+  ]
+ },
+ {
+  "id": 410,
+  "la": "trans",
+  "en": [
+   "across"
+  ]
+ },
+ {
+  "id": 411,
+  "la": "tristis",
+  "en": [
+   "sad"
+  ]
+ },
+ {
+  "id": 412,
+  "la": "tu",
+  "en": [
+   "you (singular)"
+  ]
+ },
+ {
+  "id": 413,
+  "la": "tum",
+  "en": [
+   "then"
+  ]
+ },
+ {
+  "id": 414,
+  "la": "turba (f)",
+  "en": [
+   "crowd"
+  ]
+ },
+ {
+  "id": 415,
+  "la": "tuus",
+  "en": [
+   "your (singular), yours"
+  ]
+ },
+ {
+  "id": 416,
+  "la": "ubi",
+  "en": [
+   "where? where, when"
+  ]
+ },
+ {
+  "id": 417,
+  "la": "umquam",
+  "en": [
+   "ever"
+  ]
+ },
+ {
+  "id": 418,
+  "la": "unde?",
+  "en": [
+   "from where?"
+  ]
+ },
+ {
+  "id": 419,
+  "la": "urbs (f)",
+  "en": [
+   "city"
+  ]
+ },
+ {
+  "id": 420,
+  "la": "ut",
+  "en": [
+   "that, so that, in order that",
+   "as, when"
+  ]
+ },
+ {
+  "id": 421,
+  "la": "uxor (f)",
+  "en": [
+   "wife"
+  ]
+ },
+ {
+  "id": 422,
+  "la": "validus",
+  "en": [
+   "strong"
+  ]
+ },
+ {
+  "id": 423,
+  "la": "vehementer",
+  "en": [
+   "violently, loudly"
+  ]
+ },
+ {
+  "id": 424,
+  "la": "vendo",
+  "en": [
+   "sell"
+  ]
+ },
+ {
+  "id": 425,
+  "la": "venio",
+  "en": [
+   "come"
+  ]
+ },
+ {
+  "id": 426,
+  "la": "verbum (n)",
+  "en": [
+   "word"
+  ]
+ },
+ {
+  "id": 427,
+  "la": "verto",
+  "en": [
+   "turn"
+  ]
+ },
+ {
+  "id": 428,
+  "la": "vester",
+  "en": [
+   "your (plural), yours"
+  ]
+ },
+ {
+  "id": 429,
+  "la": "via (f)",
+  "en": [
+   "street, road, way"
+  ]
+ },
+ {
+  "id": 430,
+  "la": "victoria (f)",
+  "en": [
+   "victory"
+  ]
+ },
+ {
+  "id": 431,
+  "la": "video",
+  "en": [
+   "see"
+  ]
+ },
+ {
+  "id": 432,
+  "la": "videor",
+  "en": [
+   "seem, appear"
+  ]
+ },
+ {
+  "id": 433,
+  "la": "villa (f)",
+  "en": [
+   "house, country villa"
+  ]
+ },
+ {
+  "id": 434,
+  "la": "vinco",
+  "en": [
+   "conquer, win, be victorious"
+  ]
+ },
+ {
+  "id": 435,
+  "la": "vinum (n)",
+  "en": [
+   "wine"
+  ]
+ },
+ {
+  "id": 436,
+  "la": "vir (m)",
+  "en": [
+   "man"
+  ]
+ },
+ {
+  "id": 437,
+  "la": "virtus (f)",
+  "en": [
+   "courage, virtue"
+  ]
+ },
+ {
+  "id": 438,
+  "la": "vita (f)",
+  "en": [
+   "life"
+  ]
+ },
+ {
+  "id": 439,
+  "la": "vivo",
+  "en": [
+   "live, be alive"
+  ]
+ },
+ {
+  "id": 440,
+  "la": "voco",
+  "en": [
+   "call"
+  ]
+ },
+ {
+  "id": 441,
+  "la": "volo",
+  "en": [
+   "want, wish, be willing"
+  ]
+ },
+ {
+  "id": 442,
+  "la": "vos",
+  "en": [
+   "you (plural)"
+  ]
+ },
+ {
+  "id": 443,
+  "la": "vox (f)",
+  "en": [
+   "voice, shout"
+  ]
+ },
+ {
+  "id": 444,
+  "la": "vulnero",
+  "en": [
+   "wound, injure"
+  ]
+ },
+ {
+  "id": 445,
+  "la": "vulnus (n)",
+  "en": [
+   "wound"
+  ]
+ }
+]

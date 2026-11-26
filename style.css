@@ -123,6 +123,62 @@ body {
 
 .mode-switch:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
+.mode-menu {
+    position: fixed;
+    right: 62px;
+    bottom: 52px;
+    z-index: 7;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 208px;
+    padding: 6px;
+    border: 1px solid #526767;
+    border-radius: 12px;
+    background: #1b2525;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.mode-option {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--ink);
+    font-family: Arial;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.mode-option:hover { background: #293232; }
+
+.mode-option:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: -2px;
+}
+
+.mode-option[aria-checked="true"] {
+    background: var(--teal);
+    color: #ffffff;
+}
+
+.mode-option-label {
+    min-width: 62px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.mode-option-name {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.mode-option[aria-checked="true"] .mode-option-name { color: #dff3f3; }
+
 #progress-bar-text {
     flex: 0 0 auto;
     min-width: 154px;

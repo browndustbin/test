@@ -1,0 +1,12230 @@
+[
+ {
+  "id": 0,
+  "fr": "le/l' (m)",
+  "en": [
+   "the",
+   "him, it (obj)"
+  ]
+ },
+ {
+  "id": 1,
+  "fr": "la/l' (f)",
+  "en": [
+   "the",
+   "her, it (obj)"
+  ]
+ },
+ {
+  "id": 2,
+  "fr": "les (pl)",
+  "en": [
+   "the",
+   "them (obj)"
+  ]
+ },
+ {
+  "id": 3,
+  "fr": "de/d'",
+  "en": [
+   "some, any"
+  ]
+ },
+ {
+  "id": 4,
+  "fr": "du/de l' (m)",
+  "en": [
+   "some (of the)",
+   "of the, from (the)"
+  ]
+ },
+ {
+  "id": 5,
+  "fr": "de la/de l' (f)",
+  "en": [
+   "some (of the)",
+   "of the, from (the)"
+  ]
+ },
+ {
+  "id": 6,
+  "fr": "des (pl)",
+  "en": [
+   "plural indefinite article, some (of the)",
+   "of the, from (the)"
+  ]
+ },
+ {
+  "id": 7,
+  "fr": "un (m)",
+  "en": [
+   "a/an",
+   "one"
+  ]
+ },
+ {
+  "id": 8,
+  "fr": "une (f)",
+  "en": [
+   "a/an"
+  ]
+ },
+ {
+  "id": 9,
+  "fr": "à",
+  "en": [
+   "at, to, in, on"
+  ]
+ },
+ {
+  "id": 10,
+  "fr": "au/à l' (m)",
+  "en": [
+   "at the, to the, in the, on the"
+  ]
+ },
+ {
+  "id": 11,
+  "fr": "à la/à l' (f)",
+  "en": [
+   "at the, to the, in the, on the"
+  ]
+ },
+ {
+  "id": 12,
+  "fr": "aux (pl)",
+  "en": [
+   "at the, to the, in the, on the"
+  ]
+ },
+ {
+  "id": 13,
+  "fr": "être",
+  "en": [
+   "(to) be"
+  ]
+ },
+ {
+  "id": 14,
+  "fr": "suis",
+  "en": [
+   "am",
+   "follow"
+  ]
+ },
+ {
+  "id": 15,
+  "fr": "es",
+  "en": [
+   "are"
+  ]
+ },
+ {
+  "id": 16,
+  "fr": "est (m)",
+  "en": [
+   "is",
+   "east"
+  ]
+ },
+ {
+  "id": 17,
+  "fr": "sommes",
+  "en": [
+   "are"
+  ]
+ },
+ {
+  "id": 18,
+  "fr": "êtes",
+  "en": [
+   "are"
+  ]
+ },
+ {
+  "id": 19,
+  "fr": "sont",
+  "en": [
+   "are"
+  ]
+ },
+ {
+  "id": 20,
+  "fr": "été (m)",
+  "en": [
+   "was",
+   "summer"
+  ]
+ },
+ {
+  "id": 21,
+  "fr": "étais",
+  "en": [
+   "was"
+  ]
+ },
+ {
+  "id": 22,
+  "fr": "était",
+  "en": [
+   "was"
+  ]
+ },
+ {
+  "id": 23,
+  "fr": "et",
+  "en": [
+   "and"
+  ]
+ },
+ {
+  "id": 24,
+  "fr": "en (m, f)",
+  "en": [
+   "in, by, to",
+   "of it, about it"
+  ]
+ },
+ {
+  "id": 25,
+  "fr": "avoir",
+  "en": [
+   "(to) have"
+  ]
+ },
+ {
+  "id": 26,
+  "fr": "ai",
+  "en": [
+   "have"
+  ]
+ },
+ {
+  "id": 27,
+  "fr": "as",
+  "en": [
+   "have"
+  ]
+ },
+ {
+  "id": 28,
+  "fr": "a",
+  "en": [
+   "has"
+  ]
+ },
+ {
+  "id": 29,
+  "fr": "avons",
+  "en": [
+   "have"
+  ]
+ },
+ {
+  "id": 30,
+  "fr": "avez",
+  "en": [
+   "have"
+  ]
+ },
+ {
+  "id": 31,
+  "fr": "ont",
+  "en": [
+   "have"
+  ]
+ },
+ {
+  "id": 32,
+  "fr": "eu",
+  "en": [
+   "had"
+  ]
+ },
+ {
+  "id": 33,
+  "fr": "avais",
+  "en": [
+   "had"
+  ]
+ },
+ {
+  "id": 34,
+  "fr": "avait",
+  "en": [
+   "had"
+  ]
+ },
+ {
+  "id": 35,
+  "fr": "que/qu'?",
+  "en": [
+   "what?"
+  ]
+ },
+ {
+  "id": 36,
+  "fr": "que/qu'",
+  "en": [
+   "that",
+   "what, that"
+  ]
+ },
+ {
+  "id": 37,
+  "fr": "pour",
+  "en": [
+   "for, in order to"
+  ]
+ },
+ {
+  "id": 38,
+  "fr": "dans",
+  "en": [
+   "in"
+  ]
+ },
+ {
+  "id": 39,
+  "fr": "ce/cet/c' (m)",
+  "en": [
+   "this, that, it"
+  ]
+ },
+ {
+  "id": 40,
+  "fr": "cette (f)",
+  "en": [
+   "this, that"
+  ]
+ },
+ {
+  "id": 41,
+  "fr": "ces",
+  "en": [
+   "these, those"
+  ]
+ },
+ {
+  "id": 42,
+  "fr": "il (m)",
+  "en": [
+   "he, it (subj)"
+  ]
+ },
+ {
+  "id": 43,
+  "fr": "ils (m, mixed gender)",
+  "en": [
+   "they (subj)"
+  ]
+ },
+ {
+  "id": 44,
+  "fr": "qui",
+  "en": [
+   "who, that"
+  ]
+ },
+ {
+  "id": 45,
+  "fr": "sur",
+  "en": [
+   "on"
+  ]
+ },
+ {
+  "id": 46,
+  "fr": "se/s'",
+  "en": [
+   "himself, herself, itself, oneself (reflex)"
+  ]
+ },
+ {
+  "id": 47,
+  "fr": "ne… pas (de)",
+  "en": [
+   "not (any)"
+  ]
+ },
+ {
+  "id": 48,
+  "fr": "plus (…que/qu')",
+  "en": [
+   "adv + -er (...than), more (...than)"
+  ]
+ },
+ {
+  "id": 49,
+  "fr": "plus (…que/qu'); plus de (+ num)",
+  "en": [
+   "adj + -er (…than), more (…than); more (than + num)"
+  ]
+ },
+ {
+  "id": 50,
+  "fr": "pouvoir",
+  "en": [
+   "(to) be able to, can"
+  ]
+ },
+ {
+  "id": 51,
+  "fr": "peux",
+  "en": [
+   "am able to, can"
+  ]
+ },
+ {
+  "id": 52,
+  "fr": "peut",
+  "en": [
+   "is able to, can"
+  ]
+ },
+ {
+  "id": 53,
+  "fr": "pouvons",
+  "en": [
+   "are able to, can"
+  ]
+ },
+ {
+  "id": 54,
+  "fr": "pouvez",
+  "en": [
+   "are able to, can"
+  ]
+ },
+ {
+  "id": 55,
+  "fr": "peuvent",
+  "en": [
+   "are able to, can"
+  ]
+ },
+ {
+  "id": 56,
+  "fr": "par",
+  "en": [
+   "by, per"
+  ]
+ },
+ {
+  "id": 57,
+  "fr": "je",
+  "en": [
+   "I (subj)"
+  ]
+ },
+ {
+  "id": 58,
+  "fr": "avec",
+  "en": [
+   "with"
+  ]
+ },
+ {
+  "id": 59,
+  "fr": "tout(e)(s) (m)",
+  "en": [
+   "all, the whole"
+  ]
+ },
+ {
+  "id": 60,
+  "fr": "tous (mpl, mixed gender pl)",
+  "en": [
+   "all, the whole",
+   "everyone, all of them"
+  ]
+ },
+ {
+  "id": 61,
+  "fr": "tout",
+  "en": [
+   "everything, all"
+  ]
+ },
+ {
+  "id": 62,
+  "fr": "faire",
+  "en": [
+   "(to) do, make"
+  ]
+ },
+ {
+  "id": 63,
+  "fr": "fais",
+  "en": [
+   "do, make"
+  ]
+ },
+ {
+  "id": 64,
+  "fr": "fait (m)",
+  "en": [
+   "does, makes, goes on/for + noun",
+   "fact"
+  ]
+ },
+ {
+  "id": 65,
+  "fr": "faisons",
+  "en": [
+   "do, make"
+  ]
+ },
+ {
+  "id": 66,
+  "fr": "faites",
+  "en": [
+   "do, make"
+  ]
+ },
+ {
+  "id": 67,
+  "fr": "font",
+  "en": [
+   "do, make"
+  ]
+ },
+ {
+  "id": 68,
+  "fr": "faisais",
+  "en": [
+   "used to do, used to make, used to"
+  ]
+ },
+ {
+  "id": 69,
+  "fr": "faisait",
+  "en": [
+   "used to do, used to make, used to"
+  ]
+ },
+ {
+  "id": 70,
+  "fr": "son (m, f before a vowel or h)",
+  "en": [
+   "his, her, its",
+   "sound"
+  ]
+ },
+ {
+  "id": 71,
+  "fr": "sa (f)",
+  "en": [
+   "his, her, its"
+  ]
+ },
+ {
+  "id": 72,
+  "fr": "ses (pl)",
+  "en": [
+   "his, her, its, everyone's, one's"
+  ]
+ },
+ {
+  "id": 73,
+  "fr": "mettre; se mettre à (+ noun) (+ infinitive)",
+  "en": [
+   "(to) put (on)"
+  ]
+ },
+ {
+  "id": 74,
+  "fr": "mis; se mis à (+ noun) (+ infinitive)",
+  "en": [
+   "put (on)"
+  ]
+ },
+ {
+  "id": 75,
+  "fr": "autre(s) (m, f)",
+  "en": [
+   "other"
+  ]
+ },
+ {
+  "id": 76,
+  "fr": "on",
+  "en": [
+   "everyone, you, one"
+  ]
+ },
+ {
+  "id": 77,
+  "fr": "mais",
+  "en": [
+   "but"
+  ]
+ },
+ {
+  "id": 78,
+  "fr": "nous",
+  "en": [
+   "we (subj)"
+  ]
+ },
+ {
+  "id": 79,
+  "fr": "comme",
+  "en": [
+   "like, as"
+  ]
+ },
+ {
+  "id": 80,
+  "fr": "ou",
+  "en": [
+   "or"
+  ]
+ },
+ {
+  "id": 81,
+  "fr": "si",
+  "en": [
+   "if, whether"
+  ]
+ },
+ {
+  "id": 82,
+  "fr": "leur (m, f)",
+  "en": [
+   "their",
+   "to them (indirect obj)"
+  ]
+ },
+ {
+  "id": 83,
+  "fr": "leurs (pl)",
+  "en": [
+   "their"
+  ]
+ },
+ {
+  "id": 84,
+  "fr": "dire",
+  "en": [
+   "(to) say, tell"
+  ]
+ },
+ {
+  "id": 85,
+  "fr": "dit",
+  "en": [
+   "says, tells"
+  ]
+ },
+ {
+  "id": 86,
+  "fr": "elle (f)",
+  "en": [
+   "she, it (subj)"
+  ]
+ },
+ {
+  "id": 87,
+  "fr": "elles (f)",
+  "en": [
+   "they (subj)"
+  ]
+ },
+ {
+  "id": 88,
+  "fr": "devoir",
+  "en": [
+   "(to) have to, must"
+  ]
+ },
+ {
+  "id": 89,
+  "fr": "dois",
+  "en": [
+   "have to, must"
+  ]
+ },
+ {
+  "id": 90,
+  "fr": "doit",
+  "en": [
+   "has to, must"
+  ]
+ },
+ {
+  "id": 91,
+  "fr": "devons",
+  "en": [
+   "have to, must"
+  ]
+ },
+ {
+  "id": 92,
+  "fr": "devez",
+  "en": [
+   "have to, must"
+  ]
+ },
+ {
+  "id": 93,
+  "fr": "doivent",
+  "en": [
+   "have to, must"
+  ]
+ },
+ {
+  "id": 94,
+  "fr": "devoirs (mpl)",
+  "en": [
+   "homework"
+  ]
+ },
+ {
+  "id": 95,
+  "fr": "avant",
+  "en": [
+   "before; before + verb"
+  ]
+ },
+ {
+  "id": 96,
+  "fr": "deux",
+  "en": [
+   "two"
+  ]
+ },
+ {
+  "id": 97,
+  "fr": "même(s) (m, f)",
+  "en": [
+   "same"
+  ]
+ },
+ {
+  "id": 98,
+  "fr": "même",
+  "en": [
+   "even"
+  ]
+ },
+ {
+  "id": 99,
+  "fr": "prendre",
+  "en": [
+   "(to) take"
+  ]
+ },
+ {
+  "id": 100,
+  "fr": "aussi",
+  "en": [
+   "also, too, as well"
+  ]
+ },
+ {
+  "id": 101,
+  "fr": "donner",
+  "en": [
+   "(to) give"
+  ]
+ },
+ {
+  "id": 102,
+  "fr": "bien",
+  "en": [
+   "well"
+  ]
+ },
+ {
+  "id": 103,
+  "fr": "où?",
+  "en": [
+   "where?"
+  ]
+ },
+ {
+  "id": 104,
+  "fr": "fois (f)",
+  "en": [
+   "time"
+  ]
+ },
+ {
+  "id": 105,
+  "fr": "vous",
+  "en": [
+   "you (pl, sing formal) (subj)"
+  ]
+ },
+ {
+  "id": 106,
+  "fr": "encore",
+  "en": [
+   "yet, again"
+  ]
+ },
+ {
+  "id": 107,
+  "fr": "nouveau (m)",
+  "en": [
+   "new"
+  ]
+ },
+ {
+  "id": 108,
+  "fr": "nouvelle (f)",
+  "en": [
+   "new"
+  ]
+ },
+ {
+  "id": 109,
+  "fr": "nouveaux (mpl, mixed gender pl)",
+  "en": [
+   "new"
+  ]
+ },
+ {
+  "id": 110,
+  "fr": "aller",
+  "en": [
+   "(to) go"
+  ]
+ },
+ {
+  "id": 111,
+  "fr": "vais",
+  "en": [
+   "go"
+  ]
+ },
+ {
+  "id": 112,
+  "fr": "vas",
+  "en": [
+   "go"
+  ]
+ },
+ {
+  "id": 113,
+  "fr": "va",
+  "en": [
+   "goes"
+  ]
+ },
+ {
+  "id": 114,
+  "fr": "vont",
+  "en": [
+   "go"
+  ]
+ },
+ {
+  "id": 115,
+  "fr": "ça",
+  "en": [
+   "that, it [informal]"
+  ]
+ },
+ {
+  "id": 116,
+  "fr": "entre",
+  "en": [
+   "between"
+  ]
+ },
+ {
+  "id": 117,
+  "fr": "premier (m)",
+  "en": [
+   "first"
+  ]
+ },
+ {
+  "id": 118,
+  "fr": "première (f)",
+  "en": [
+   "year 12"
+  ]
+ },
+ {
+  "id": 119,
+  "fr": "vouloir",
+  "en": [
+   "(to) want (to)"
+  ]
+ },
+ {
+  "id": 120,
+  "fr": "veux",
+  "en": [
+   "want (to)"
+  ]
+ },
+ {
+  "id": 121,
+  "fr": "veut",
+  "en": [
+   "wants (to)"
+  ]
+ },
+ {
+  "id": 122,
+  "fr": "voulons",
+  "en": [
+   "want (to)"
+  ]
+ },
+ {
+  "id": 123,
+  "fr": "voulez",
+  "en": [
+   "want (to)"
+  ]
+ },
+ {
+  "id": 124,
+  "fr": "veulent",
+  "en": [
+   "want (to)"
+  ]
+ },
+ {
+  "id": 125,
+  "fr": "voudrais",
+  "en": [
+   "would like"
+  ]
+ },
+ {
+  "id": 126,
+  "fr": "voudrait",
+  "en": [
+   "would like"
+  ]
+ },
+ {
+  "id": 127,
+  "fr": "déjà",
+  "en": [
+   "already, yet"
+  ]
+ },
+ {
+  "id": 128,
+  "fr": "grand (m)",
+  "en": [
+   "tall, big, large"
+  ]
+ },
+ {
+  "id": 129,
+  "fr": "mon (m, f before a vowel or h)",
+  "en": [
+   "my"
+  ]
+ },
+ {
+  "id": 130,
+  "fr": "ma (f)",
+  "en": [
+   "my"
+  ]
+ },
+ {
+  "id": 131,
+  "fr": "mes (pl)",
+  "en": [
+   "my"
+  ]
+ },
+ {
+  "id": 132,
+  "fr": "me/m'",
+  "en": [
+   "me (obj)"
+  ]
+ },
+ {
+  "id": 133,
+  "fr": "moins (…que/qu')",
+  "en": [
+   "less (…than)"
+  ]
+ },
+ {
+  "id": 134,
+  "fr": "moins (…que/qu'); moins de (+ num)",
+  "en": [
+   "less (…than); less, fewer (than + num)"
+  ]
+ },
+ {
+  "id": 135,
+  "fr": "lui (m, f)",
+  "en": [
+   "(to) him, (to) her, (to) it (indirect obj)"
+  ]
+ },
+ {
+  "id": 136,
+  "fr": "temps (m)",
+  "en": [
+   "time, weather"
+  ]
+ },
+ {
+  "id": 137,
+  "fr": "très",
+  "en": [
+   "very"
+  ]
+ },
+ {
+  "id": 138,
+  "fr": "savoir",
+  "en": [
+   "(to) know (how to), can"
+  ]
+ },
+ {
+  "id": 139,
+  "fr": "sais",
+  "en": [
+   "know (how to), can"
+  ]
+ },
+ {
+  "id": 140,
+  "fr": "sait",
+  "en": [
+   "knows (how to), can"
+  ]
+ },
+ {
+  "id": 141,
+  "fr": "savons",
+  "en": [
+   "know (how to), can"
+  ]
+ },
+ {
+  "id": 142,
+  "fr": "savez",
+  "en": [
+   "know (how to), can"
+  ]
+ },
+ {
+  "id": 143,
+  "fr": "savent",
+  "en": [
+   "know (how to), can"
+  ]
+ },
+ {
+  "id": 144,
+  "fr": "voir",
+  "en": [
+   "(to) see"
+  ]
+ },
+ {
+  "id": 145,
+  "fr": "vois",
+  "en": [
+   "see"
+  ]
+ },
+ {
+  "id": 146,
+  "fr": "voit",
+  "en": [
+   "sees"
+  ]
+ },
+ {
+  "id": 147,
+  "fr": "vu",
+  "en": [
+   "saw"
+  ]
+ },
+ {
+  "id": 148,
+  "fr": "quelque(s) (m, f)",
+  "en": [
+   "some"
+  ]
+ },
+ {
+  "id": 149,
+  "fr": "sans",
+  "en": [
+   "without"
+  ]
+ },
+ {
+  "id": 150,
+  "fr": "raison (f)",
+  "en": [
+   "reason"
+  ]
+ },
+ {
+  "id": 151,
+  "fr": "notre (m, f)",
+  "en": [
+   "our"
+  ]
+ },
+ {
+  "id": 152,
+  "fr": "nos (pl)",
+  "en": [
+   "our"
+  ]
+ },
+ {
+  "id": 153,
+  "fr": "non",
+  "en": [
+   "no, not"
+  ]
+ },
+ {
+  "id": 154,
+  "fr": "an (m)",
+  "en": [
+   "year"
+  ]
+ },
+ {
+  "id": 155,
+  "fr": "monde (m)",
+  "en": [
+   "world"
+  ]
+ },
+ {
+  "id": 156,
+  "fr": "jour (m)",
+  "en": [
+   "day"
+  ]
+ },
+ {
+  "id": 157,
+  "fr": "monsieur (m)",
+  "en": [
+   "Sir, Mr, (sing), gentleman"
+  ]
+ },
+ {
+  "id": 158,
+  "fr": "demander; se demander",
+  "en": [
+   "(to) ask for"
+  ]
+ },
+ {
+  "id": 159,
+  "fr": "alors",
+  "en": [
+   "so, well, then"
+  ]
+ },
+ {
+  "id": 160,
+  "fr": "après",
+  "en": [
+   "after"
+  ]
+ },
+ {
+  "id": 161,
+  "fr": "trouver; se trouver",
+  "en": [
+   "(to) find"
+  ]
+ },
+ {
+  "id": 162,
+  "fr": "ne… personne",
+  "en": [
+   "not anyone, no one"
+  ]
+ },
+ {
+  "id": 163,
+  "fr": "personne (f)",
+  "en": [
+   "person"
+  ]
+ },
+ {
+  "id": 164,
+  "fr": "dernier (m)",
+  "en": [
+   "last"
+  ]
+ },
+ {
+  "id": 165,
+  "fr": "venir",
+  "en": [
+   "(to) come"
+  ]
+ },
+ {
+  "id": 166,
+  "fr": "pendant",
+  "en": [
+   "during"
+  ]
+ },
+ {
+  "id": 167,
+  "fr": "passer; se passer",
+  "en": [
+   "(to) spend time, pass"
+  ]
+ },
+ {
+  "id": 168,
+  "fr": "(un) peu",
+  "en": [
+   "a bit, (a) little"
+  ]
+ },
+ {
+  "id": 169,
+  "fr": "bon (m)",
+  "en": [
+   "good"
+  ]
+ },
+ {
+  "id": 170,
+  "fr": "bonne (f)",
+  "en": [
+   "good"
+  ]
+ },
+ {
+  "id": 171,
+  "fr": "comprendre",
+  "en": [
+   "(to) understand"
+  ]
+ },
+ {
+  "id": 172,
+  "fr": "heure; heure(s) (f)",
+  "en": [
+   "hour, time; o'clock"
+  ]
+ },
+ {
+  "id": 173,
+  "fr": "rester",
+  "en": [
+   "(to) stay, remain"
+  ]
+ },
+ {
+  "id": 174,
+  "fr": "seul (m)",
+  "en": [
+   "alone"
+  ]
+ },
+ {
+  "id": 175,
+  "fr": "année (f)",
+  "en": [
+   "year"
+  ]
+ },
+ {
+  "id": 176,
+  "fr": "toujours",
+  "en": [
+   "always"
+  ]
+ },
+ {
+  "id": 177,
+  "fr": "porter",
+  "en": [
+   "(to) wear, carry"
+  ]
+ },
+ {
+  "id": 178,
+  "fr": "parler",
+  "en": [
+   "(to) speak, talk"
+  ]
+ },
+ {
+  "id": 179,
+  "fr": "fort (m)",
+  "en": [
+   "strong, loud"
+  ]
+ },
+ {
+  "id": 180,
+  "fr": "montrer",
+  "en": [
+   "(to) show"
+  ]
+ },
+ {
+  "id": 181,
+  "fr": "là",
+  "en": [
+   "there, here"
+  ]
+ },
+ {
+  "id": 182,
+  "fr": "certain (m)",
+  "en": [
+   "certain, sure"
+  ]
+ },
+ {
+  "id": 183,
+  "fr": "certains (mpl)",
+  "en": [
+   "some people"
+  ]
+ },
+ {
+  "id": 184,
+  "fr": "fin (f)",
+  "en": [
+   "end"
+  ]
+ },
+ {
+  "id": 185,
+  "fr": "tu",
+  "en": [
+   "you (sing informal) (subj)"
+  ]
+ },
+ {
+  "id": 186,
+  "fr": "continuer (à/de + infinitive)",
+  "en": [
+   "(to) continue (+ verb), carry on (+ verb)"
+  ]
+ },
+ {
+  "id": 187,
+  "fr": "pays (m)",
+  "en": [
+   "country"
+  ]
+ },
+ {
+  "id": 188,
+  "fr": "trois",
+  "en": [
+   "three"
+  ]
+ },
+ {
+  "id": 189,
+  "fr": "penser (à + noun) (à + infinitive) (de + noun) (de + infinitive)",
+  "en": [
+   "(to) think (of, about)"
+  ]
+ },
+ {
+  "id": 190,
+  "fr": "lieu (m)",
+  "en": [
+   "place"
+  ]
+ },
+ {
+  "id": 191,
+  "fr": "partie (f)",
+  "en": [
+   "part, game, match"
+  ]
+ },
+ {
+  "id": 192,
+  "fr": "quand",
+  "en": [
+   "when"
+  ]
+ },
+ {
+  "id": 193,
+  "fr": "suivre",
+  "en": [
+   "(to) follow"
+  ]
+ },
+ {
+  "id": 194,
+  "fr": "suit",
+  "en": [
+   "follows"
+  ]
+ },
+ {
+  "id": 195,
+  "fr": "suivi",
+  "en": [
+   "followed"
+  ]
+ },
+ {
+  "id": 196,
+  "fr": "contre",
+  "en": [
+   "against"
+  ]
+ },
+ {
+  "id": 197,
+  "fr": "sous",
+  "en": [
+   "under"
+  ]
+ },
+ {
+  "id": 198,
+  "fr": "côté (m)",
+  "en": [
+   "side"
+  ]
+ },
+ {
+  "id": 199,
+  "fr": "ensemble",
+  "en": [
+   "together"
+  ]
+ },
+ {
+  "id": 200,
+  "fr": "chose (f)",
+  "en": [
+   "thing"
+  ]
+ },
+ {
+  "id": 201,
+  "fr": "enfant (m, f)",
+  "en": [
+   "child"
+  ]
+ },
+ {
+  "id": 202,
+  "fr": "cause (f)",
+  "en": [
+   "cause"
+  ]
+ },
+ {
+  "id": 203,
+  "fr": "politique (f)",
+  "en": [
+   "politics"
+  ]
+ },
+ {
+  "id": 204,
+  "fr": "place (f)",
+  "en": [
+   "room, space, square, place"
+  ]
+ },
+ {
+  "id": 205,
+  "fr": "seulement",
+  "en": [
+   "only"
+  ]
+ },
+ {
+  "id": 206,
+  "fr": "(à) moi",
+  "en": [
+   "(to) me (emph)"
+  ]
+ },
+ {
+  "id": 207,
+  "fr": "vie (f)",
+  "en": [
+   "life"
+  ]
+ },
+ {
+  "id": 208,
+  "fr": "connaître",
+  "en": [
+   "(to) know, be familiar with"
+  ]
+ },
+ {
+  "id": 209,
+  "fr": "connais",
+  "en": [
+   "know, am familiar with"
+  ]
+ },
+ {
+  "id": 210,
+  "fr": "connaît",
+  "en": [
+   "knows, is familiar with"
+  ]
+ },
+ {
+  "id": 211,
+  "fr": "connu",
+  "en": [
+   "knew, was familiar with"
+  ]
+ },
+ {
+  "id": 212,
+  "fr": "jusque",
+  "en": [
+   "to, up to, until"
+  ]
+ },
+ {
+  "id": 213,
+  "fr": "croire",
+  "en": [
+   "(to) believe"
+  ]
+ },
+ {
+  "id": 214,
+  "fr": "crois",
+  "en": [
+   "believe"
+  ]
+ },
+ {
+  "id": 215,
+  "fr": "croit",
+  "en": [
+   "believes"
+  ]
+ },
+ {
+  "id": 216,
+  "fr": "cru",
+  "en": [
+   "believed"
+  ]
+ },
+ {
+  "id": 217,
+  "fr": "homme (m)",
+  "en": [
+   "man"
+  ]
+ },
+ {
+  "id": 218,
+  "fr": "petit (m)",
+  "en": [
+   "short, small, little"
+  ]
+ },
+ {
+  "id": 219,
+  "fr": "commencer (à + infinitive)",
+  "en": [
+   "(to) start (+ verb), begin (+ verb)"
+  ]
+ },
+ {
+  "id": 220,
+  "fr": "compter",
+  "en": [
+   "(to) count"
+  ]
+ },
+ {
+  "id": 221,
+  "fr": "droit (m)",
+  "en": [
+   "right"
+  ]
+ },
+ {
+  "id": 222,
+  "fr": "question (f)",
+  "en": [
+   "question"
+  ]
+ },
+ {
+  "id": 223,
+  "fr": "donc",
+  "en": [
+   "so, therefore"
+  ]
+ },
+ {
+  "id": 224,
+  "fr": "quel(le)(s)? (m)",
+  "en": [
+   "which?"
+  ]
+ },
+ {
+  "id": 225,
+  "fr": "général (m)",
+  "en": [
+   "general"
+  ]
+ },
+ {
+  "id": 226,
+  "fr": "moment (m)",
+  "en": [
+   "moment"
+  ]
+ },
+ {
+  "id": 227,
+  "fr": "entendre; s'entendre (avec …)",
+  "en": [
+   "(to) hear"
+  ]
+ },
+ {
+  "id": 228,
+  "fr": "beaucoup",
+  "en": [
+   "a lot"
+  ]
+ },
+ {
+  "id": 229,
+  "fr": "chaque",
+  "en": [
+   "each, every"
+  ]
+ },
+ {
+  "id": 230,
+  "fr": "jeune (m, f)",
+  "en": [
+   "young"
+  ]
+ },
+ {
+  "id": 231,
+  "fr": "travail (m)",
+  "en": [
+   "work (sing), job, task"
+  ]
+ },
+ {
+  "id": 232,
+  "fr": "femme (f)",
+  "en": [
+   "woman, wife"
+  ]
+ },
+ {
+  "id": 233,
+  "fr": "attendre",
+  "en": [
+   "(to) wait (for), expect"
+  ]
+ },
+ {
+  "id": 234,
+  "fr": "appeler; s'appeler",
+  "en": [
+   "(to) call"
+  ]
+ },
+ {
+  "id": 235,
+  "fr": "gouvernement (m)",
+  "en": [
+   "government"
+  ]
+ },
+ {
+  "id": 236,
+  "fr": "devenir",
+  "en": [
+   "(to) become"
+  ]
+ },
+ {
+  "id": 237,
+  "fr": "partir",
+  "en": [
+   "(to) leave"
+  ]
+ },
+ {
+  "id": 238,
+  "fr": "décider (de + infinitive)",
+  "en": [
+   "(to) decide (+ verb)"
+  ]
+ },
+ {
+  "id": 239,
+  "fr": "ici",
+  "en": [
+   "here"
+  ]
+ },
+ {
+  "id": 240,
+  "fr": "ne… rien",
+  "en": [
+   "not anything, nothing"
+  ]
+ },
+ {
+  "id": 241,
+  "fr": "cours (m)",
+  "en": [
+   "course, lessons",
+   "run"
+  ]
+ },
+ {
+  "id": 242,
+  "fr": "affaires (fpl)",
+  "en": [
+   "business, matters"
+  ]
+ },
+ {
+  "id": 243,
+  "fr": "nom (m)",
+  "en": [
+   "full name, surname, name"
+  ]
+ },
+ {
+  "id": 244,
+  "fr": "famille (f)",
+  "en": [
+   "family"
+  ]
+ },
+ {
+  "id": 245,
+  "fr": "arriver",
+  "en": [
+   "(to) arrive"
+  ]
+ },
+ {
+  "id": 246,
+  "fr": "possible (m, f)",
+  "en": [
+   "possible"
+  ]
+ },
+ {
+  "id": 247,
+  "fr": "car",
+  "en": [
+   "because, for"
+  ]
+ },
+ {
+  "id": 248,
+  "fr": "servir; se servir de",
+  "en": [
+   "(to) serve"
+  ]
+ },
+ {
+  "id": 249,
+  "fr": "mois (m)",
+  "en": [
+   "month"
+  ]
+ },
+ {
+  "id": 250,
+  "fr": "ne… jamais",
+  "en": [
+   "never, not ever"
+  ]
+ },
+ {
+  "id": 251,
+  "fr": "besoin (m)",
+  "en": [
+   "need"
+  ]
+ },
+ {
+  "id": 252,
+  "fr": "revenir",
+  "en": [
+   "(to) come back, return"
+  ]
+ },
+ {
+  "id": 253,
+  "fr": "moyen (m)",
+  "en": [
+   "means, way"
+  ]
+ },
+ {
+  "id": 254,
+  "fr": "groupe (m)",
+  "en": [
+   "group"
+  ]
+ },
+ {
+  "id": 255,
+  "fr": "problème (m)",
+  "en": [
+   "problem"
+  ]
+ },
+ {
+  "id": 256,
+  "fr": "peut-être",
+  "en": [
+   "maybe, perhaps"
+  ]
+ },
+ {
+  "id": 257,
+  "fr": "vue (f)",
+  "en": [
+   "view"
+  ]
+ },
+ {
+  "id": 258,
+  "fr": "maintenant",
+  "en": [
+   "now"
+  ]
+ },
+ {
+  "id": 259,
+  "fr": "pourquoi?",
+  "en": [
+   "why?"
+  ]
+ },
+ {
+  "id": 260,
+  "fr": "meilleur(e)(s) (m)",
+  "en": [
+   "better, best"
+  ]
+ },
+ {
+  "id": 261,
+  "fr": "le meilleur/la meilleure/les meilleur(e)s (f)",
+  "en": [
+   "the best (m/f/pl)"
+  ]
+ },
+ {
+  "id": 262,
+  "fr": "trop",
+  "en": [
+   "too much, too many, too"
+  ]
+ },
+ {
+  "id": 263,
+  "fr": "ordre (m)",
+  "en": [
+   "order"
+  ]
+ },
+ {
+  "id": 264,
+  "fr": "devant",
+  "en": [
+   "in front of"
+  ]
+ },
+ {
+  "id": 265,
+  "fr": "recevoir",
+  "en": [
+   "(to) receive"
+  ]
+ },
+ {
+  "id": 266,
+  "fr": "reçois",
+  "en": [
+   "receive"
+  ]
+ },
+ {
+  "id": 267,
+  "fr": "reçoit",
+  "en": [
+   "receives"
+  ]
+ },
+ {
+  "id": 268,
+  "fr": "reçu",
+  "en": [
+   "received"
+  ]
+ },
+ {
+  "id": 269,
+  "fr": "répondre (à + noun)",
+  "en": [
+   "(to) answer (+ noun), reply to (+ noun)"
+  ]
+ },
+ {
+  "id": 270,
+  "fr": "vivre",
+  "en": [
+   "(to) live"
+  ]
+ },
+ {
+  "id": 271,
+  "fr": "long (m)",
+  "en": [
+   "long"
+  ]
+ },
+ {
+  "id": 272,
+  "fr": "longue (f)",
+  "en": [
+   "long"
+  ]
+ },
+ {
+  "id": 273,
+  "fr": "chez",
+  "en": [
+   "at, to, with (someone's place)"
+  ]
+ },
+ {
+  "id": 274,
+  "fr": "te/t'",
+  "en": [
+   "you (sing informal) (obj)"
+  ]
+ },
+ {
+  "id": 275,
+  "fr": "accepter",
+  "en": [
+   "(to) accept, admit"
+  ]
+ },
+ {
+  "id": 276,
+  "fr": "simple (m, f)",
+  "en": [
+   "simple"
+  ]
+ },
+ {
+  "id": 277,
+  "fr": "plusieurs",
+  "en": [
+   "several, many"
+  ]
+ },
+ {
+  "id": 278,
+  "fr": "votre (m, f)",
+  "en": [
+   "your (formal)"
+  ]
+ },
+ {
+  "id": 279,
+  "fr": "vos (pl)",
+  "en": [
+   "your (formal)"
+  ]
+ },
+ {
+  "id": 280,
+  "fr": "important (m)",
+  "en": [
+   "important"
+  ]
+ },
+ {
+  "id": 281,
+  "fr": "présent (m)",
+  "en": [
+   "present"
+  ]
+ },
+ {
+  "id": 282,
+  "fr": "mieux",
+  "en": [
+   "better"
+  ]
+ },
+ {
+  "id": 283,
+  "fr": "jouer (à/de + noun)",
+  "en": [
+   "(to) play (+ noun)"
+  ]
+ },
+ {
+  "id": 284,
+  "fr": "mot (m)",
+  "en": [
+   "word"
+  ]
+ },
+ {
+  "id": 285,
+  "fr": "situation (f)",
+  "en": [
+   "situation"
+  ]
+ },
+ {
+  "id": 286,
+  "fr": "près",
+  "en": [
+   "nearby, close by, near"
+  ]
+ },
+ {
+  "id": 287,
+  "fr": "choisir",
+  "en": [
+   "(to) choose"
+  ]
+ },
+ {
+  "id": 288,
+  "fr": "national (m)",
+  "en": [
+   "national"
+  ]
+ },
+ {
+  "id": 289,
+  "fr": "projet (m)",
+  "en": [
+   "plan"
+  ]
+ },
+ {
+  "id": 290,
+  "fr": "puis",
+  "en": [
+   "then, so"
+  ]
+ },
+ {
+  "id": 291,
+  "fr": "train (m)",
+  "en": [
+   "train"
+  ]
+ },
+ {
+  "id": 292,
+  "fr": "aujourd'hui",
+  "en": [
+   "today"
+  ]
+ },
+ {
+  "id": 293,
+  "fr": "comment?",
+  "en": [
+   "how?"
+  ]
+ },
+ {
+  "id": 294,
+  "fr": "surtout",
+  "en": [
+   "especially, above all"
+  ]
+ },
+ {
+  "id": 295,
+  "fr": "gens (mpl)",
+  "en": [
+   "people"
+  ]
+ },
+ {
+  "id": 296,
+  "fr": "propre (m, f)",
+  "en": [
+   "clean, proper, own"
+  ]
+ },
+ {
+  "id": 297,
+  "fr": "idée (f)",
+  "en": [
+   "idea"
+  ]
+ },
+ {
+  "id": 298,
+  "fr": "selon",
+  "en": [
+   "according to"
+  ]
+ },
+ {
+  "id": 299,
+  "fr": "région (f)",
+  "en": [
+   "region, area"
+  ]
+ },
+ {
+  "id": 300,
+  "fr": "aimer",
+  "en": [
+   "(to) like, love"
+  ]
+ },
+ {
+  "id": 301,
+  "fr": "sens (m)",
+  "en": [
+   "sense, meaning"
+  ]
+ },
+ {
+  "id": 302,
+  "fr": "semaine (f)",
+  "en": [
+   "week"
+  ]
+ },
+ {
+  "id": 303,
+  "fr": "également",
+  "en": [
+   "also, too, as well, equally"
+  ]
+ },
+ {
+  "id": 304,
+  "fr": "façon (f)",
+  "en": [
+   "way, manner"
+  ]
+ },
+ {
+  "id": 305,
+  "fr": "nombre (m)",
+  "en": [
+   "number"
+  ]
+ },
+ {
+  "id": 306,
+  "fr": "perdre; se perdre",
+  "en": [
+   "(to) lose"
+  ]
+ },
+ {
+  "id": 307,
+  "fr": "français (m)",
+  "en": [
+   "French"
+  ]
+ },
+ {
+  "id": 308,
+  "fr": "expliquer",
+  "en": [
+   "(to) explain"
+  ]
+ },
+ {
+  "id": 309,
+  "fr": "quatre",
+  "en": [
+   "four"
+  ]
+ },
+ {
+  "id": 310,
+  "fr": "ouvrir",
+  "en": [
+   "(to) open"
+  ]
+ },
+ {
+  "id": 311,
+  "fr": "gagner",
+  "en": [
+   "(to) win, earn, gain"
+  ]
+ },
+ {
+  "id": 312,
+  "fr": "exemple (m)",
+  "en": [
+   "example"
+  ]
+ },
+ {
+  "id": 313,
+  "fr": "ville (f)",
+  "en": [
+   "town"
+  ]
+ },
+ {
+  "id": 314,
+  "fr": "histoire (f)",
+  "en": [
+   "history, story"
+  ]
+ },
+ {
+  "id": 315,
+  "fr": "haut (m)",
+  "en": [
+   "high"
+  ]
+ },
+ {
+  "id": 316,
+  "fr": "ensuite",
+  "en": [
+   "next"
+  ]
+ },
+ {
+  "id": 317,
+  "fr": "président (m)",
+  "en": [
+   "president"
+  ]
+ },
+ {
+  "id": 318,
+  "fr": "exister",
+  "en": [
+   "(to) exist"
+  ]
+ },
+ {
+  "id": 319,
+  "fr": "sûr (m)",
+  "en": [
+   "safe, sure"
+  ]
+ },
+ {
+  "id": 320,
+  "fr": "bureau (m)",
+  "en": [
+   "desk, office"
+  ]
+ },
+ {
+  "id": 321,
+  "fr": "mauvais (m)",
+  "en": [
+   "bad, wrong"
+  ]
+ },
+ {
+  "id": 322,
+  "fr": "mort (m)",
+  "en": [
+   "dead",
+   "death",
+   "died"
+  ]
+ },
+ {
+  "id": 323,
+  "fr": "mal (m, f)",
+  "en": [
+   "badly",
+   "bad",
+   "ache"
+  ]
+ },
+ {
+  "id": 324,
+  "fr": "lire",
+  "en": [
+   "(to) read"
+  ]
+ },
+ {
+  "id": 325,
+  "fr": "lu",
+  "en": [
+   "read"
+  ]
+ },
+ {
+  "id": 326,
+  "fr": "réussir (à + infinitive) (à + noun)",
+  "en": [
+   "(to) succeed (in + verb), pass (an exam)"
+  ]
+ },
+ {
+  "id": 327,
+  "fr": "marché (m)",
+  "en": [
+   "market"
+  ]
+ },
+ {
+  "id": 328,
+  "fr": "international (m)",
+  "en": [
+   "international"
+  ]
+ },
+ {
+  "id": 329,
+  "fr": "changer; se changer",
+  "en": [
+   "(to) change"
+  ]
+ },
+ {
+  "id": 330,
+  "fr": "oui",
+  "en": [
+   "yes"
+  ]
+ },
+ {
+  "id": 331,
+  "fr": "public (m)",
+  "en": [
+   "public",
+   "public, audience"
+  ]
+ },
+ {
+  "id": 332,
+  "fr": "souvent",
+  "en": [
+   "often"
+  ]
+ },
+ {
+  "id": 333,
+  "fr": "cinq",
+  "en": [
+   "five"
+  ]
+ },
+ {
+  "id": 334,
+  "fr": "système (m)",
+  "en": [
+   "system"
+  ]
+ },
+ {
+  "id": 335,
+  "fr": "travailler",
+  "en": [
+   "(to) work"
+  ]
+ },
+ {
+  "id": 336,
+  "fr": "jeu (m)",
+  "en": [
+   "game"
+  ]
+ },
+ {
+  "id": 337,
+  "fr": "vrai (m)",
+  "en": [
+   "true"
+  ]
+ },
+ {
+  "id": 338,
+  "fr": "madame (f)",
+  "en": [
+   "Mrs, Ms, (sing), madam, lady"
+  ]
+ },
+ {
+  "id": 339,
+  "fr": "société (f)",
+  "en": [
+   "society"
+  ]
+ },
+ {
+  "id": 340,
+  "fr": "difficile (m, f)",
+  "en": [
+   "difficult"
+  ]
+ },
+ {
+  "id": 341,
+  "fr": "quoi?",
+  "en": [
+   "what?"
+  ]
+ },
+ {
+  "id": 342,
+  "fr": "entreprise (f)",
+  "en": [
+   "company"
+  ]
+ },
+ {
+  "id": 343,
+  "fr": "social (m)",
+  "en": [
+   "social"
+  ]
+ },
+ {
+  "id": 344,
+  "fr": "essayer (de + infinitive)",
+  "en": [
+   "(to) try (+ verb), attempt (+verb)"
+  ]
+ },
+ {
+  "id": 345,
+  "fr": "juste (m, f)",
+  "en": [
+   "right, true, correct, fair"
+  ]
+ },
+ {
+  "id": 346,
+  "fr": "étranger (m)",
+  "en": [
+   "foreign",
+   "foreigner, stranger, abroad"
+  ]
+ },
+ {
+  "id": 347,
+  "fr": "million (m)",
+  "en": [
+   "million"
+  ]
+ },
+ {
+  "id": 348,
+  "fr": "sortir",
+  "en": [
+   "(to) go out, exit, take out, release"
+  ]
+ },
+ {
+  "id": 349,
+  "fr": "prix (m)",
+  "en": [
+   "price, prize"
+  ]
+ },
+ {
+  "id": 350,
+  "fr": "longtemps",
+  "en": [
+   "a long time, a long while"
+  ]
+ },
+ {
+  "id": 351,
+  "fr": "courant (m)",
+  "en": [
+   "current, common"
+  ]
+ },
+ {
+  "id": 352,
+  "fr": "intérêt (m)",
+  "en": [
+   "interest"
+  ]
+ },
+ {
+  "id": 353,
+  "fr": "information (f)",
+  "en": [
+   "information"
+  ]
+ },
+ {
+  "id": 354,
+  "fr": "liberté (f)",
+  "en": [
+   "liberty, freedom"
+  ]
+ },
+ {
+  "id": 355,
+  "fr": "assez",
+  "en": [
+   "quite"
+  ]
+ },
+ {
+  "id": 356,
+  "fr": "maison (f)",
+  "en": [
+   "house, home"
+  ]
+ },
+ {
+  "id": 357,
+  "fr": "d'abord",
+  "en": [
+   "first of all, firstly, to start with"
+  ]
+ },
+ {
+  "id": 358,
+  "fr": "apprendre",
+  "en": [
+   "(to) learn"
+  ]
+ },
+ {
+  "id": 359,
+  "fr": "niveau (m)",
+  "en": [
+   "level"
+  ]
+ },
+ {
+  "id": 360,
+  "fr": "rencontrer",
+  "en": [
+   "(to) meet, run into"
+  ]
+ },
+ {
+  "id": 361,
+  "fr": "ton (m, f before a vowel or h)",
+  "en": [
+   "your (sing informal)"
+  ]
+ },
+ {
+  "id": 362,
+  "fr": "ta (f)",
+  "en": [
+   "your (sing informal)"
+  ]
+ },
+ {
+  "id": 363,
+  "fr": "tes (pl)",
+  "en": [
+   "your (sing informal)"
+  ]
+ },
+ {
+  "id": 364,
+  "fr": "créer",
+  "en": [
+   "(to) create"
+  ]
+ },
+ {
+  "id": 365,
+  "fr": "clair (m)",
+  "en": [
+   "clear"
+  ]
+ },
+ {
+  "id": 366,
+  "fr": "chercher",
+  "en": [
+   "(to) look for"
+  ]
+ },
+ {
+  "id": 367,
+  "fr": "entrer",
+  "en": [
+   "(to) enter, go in, come in"
+  ]
+ },
+ {
+  "id": 368,
+  "fr": "proposer",
+  "en": [
+   "(to) propose, offer"
+  ]
+ },
+ {
+  "id": 369,
+  "fr": "apporter",
+  "en": [
+   "(to) bring (something)"
+  ]
+ },
+ {
+  "id": 370,
+  "fr": "programme (m)",
+  "en": [
+   "schedule"
+  ]
+ },
+ {
+  "id": 371,
+  "fr": "loin",
+  "en": [
+   "far"
+  ]
+ },
+ {
+  "id": 372,
+  "fr": "ligne (f)",
+  "en": [
+   "line"
+  ]
+ },
+ {
+  "id": 373,
+  "fr": "tête (f)",
+  "en": [
+   "head"
+  ]
+ },
+ {
+  "id": 374,
+  "fr": "libre (m)",
+  "en": [
+   "free"
+  ]
+ },
+ {
+  "id": 375,
+  "fr": "utiliser",
+  "en": [
+   "(to) use"
+  ]
+ },
+ {
+  "id": 376,
+  "fr": "tard",
+  "en": [
+   "late (something)"
+  ]
+ },
+ {
+  "id": 377,
+  "fr": "enfin",
+  "en": [
+   "finally"
+  ]
+ },
+ {
+  "id": 378,
+  "fr": "différent (m)",
+  "en": [
+   "different"
+  ]
+ },
+ {
+  "id": 379,
+  "fr": "sorte (f)",
+  "en": [
+   "sort, kind"
+  ]
+ },
+ {
+  "id": 380,
+  "fr": "cependant",
+  "en": [
+   "however"
+  ]
+ },
+ {
+  "id": 381,
+  "fr": "action (f)",
+  "en": [
+   "action"
+  ]
+ },
+ {
+  "id": 382,
+  "fr": "livre (m, f)",
+  "en": [
+   "book, pound"
+  ]
+ },
+ {
+  "id": 383,
+  "fr": "vraiment",
+  "en": [
+   "truly, really, very"
+  ]
+ },
+ {
+  "id": 384,
+  "fr": "doute (m)",
+  "en": [
+   "doubt"
+  ]
+ },
+ {
+  "id": 385,
+  "fr": "préparer; se préparer",
+  "en": [
+   "(to) prepare"
+  ]
+ },
+ {
+  "id": 386,
+  "fr": "forme (f)",
+  "en": [
+   "form, shape"
+  ]
+ },
+ {
+  "id": 387,
+  "fr": "décision (f)",
+  "en": [
+   "decision"
+  ]
+ },
+ {
+  "id": 388,
+  "fr": "dix",
+  "en": [
+   "ten"
+  ]
+ },
+ {
+  "id": 389,
+  "fr": "produit (m)",
+  "en": [
+   "product"
+  ]
+ },
+ {
+  "id": 390,
+  "fr": "américain (m)",
+  "en": [
+   "American"
+  ]
+ },
+ {
+  "id": 391,
+  "fr": "minute (f)",
+  "en": [
+   "minute"
+  ]
+ },
+ {
+  "id": 392,
+  "fr": "prochain (m)",
+  "en": [
+   "next"
+  ]
+ },
+ {
+  "id": 393,
+  "fr": "écrire",
+  "en": [
+   "(to) write"
+  ]
+ },
+ {
+  "id": 394,
+  "fr": "écris",
+  "en": [
+   "write"
+  ]
+ },
+ {
+  "id": 395,
+  "fr": "écrit",
+  "en": [
+   "writes"
+  ]
+ },
+ {
+  "id": 396,
+  "fr": "chef (m)",
+  "en": [
+   "boss, cook"
+  ]
+ },
+ {
+  "id": 397,
+  "fr": "effort (m)",
+  "en": [
+   "effort"
+  ]
+ },
+ {
+  "id": 398,
+  "fr": "membre (m)",
+  "en": [
+   "member"
+  ]
+ },
+ {
+  "id": 399,
+  "fr": "beau/bel (m)",
+  "en": [
+   "beautiful"
+  ]
+ },
+ {
+  "id": 400,
+  "fr": "belle (f)",
+  "en": [
+   "beautiful"
+  ]
+ },
+ {
+  "id": 401,
+  "fr": "beaux (mpl, mixed gender pl)",
+  "en": [
+   "beautiful"
+  ]
+ },
+ {
+  "id": 402,
+  "fr": "plein (m)",
+  "en": [
+   "full"
+  ]
+ },
+ {
+  "id": 403,
+  "fr": "éviter (de + infinitive)",
+  "en": [
+   "(to) avoid (+ verb)"
+  ]
+ },
+ {
+  "id": 404,
+  "fr": "soir (m)",
+  "en": [
+   "evening"
+  ]
+ },
+ {
+  "id": 405,
+  "fr": "malgré",
+  "en": [
+   "despite, in spite of"
+  ]
+ },
+ {
+  "id": 406,
+  "fr": "parfois",
+  "en": [
+   "sometimes"
+  ]
+ },
+ {
+  "id": 407,
+  "fr": "sérieux (m)",
+  "en": [
+   "conscientious, responsible"
+  ]
+ },
+ {
+  "id": 408,
+  "fr": "aider (… à + infinitive)",
+  "en": [
+   "(to) help (someone + verb)"
+  ]
+ },
+ {
+  "id": 409,
+  "fr": "terminer (de + infinitive)",
+  "en": [
+   "(to) finish (+ verb), end"
+  ]
+ },
+ {
+  "id": 410,
+  "fr": "espérer",
+  "en": [
+   "(to) hope (for)"
+  ]
+ },
+ {
+  "id": 411,
+  "fr": "main (f)",
+  "en": [
+   "hand"
+  ]
+ },
+ {
+  "id": 412,
+  "fr": "arrêter (de + infinitive)",
+  "en": [
+   "(to) stop (+ verb)"
+  ]
+ },
+ {
+  "id": 413,
+  "fr": "retour (m)",
+  "en": [
+   "return"
+  ]
+ },
+ {
+  "id": 414,
+  "fr": "prêt (m)",
+  "en": [
+   "ready"
+  ]
+ },
+ {
+  "id": 415,
+  "fr": "occasion (f)",
+  "en": [
+   "chance, opportunity"
+  ]
+ },
+ {
+  "id": 416,
+  "fr": "regarder",
+  "en": [
+   "(to) watch, look at"
+  ]
+ },
+ {
+  "id": 417,
+  "fr": "résultat (m)",
+  "en": [
+   "result, follow-up"
+  ]
+ },
+ {
+  "id": 418,
+  "fr": "écouter",
+  "en": [
+   "(to) listen to"
+  ]
+ },
+ {
+  "id": 419,
+  "fr": "terre (f)",
+  "en": [
+   "earth, world, soil, land"
+  ]
+ },
+ {
+  "id": 420,
+  "fr": "confiance (f)",
+  "en": [
+   "confidence, trust"
+  ]
+ },
+ {
+  "id": 421,
+  "fr": "choix (m)",
+  "en": [
+   "choice"
+  ]
+ },
+ {
+  "id": 422,
+  "fr": "chance (f)",
+  "en": [
+   "luck"
+  ]
+ },
+ {
+  "id": 423,
+  "fr": "but (m)",
+  "en": [
+   "goal, aim, objective, purpose"
+  ]
+ },
+ {
+  "id": 424,
+  "fr": "matin (m)",
+  "en": [
+   "morning"
+  ]
+ },
+ {
+  "id": 425,
+  "fr": "grave (m, f)",
+  "en": [
+   "serious, grave"
+  ]
+ },
+ {
+  "id": 426,
+  "fr": "Européen (m)",
+  "en": [
+   "European"
+  ]
+ },
+ {
+  "id": 427,
+  "fr": "six",
+  "en": [
+   "six"
+  ]
+ },
+ {
+  "id": 428,
+  "fr": "nécessaire (m, f)",
+  "en": [
+   "necessary, required"
+  ]
+ },
+ {
+  "id": 429,
+  "fr": "activité (f)",
+  "en": [
+   "activity"
+  ]
+ },
+ {
+  "id": 430,
+  "fr": "réponse (f)",
+  "en": [
+   "reply, response, answer"
+  ]
+ },
+ {
+  "id": 431,
+  "fr": "aide (f)",
+  "en": [
+   "help"
+  ]
+ },
+ {
+  "id": 432,
+  "fr": "exprimer",
+  "en": [
+   "(to) express"
+  ]
+ },
+ {
+  "id": 433,
+  "fr": "ami (m)",
+  "en": [
+   "friend"
+  ]
+ },
+ {
+  "id": 434,
+  "fr": "moitié (f)",
+  "en": [
+   "half"
+  ]
+ },
+ {
+  "id": 435,
+  "fr": "avenir (m)",
+  "en": [
+   "future"
+  ]
+ },
+ {
+  "id": 436,
+  "fr": "argent (m)",
+  "en": [
+   "money"
+  ]
+ },
+ {
+  "id": 437,
+  "fr": "yeux (mpl)",
+  "en": [
+   "eyes"
+  ]
+ },
+ {
+  "id": 438,
+  "fr": "eau (f)",
+  "en": [
+   "water"
+  ]
+ },
+ {
+  "id": 439,
+  "fr": "sauf",
+  "en": [
+   "except"
+  ]
+ },
+ {
+  "id": 440,
+  "fr": "école (f)",
+  "en": [
+   "school"
+  ]
+ },
+ {
+  "id": 441,
+  "fr": "sécurité (f)",
+  "en": [
+   "security, safety"
+  ]
+ },
+ {
+  "id": 442,
+  "fr": "lettre (f)",
+  "en": [
+   "letter"
+  ]
+ },
+ {
+  "id": 443,
+  "fr": "presque",
+  "en": [
+   "almost, nearly"
+  ]
+ },
+ {
+  "id": 444,
+  "fr": "attention (f)",
+  "en": [
+   "attention"
+  ]
+ },
+ {
+  "id": 445,
+  "fr": "attention!",
+  "en": [
+   "watch out!"
+  ]
+ },
+ {
+  "id": 446,
+  "fr": "futur (m)",
+  "en": [
+   "future"
+  ]
+ },
+ {
+  "id": 447,
+  "fr": "conduire",
+  "en": [
+   "(to) drive"
+  ]
+ },
+ {
+  "id": 448,
+  "fr": "règle (f)",
+  "en": [
+   "rule, ruler"
+  ]
+ },
+ {
+  "id": 449,
+  "fr": "poste (f)",
+  "en": [
+   "post office"
+  ]
+ },
+ {
+  "id": 450,
+  "fr": "centre (m)",
+  "en": [
+   "centre"
+  ]
+ },
+ {
+  "id": 451,
+  "fr": "passé (m)",
+  "en": [
+   "past"
+  ]
+ },
+ {
+  "id": 452,
+  "fr": "âge (m)",
+  "en": [
+   "age"
+  ]
+ },
+ {
+  "id": 453,
+  "fr": "oublier (de + infinitive)",
+  "en": [
+   "(to) forget (+ verb)"
+  ]
+ },
+ {
+  "id": 454,
+  "fr": "quitter; se quitter",
+  "en": [
+   "(to) leave somewhere, take off"
+  ]
+ },
+ {
+  "id": 455,
+  "fr": "population (f)",
+  "en": [
+   "population"
+  ]
+ },
+ {
+  "id": 456,
+  "fr": "(à) toi",
+  "en": [
+   "(to) you (sing informal) (emph)"
+  ]
+ },
+ {
+  "id": 457,
+  "fr": "route (f)",
+  "en": [
+   "road"
+  ]
+ },
+ {
+  "id": 458,
+  "fr": "tôt",
+  "en": [
+   "early"
+  ]
+ },
+ {
+  "id": 459,
+  "fr": "emploi (m)",
+  "en": [
+   "job"
+  ]
+ },
+ {
+  "id": 460,
+  "fr": "journal (m)",
+  "en": [
+   "newspaper"
+  ]
+ },
+ {
+  "id": 461,
+  "fr": "journaux (mpl)",
+  "en": [
+   "newspapers"
+  ]
+ },
+ {
+  "id": 462,
+  "fr": "tour (m, f)",
+  "en": [
+   "turn, tour, tower"
+  ]
+ },
+ {
+  "id": 463,
+  "fr": "voilà",
+  "en": [
+   "right, there, here"
+  ]
+ },
+ {
+  "id": 464,
+  "fr": "envoyer",
+  "en": [
+   "(to) send"
+  ]
+ },
+ {
+  "id": 465,
+  "fr": "partager",
+  "en": [
+   "(to) share"
+  ]
+ },
+ {
+  "id": 466,
+  "fr": "réalité (f)",
+  "en": [
+   "reality"
+  ]
+ },
+ {
+  "id": 467,
+  "fr": "interdire (à ...)",
+  "en": [
+   "(to) forbid, ban (from someone)"
+  ]
+ },
+ {
+  "id": 468,
+  "fr": "finir (de + infinitive)",
+  "en": [
+   "(to) end, finish"
+  ]
+ },
+ {
+  "id": 469,
+  "fr": "payer",
+  "en": [
+   "(to) pay (for)"
+  ]
+ },
+ {
+  "id": 470,
+  "fr": "nature (f)",
+  "en": [
+   "nature"
+  ]
+ },
+ {
+  "id": 471,
+  "fr": "court (m)",
+  "en": [
+   "short",
+   "runs"
+  ]
+ },
+ {
+  "id": 472,
+  "fr": "parent (m)",
+  "en": [
+   "parent"
+  ]
+ },
+ {
+  "id": 473,
+  "fr": "tomber",
+  "en": [
+   "(to) fall"
+  ]
+ },
+ {
+  "id": 474,
+  "fr": "départ (m)",
+  "en": [
+   "departure"
+  ]
+ },
+ {
+  "id": 475,
+  "fr": "paroles (fpl)",
+  "en": [
+   "lyrics"
+  ]
+ },
+ {
+  "id": 476,
+  "fr": "publique (f)",
+  "en": [
+   "public"
+  ]
+ },
+ {
+  "id": 477,
+  "fr": "faux (m)",
+  "en": [
+   "false"
+  ]
+ },
+ {
+  "id": 478,
+  "fr": "fausse (f)",
+  "en": [
+   "false"
+  ]
+ },
+ {
+  "id": 479,
+  "fr": "intéresser + s/o inversion",
+  "en": [
+   "(to) find interesting"
+  ]
+ },
+ {
+  "id": 480,
+  "fr": "corps (m)",
+  "en": [
+   "body"
+  ]
+ },
+ {
+  "id": 481,
+  "fr": "matière (f)",
+  "en": [
+   "subject"
+  ]
+ },
+ {
+  "id": 482,
+  "fr": "difficulté (f)",
+  "en": [
+   "difficulty"
+  ]
+ },
+ {
+  "id": 483,
+  "fr": "cœur (m)",
+  "en": [
+   "heart"
+  ]
+ },
+ {
+  "id": 484,
+  "fr": "père (m)",
+  "en": [
+   "father"
+  ]
+ },
+ {
+  "id": 485,
+  "fr": "organisation (f)",
+  "en": [
+   "organisation"
+  ]
+ },
+ {
+  "id": 486,
+  "fr": "noir (m)",
+  "en": [
+   "black"
+  ]
+ },
+ {
+  "id": 487,
+  "fr": "événement (m)",
+  "en": [
+   "event"
+  ]
+ },
+ {
+  "id": 488,
+  "fr": "nuit (f)",
+  "en": [
+   "night"
+  ]
+ },
+ {
+  "id": 489,
+  "fr": "partout",
+  "en": [
+   "everywhere"
+  ]
+ },
+ {
+  "id": 490,
+  "fr": "actuel (m)",
+  "en": [
+   "current"
+  ]
+ },
+ {
+  "id": 491,
+  "fr": "signifier",
+  "en": [
+   "(to) mean"
+  ]
+ },
+ {
+  "id": 492,
+  "fr": "journée (f)",
+  "en": [
+   "day"
+  ]
+ },
+ {
+  "id": 493,
+  "fr": "tuer",
+  "en": [
+   "(to) kill"
+  ]
+ },
+ {
+  "id": 494,
+  "fr": "rapidement",
+  "en": [
+   "quickly, rapidly"
+  ]
+ },
+ {
+  "id": 495,
+  "fr": "réduire",
+  "en": [
+   "(to) reduce"
+  ]
+ },
+ {
+  "id": 496,
+  "fr": "préférer",
+  "en": [
+   "(to) prefer"
+  ]
+ },
+ {
+  "id": 497,
+  "fr": "préféré (m)",
+  "en": [
+   "favourite"
+  ]
+ },
+ {
+  "id": 498,
+  "fr": "rue (f)",
+  "en": [
+   "street"
+  ]
+ },
+ {
+  "id": 499,
+  "fr": "riche (m, f)",
+  "en": [
+   "rich"
+  ]
+ },
+ {
+  "id": 500,
+  "fr": "violence (f)",
+  "en": [
+   "violence"
+  ]
+ },
+ {
+  "id": 501,
+  "fr": "siècle (m)",
+  "en": [
+   "century"
+  ]
+ },
+ {
+  "id": 502,
+  "fr": "article (m)",
+  "en": [
+   "article, item"
+  ]
+ },
+ {
+  "id": 503,
+  "fr": "durer",
+  "en": [
+   "(to) last"
+  ]
+ },
+ {
+  "id": 504,
+  "fr": "gauche (m, f)",
+  "en": [
+   "left"
+  ]
+ },
+ {
+  "id": 505,
+  "fr": "solution (f)",
+  "en": [
+   "solution"
+  ]
+ },
+ {
+  "id": 506,
+  "fr": "capable (m, f)",
+  "en": [
+   "able, capable"
+  ]
+ },
+ {
+  "id": 507,
+  "fr": "canadien (m)",
+  "en": [
+   "Canadian"
+  ]
+ },
+ {
+  "id": 508,
+  "fr": "erreur (f)",
+  "en": [
+   "mistake, error"
+  ]
+ },
+ {
+  "id": 509,
+  "fr": "se souvenir (de + noun)",
+  "en": [
+   "(to) remember (+ noun)"
+  ]
+ },
+ {
+  "id": 510,
+  "fr": "succès (m)",
+  "en": [
+   "success"
+  ]
+ },
+ {
+  "id": 511,
+  "fr": "local (m)",
+  "en": [
+   "local"
+  ]
+ },
+ {
+  "id": 512,
+  "fr": "inviter",
+  "en": [
+   "(to) invite"
+  ]
+ },
+ {
+  "id": 513,
+  "fr": "pied (m)",
+  "en": [
+   "foot"
+  ]
+ },
+ {
+  "id": 514,
+  "fr": "fille (f)",
+  "en": [
+   "girl, daughter"
+  ]
+ },
+ {
+  "id": 515,
+  "fr": "répéter",
+  "en": [
+   "(to) repeat"
+  ]
+ },
+ {
+  "id": 516,
+  "fr": "texte (m)",
+  "en": [
+   "text"
+  ]
+ },
+ {
+  "id": 517,
+  "fr": "chambre (f)",
+  "en": [
+   "bedroom"
+  ]
+ },
+ {
+  "id": 518,
+  "fr": "acheter",
+  "en": [
+   "(to) buy"
+  ]
+ },
+ {
+  "id": 519,
+  "fr": "directeur (m)",
+  "en": [
+   "head teacher, manager"
+  ]
+ },
+ {
+  "id": 520,
+  "fr": "santé (f)",
+  "en": [
+   "health"
+  ]
+ },
+ {
+  "id": 521,
+  "fr": "mère (f)",
+  "en": [
+   "mother"
+  ]
+ },
+ {
+  "id": 522,
+  "fr": "endroit (m)",
+  "en": [
+   "place, spot"
+  ]
+ },
+ {
+  "id": 523,
+  "fr": "impossible (m, f)",
+  "en": [
+   "impossible"
+  ]
+ },
+ {
+  "id": 524,
+  "fr": "date (f)",
+  "en": [
+   "date"
+  ]
+ },
+ {
+  "id": 525,
+  "fr": "énorme (m, f)",
+  "en": [
+   "enormous"
+  ]
+ },
+ {
+  "id": 526,
+  "fr": "campagne (f)",
+  "en": [
+   "countryside"
+  ]
+ },
+ {
+  "id": 527,
+  "fr": "né",
+  "en": [
+   "was born"
+  ]
+ },
+ {
+  "id": 528,
+  "fr": "participer à + noun",
+  "en": [
+   "(to) take part in + noun, participate in + noun"
+  ]
+ },
+ {
+  "id": 529,
+  "fr": "vieux/vieil (m)",
+  "en": [
+   "old"
+  ]
+ },
+ {
+  "id": 530,
+  "fr": "vieille (f)",
+  "en": [
+   "old"
+  ]
+ },
+ {
+  "id": 531,
+  "fr": "rapide (m, f)",
+  "en": [
+   "fast, quick"
+  ]
+ },
+ {
+  "id": 532,
+  "fr": "essentiel (m)",
+  "en": [
+   "essential"
+  ]
+ },
+ {
+  "id": 533,
+  "fr": "environ",
+  "en": [
+   "about, thereabouts, or so"
+  ]
+ },
+ {
+  "id": 534,
+  "fr": "expérience (f)",
+  "en": [
+   "experience"
+  ]
+ },
+ {
+  "id": 535,
+  "fr": "découvrir",
+  "en": [
+   "(to) discover"
+  ]
+ },
+ {
+  "id": 536,
+  "fr": "frais (m)",
+  "en": [
+   "fresh"
+  ]
+ },
+ {
+  "id": 537,
+  "fr": "fraîche (f)",
+  "en": [
+   "fresh"
+  ]
+ },
+ {
+  "id": 538,
+  "fr": "réserver",
+  "en": [
+   "(to) reserve, book, keep"
+  ]
+ },
+ {
+  "id": 539,
+  "fr": "porte (f)",
+  "en": [
+   "door"
+  ]
+ },
+ {
+  "id": 540,
+  "fr": "pauvre (m, f)",
+  "en": [
+   "poor"
+  ]
+ },
+ {
+  "id": 541,
+  "fr": "organiser; s'organiser",
+  "en": [
+   "(to) organise"
+  ]
+ },
+ {
+  "id": 542,
+  "fr": "cent",
+  "en": [
+   "one hundred"
+  ]
+ },
+ {
+  "id": 543,
+  "fr": "prononcer",
+  "en": [
+   "(to) pronounce"
+  ]
+ },
+ {
+  "id": 544,
+  "fr": "blanc (m)",
+  "en": [
+   "white"
+  ]
+ },
+ {
+  "id": 545,
+  "fr": "blanche (f)",
+  "en": [
+   "white"
+  ]
+ },
+ {
+  "id": 546,
+  "fr": "vendre",
+  "en": [
+   "(to) sell"
+  ]
+ },
+ {
+  "id": 547,
+  "fr": "vite",
+  "en": [
+   "quickly, fast"
+  ]
+ },
+ {
+  "id": 548,
+  "fr": "langue (f)",
+  "en": [
+   "language, tongue"
+  ]
+ },
+ {
+  "id": 549,
+  "fr": "dangereux (m)",
+  "en": [
+   "dangerous"
+  ]
+ },
+ {
+  "id": 550,
+  "fr": "importance (f)",
+  "en": [
+   "importance"
+  ]
+ },
+ {
+  "id": 551,
+  "fr": "espoir (m)",
+  "en": [
+   "hope"
+  ]
+ },
+ {
+  "id": 552,
+  "fr": "énergie (f)",
+  "en": [
+   "energy"
+  ]
+ },
+ {
+  "id": 553,
+  "fr": "réseau (m)",
+  "en": [
+   "network"
+  ]
+ },
+ {
+  "id": 554,
+  "fr": "mourir",
+  "en": [
+   "(to) die"
+  ]
+ },
+ {
+  "id": 555,
+  "fr": "faible (m, f)",
+  "en": [
+   "weak"
+  ]
+ },
+ {
+  "id": 556,
+  "fr": "employer",
+  "en": [
+   "(to) use, employ"
+  ]
+ },
+ {
+  "id": 557,
+  "fr": "possibilité (f)",
+  "en": [
+   "possibility"
+  ]
+ },
+ {
+  "id": 558,
+  "fr": "spécial (m)",
+  "en": [
+   "special"
+  ]
+ },
+ {
+  "id": 559,
+  "fr": "fils (m)",
+  "en": [
+   "son"
+  ]
+ },
+ {
+  "id": 560,
+  "fr": "d'accord",
+  "en": [
+   "okay, alright"
+  ]
+ },
+ {
+  "id": 561,
+  "fr": "discuter (de + noun)",
+  "en": [
+   "(to) discuss, talk about (+ noun)"
+  ]
+ },
+ {
+  "id": 562,
+  "fr": "différence (f)",
+  "en": [
+   "difference"
+  ]
+ },
+ {
+  "id": 563,
+  "fr": "protéger",
+  "en": [
+   "(to) protect"
+  ]
+ },
+ {
+  "id": 564,
+  "fr": "avis (m)",
+  "en": [
+   "opinion, mind"
+  ]
+ },
+ {
+  "id": 565,
+  "fr": "pire(s) (m, f)",
+  "en": [
+   "worse, worst"
+  ]
+ },
+ {
+  "id": 566,
+  "fr": "pire",
+  "en": [
+   "worse, less well"
+  ]
+ },
+ {
+  "id": 567,
+  "fr": "remplir",
+  "en": [
+   "(to) fill (up), (in)"
+  ]
+ },
+ {
+  "id": 568,
+  "fr": "frapper",
+  "en": [
+   "(to) hit, knock"
+  ]
+ },
+ {
+  "id": 569,
+  "fr": "peur (f)",
+  "en": [
+   "fear"
+  ]
+ },
+ {
+  "id": 570,
+  "fr": "fermer",
+  "en": [
+   "(to) close, shut"
+  ]
+ },
+ {
+  "id": 571,
+  "fr": "naturel (m)",
+  "en": [
+   "natural"
+  ]
+ },
+ {
+  "id": 572,
+  "fr": "auteur (m, f)",
+  "en": [
+   "author"
+  ]
+ },
+ {
+  "id": 573,
+  "fr": "heureux (m)",
+  "en": [
+   "happy"
+  ]
+ },
+ {
+  "id": 574,
+  "fr": "crise (f)",
+  "en": [
+   "crisis"
+  ]
+ },
+ {
+  "id": 575,
+  "fr": "numéro (m)",
+  "en": [
+   "number"
+  ]
+ },
+ {
+  "id": 576,
+  "fr": "quelqu'un",
+  "en": [
+   "somebody, someone"
+  ]
+ },
+ {
+  "id": 577,
+  "fr": "banque (f)",
+  "en": [
+   "bank"
+  ]
+ },
+ {
+  "id": 578,
+  "fr": "opinion (f)",
+  "en": [
+   "opinion"
+  ]
+ },
+ {
+  "id": 579,
+  "fr": "classe (f)",
+  "en": [
+   "class"
+  ]
+ },
+ {
+  "id": 580,
+  "fr": "intention (f)",
+  "en": [
+   "intention"
+  ]
+ },
+ {
+  "id": 581,
+  "fr": "anglais (m)",
+  "en": [
+   "English"
+  ]
+ },
+ {
+  "id": 582,
+  "fr": "échange (m)",
+  "en": [
+   "exchange"
+  ]
+ },
+ {
+  "id": 583,
+  "fr": "feu (m)",
+  "en": [
+   "fire"
+  ]
+ },
+ {
+  "id": 584,
+  "fr": "neuf (m)",
+  "en": [
+   "nine; (brand) new"
+  ]
+ },
+ {
+  "id": 585,
+  "fr": "message (m)",
+  "en": [
+   "message"
+  ]
+ },
+ {
+  "id": 586,
+  "fr": "construire",
+  "en": [
+   "(to) build, construct"
+  ]
+ },
+ {
+  "id": 587,
+  "fr": "combien?",
+  "en": [
+   "how many?, how much?"
+  ]
+ },
+ {
+  "id": 588,
+  "fr": "nul (m)",
+  "en": [
+   "rubbish"
+  ]
+ },
+ {
+  "id": 589,
+  "fr": "nulle (f)",
+  "en": [
+   "rubbish"
+  ]
+ },
+ {
+  "id": 590,
+  "fr": "cher (m)",
+  "en": [
+   "expensive; dear"
+  ]
+ },
+ {
+  "id": 591,
+  "fr": "derrière",
+  "en": [
+   "behind"
+  ]
+ },
+ {
+  "id": 592,
+  "fr": "immédiatement",
+  "en": [
+   "immediately"
+  ]
+ },
+ {
+  "id": 593,
+  "fr": "entrée (f)",
+  "en": [
+   "entrance, starter"
+  ]
+ },
+ {
+  "id": 594,
+  "fr": "couper",
+  "en": [
+   "(to) cut"
+  ]
+ },
+ {
+  "id": 595,
+  "fr": "salle (f)",
+  "en": [
+   "room"
+  ]
+ },
+ {
+  "id": 596,
+  "fr": "pièce (f)",
+  "en": [
+   "piece, room, play"
+  ]
+ },
+ {
+  "id": 597,
+  "fr": "équipe (f)",
+  "en": [
+   "team"
+  ]
+ },
+ {
+  "id": 598,
+  "fr": "situer; se situer",
+  "en": [
+   "(to) place, put, situate"
+  ]
+ },
+ {
+  "id": 599,
+  "fr": "facile (m, f)",
+  "en": [
+   "easy"
+  ]
+ },
+ {
+  "id": 600,
+  "fr": "augmenter; s'augmenter",
+  "en": [
+   "(to) increase, raise"
+  ]
+ },
+ {
+  "id": 601,
+  "fr": "octobre (m)",
+  "en": [
+   "October"
+  ]
+ },
+ {
+  "id": 602,
+  "fr": "médecin (m, f)",
+  "en": [
+   "doctor"
+  ]
+ },
+ {
+  "id": 603,
+  "fr": "normal (m)",
+  "en": [
+   "normal"
+  ]
+ },
+ {
+  "id": 604,
+  "fr": "faute (f)",
+  "en": [
+   "mistake, error, fault"
+  ]
+ },
+ {
+  "id": 605,
+  "fr": "lever; se lever",
+  "en": [
+   "(to) lift, raise"
+  ]
+ },
+ {
+  "id": 606,
+  "fr": "proche",
+  "en": [
+   "nearby, close"
+  ]
+ },
+ {
+  "id": 607,
+  "fr": "imaginer",
+  "en": [
+   "(to) invent, imagine"
+  ]
+ },
+ {
+  "id": 608,
+  "fr": "pratique (m, f)",
+  "en": [
+   "practical"
+  ]
+ },
+ {
+  "id": 609,
+  "fr": "allemand (m)",
+  "en": [
+   "German"
+  ]
+ },
+ {
+  "id": 610,
+  "fr": "film (m)",
+  "en": [
+   "film"
+  ]
+ },
+ {
+  "id": 611,
+  "fr": "ressource (f)",
+  "en": [
+   "resource"
+  ]
+ },
+ {
+  "id": 612,
+  "fr": "monter",
+  "en": [
+   "(to) go up"
+  ]
+ },
+ {
+  "id": 613,
+  "fr": "promettre (à …) (de + infinitive)",
+  "en": [
+   "(to) promise (someone) (+ verb)"
+  ]
+ },
+ {
+  "id": 614,
+  "fr": "chemin (m)",
+  "en": [
+   "way, path"
+  ]
+ },
+ {
+  "id": 615,
+  "fr": "mars (m)",
+  "en": [
+   "March"
+  ]
+ },
+ {
+  "id": 616,
+  "fr": "tellement",
+  "en": [
+   "so much"
+  ]
+ },
+ {
+  "id": 617,
+  "fr": "espace (m)",
+  "en": [
+   "space"
+  ]
+ },
+ {
+  "id": 618,
+  "fr": "demain",
+  "en": [
+   "tomorrow"
+  ]
+ },
+ {
+  "id": 619,
+  "fr": "à demain!",
+  "en": [
+   "see you tomorrow!"
+  ]
+ },
+ {
+  "id": 620,
+  "fr": "hier",
+  "en": [
+   "yesterday"
+  ]
+ },
+ {
+  "id": 621,
+  "fr": "huit",
+  "en": [
+   "eight"
+  ]
+ },
+ {
+  "id": 622,
+  "fr": "voiture (f)",
+  "en": [
+   "car"
+  ]
+ },
+ {
+  "id": 623,
+  "fr": "discussion (f)",
+  "en": [
+   "discussion"
+  ]
+ },
+ {
+  "id": 624,
+  "fr": "sentiment (m)",
+  "en": [
+   "feeling"
+  ]
+ },
+ {
+  "id": 625,
+  "fr": "tâche (f)",
+  "en": [
+   "task, chore"
+  ]
+ },
+ {
+  "id": 626,
+  "fr": "euh",
+  "en": [
+   "er, um, uh"
+  ]
+ },
+ {
+  "id": 627,
+  "fr": "raconter",
+  "en": [
+   "(to) tell, narrate"
+  ]
+ },
+ {
+  "id": 628,
+  "fr": "décembre (m)",
+  "en": [
+   "December"
+  ]
+ },
+ {
+  "id": 629,
+  "fr": "développer",
+  "en": [
+   "(to) develop"
+  ]
+ },
+ {
+  "id": 630,
+  "fr": "fruit (m)",
+  "en": [
+   "fruit"
+  ]
+ },
+ {
+  "id": 631,
+  "fr": "ouvert (m)",
+  "en": [
+   "opened; open, unlocked"
+  ]
+ },
+ {
+  "id": 632,
+  "fr": "avantage (m)",
+  "en": [
+   "advantage"
+  ]
+ },
+ {
+  "id": 633,
+  "fr": "historique (m, f)",
+  "en": [
+   "historic"
+  ]
+ },
+ {
+  "id": 634,
+  "fr": "voyage (m)",
+  "en": [
+   "trip, journey"
+  ]
+ },
+ {
+  "id": 635,
+  "fr": "sept",
+  "en": [
+   "seven"
+  ]
+ },
+ {
+  "id": 636,
+  "fr": "vérité (f)",
+  "en": [
+   "truth"
+  ]
+ },
+ {
+  "id": 637,
+  "fr": "commercial (m)",
+  "en": [
+   "commercial, shopping"
+  ]
+ },
+ {
+  "id": 638,
+  "fr": "culture (f)",
+  "en": [
+   "culture"
+  ]
+ },
+ {
+  "id": 639,
+  "fr": "cacher",
+  "en": [
+   "(to) hide"
+  ]
+ },
+ {
+  "id": 640,
+  "fr": "prêter",
+  "en": [
+   "(to) lend"
+  ]
+ },
+ {
+  "id": 641,
+  "fr": "client (m)",
+  "en": [
+   "customer, client"
+  ]
+ },
+ {
+  "id": 642,
+  "fr": "progrès (m)",
+  "en": [
+   "progress"
+  ]
+ },
+ {
+  "id": 643,
+  "fr": "secrétaire (m, f)",
+  "en": [
+   "secretary"
+  ]
+ },
+ {
+  "id": 644,
+  "fr": "mer (f)",
+  "en": [
+   "sea"
+  ]
+ },
+ {
+  "id": 645,
+  "fr": "liste (f)",
+  "en": [
+   "list"
+  ]
+ },
+ {
+  "id": 646,
+  "fr": "rentrer",
+  "en": [
+   "(to) go in, come in, come back (in), go back (in)"
+  ]
+ },
+ {
+  "id": 647,
+  "fr": "détruire",
+  "en": [
+   "(to) destroy"
+  ]
+ },
+ {
+  "id": 648,
+  "fr": "juin (m)",
+  "en": [
+   "June"
+  ]
+ },
+ {
+  "id": 649,
+  "fr": "danger (m)",
+  "en": [
+   "danger"
+  ]
+ },
+ {
+  "id": 650,
+  "fr": "transport (m)",
+  "en": [
+   "transportation"
+  ]
+ },
+ {
+  "id": 651,
+  "fr": "janvier (m)",
+  "en": [
+   "January"
+  ]
+ },
+ {
+  "id": 652,
+  "fr": "mai (m)",
+  "en": [
+   "May"
+  ]
+ },
+ {
+  "id": 653,
+  "fr": "septembre (m)",
+  "en": [
+   "September"
+  ]
+ },
+ {
+  "id": 654,
+  "fr": "environnement (m)",
+  "en": [
+   "environment"
+  ]
+ },
+ {
+  "id": 655,
+  "fr": "séparer; se séparer",
+  "en": [
+   "(to) separate"
+  ]
+ },
+ {
+  "id": 656,
+  "fr": "positif (m)",
+  "en": [
+   "positive"
+  ]
+ },
+ {
+  "id": 657,
+  "fr": "scientifique (m, f)",
+  "en": [
+   "scientist"
+  ]
+ },
+ {
+  "id": 658,
+  "fr": "carte (f)",
+  "en": [
+   "menu, map, card"
+  ]
+ },
+ {
+  "id": 659,
+  "fr": "étudier",
+  "en": [
+   "(to) study"
+  ]
+ },
+ {
+  "id": 660,
+  "fr": "complet (m)",
+  "en": [
+   "full, complete"
+  ]
+ },
+ {
+  "id": 661,
+  "fr": "amour (m)",
+  "en": [
+   "love"
+  ]
+ },
+ {
+  "id": 662,
+  "fr": "menacer (de + infinitive)",
+  "en": [
+   "(to) threaten (+ verb)"
+  ]
+ },
+ {
+  "id": 663,
+  "fr": "réunion (f)",
+  "en": [
+   "meeting"
+  ]
+ },
+ {
+  "id": 664,
+  "fr": "maladie (f)",
+  "en": [
+   "illness"
+  ]
+ },
+ {
+  "id": 665,
+  "fr": "construction (f)",
+  "en": [
+   "construction, building"
+  ]
+ },
+ {
+  "id": 666,
+  "fr": "voisin (m)",
+  "en": [
+   "neighbour"
+  ]
+ },
+ {
+  "id": 667,
+  "fr": "novembre (m)",
+  "en": [
+   "November"
+  ]
+ },
+ {
+  "id": 668,
+  "fr": "coûter",
+  "en": [
+   "(to) cost"
+  ]
+ },
+ {
+  "id": 669,
+  "fr": "rouge (m, f)",
+  "en": [
+   "red"
+  ]
+ },
+ {
+  "id": 670,
+  "fr": "bord (m)",
+  "en": [
+   "edge, side"
+  ]
+ },
+ {
+  "id": 671,
+  "fr": "éducation (f)",
+  "en": [
+   "education"
+  ]
+ },
+ {
+  "id": 672,
+  "fr": "retourner",
+  "en": [
+   "(to) return, go back, turn over, turn around"
+  ]
+ },
+ {
+  "id": 673,
+  "fr": "animal (m)",
+  "en": [
+   "animal, pet"
+  ]
+ },
+ {
+  "id": 674,
+  "fr": "animaux (mpl)",
+  "en": [
+   "animals, pets"
+  ]
+ },
+ {
+  "id": 675,
+  "fr": "utile (m, f)",
+  "en": [
+   "useful"
+  ]
+ },
+ {
+  "id": 676,
+  "fr": "mille",
+  "en": [
+   "thousand"
+  ]
+ },
+ {
+  "id": 677,
+  "fr": "salaire (m)",
+  "en": [
+   "salary, wage"
+  ]
+ },
+ {
+  "id": 678,
+  "fr": "lecture (f)",
+  "en": [
+   "reading"
+  ]
+ },
+ {
+  "id": 679,
+  "fr": "table (f)",
+  "en": [
+   "table"
+  ]
+ },
+ {
+  "id": 680,
+  "fr": "avril (m)",
+  "en": [
+   "April"
+  ]
+ },
+ {
+  "id": 681,
+  "fr": "ferme (f)",
+  "en": [
+   "farm, firm"
+  ]
+ },
+ {
+  "id": 682,
+  "fr": "dur (m)",
+  "en": [
+   "hard"
+  ]
+ },
+ {
+  "id": 683,
+  "fr": "application/appli (f)",
+  "en": [
+   "application/app"
+  ]
+ },
+ {
+  "id": 684,
+  "fr": "communication (f)",
+  "en": [
+   "communication"
+  ]
+ },
+ {
+  "id": 685,
+  "fr": "manque (m)",
+  "en": [
+   "lack"
+  ]
+ },
+ {
+  "id": 686,
+  "fr": "traverser",
+  "en": [
+   "(to) cross"
+  ]
+ },
+ {
+  "id": 687,
+  "fr": "frère (m)",
+  "en": [
+   "brother"
+  ]
+ },
+ {
+  "id": 688,
+  "fr": "mardi",
+  "en": [
+   "Tuesday"
+  ]
+ },
+ {
+  "id": 689,
+  "fr": "à mardi!",
+  "en": [
+   "see you on Tuesday!"
+  ]
+ },
+ {
+  "id": 690,
+  "fr": "vote (m)",
+  "en": [
+   "vote"
+  ]
+ },
+ {
+  "id": 691,
+  "fr": "regretter",
+  "en": [
+   "(to) be sorry, regret"
+  ]
+ },
+ {
+  "id": 692,
+  "fr": "surprendre",
+  "en": [
+   "(to) surprise"
+  ]
+ },
+ {
+  "id": 693,
+  "fr": "améliorer",
+  "en": [
+   "(to) improve"
+  ]
+ },
+ {
+  "id": 694,
+  "fr": "lumière (f)",
+  "en": [
+   "light"
+  ]
+ },
+ {
+  "id": 695,
+  "fr": "vert (m)",
+  "en": [
+   "green"
+  ]
+ },
+ {
+  "id": 696,
+  "fr": "étudiant (m)",
+  "en": [
+   "student"
+  ]
+ },
+ {
+  "id": 697,
+  "fr": "malade (m, f)",
+  "en": [
+   "ill"
+  ]
+ },
+ {
+  "id": 698,
+  "fr": "élève (m, f)",
+  "en": [
+   "pupil, student"
+  ]
+ },
+ {
+  "id": 699,
+  "fr": "merci",
+  "en": [
+   "thank you"
+  ]
+ },
+ {
+  "id": 700,
+  "fr": "visite (f)",
+  "en": [
+   "visit, tour"
+  ]
+ },
+ {
+  "id": 701,
+  "fr": "émission (f)",
+  "en": [
+   "TV programme"
+  ]
+ },
+ {
+  "id": 702,
+  "fr": "arrivée (f)",
+  "en": [
+   "arrival"
+  ]
+ },
+ {
+  "id": 703,
+  "fr": "partenaire (m, f)",
+  "en": [
+   "partner"
+  ]
+ },
+ {
+  "id": 704,
+  "fr": "influence (f)",
+  "en": [
+   "influence"
+  ]
+ },
+ {
+  "id": 705,
+  "fr": "vendredi",
+  "en": [
+   "Friday"
+  ]
+ },
+ {
+  "id": 706,
+  "fr": "à vendredi!",
+  "en": [
+   "see you on Friday!"
+  ]
+ },
+ {
+  "id": 707,
+  "fr": "nord (m)",
+  "en": [
+   "north"
+  ]
+ },
+ {
+  "id": 708,
+  "fr": "lundi",
+  "en": [
+   "Monday"
+  ]
+ },
+ {
+  "id": 709,
+  "fr": "à lundi!",
+  "en": [
+   "see you on Monday!"
+  ]
+ },
+ {
+  "id": 710,
+  "fr": "vente (f)",
+  "en": [
+   "sale"
+  ]
+ },
+ {
+  "id": 711,
+  "fr": "collègue (m, f)",
+  "en": [
+   "colleague"
+  ]
+ },
+ {
+  "id": 712,
+  "fr": "voici",
+  "en": [
+   "here is"
+  ]
+ },
+ {
+  "id": 713,
+  "fr": "examiner",
+  "en": [
+   "(to) examine"
+  ]
+ },
+ {
+  "id": 714,
+  "fr": "soin (m)",
+  "en": [
+   "care"
+  ]
+ },
+ {
+  "id": 715,
+  "fr": "jeudi",
+  "en": [
+   "Thursday"
+  ]
+ },
+ {
+  "id": 716,
+  "fr": "à jeudi!",
+  "en": [
+   "see you on Thursday!"
+  ]
+ },
+ {
+  "id": 717,
+  "fr": "science (f)",
+  "en": [
+   "science"
+  ]
+ },
+ {
+  "id": 718,
+  "fr": "demi",
+  "en": [
+   "half"
+  ]
+ },
+ {
+  "id": 719,
+  "fr": "emprunter (à ...)",
+  "en": [
+   "(to) borrow (from someone)"
+  ]
+ },
+ {
+  "id": 720,
+  "fr": "traduire",
+  "en": [
+   "(to) translate"
+  ]
+ },
+ {
+  "id": 721,
+  "fr": "millier (m)",
+  "en": [
+   "thousand"
+  ]
+ },
+ {
+  "id": 722,
+  "fr": "emporter",
+  "en": [
+   "(to) take with, take away"
+  ]
+ },
+ {
+  "id": 723,
+  "fr": "industriel (m)",
+  "en": [
+   "industrial"
+  ]
+ },
+ {
+  "id": 724,
+  "fr": "février (m)",
+  "en": [
+   "February"
+  ]
+ },
+ {
+  "id": 725,
+  "fr": "mode (f)",
+  "en": [
+   "way, fashion"
+  ]
+ },
+ {
+  "id": 726,
+  "fr": "musique (f)",
+  "en": [
+   "music"
+  ]
+ },
+ {
+  "id": 727,
+  "fr": "physique (f)",
+  "en": [
+   "physics"
+  ]
+ },
+ {
+  "id": 728,
+  "fr": "professeur/prof (m)",
+  "en": [
+   "teacher"
+  ]
+ },
+ {
+  "id": 729,
+  "fr": "dommage!",
+  "en": [
+   "what a shame!"
+  ]
+ },
+ {
+  "id": 730,
+  "fr": "note (f)",
+  "en": [
+   "mark, grade"
+  ]
+ },
+ {
+  "id": 731,
+  "fr": "couple (m)",
+  "en": [
+   "couple"
+  ]
+ },
+ {
+  "id": 732,
+  "fr": "mercredi",
+  "en": [
+   "Wednesday"
+  ]
+ },
+ {
+  "id": 733,
+  "fr": "à mercredi!",
+  "en": [
+   "see you on Wednesday!"
+  ]
+ },
+ {
+  "id": 734,
+  "fr": "régional (m)",
+  "en": [
+   "regional"
+  ]
+ },
+ {
+  "id": 735,
+  "fr": "sortie (f)",
+  "en": [
+   "exit"
+  ]
+ },
+ {
+  "id": 736,
+  "fr": "décrire",
+  "en": [
+   "(to) describe"
+  ]
+ },
+ {
+  "id": 737,
+  "fr": "décris",
+  "en": [
+   "describe"
+  ]
+ },
+ {
+  "id": 738,
+  "fr": "décrit",
+  "en": [
+   "describes"
+  ]
+ },
+ {
+  "id": 739,
+  "fr": "récent (m)",
+  "en": [
+   "recent"
+  ]
+ },
+ {
+  "id": 740,
+  "fr": "télévision/télé (f)",
+  "en": [
+   "television/TV"
+  ]
+ },
+ {
+  "id": 741,
+  "fr": "égal (m)",
+  "en": [
+   "equal"
+  ]
+ },
+ {
+  "id": 742,
+  "fr": "habiter",
+  "en": [
+   "(to) live (somewhere)"
+  ]
+ },
+ {
+  "id": 743,
+  "fr": "quartier (m)",
+  "en": [
+   "district, quarter"
+  ]
+ },
+ {
+  "id": 744,
+  "fr": "université (f)",
+  "en": [
+   "university"
+  ]
+ },
+ {
+  "id": 745,
+  "fr": "rire",
+  "en": [
+   "(to) laugh"
+  ]
+ },
+ {
+  "id": 746,
+  "fr": "ris",
+  "en": [
+   "laugh"
+  ]
+ },
+ {
+  "id": 747,
+  "fr": "rit",
+  "en": [
+   "laughs"
+  ]
+ },
+ {
+  "id": 748,
+  "fr": "ri",
+  "en": [
+   "laughed"
+  ]
+ },
+ {
+  "id": 749,
+  "fr": "facilement",
+  "en": [
+   "easily"
+  ]
+ },
+ {
+  "id": 750,
+  "fr": "urgence (f)",
+  "en": [
+   "emergency"
+  ]
+ },
+ {
+  "id": 751,
+  "fr": "clé (f)",
+  "en": [
+   "key"
+  ]
+ },
+ {
+  "id": 752,
+  "fr": "jeter",
+  "en": [
+   "(to) throw"
+  ]
+ },
+ {
+  "id": 753,
+  "fr": "religieux (m)",
+  "en": [
+   "religious"
+  ]
+ },
+ {
+  "id": 754,
+  "fr": "disponible (m, f)",
+  "en": [
+   "available"
+  ]
+ },
+ {
+  "id": 755,
+  "fr": "bientôt",
+  "en": [
+   "soon"
+  ]
+ },
+ {
+  "id": 756,
+  "fr": "à bientôt!",
+  "en": [
+   "see you soon!"
+  ]
+ },
+ {
+  "id": 757,
+  "fr": "mariage (m)",
+  "en": [
+   "marriage, wedding"
+  ]
+ },
+ {
+  "id": 758,
+  "fr": "couleur (f)",
+  "en": [
+   "colour"
+  ]
+ },
+ {
+  "id": 759,
+  "fr": "bleu (m)",
+  "en": [
+   "blue"
+  ]
+ },
+ {
+  "id": 760,
+  "fr": "dehors",
+  "en": [
+   "outside"
+  ]
+ },
+ {
+  "id": 761,
+  "fr": "actif (m)",
+  "en": [
+   "active, energetic"
+  ]
+ },
+ {
+  "id": 762,
+  "fr": "habitude (f)",
+  "en": [
+   "habit"
+  ]
+ },
+ {
+  "id": 763,
+  "fr": "récemment",
+  "en": [
+   "recently"
+  ]
+ },
+ {
+  "id": 764,
+  "fr": "excellent (m)",
+  "en": [
+   "excellent"
+  ]
+ },
+ {
+  "id": 765,
+  "fr": "moral (m)",
+  "en": [
+   "moral"
+  ]
+ },
+ {
+  "id": 766,
+  "fr": "accident (m)",
+  "en": [
+   "accident"
+  ]
+ },
+ {
+  "id": 767,
+  "fr": "fabriquer",
+  "en": [
+   "(to) manufacture, produce, make"
+  ]
+ },
+ {
+  "id": 768,
+  "fr": "extraordinaire (m, f)",
+  "en": [
+   "extraordinary"
+  ]
+ },
+ {
+  "id": 769,
+  "fr": "dimanche",
+  "en": [
+   "Sunday"
+  ]
+ },
+ {
+  "id": 770,
+  "fr": "à dimanche!",
+  "en": [
+   "see you on Sunday!"
+  ]
+ },
+ {
+  "id": 771,
+  "fr": "enregistrer",
+  "en": [
+   "(to) record, save"
+  ]
+ },
+ {
+  "id": 772,
+  "fr": "moderne (m, f)",
+  "en": [
+   "modern"
+  ]
+ },
+ {
+  "id": 773,
+  "fr": "parc (m)",
+  "en": [
+   "park"
+  ]
+ },
+ {
+  "id": 774,
+  "fr": "sud (m)",
+  "en": [
+   "south"
+  ]
+ },
+ {
+  "id": 775,
+  "fr": "intéressant (m)",
+  "en": [
+   "interesting"
+  ]
+ },
+ {
+  "id": 776,
+  "fr": "île (f)",
+  "en": [
+   "island"
+  ]
+ },
+ {
+  "id": 777,
+  "fr": "carrière (f)",
+  "en": [
+   "career"
+  ]
+ },
+ {
+  "id": 778,
+  "fr": "voter",
+  "en": [
+   "(to) vote"
+  ]
+ },
+ {
+  "id": 779,
+  "fr": "bras (m)",
+  "en": [
+   "arm"
+  ]
+ },
+ {
+  "id": 780,
+  "fr": "rechercher",
+  "en": [
+   "(to) look for, collect"
+  ]
+ },
+ {
+  "id": 781,
+  "fr": "lendemain (m)",
+  "en": [
+   "next day"
+  ]
+ },
+ {
+  "id": 782,
+  "fr": "roman (m)",
+  "en": [
+   "novel"
+  ]
+ },
+ {
+  "id": 783,
+  "fr": "facteur (m)",
+  "en": [
+   "postman"
+  ]
+ },
+ {
+  "id": 784,
+  "fr": "policier (m)",
+  "en": [
+   "policeman"
+  ]
+ },
+ {
+  "id": 785,
+  "fr": "policière (f)",
+  "en": [
+   "policewoman"
+  ]
+ },
+ {
+  "id": 786,
+  "fr": "vingt",
+  "en": [
+   "twenty"
+  ]
+ },
+ {
+  "id": 787,
+  "fr": "bateau (m)",
+  "en": [
+   "boat, ship"
+  ]
+ },
+ {
+  "id": 788,
+  "fr": "printemps (m)",
+  "en": [
+   "spring"
+  ]
+ },
+ {
+  "id": 789,
+  "fr": "course (f)",
+  "en": [
+   "race, shopping"
+  ]
+ },
+ {
+  "id": 790,
+  "fr": "courses (fpl)",
+  "en": [
+   "food shopping"
+  ]
+ },
+ {
+  "id": 791,
+  "fr": "exercice (m)",
+  "en": [
+   "written exercise, physical exercise"
+  ]
+ },
+ {
+  "id": 792,
+  "fr": "visage (m)",
+  "en": [
+   "face"
+  ]
+ },
+ {
+  "id": 793,
+  "fr": "droite (f)",
+  "en": [
+   "right"
+  ]
+ },
+ {
+  "id": 794,
+  "fr": "village (m)",
+  "en": [
+   "village"
+  ]
+ },
+ {
+  "id": 795,
+  "fr": "britannique (m, f)",
+  "en": [
+   "British"
+  ]
+ },
+ {
+  "id": 796,
+  "fr": "leçon (f)",
+  "en": [
+   "lesson"
+  ]
+ },
+ {
+  "id": 797,
+  "fr": "naissance (f)",
+  "en": [
+   "birth"
+  ]
+ },
+ {
+  "id": 798,
+  "fr": "froid (m)",
+  "en": [
+   "cold"
+  ]
+ },
+ {
+  "id": 799,
+  "fr": "hôpital (m)",
+  "en": [
+   "hospital"
+  ]
+ },
+ {
+  "id": 800,
+  "fr": "terrible (m)",
+  "en": [
+   "terrible, dreadful"
+  ]
+ },
+ {
+  "id": 801,
+  "fr": "rêve (m)",
+  "en": [
+   "dream"
+  ]
+ },
+ {
+  "id": 802,
+  "fr": "quotidien (m)",
+  "en": [
+   "daily"
+  ]
+ },
+ {
+  "id": 803,
+  "fr": "après-midi (m)",
+  "en": [
+   "afternoon"
+  ]
+ },
+ {
+  "id": 804,
+  "fr": "juillet (m)",
+  "en": [
+   "July"
+  ]
+ },
+ {
+  "id": 805,
+  "fr": "candidat (m)",
+  "en": [
+   "candidate"
+  ]
+ },
+ {
+  "id": 806,
+  "fr": "fier (m)",
+  "en": [
+   "proud"
+  ]
+ },
+ {
+  "id": 807,
+  "fr": "habitant (m)",
+  "en": [
+   "resident"
+  ]
+ },
+ {
+  "id": 808,
+  "fr": "mur (m)",
+  "en": [
+   "wall"
+  ]
+ },
+ {
+  "id": 809,
+  "fr": "journaliste (m, f)",
+  "en": [
+   "journalist"
+  ]
+ },
+ {
+  "id": 810,
+  "fr": "manger",
+  "en": [
+   "(to) eat"
+  ]
+ },
+ {
+  "id": 811,
+  "fr": "travailleur (m)",
+  "en": [
+   "hard-working"
+  ]
+ },
+ {
+  "id": 812,
+  "fr": "travailleuse (f)",
+  "en": [
+   "hard-working"
+  ]
+ },
+ {
+  "id": 813,
+  "fr": "populaire (m, f)",
+  "en": [
+   "popular"
+  ]
+ },
+ {
+  "id": 814,
+  "fr": "participation (f)",
+  "en": [
+   "participation"
+  ]
+ },
+ {
+  "id": 815,
+  "fr": "samedi",
+  "en": [
+   "Saturday"
+  ]
+ },
+ {
+  "id": 816,
+  "fr": "à samedi!",
+  "en": [
+   "see you on Saturday!"
+  ]
+ },
+ {
+  "id": 817,
+  "fr": "fou (m)",
+  "en": [
+   "crazy"
+  ]
+ },
+ {
+  "id": 818,
+  "fr": "folle (f)",
+  "en": [
+   "crazy"
+  ]
+ },
+ {
+  "id": 819,
+  "fr": "téléphone (m)",
+  "en": [
+   "telephone"
+  ]
+ },
+ {
+  "id": 820,
+  "fr": "tradition (f)",
+  "en": [
+   "tradition"
+  ]
+ },
+ {
+  "id": 821,
+  "fr": "arrêt (m)",
+  "en": [
+   "stop"
+  ]
+ },
+ {
+  "id": 822,
+  "fr": "concours (m)",
+  "en": [
+   "entrance exam, competition"
+  ]
+ },
+ {
+  "id": 823,
+  "fr": "visiter",
+  "en": [
+   "(to) visit"
+  ]
+ },
+ {
+  "id": 824,
+  "fr": "désirer",
+  "en": [
+   "(to) want, desire"
+  ]
+ },
+ {
+  "id": 825,
+  "fr": "côte (f)",
+  "en": [
+   "coast"
+  ]
+ },
+ {
+  "id": 826,
+  "fr": "génération (f)",
+  "en": [
+   "generation"
+  ]
+ },
+ {
+  "id": 827,
+  "fr": "vent (m)",
+  "en": [
+   "wind"
+  ]
+ },
+ {
+  "id": 828,
+  "fr": "technologie (f)",
+  "en": [
+   "technology"
+  ]
+ },
+ {
+  "id": 829,
+  "fr": "inquiéter; s'inquiéter (de + noun)",
+  "en": [
+   "(to) bother, disturb"
+  ]
+ },
+ {
+  "id": 830,
+  "fr": "inquiet (m)",
+  "en": [
+   "worried, anxious"
+  ]
+ },
+ {
+  "id": 831,
+  "fr": "inquiète (f)",
+  "en": [
+   "worried, anxious"
+  ]
+ },
+ {
+  "id": 832,
+  "fr": "ressembler à + noun; se ressembler",
+  "en": [
+   "(to) look like + noun"
+  ]
+ },
+ {
+  "id": 833,
+  "fr": "station (f)",
+  "en": [
+   "station"
+  ]
+ },
+ {
+  "id": 834,
+  "fr": "supporter",
+  "en": [
+   "(to) tolerate, bear, put up with"
+  ]
+ },
+ {
+  "id": 835,
+  "fr": "propriétaire (m, f)",
+  "en": [
+   "owner"
+  ]
+ },
+ {
+  "id": 836,
+  "fr": "avion (m)",
+  "en": [
+   "aeroplane"
+  ]
+ },
+ {
+  "id": 837,
+  "fr": "photo (f)",
+  "en": [
+   "photo"
+  ]
+ },
+ {
+  "id": 838,
+  "fr": "appareil (m)",
+  "en": [
+   "apparatus, device"
+  ]
+ },
+ {
+  "id": 839,
+  "fr": "bois (m)",
+  "en": [
+   "wood",
+   "drink"
+  ]
+ },
+ {
+  "id": 840,
+  "fr": "idéal (m)",
+  "en": [
+   "ideal"
+  ]
+ },
+ {
+  "id": 841,
+  "fr": "chômage (m)",
+  "en": [
+   "unemployment"
+  ]
+ },
+ {
+  "id": 842,
+  "fr": "courage (m)",
+  "en": [
+   "courage"
+  ]
+ },
+ {
+  "id": 843,
+  "fr": "entretien (m)",
+  "en": [
+   "interview, maintenance"
+  ]
+ },
+ {
+  "id": 844,
+  "fr": "encourager (à + infinitive)",
+  "en": [
+   "(to) encourage (+ verb)"
+  ]
+ },
+ {
+  "id": 845,
+  "fr": "kilomètre (m)",
+  "en": [
+   "kilometre"
+  ]
+ },
+ {
+  "id": 846,
+  "fr": "identité (f)",
+  "en": [
+   "identity"
+  ]
+ },
+ {
+  "id": 847,
+  "fr": "août (m)",
+  "en": [
+   "August"
+  ]
+ },
+ {
+  "id": 848,
+  "fr": "courir",
+  "en": [
+   "(to) run"
+  ]
+ },
+ {
+  "id": 849,
+  "fr": "couru",
+  "en": [
+   "ran"
+  ]
+ },
+ {
+  "id": 850,
+  "fr": "examen (m)",
+  "en": [
+   "exam"
+  ]
+ },
+ {
+  "id": 851,
+  "fr": "personnage (m)",
+  "en": [
+   "character, individual, person"
+  ]
+ },
+ {
+  "id": 852,
+  "fr": "tableau (m)",
+  "en": [
+   "board, picture, painting"
+  ]
+ },
+ {
+  "id": 853,
+  "fr": "final",
+  "en": [
+   "final"
+  ]
+ },
+ {
+  "id": 854,
+  "fr": "site (m)",
+  "en": [
+   "site"
+  ]
+ },
+ {
+  "id": 855,
+  "fr": "inquiétude (f)",
+  "en": [
+   "worry, anxiety"
+  ]
+ },
+ {
+  "id": 856,
+  "fr": "quinze",
+  "en": [
+   "fifteen"
+  ]
+ },
+ {
+  "id": 857,
+  "fr": "vide (m, f)",
+  "en": [
+   "empty"
+  ]
+ },
+ {
+  "id": 858,
+  "fr": "sourire",
+  "en": [
+   "(to) smile"
+  ]
+ },
+ {
+  "id": 859,
+  "fr": "sourit",
+  "en": [
+   "smiles"
+  ]
+ },
+ {
+  "id": 860,
+  "fr": "usine (f)",
+  "en": [
+   "factory"
+  ]
+ },
+ {
+  "id": 861,
+  "fr": "employé (m)",
+  "en": [
+   "employee, worker"
+  ]
+ },
+ {
+  "id": 862,
+  "fr": "évident (m)",
+  "en": [
+   "obvious"
+  ]
+ },
+ {
+  "id": 863,
+  "fr": "fête (f)",
+  "en": [
+   "party, festival"
+  ]
+ },
+ {
+  "id": 864,
+  "fr": "réduction (f)",
+  "en": [
+   "reduction"
+  ]
+ },
+ {
+  "id": 865,
+  "fr": "culturel (m)",
+  "en": [
+   "cultural"
+  ]
+ },
+ {
+  "id": 866,
+  "fr": "taille (f)",
+  "en": [
+   "size, height"
+  ]
+ },
+ {
+  "id": 867,
+  "fr": "automne (m)",
+  "en": [
+   "autumn"
+  ]
+ },
+ {
+  "id": 868,
+  "fr": "diminuer",
+  "en": [
+   "(to) lower, decrease"
+  ]
+ },
+ {
+  "id": 869,
+  "fr": "juif (m)",
+  "en": [
+   "Jewish"
+  ]
+ },
+ {
+  "id": 870,
+  "fr": "communiquer",
+  "en": [
+   "(to) pass on, communicate"
+  ]
+ },
+ {
+  "id": 871,
+  "fr": "négatif (m)",
+  "en": [
+   "negative"
+  ]
+ },
+ {
+  "id": 872,
+  "fr": "bruit (m)",
+  "en": [
+   "noise"
+  ]
+ },
+ {
+  "id": 873,
+  "fr": "radio (f)",
+  "en": [
+   "radio"
+  ]
+ },
+ {
+  "id": 874,
+  "fr": "soirée (f)",
+  "en": [
+   "evening"
+  ]
+ },
+ {
+  "id": 875,
+  "fr": "vol (m)",
+  "en": [
+   "flight, theft"
+  ]
+ },
+ {
+  "id": 876,
+  "fr": "marcher",
+  "en": [
+   "(to) walk, work"
+  ]
+ },
+ {
+  "id": 877,
+  "fr": "mètre (m)",
+  "en": [
+   "metre"
+  ]
+ },
+ {
+  "id": 878,
+  "fr": "ciel (m)",
+  "en": [
+   "sky"
+  ]
+ },
+ {
+  "id": 879,
+  "fr": "seconde (f)",
+  "en": [
+   "second, year 11"
+  ]
+ },
+ {
+  "id": 880,
+  "fr": "gaz (m)",
+  "en": [
+   "gas"
+  ]
+ },
+ {
+  "id": 881,
+  "fr": "acteur (m)",
+  "en": [
+   "actor"
+  ]
+ },
+ {
+  "id": 882,
+  "fr": "cour (f)",
+  "en": [
+   "courtyard, playground"
+  ]
+ },
+ {
+  "id": 883,
+  "fr": "souci (m)",
+  "en": [
+   "worry, concern"
+  ]
+ },
+ {
+  "id": 884,
+  "fr": "expert (m)",
+  "en": [
+   "expert"
+  ]
+ },
+ {
+  "id": 885,
+  "fr": "sœur (f)",
+  "en": [
+   "sister"
+  ]
+ },
+ {
+  "id": 886,
+  "fr": "comparer",
+  "en": [
+   "(to) compare"
+  ]
+ },
+ {
+  "id": 887,
+  "fr": "médical (m)",
+  "en": [
+   "medical"
+  ]
+ },
+ {
+  "id": 888,
+  "fr": "colère (f)",
+  "en": [
+   "anger"
+  ]
+ },
+ {
+  "id": 889,
+  "fr": "traditionnel (m)",
+  "en": [
+   "traditional"
+  ]
+ },
+ {
+  "id": 890,
+  "fr": "quart (m)",
+  "en": [
+   "quarter"
+  ]
+ },
+ {
+  "id": 891,
+  "fr": "adulte (m, f)",
+  "en": [
+   "adult"
+  ]
+ },
+ {
+  "id": 892,
+  "fr": "métier (m)",
+  "en": [
+   "job, occupation"
+  ]
+ },
+ {
+  "id": 893,
+  "fr": "peser",
+  "en": [
+   "(to) weigh"
+  ]
+ },
+ {
+  "id": 894,
+  "fr": "médias (mpl)",
+  "en": [
+   "media"
+  ]
+ },
+ {
+  "id": 895,
+  "fr": "hiver (m)",
+  "en": [
+   "winter"
+  ]
+ },
+ {
+  "id": 896,
+  "fr": "mari (m)",
+  "en": [
+   "husband"
+  ]
+ },
+ {
+  "id": 897,
+  "fr": "garçon (m)",
+  "en": [
+   "boy, waiter"
+  ]
+ },
+ {
+  "id": 898,
+  "fr": "parfait (m)",
+  "en": [
+   "perfect"
+  ]
+ },
+ {
+  "id": 899,
+  "fr": "quatrième (f)",
+  "en": [
+   "year 9"
+  ]
+ },
+ {
+  "id": 900,
+  "fr": "fenêtre (f)",
+  "en": [
+   "window"
+  ]
+ },
+ {
+  "id": 901,
+  "fr": "menace (f)",
+  "en": [
+   "threat"
+  ]
+ },
+ {
+  "id": 902,
+  "fr": "jeunesse (f)",
+  "en": [
+   "youth"
+  ]
+ },
+ {
+  "id": 903,
+  "fr": "voler (à ...)",
+  "en": [
+   "(to) fly, steal (from someone)"
+  ]
+ },
+ {
+  "id": 904,
+  "fr": "inutile (m, f)",
+  "en": [
+   "useless"
+  ]
+ },
+ {
+  "id": 905,
+  "fr": "poisson (m)",
+  "en": [
+   "fish"
+  ]
+ },
+ {
+  "id": 906,
+  "fr": "révolution (f)",
+  "en": [
+   "revolution"
+  ]
+ },
+ {
+  "id": 907,
+  "fr": "familial (m)",
+  "en": [
+   "family"
+  ]
+ },
+ {
+  "id": 908,
+  "fr": "cinéma (m)",
+  "en": [
+   "cinema"
+  ]
+ },
+ {
+  "id": 909,
+  "fr": "enseignement (m)",
+  "en": [
+   "education, teaching"
+  ]
+ },
+ {
+  "id": 910,
+  "fr": "corriger",
+  "en": [
+   "(to) correct, mark"
+  ]
+ },
+ {
+  "id": 911,
+  "fr": "trente",
+  "en": [
+   "thirty"
+  ]
+ },
+ {
+  "id": 912,
+  "fr": "instrument (m)",
+  "en": [
+   "instrument"
+  ]
+ },
+ {
+  "id": 913,
+  "fr": "indépendance (f)",
+  "en": [
+   "independence"
+  ]
+ },
+ {
+  "id": 914,
+  "fr": "tort (m)",
+  "en": [
+   "wrong"
+  ]
+ },
+ {
+  "id": 915,
+  "fr": "drogue (f)",
+  "en": [
+   "drug"
+  ]
+ },
+ {
+  "id": 916,
+  "fr": "douze",
+  "en": [
+   "twelve"
+  ]
+ },
+ {
+  "id": 917,
+  "fr": "espagnol (m)",
+  "en": [
+   "Spanish"
+  ]
+ },
+ {
+  "id": 918,
+  "fr": "saison (f)",
+  "en": [
+   "season"
+  ]
+ },
+ {
+  "id": 919,
+  "fr": "dos (m)",
+  "en": [
+   "back"
+  ]
+ },
+ {
+  "id": 920,
+  "fr": "rêver (à/de + noun)",
+  "en": [
+   "(to) dream (about + noun)"
+  ]
+ },
+ {
+  "id": 921,
+  "fr": "marier; se marier (avec)",
+  "en": [
+   "(to) marry"
+  ]
+ },
+ {
+  "id": 922,
+  "fr": "spectacle (m)",
+  "en": [
+   "sight, show"
+  ]
+ },
+ {
+  "id": 923,
+  "fr": "célèbre (m)",
+  "en": [
+   "famous"
+  ]
+ },
+ {
+  "id": 924,
+  "fr": "ouest (m)",
+  "en": [
+   "west"
+  ]
+ },
+ {
+  "id": 925,
+  "fr": "accent (m)",
+  "en": [
+   "accent"
+  ]
+ },
+ {
+  "id": 926,
+  "fr": "concert (m)",
+  "en": [
+   "concert"
+  ]
+ },
+ {
+  "id": 927,
+  "fr": "religion (f)",
+  "en": [
+   "religion"
+  ]
+ },
+ {
+  "id": 928,
+  "fr": "théâtre (m)",
+  "en": [
+   "theatre, drama"
+  ]
+ },
+ {
+  "id": 929,
+  "fr": "équipement (m)",
+  "en": [
+   "equipment"
+  ]
+ },
+ {
+  "id": 930,
+  "fr": "descendre",
+  "en": [
+   "(to) go down, ride down, drive down"
+  ]
+ },
+ {
+  "id": 931,
+  "fr": "patron (m)",
+  "en": [
+   "boss"
+  ]
+ },
+ {
+  "id": 932,
+  "fr": "abri (m)",
+  "en": [
+   "shelter"
+  ]
+ },
+ {
+  "id": 933,
+  "fr": "recette (f)",
+  "en": [
+   "recipe"
+  ]
+ },
+ {
+  "id": 934,
+  "fr": "généralement",
+  "en": [
+   "generally"
+  ]
+ },
+ {
+  "id": 935,
+  "fr": "soleil (m)",
+  "en": [
+   "sun"
+  ]
+ },
+ {
+  "id": 936,
+  "fr": "dialogue (m)",
+  "en": [
+   "dialogue"
+  ]
+ },
+ {
+  "id": 937,
+  "fr": "thème (m)",
+  "en": [
+   "theme, topic"
+  ]
+ },
+ {
+  "id": 938,
+  "fr": "forêt (f)",
+  "en": [
+   "forest"
+  ]
+ },
+ {
+  "id": 939,
+  "fr": "outil (m)",
+  "en": [
+   "tool"
+  ]
+ },
+ {
+  "id": 940,
+  "fr": "vacances (f)",
+  "en": [
+   "holiday"
+  ]
+ },
+ {
+  "id": 941,
+  "fr": "défi (m)",
+  "en": [
+   "challenge"
+  ]
+ },
+ {
+  "id": 942,
+  "fr": "calme (m, f)",
+  "en": [
+   "calm, quiet"
+  ]
+ },
+ {
+  "id": 943,
+  "fr": "montagne (f)",
+  "en": [
+   "mountain"
+  ]
+ },
+ {
+  "id": 944,
+  "fr": "magasin (m)",
+  "en": [
+   "shop"
+  ]
+ },
+ {
+  "id": 945,
+  "fr": "écrivain (m)",
+  "en": [
+   "writer"
+  ]
+ },
+ {
+  "id": 946,
+  "fr": "chien (m)",
+  "en": [
+   "dog"
+  ]
+ },
+ {
+  "id": 947,
+  "fr": "conversation (f)",
+  "en": [
+   "conversation"
+  ]
+ },
+ {
+  "id": 948,
+  "fr": "euro (m)",
+  "en": [
+   "euro"
+  ]
+ },
+ {
+  "id": 949,
+  "fr": "compétence (f)",
+  "en": [
+   "competence, skill"
+  ]
+ },
+ {
+  "id": 950,
+  "fr": "sain (m)",
+  "en": [
+   "healthy"
+  ]
+ },
+ {
+  "id": 951,
+  "fr": "intégrer; s'intégrer",
+  "en": [
+   "(to) incorporate, integrate, include"
+  ]
+ },
+ {
+  "id": 952,
+  "fr": "boîte (f)",
+  "en": [
+   "box"
+  ]
+ },
+ {
+  "id": 953,
+  "fr": "hôtel (m)",
+  "en": [
+   "hotel"
+  ]
+ },
+ {
+  "id": 954,
+  "fr": "là-bas",
+  "en": [
+   "over there, out there"
+  ]
+ },
+ {
+  "id": 955,
+  "fr": "église (f)",
+  "en": [
+   "church"
+  ]
+ },
+ {
+  "id": 956,
+  "fr": "découverte (f)",
+  "en": [
+   "discovery"
+  ]
+ },
+ {
+  "id": 957,
+  "fr": "artiste (m, f)",
+  "en": [
+   "artist"
+  ]
+ },
+ {
+  "id": 958,
+  "fr": "coin (m)",
+  "en": [
+   "corner"
+  ]
+ },
+ {
+  "id": 959,
+  "fr": "uniforme (m)",
+  "en": [
+   "uniform"
+  ]
+ },
+ {
+  "id": 960,
+  "fr": "grève (f)",
+  "en": [
+   "strike"
+  ]
+ },
+ {
+  "id": 961,
+  "fr": "surprise (f)",
+  "en": [
+   "surprise"
+  ]
+ },
+ {
+  "id": 962,
+  "fr": "capitale (f)",
+  "en": [
+   "capital city"
+  ]
+ },
+ {
+  "id": 963,
+  "fr": "chanter",
+  "en": [
+   "(to) sing"
+  ]
+ },
+ {
+  "id": 964,
+  "fr": "neige (f)",
+  "en": [
+   "snow"
+  ]
+ },
+ {
+  "id": 965,
+  "fr": "goût (m)",
+  "en": [
+   "taste, flavour"
+  ]
+ },
+ {
+  "id": 966,
+  "fr": "catastrophe (f)",
+  "en": [
+   "catastrophe, disaster"
+  ]
+ },
+ {
+  "id": 967,
+  "fr": "manifestation (f)",
+  "en": [
+   "demonstration, event"
+  ]
+ },
+ {
+  "id": 968,
+  "fr": "dormir",
+  "en": [
+   "(to) sleep"
+  ]
+ },
+ {
+  "id": 969,
+  "fr": "lit (m)",
+  "en": [
+   "bed"
+  ]
+ },
+ {
+  "id": 970,
+  "fr": "bouche (f)",
+  "en": [
+   "mouth"
+  ]
+ },
+ {
+  "id": 971,
+  "fr": "content (m)",
+  "en": [
+   "glad, pleased"
+  ]
+ },
+ {
+  "id": 972,
+  "fr": "triste (m, f)",
+  "en": [
+   "sad"
+  ]
+ },
+ {
+  "id": 973,
+  "fr": "logement (m)",
+  "en": [
+   "accommodation"
+  ]
+ },
+ {
+  "id": 974,
+  "fr": "chaud (m)",
+  "en": [
+   "hot, warm"
+  ]
+ },
+ {
+  "id": 975,
+  "fr": "progresser",
+  "en": [
+   "(to) progress"
+  ]
+ },
+ {
+  "id": 976,
+  "fr": "strict (m)",
+  "en": [
+   "strict"
+  ]
+ },
+ {
+  "id": 977,
+  "fr": "club (m)",
+  "en": [
+   "club"
+  ]
+ },
+ {
+  "id": 978,
+  "fr": "rendez-vous (m)",
+  "en": [
+   "appointment"
+  ]
+ },
+ {
+  "id": 979,
+  "fr": "planète (f)",
+  "en": [
+   "planet"
+  ]
+ },
+ {
+  "id": 980,
+  "fr": "boire",
+  "en": [
+   "(to) drink"
+  ]
+ },
+ {
+  "id": 981,
+  "fr": "boit",
+  "en": [
+   "drinks"
+  ]
+ },
+ {
+  "id": 982,
+  "fr": "bu",
+  "en": [
+   "drank"
+  ]
+ },
+ {
+  "id": 983,
+  "fr": "caisse (f)",
+  "en": [
+   "checkout"
+  ]
+ },
+ {
+  "id": 984,
+  "fr": "oreille (f)",
+  "en": [
+   "ear"
+  ]
+ },
+ {
+  "id": 985,
+  "fr": "café (m)",
+  "en": [
+   "café, coffee"
+  ]
+ },
+ {
+  "id": 986,
+  "fr": "annonce (f)",
+  "en": [
+   "announcement"
+  ]
+ },
+ {
+  "id": 987,
+  "fr": "pont (m)",
+  "en": [
+   "bridge"
+  ]
+ },
+ {
+  "id": 988,
+  "fr": "chrétien (m)",
+  "en": [
+   "Christian"
+  ]
+ },
+ {
+  "id": 989,
+  "fr": "égalité (f)",
+  "en": [
+   "equality"
+  ]
+ },
+ {
+  "id": 990,
+  "fr": "match (m)",
+  "en": [
+   "match"
+  ]
+ },
+ {
+  "id": 991,
+  "fr": "billet (m)",
+  "en": [
+   "ticket"
+  ]
+ },
+ {
+  "id": 992,
+  "fr": "adresse (f)",
+  "en": [
+   "address"
+  ]
+ },
+ {
+  "id": 993,
+  "fr": "pauvreté (f)",
+  "en": [
+   "poverty"
+  ]
+ },
+ {
+  "id": 994,
+  "fr": "bâtiment (m)",
+  "en": [
+   "building"
+  ]
+ },
+ {
+  "id": 995,
+  "fr": "médicament (m)",
+  "en": [
+   "medicine, drug"
+  ]
+ },
+ {
+  "id": 996,
+  "fr": "véhicule (m)",
+  "en": [
+   "vehicle"
+  ]
+ },
+ {
+  "id": 997,
+  "fr": "personnalité (f)",
+  "en": [
+   "personality"
+  ]
+ },
+ {
+  "id": 998,
+  "fr": "stade (m)",
+  "en": [
+   "stadium, stage"
+  ]
+ },
+ {
+  "id": 999,
+  "fr": "bonjour (m)",
+  "en": [
+   "hello, good morning"
+  ]
+ },
+ {
+  "id": 1000,
+  "fr": "dame (f)",
+  "en": [
+   "lady"
+  ]
+ },
+ {
+  "id": 1001,
+  "fr": "faim (f)",
+  "en": [
+   "hunger"
+  ]
+ },
+ {
+  "id": 1002,
+  "fr": "excuser (de/pour + noun)",
+  "en": [
+   "(to) excuse (for + noun), forgive (for + noun)"
+  ]
+ },
+ {
+  "id": 1003,
+  "fr": "recommander",
+  "en": [
+   "(to) recommend"
+  ]
+ },
+ {
+  "id": 1004,
+  "fr": "scolaire (m, f)",
+  "en": [
+   "school"
+  ]
+ },
+ {
+  "id": 1005,
+  "fr": "inquiétant (m)",
+  "en": [
+   "worrying, disturbing"
+  ]
+ },
+ {
+  "id": 1006,
+  "fr": "style (m)",
+  "en": [
+   "style"
+  ]
+ },
+ {
+  "id": 1007,
+  "fr": "climat (m)",
+  "en": [
+   "climate"
+  ]
+ },
+ {
+  "id": 1008,
+  "fr": "sport (m)",
+  "en": [
+   "sport"
+  ]
+ },
+ {
+  "id": 1009,
+  "fr": "normalement",
+  "en": [
+   "normally"
+  ]
+ },
+ {
+  "id": 1010,
+  "fr": "anniversaire (f)",
+  "en": [
+   "birthday"
+  ]
+ },
+ {
+  "id": 1011,
+  "fr": "adolescent/ado (m)",
+  "en": [
+   "teenager, adolescent"
+  ]
+ },
+ {
+  "id": 1012,
+  "fr": "arbre (m)",
+  "en": [
+   "tree"
+  ]
+ },
+ {
+  "id": 1013,
+  "fr": "aéroport (m)",
+  "en": [
+   "airport"
+  ]
+ },
+ {
+  "id": 1014,
+  "fr": "collège (m)",
+  "en": [
+   "secondary school"
+  ]
+ },
+ {
+  "id": 1015,
+  "fr": "chanson (f)",
+  "en": [
+   "song"
+  ]
+ },
+ {
+  "id": 1016,
+  "fr": "coucher; se coucher",
+  "en": [
+   "(to) lie down; sleep"
+  ]
+ },
+ {
+  "id": 1017,
+  "fr": "drôle (m, f)",
+  "en": [
+   "funny"
+  ]
+ },
+ {
+  "id": 1018,
+  "fr": "célébrer",
+  "en": [
+   "(to) celebrate"
+  ]
+ },
+ {
+  "id": 1019,
+  "fr": "probable",
+  "en": [
+   "probable, likely"
+  ]
+ },
+ {
+  "id": 1020,
+  "fr": "plastique (m)",
+  "en": [
+   "plastic"
+  ]
+ },
+ {
+  "id": 1021,
+  "fr": "voyager",
+  "en": [
+   "(to) travel (around)"
+  ]
+ },
+ {
+  "id": 1022,
+  "fr": "ordinateur (m)",
+  "en": [
+   "computer"
+  ]
+ },
+ {
+  "id": 1023,
+  "fr": "musée (m)",
+  "en": [
+   "museum"
+  ]
+ },
+ {
+  "id": 1024,
+  "fr": "musulman (m)",
+  "en": [
+   "Muslim"
+  ]
+ },
+ {
+  "id": 1025,
+  "fr": "cinquante",
+  "en": [
+   "fifty"
+  ]
+ },
+ {
+  "id": 1026,
+  "fr": "jardin (m)",
+  "en": [
+   "garden"
+  ]
+ },
+ {
+  "id": 1027,
+  "fr": "nourriture (f)",
+  "en": [
+   "food"
+  ]
+ },
+ {
+  "id": 1028,
+  "fr": "cheveux (mpl)",
+  "en": [
+   "hair"
+  ]
+ },
+ {
+  "id": 1029,
+  "fr": "cadeau (m)",
+  "en": [
+   "present, gift"
+  ]
+ },
+ {
+  "id": 1030,
+  "fr": "fleur (f)",
+  "en": [
+   "flower"
+  ]
+ },
+ {
+  "id": 1031,
+  "fr": "vin (m)",
+  "en": [
+   "wine"
+  ]
+ },
+ {
+  "id": 1032,
+  "fr": "adorer",
+  "en": [
+   "(to) really like, love, adore"
+  ]
+ },
+ {
+  "id": 1033,
+  "fr": "appartement (m)",
+  "en": [
+   "apartment, flat"
+  ]
+ },
+ {
+  "id": 1034,
+  "fr": "restaurant (m)",
+  "en": [
+   "restaurant"
+  ]
+ },
+ {
+  "id": 1035,
+  "fr": "sac (m)",
+  "en": [
+   "bag, sack"
+  ]
+ },
+ {
+  "id": 1036,
+  "fr": "dîner (m)",
+  "en": [
+   "dinner; (to) have dinner"
+  ]
+ },
+ {
+  "id": 1037,
+  "fr": "malheureux",
+  "en": [
+   "unhappy, sad, unfortunate, regrettable"
+  ]
+ },
+ {
+  "id": 1038,
+  "fr": "vêtement (m)",
+  "en": [
+   "garment, item or article of clothing"
+  ]
+ },
+ {
+  "id": 1039,
+  "fr": "joli (m)",
+  "en": [
+   "pretty, attractive"
+  ]
+ },
+ {
+  "id": 1040,
+  "fr": "écran (m)",
+  "en": [
+   "screen"
+  ]
+ },
+ {
+  "id": 1041,
+  "fr": "quarante",
+  "en": [
+   "forty"
+  ]
+ },
+ {
+  "id": 1042,
+  "fr": "onze",
+  "en": [
+   "eleven"
+  ]
+ },
+ {
+  "id": 1043,
+  "fr": "alcool (m)",
+  "en": [
+   "alcohol"
+  ]
+ },
+ {
+  "id": 1044,
+  "fr": "gratuit (m)",
+  "en": [
+   "free (of charge)"
+  ]
+ },
+ {
+  "id": 1045,
+  "fr": "jambe (f)",
+  "en": [
+   "leg"
+  ]
+ },
+ {
+  "id": 1046,
+  "fr": "week-end (m)",
+  "en": [
+   "weekend"
+  ]
+ },
+ {
+  "id": 1047,
+  "fr": "midi (m)",
+  "en": [
+   "noon"
+  ]
+ },
+ {
+  "id": 1048,
+  "fr": "lait (m)",
+  "en": [
+   "milk"
+  ]
+ },
+ {
+  "id": 1049,
+  "fr": "intelligent (m)",
+  "en": [
+   "intelligent"
+  ]
+ },
+ {
+  "id": 1050,
+  "fr": "bibliothèque (f)",
+  "en": [
+   "library"
+  ]
+ },
+ {
+  "id": 1051,
+  "fr": "lent",
+  "en": [
+   "slow"
+  ]
+ },
+ {
+  "id": 1052,
+  "fr": "glace (f)",
+  "en": [
+   "ice cream, ice"
+  ]
+ },
+ {
+  "id": 1053,
+  "fr": "gare (f)",
+  "en": [
+   "station, railway station"
+  ]
+ },
+ {
+  "id": 1054,
+  "fr": "informatique (f)",
+  "en": [
+   "computer science, computing"
+  ]
+ },
+ {
+  "id": 1055,
+  "fr": "foot(ball) (m)",
+  "en": [
+   "football, soccer"
+  ]
+ },
+ {
+  "id": 1056,
+  "fr": "vidéo (f)",
+  "en": [
+   "video"
+  ]
+ },
+ {
+  "id": 1057,
+  "fr": "cuisine (f)",
+  "en": [
+   "cooking, kitchen"
+  ]
+ },
+ {
+  "id": 1058,
+  "fr": "fumer",
+  "en": [
+   "(to) smoke"
+  ]
+ },
+ {
+  "id": 1059,
+  "fr": "viande (f)",
+  "en": [
+   "meat"
+  ]
+ },
+ {
+  "id": 1060,
+  "fr": "touriste (m)",
+  "en": [
+   "tourist"
+  ]
+ },
+ {
+  "id": 1061,
+  "fr": "sportif (m)",
+  "en": [
+   "athletic, competitive, sporty, sporting"
+  ]
+ },
+ {
+  "id": 1062,
+  "fr": "plage (f)",
+  "en": [
+   "beach"
+  ]
+ },
+ {
+  "id": 1063,
+  "fr": "déjeuner (m)",
+  "en": [
+   "lunch; (to) have lunch"
+  ]
+ },
+ {
+  "id": 1064,
+  "fr": "disputer; se disputer",
+  "en": [
+   "(to) scold, tell off"
+  ]
+ },
+ {
+  "id": 1065,
+  "fr": "salon (m)",
+  "en": [
+   "lounge, living room"
+  ]
+ },
+ {
+  "id": 1066,
+  "fr": "pain (m)",
+  "en": [
+   "bread"
+  ]
+ },
+ {
+  "id": 1067,
+  "fr": "lycée (m)",
+  "en": [
+   "college, sixth form"
+  ]
+ },
+ {
+  "id": 1068,
+  "fr": "gentil (m)",
+  "en": [
+   "kind"
+  ]
+ },
+ {
+  "id": 1069,
+  "fr": "agréable (m, f)",
+  "en": [
+   "pleasant, nice, agreeable"
+  ]
+ },
+ {
+  "id": 1070,
+  "fr": "cigarette (f)",
+  "en": [
+   "cigarette"
+  ]
+ },
+ {
+  "id": 1071,
+  "fr": "déchets (m)",
+  "en": [
+   "rubbish"
+  ]
+ },
+ {
+  "id": 1072,
+  "fr": "détester",
+  "en": [
+   "(to) hate, detest"
+  ]
+ },
+ {
+  "id": 1073,
+  "fr": "sale (m, f)",
+  "en": [
+   "dirty"
+  ]
+ },
+ {
+  "id": 1074,
+  "fr": "boulot (m)",
+  "en": [
+   "work, job"
+  ]
+ },
+ {
+  "id": 1075,
+  "fr": "danser",
+  "en": [
+   "(to) dance"
+  ]
+ },
+ {
+  "id": 1076,
+  "fr": "repas (m)",
+  "en": [
+   "meal"
+  ]
+ },
+ {
+  "id": 1077,
+  "fr": "super",
+  "en": [
+   "great"
+  ]
+ },
+ {
+  "id": 1078,
+  "fr": "poster",
+  "en": [
+   "(to) post"
+  ]
+ },
+ {
+  "id": 1079,
+  "fr": "copain (m)",
+  "en": [
+   "friend, boyfriend"
+  ]
+ },
+ {
+  "id": 1080,
+  "fr": "copine (f)",
+  "en": [
+   "friend, girlfriend"
+  ]
+ },
+ {
+  "id": 1081,
+  "fr": "pollution (f)",
+  "en": [
+   "pollution"
+  ]
+ },
+ {
+  "id": 1082,
+  "fr": "légume (m)",
+  "en": [
+   "vegetable"
+  ]
+ },
+ {
+  "id": 1083,
+  "fr": "Mademoiselle (f)",
+  "en": [
+   "Miss, Ms, (sing), miss"
+  ]
+ },
+ {
+  "id": 1084,
+  "fr": "soixante",
+  "en": [
+   "sixty"
+  ]
+ },
+ {
+  "id": 1085,
+  "fr": "fatigué (m)",
+  "en": [
+   "tired"
+  ]
+ },
+ {
+  "id": 1086,
+  "fr": "treize",
+  "en": [
+   "thirteen"
+  ]
+ },
+ {
+  "id": 1087,
+  "fr": "chanteur (m)",
+  "en": [
+   "singer"
+  ]
+ },
+ {
+  "id": 1088,
+  "fr": "seize",
+  "en": [
+   "sixteen"
+  ]
+ },
+ {
+  "id": 1089,
+  "fr": "star (f)",
+  "en": [
+   "star, celebrity"
+  ]
+ },
+ {
+  "id": 1090,
+  "fr": "quatorze",
+  "en": [
+   "fourteen"
+  ]
+ },
+ {
+  "id": 1091,
+  "fr": "célibataire (m, f)",
+  "en": [
+   "single, unmarried"
+  ]
+ },
+ {
+  "id": 1092,
+  "fr": "cousin (m)",
+  "en": [
+   "cousin"
+  ]
+ },
+ {
+  "id": 1093,
+  "fr": "inconvénient (m)",
+  "en": [
+   "snag, drawback, disadvantage, inconvenience"
+  ]
+ },
+ {
+  "id": 1094,
+  "fr": "chaise (f)",
+  "en": [
+   "chair"
+  ]
+ },
+ {
+  "id": 1095,
+  "fr": "maths (fpl)",
+  "en": [
+   "mathematics/maths"
+  ]
+ },
+ {
+  "id": 1096,
+  "fr": "temple (m)",
+  "en": [
+   "temple"
+  ]
+ },
+ {
+  "id": 1097,
+  "fr": "minuit (m)",
+  "en": [
+   "midnight"
+  ]
+ },
+ {
+  "id": 1098,
+  "fr": "bain (m)",
+  "en": [
+   "bath, bathing"
+  ]
+ },
+ {
+  "id": 1099,
+  "fr": "laver; se laver",
+  "en": [
+   "(to) wash (something)"
+  ]
+ },
+ {
+  "id": 1100,
+  "fr": "château (m)",
+  "en": [
+   "castle, palace"
+  ]
+ },
+ {
+  "id": 1101,
+  "fr": "thé (m)",
+  "en": [
+   "tea"
+  ]
+ },
+ {
+  "id": 1102,
+  "fr": "handicapé (m)",
+  "en": [
+   "disabled"
+  ]
+ },
+ {
+  "id": 1103,
+  "fr": "boisson (f)",
+  "en": [
+   "drink, beverage"
+  ]
+ },
+ {
+  "id": 1104,
+  "fr": "oncle (m)",
+  "en": [
+   "uncle"
+  ]
+ },
+ {
+  "id": 1105,
+  "fr": "apprentissage (m)",
+  "en": [
+   "apprenticeship"
+  ]
+ },
+ {
+  "id": 1106,
+  "fr": "bienvenue!",
+  "en": [
+   "welcome"
+  ]
+ },
+ {
+  "id": 1107,
+  "fr": "timide (m, f)",
+  "en": [
+   "timid, shy, bashful"
+  ]
+ },
+ {
+  "id": 1108,
+  "fr": "festival (m)",
+  "en": [
+   "festival"
+  ]
+ },
+ {
+  "id": 1109,
+  "fr": "génial (m)",
+  "en": [
+   "great, brilliant"
+  ]
+ },
+ {
+  "id": 1110,
+  "fr": "tante (f)",
+  "en": [
+   "aunt"
+  ]
+ },
+ {
+  "id": 1111,
+  "fr": "bonsoir",
+  "en": [
+   "good evening"
+  ]
+ },
+ {
+  "id": 1112,
+  "fr": "portable (m)",
+  "en": [
+   "mobile phone, laptop"
+  ]
+ },
+ {
+  "id": 1113,
+  "fr": "stage (m)",
+  "en": [
+   "work experience"
+  ]
+ },
+ {
+  "id": 1114,
+  "fr": "dictionnaire (m)",
+  "en": [
+   "dictionary"
+  ]
+ },
+ {
+  "id": 1115,
+  "fr": "sympathique/sympa (m, f)",
+  "en": [
+   "nice, kind, friendly"
+  ]
+ },
+ {
+  "id": 1116,
+  "fr": "toilette (f)",
+  "en": [
+   "washing, toilet, lavatory, bathroom, restroom"
+  ]
+ },
+ {
+  "id": 1117,
+  "fr": "autobus/bus (m)",
+  "en": [
+   "bus"
+  ]
+ },
+ {
+  "id": 1118,
+  "fr": "affreux (m)",
+  "en": [
+   "dreadful, awful, horrible"
+  ]
+ },
+ {
+  "id": 1119,
+  "fr": "serveur (m)",
+  "en": [
+   "waiter, server"
+  ]
+ },
+ {
+  "id": 1120,
+  "fr": "interdit (m)",
+  "en": [
+   "prohibited, banned; prohibited, banned"
+  ]
+ },
+ {
+  "id": 1121,
+  "fr": "brouillard (m)",
+  "en": [
+   "fog, mist, haze"
+  ]
+ },
+ {
+  "id": 1122,
+  "fr": "fromage (m)",
+  "en": [
+   "cheese"
+  ]
+ },
+ {
+  "id": 1123,
+  "fr": "bénévole (m, f)",
+  "en": [
+   "volunteer"
+  ]
+ },
+ {
+  "id": 1124,
+  "fr": "vélo (m)",
+  "en": [
+   "bike, bicycle"
+  ]
+ },
+ {
+  "id": 1125,
+  "fr": "soif (f)",
+  "en": [
+   "thirst"
+  ]
+ },
+ {
+  "id": 1126,
+  "fr": "pantalon (m)",
+  "en": [
+   "trousers"
+  ]
+ },
+ {
+  "id": 1127,
+  "fr": "gâteau (m)",
+  "en": [
+   "cake"
+  ]
+ },
+ {
+  "id": 1128,
+  "fr": "aidant (m)",
+  "en": [
+   "carer"
+  ]
+ },
+ {
+  "id": 1129,
+  "fr": "amusant (m)",
+  "en": [
+   "funny, fun, enjoyable, amusing"
+  ]
+ },
+ {
+  "id": 1130,
+  "fr": "Angleterre (f)",
+  "en": [
+   "England"
+  ]
+ },
+ {
+  "id": 1131,
+  "fr": "bavard (m)",
+  "en": [
+   "chatty, talkative"
+  ]
+ },
+ {
+  "id": 1132,
+  "fr": "beau-père (m)",
+  "en": [
+   "step-father, father-in-law"
+  ]
+ },
+ {
+  "id": 1133,
+  "fr": "belle-mère (f)",
+  "en": [
+   "step-mother, mother-in-law"
+  ]
+ },
+ {
+  "id": 1134,
+  "fr": "bi(sexuel) (m)",
+  "en": [
+   "bi(sexual)"
+  ]
+ },
+ {
+  "id": 1135,
+  "fr": "blog (m)",
+  "en": [
+   "blog"
+  ]
+ },
+ {
+  "id": 1136,
+  "fr": "bouddhiste (m, f)",
+  "en": [
+   "Buddhist"
+  ]
+ },
+ {
+  "id": 1137,
+  "fr": "boulangerie (f)",
+  "en": [
+   "bakery"
+  ]
+ },
+ {
+  "id": 1138,
+  "fr": "brun (m)",
+  "en": [
+   "brown"
+  ]
+ },
+ {
+  "id": 1139,
+  "fr": "camping (m)",
+  "en": [
+   "camping"
+  ]
+ },
+ {
+  "id": 1140,
+  "fr": "célébrité (f)",
+  "en": [
+   "celebrity"
+  ]
+ },
+ {
+  "id": 1141,
+  "fr": "chatter/tchatter",
+  "en": [
+   "(to) chat"
+  ]
+ },
+ {
+  "id": 1142,
+  "fr": "défilé (m)",
+  "en": [
+   "parade, procession"
+  ]
+ },
+ {
+  "id": 1143,
+  "fr": "désolé (m)",
+  "en": [
+   "sorry"
+  ]
+ },
+ {
+  "id": 1144,
+  "fr": "embêtant (m)",
+  "en": [
+   "annoying"
+  ]
+ },
+ {
+  "id": 1145,
+  "fr": "ennuyeux (m)",
+  "en": [
+   "boring"
+  ]
+ },
+ {
+  "id": 1146,
+  "fr": "équilibré (m)",
+  "en": [
+   "balanced"
+  ]
+ },
+ {
+  "id": 1147,
+  "fr": "fast-food (m)",
+  "en": [
+   "fast food"
+  ]
+ },
+ {
+  "id": 1148,
+  "fr": "félicitations",
+  "en": [
+   "congratulations"
+  ]
+ },
+ {
+  "id": 1149,
+  "fr": "férié (m)",
+  "en": [
+   "public holiday"
+  ]
+ },
+ {
+  "id": 1150,
+  "fr": "frites (fpl)",
+  "en": [
+   "chips"
+  ]
+ },
+ {
+  "id": 1151,
+  "fr": "gay (m, f)",
+  "en": [
+   "gay"
+  ]
+ },
+ {
+  "id": 1152,
+  "fr": "géographie (f)",
+  "en": [
+   "geography"
+  ]
+ },
+ {
+  "id": 1153,
+  "fr": "hétéro (m, f)",
+  "en": [
+   "straight, heterosexual"
+  ]
+ },
+ {
+  "id": 1154,
+  "fr": "influenceur (m)",
+  "en": [
+   "influencer"
+  ]
+ },
+ {
+  "id": 1155,
+  "fr": "internet (m)",
+  "en": [
+   "internet"
+  ]
+ },
+ {
+  "id": 1156,
+  "fr": "mail/e-mail (m)",
+  "en": [
+   "e-mail"
+  ]
+ },
+ {
+  "id": 1157,
+  "fr": "méchant (m)",
+  "en": [
+   "nasty, naughty, mean"
+  ]
+ },
+ {
+  "id": 1158,
+  "fr": "mosquée (f)",
+  "en": [
+   "mosque"
+  ]
+ },
+ {
+  "id": 1159,
+  "fr": "natation (f)",
+  "en": [
+   "swimming"
+  ]
+ },
+ {
+  "id": 1160,
+  "fr": "non-binaire (m, f)",
+  "en": [
+   "non-binary"
+  ]
+ },
+ {
+  "id": 1161,
+  "fr": "PACS (m)",
+  "en": [
+   "civil partnership"
+  ]
+ },
+ {
+  "id": 1162,
+  "fr": "parce que/qu'",
+  "en": [
+   "because"
+  ]
+ },
+ {
+  "id": 1163,
+  "fr": "paresseux (m)",
+  "en": [
+   "lazy"
+  ]
+ },
+ {
+  "id": 1164,
+  "fr": "passe-temps (m)",
+  "en": [
+   "hobby"
+  ]
+ },
+ {
+  "id": 1165,
+  "fr": "passionnant (m)",
+  "en": [
+   "exciting, thrilling"
+  ]
+ },
+ {
+  "id": 1166,
+  "fr": "petit-déjeuner (m)",
+  "en": [
+   "breakfast"
+  ]
+ },
+ {
+  "id": 1167,
+  "fr": "piscine (f)",
+  "en": [
+   "swimming pool"
+  ]
+ },
+ {
+  "id": 1168,
+  "fr": "polluer",
+  "en": [
+   "(to) pollute"
+  ]
+ },
+ {
+  "id": 1169,
+  "fr": "poubelle (f)",
+  "en": [
+   "rubbish bin"
+  ]
+ },
+ {
+  "id": 1170,
+  "fr": "promenade (f)",
+  "en": [
+   "walk"
+  ]
+ },
+ {
+  "id": 1171,
+  "fr": "queer (m, f)",
+  "en": [
+   "queer"
+  ]
+ },
+ {
+  "id": 1172,
+  "fr": "réchauffement (m)",
+  "en": [
+   "warming"
+  ]
+ },
+ {
+  "id": 1173,
+  "fr": "récré(ation) (f)",
+  "en": [
+   "break (time)"
+  ]
+ },
+ {
+  "id": 1174,
+  "fr": "recyclage (m)",
+  "en": [
+   "recycling"
+  ]
+ },
+ {
+  "id": 1175,
+  "fr": "recycler",
+  "en": [
+   "(to) recycle"
+  ]
+ },
+ {
+  "id": 1176,
+  "fr": "se relaxer",
+  "en": [
+   "(to) relax"
+  ]
+ },
+ {
+  "id": 1177,
+  "fr": "selfie (m)",
+  "en": [
+   "selfie"
+  ]
+ },
+ {
+  "id": 1178,
+  "fr": "shopping (m)",
+  "en": [
+   "shopping"
+  ]
+ },
+ {
+  "id": 1179,
+  "fr": "SMS (m)",
+  "en": [
+   "SMS"
+  ]
+ },
+ {
+  "id": 1180,
+  "fr": "streaming (m)",
+  "en": [
+   "streaming"
+  ]
+ },
+ {
+  "id": 1181,
+  "fr": "stylo (m)",
+  "en": [
+   "pen"
+  ]
+ },
+ {
+  "id": 1182,
+  "fr": "supermarché (m)",
+  "en": [
+   "supermarket"
+  ]
+ },
+ {
+  "id": 1183,
+  "fr": "synagogue (f)",
+  "en": [
+   "synagogue"
+  ]
+ },
+ {
+  "id": 1184,
+  "fr": "télécharger",
+  "en": [
+   "(to) download"
+  ]
+ },
+ {
+  "id": 1185,
+  "fr": "transgenre (m, f)",
+  "en": [
+   "trans"
+  ]
+ },
+ {
+  "id": 1186,
+  "fr": "vapoter",
+  "en": [
+   "(to) vape"
+  ]
+ },
+ {
+  "id": 1187,
+  "fr": "végan (m)",
+  "en": [
+   "vegan"
+  ]
+ },
+ {
+  "id": 1188,
+  "fr": "végétarien (m)",
+  "en": [
+   "vegetarian"
+  ]
+ },
+ {
+  "id": 1189,
+  "fr": "il y a; il y avait; il y aura",
+  "en": [
+   "there is, ago"
+  ]
+ },
+ {
+  "id": 1190,
+  "fr": "à cause de",
+  "en": [
+   "b because of",
+   "because of"
+  ]
+ },
+ {
+  "id": 1191,
+  "fr": "à gauche",
+  "en": [
+   "on the left"
+  ]
+ },
+ {
+  "id": 1192,
+  "fr": "au revoir",
+  "en": [
+   "goodbye"
+  ]
+ },
+ {
+  "id": 1193,
+  "fr": "aussi…que/qu'",
+  "en": [
+   "as…as"
+  ]
+ },
+ {
+  "id": 1194,
+  "fr": "ça m'est égal",
+  "en": [
+   "I'm not bothered"
+  ]
+ },
+ {
+  "id": 1195,
+  "fr": "ça va/ça va?",
+  "en": [
+   "it's fine, it's OK"
+  ]
+ },
+ {
+  "id": 1196,
+  "fr": "en ce moment",
+  "en": [
+   "at the moment"
+  ]
+ },
+ {
+  "id": 1197,
+  "fr": "en retard",
+  "en": [
+   "late"
+  ]
+ },
+ {
+  "id": 1198,
+  "fr": "est-ce que/est-ce qu'?",
+  "en": [
+   "questioning device"
+  ]
+ },
+ {
+  "id": 1199,
+  "fr": "feu d'artifice",
+  "en": [
+   "firework display"
+  ]
+ },
+ {
+  "id": 1200,
+  "fr": "il est + time",
+  "en": [
+   "it is/it's + time"
+  ]
+ },
+ {
+  "id": 1201,
+  "fr": "il fait (beau)",
+  "en": [
+   "it is/it's (nice)"
+  ]
+ },
+ {
+  "id": 1202,
+  "fr": "il faut + infinitive",
+  "en": [
+   "it is/it's necessary + verb, must + verb"
+  ]
+ },
+ {
+  "id": 1203,
+  "fr": "il pleut",
+  "en": [
+   "it rains"
+  ]
+ },
+ {
+  "id": 1204,
+  "fr": "mariage du m ê",
+  "en": [
+   "me sexe same sex marriage"
+  ]
+ },
+ {
+  "id": 1205,
+  "fr": "par contre",
+  "en": [
+   "on the other hand"
+  ]
+ },
+ {
+  "id": 1206,
+  "fr": "s'il te plaît/s'il vous plaît",
+  "en": [
+   "please (informal)/please (formal)"
+  ]
+ },
+ {
+  "id": 1207,
+  "fr": "tout le monde",
+  "en": [
+   "everyone, everybody"
+  ]
+ },
+ {
+  "id": 1208,
+  "fr": "Fête Nationale (f)",
+  "en": [
+   "Bastille Day, French national holiday"
+  ]
+ },
+ {
+  "id": 1209,
+  "fr": "Pyrénées (fpl)",
+  "en": [
+   "the Pyrenees"
+  ]
+ },
+ {
+  "id": 1210,
+  "fr": "Méditerranée (f)",
+  "en": [
+   "the Mediterranean"
+  ]
+ },
+ {
+  "id": 1211,
+  "fr": "Aïd (m)",
+  "en": [
+   "Eid"
+  ]
+ },
+ {
+  "id": 1212,
+  "fr": "Alpes (fpl)",
+  "en": [
+   "Alps"
+  ]
+ },
+ {
+  "id": 1213,
+  "fr": "baccalauréat/bac (m)",
+  "en": [
+   "high school final exam (like A levels)"
+  ]
+ },
+ {
+  "id": 1214,
+  "fr": "Belgique (f)",
+  "en": [
+   "Belgium"
+  ]
+ },
+ {
+  "id": 1215,
+  "fr": "Canada (m)",
+  "en": [
+   "Canada"
+  ]
+ },
+ {
+  "id": 1216,
+  "fr": "France (f)",
+  "en": [
+   "France"
+  ]
+ },
+ {
+  "id": 1217,
+  "fr": "La Réunion (f)",
+  "en": [
+   "Reunion Island"
+  ]
+ },
+ {
+  "id": 1218,
+  "fr": "le Tour de France (m)",
+  "en": [
+   "Tour de France"
+  ]
+ },
+ {
+  "id": 1219,
+  "fr": "Manche (f)",
+  "en": [
+   "English Channel"
+  ]
+ },
+ {
+  "id": 1220,
+  "fr": "Maroc (m)",
+  "en": [
+   "Morocco"
+  ]
+ },
+ {
+  "id": 1221,
+  "fr": "Noël (m)",
+  "en": [
+   "Christmas"
+  ]
+ },
+ {
+  "id": 1222,
+  "fr": "Pâques (m)",
+  "en": [
+   "Easter"
+  ]
+ },
+ {
+  "id": 1223,
+  "fr": "Paris (m)",
+  "en": [
+   "Paris"
+  ]
+ },
+ {
+  "id": 1224,
+  "fr": "Québec (m)",
+  "en": [
+   "Quebec"
+  ]
+ },
+ {
+  "id": 1225,
+  "fr": "Saint Valentin (f)",
+  "en": [
+   "Valentine's Day"
+  ]
+ },
+ {
+  "id": 1226,
+  "fr": "Sénégal (m)",
+  "en": [
+   "Senegal"
+  ]
+ },
+ {
+  "id": 1227,
+  "fr": "Suisse (m, f)",
+  "en": [
+   "Switzerland",
+   "Swiss"
+  ]
+ },
+ {
+  "id": 1228,
+  "fr": "serais",
+  "en": [
+   "would be"
+  ]
+ },
+ {
+  "id": 1229,
+  "fr": "serait",
+  "en": [
+   "would be"
+  ]
+ },
+ {
+  "id": 1230,
+  "fr": "serai",
+  "en": [
+   "will be"
+  ]
+ },
+ {
+  "id": 1231,
+  "fr": "seras",
+  "en": [
+   "will be"
+  ]
+ },
+ {
+  "id": 1232,
+  "fr": "sera",
+  "en": [
+   "will be"
+  ]
+ },
+ {
+  "id": 1233,
+  "fr": "Sois…!",
+  "en": [
+   "Be…! (sing informal)"
+  ]
+ },
+ {
+  "id": 1234,
+  "fr": "Soyez…!",
+  "en": [
+   "Be…! (pl, sing formal)"
+  ]
+ },
+ {
+  "id": 1235,
+  "fr": "étant",
+  "en": [
+   "being"
+  ]
+ },
+ {
+  "id": 1236,
+  "fr": "aurais",
+  "en": [
+   "would have"
+  ]
+ },
+ {
+  "id": 1237,
+  "fr": "aurait",
+  "en": [
+   "would have"
+  ]
+ },
+ {
+  "id": 1238,
+  "fr": "aurai",
+  "en": [
+   "will have"
+  ]
+ },
+ {
+  "id": 1239,
+  "fr": "auras",
+  "en": [
+   "will have"
+  ]
+ },
+ {
+  "id": 1240,
+  "fr": "aura",
+  "en": [
+   "will have"
+  ]
+ },
+ {
+  "id": 1241,
+  "fr": "ayant",
+  "en": [
+   "having"
+  ]
+ },
+ {
+  "id": 1242,
+  "fr": "ne… que",
+  "en": [
+   "only, nothing but"
+  ]
+ },
+ {
+  "id": 1243,
+  "fr": "pu",
+  "en": [
+   "was/were able to, could"
+  ]
+ },
+ {
+  "id": 1244,
+  "fr": "ferais",
+  "en": [
+   "would do, would make, would"
+  ]
+ },
+ {
+  "id": 1245,
+  "fr": "ferait",
+  "en": [
+   "would do, would make, would"
+  ]
+ },
+ {
+  "id": 1246,
+  "fr": "ferai",
+  "en": [
+   "will do, will make, will"
+  ]
+ },
+ {
+  "id": 1247,
+  "fr": "feras",
+  "en": [
+   "will do, will make, will"
+  ]
+ },
+ {
+  "id": 1248,
+  "fr": "fera",
+  "en": [
+   "will do, will make, will"
+  ]
+ },
+ {
+  "id": 1249,
+  "fr": "faisant",
+  "en": [
+   "doing"
+  ]
+ },
+ {
+  "id": 1250,
+  "fr": "nous; (à) nous",
+  "en": [
+   "we (subj)"
+  ]
+ },
+ {
+  "id": 1251,
+  "fr": "y",
+  "en": [
+   "there"
+  ]
+ },
+ {
+  "id": 1252,
+  "fr": "elle; (à) elle (f)",
+  "en": [
+   "she, it (subj)"
+  ]
+ },
+ {
+  "id": 1253,
+  "fr": "dû",
+  "en": [
+   "had to"
+  ]
+ },
+ {
+  "id": 1254,
+  "fr": "où",
+  "en": [
+   "where"
+  ]
+ },
+ {
+  "id": 1255,
+  "fr": "vous; (à) vous",
+  "en": [
+   "you (pl, formal) (subj)"
+  ]
+ },
+ {
+  "id": 1256,
+  "fr": "irais",
+  "en": [
+   "would go"
+  ]
+ },
+ {
+  "id": 1257,
+  "fr": "irait",
+  "en": [
+   "would go"
+  ]
+ },
+ {
+  "id": 1258,
+  "fr": "irai",
+  "en": [
+   "will go"
+  ]
+ },
+ {
+  "id": 1259,
+  "fr": "iras",
+  "en": [
+   "will go"
+  ]
+ },
+ {
+  "id": 1260,
+  "fr": "ira",
+  "en": [
+   "will go"
+  ]
+ },
+ {
+  "id": 1261,
+  "fr": "cela",
+  "en": [
+   "that, it [formal]"
+  ]
+ },
+ {
+  "id": 1262,
+  "fr": "voulu",
+  "en": [
+   "wanted"
+  ]
+ },
+ {
+  "id": 1263,
+  "fr": "ne… aucun(e) (m)",
+  "en": [
+   "no, not one, not any"
+  ]
+ },
+ {
+  "id": 1264,
+  "fr": "lui; (à) lui (m, f)",
+  "en": [
+   "(to) him, (to) her, (to) it (indirect obj)"
+  ]
+ },
+ {
+  "id": 1265,
+  "fr": "su",
+  "en": [
+   "knew (how to), could"
+  ]
+ },
+ {
+  "id": 1266,
+  "fr": "personne ne",
+  "en": [
+   "nobody (subj)"
+  ]
+ },
+ {
+  "id": 1267,
+  "fr": "rendre; se rendre",
+  "en": [
+   "(to) return, give back"
+  ]
+ },
+ {
+  "id": 1268,
+  "fr": "depuis",
+  "en": [
+   "for, since"
+  ]
+ },
+ {
+  "id": 1269,
+  "fr": "tenir",
+  "en": [
+   "(to) hold"
+  ]
+ },
+ {
+  "id": 1270,
+  "fr": "cas (m)",
+  "en": [
+   "case, scenario"
+  ]
+ },
+ {
+  "id": 1271,
+  "fr": "permettre (à … de + infinitive)",
+  "en": [
+   "(to) allow (someone + verb), allowing (someone + verb)"
+  ]
+ },
+ {
+  "id": 1272,
+  "fr": "permis (à … de + infinitive)",
+  "en": [
+   "allowed, permitted (someone + verb)"
+  ]
+ },
+ {
+  "id": 1273,
+  "fr": "occuper; s'occuper de + noun",
+  "en": [
+   "(to) fill, keep busy"
+  ]
+ },
+ {
+  "id": 1274,
+  "fr": "(à) eux (m, mixed gender)",
+  "en": [
+   "(to) them (emph)"
+  ]
+ },
+ {
+  "id": 1275,
+  "fr": "rien ne",
+  "en": [
+   "nothing (subj)"
+  ]
+ },
+ {
+  "id": 1276,
+  "fr": "effet (m)",
+  "en": [
+   "effect"
+  ]
+ },
+ {
+  "id": 1277,
+  "fr": "sembler",
+  "en": [
+   "(to) seem"
+  ]
+ },
+ {
+  "id": 1278,
+  "fr": "vers",
+  "en": [
+   "towards"
+  ]
+ },
+ {
+  "id": 1279,
+  "fr": "dès",
+  "en": [
+   "from, as soon as"
+  ]
+ },
+ {
+  "id": 1280,
+  "fr": "rapport (m)",
+  "en": [
+   "relationship, report"
+  ]
+ },
+ {
+  "id": 1281,
+  "fr": "laisser",
+  "en": [
+   "(to) leave, (to) let"
+  ]
+ },
+ {
+  "id": 1282,
+  "fr": "vis",
+  "en": [
+   "live"
+  ]
+ },
+ {
+  "id": 1283,
+  "fr": "vit",
+  "en": [
+   "lives"
+  ]
+ },
+ {
+  "id": 1284,
+  "fr": "vécu",
+  "en": [
+   "lived"
+  ]
+ },
+ {
+  "id": 1285,
+  "fr": "service (m)",
+  "en": [
+   "service"
+  ]
+ },
+ {
+  "id": 1286,
+  "fr": "ministre (m, f)",
+  "en": [
+   "minister"
+  ]
+ },
+ {
+  "id": 1287,
+  "fr": "rappeler; se rappeler",
+  "en": [
+   "to call back"
+  ]
+ },
+ {
+  "id": 1288,
+  "fr": "présenter",
+  "en": [
+   "(to) present, show"
+  ]
+ },
+ {
+  "id": 1289,
+  "fr": "le mieux",
+  "en": [
+   "(the) best"
+  ]
+ },
+ {
+  "id": 1290,
+  "fr": "poser",
+  "en": [
+   "(to) put, ask"
+  ]
+ },
+ {
+  "id": 1291,
+  "fr": "reconnaître",
+  "en": [
+   "(to) recognise"
+  ]
+ },
+ {
+  "id": 1292,
+  "fr": "offrir à …",
+  "en": [
+   "(to) give someone, offer someone"
+  ]
+ },
+ {
+  "id": 1293,
+  "fr": "toucher",
+  "en": [
+   "(to) touch"
+  ]
+ },
+ {
+  "id": 1294,
+  "fr": "compte (m)",
+  "en": [
+   "account, count"
+  ]
+ },
+ {
+  "id": 1295,
+  "fr": "économique (m, f)",
+  "en": [
+   "economic"
+  ]
+ },
+ {
+  "id": 1296,
+  "fr": "guerre (f)",
+  "en": [
+   "war"
+  ]
+ },
+ {
+  "id": 1297,
+  "fr": "loi (f)",
+  "en": [
+   "law"
+  ]
+ },
+ {
+  "id": 1298,
+  "fr": "refuser (de + infinitive)",
+  "en": [
+   "(to) refuse (+ verb)"
+  ]
+ },
+ {
+  "id": 1299,
+  "fr": "plutôt",
+  "en": [
+   "rather"
+  ]
+ },
+ {
+  "id": 1300,
+  "fr": "condition (f)",
+  "en": [
+   "condition"
+  ]
+ },
+ {
+  "id": 1301,
+  "fr": "humain (m)",
+  "en": [
+   "human"
+  ]
+ },
+ {
+  "id": 1302,
+  "fr": "représenter",
+  "en": [
+   "(to) represent"
+  ]
+ },
+ {
+  "id": 1303,
+  "fr": "empêcher (… de + infinitive)",
+  "en": [
+   "(to) prevent (someone from + verb)"
+  ]
+ },
+ {
+  "id": 1304,
+  "fr": "manière (f)",
+  "en": [
+   "manner, way"
+  ]
+ },
+ {
+  "id": 1305,
+  "fr": "mener",
+  "en": [
+   "(to) lead"
+  ]
+ },
+ {
+  "id": 1306,
+  "fr": "détail (m)",
+  "en": [
+   "detail"
+  ]
+ },
+ {
+  "id": 1307,
+  "fr": "appartenir",
+  "en": [
+   "(to) belong"
+  ]
+ },
+ {
+  "id": 1308,
+  "fr": "risquer (de + infinitive)",
+  "en": [
+   "(to) risk (+ verb)"
+  ]
+ },
+ {
+  "id": 1309,
+  "fr": "chacun",
+  "en": [
+   "each person"
+  ]
+ },
+ {
+  "id": 1310,
+  "fr": "concerner",
+  "en": [
+   "(to) affect, concern, relate to"
+  ]
+ },
+ {
+  "id": 1311,
+  "fr": "état (m)",
+  "en": [
+   "state"
+  ]
+ },
+ {
+  "id": 1312,
+  "fr": "obtenir",
+  "en": [
+   "(to) get, obtain"
+  ]
+ },
+ {
+  "id": 1313,
+  "fr": "sujet (m)",
+  "en": [
+   "subject, topic"
+  ]
+ },
+ {
+  "id": 1314,
+  "fr": "relation (f)",
+  "en": [
+   "relationship"
+  ]
+ },
+ {
+  "id": 1315,
+  "fr": "recherche (f)",
+  "en": [
+   "research, search"
+  ]
+ },
+ {
+  "id": 1316,
+  "fr": "ajouter",
+  "en": [
+   "(to) add"
+  ]
+ },
+ {
+  "id": 1317,
+  "fr": "ailleurs",
+  "en": [
+   "elsewhere, somewhere else"
+  ]
+ },
+ {
+  "id": 1318,
+  "fr": "reste (m)",
+  "en": [
+   "rest"
+  ]
+ },
+ {
+  "id": 1319,
+  "fr": "début (m)",
+  "en": [
+   "beginning"
+  ]
+ },
+ {
+  "id": 1320,
+  "fr": "nombreux (m)",
+  "en": [
+   "many, numerous, plentiful"
+  ]
+ },
+ {
+  "id": 1321,
+  "fr": "produire",
+  "en": [
+   "(to) produce, make"
+  ]
+ },
+ {
+  "id": 1322,
+  "fr": "rôle (m)",
+  "en": [
+   "role"
+  ]
+ },
+ {
+  "id": 1323,
+  "fr": "position (f)",
+  "en": [
+   "position"
+  ]
+ },
+ {
+  "id": 1324,
+  "fr": "développement (m)",
+  "en": [
+   "development"
+  ]
+ },
+ {
+  "id": 1325,
+  "fr": "défendre",
+  "en": [
+   "(to) defend, stand up for, forbid"
+  ]
+ },
+ {
+  "id": 1326,
+  "fr": "cheffe (f)",
+  "en": [
+   "boss, cook"
+  ]
+ },
+ {
+  "id": 1327,
+  "fr": "économie (f)",
+  "en": [
+   "economy"
+  ]
+ },
+ {
+  "id": 1328,
+  "fr": "parmi",
+  "en": [
+   "among"
+  ]
+ },
+ {
+  "id": 1329,
+  "fr": "ancien (m)",
+  "en": [
+   "former, ancient"
+  ]
+ },
+ {
+  "id": 1330,
+  "fr": "titre (m)",
+  "en": [
+   "title"
+  ]
+ },
+ {
+  "id": 1331,
+  "fr": "objet (m)",
+  "en": [
+   "object, subject line"
+  ]
+ },
+ {
+  "id": 1332,
+  "fr": "unique (m, f)",
+  "en": [
+   "unique"
+  ]
+ },
+ {
+  "id": 1333,
+  "fr": "souhaiter",
+  "en": [
+   "(to) wish"
+  ]
+ },
+ {
+  "id": 1334,
+  "fr": "réaliser",
+  "en": [
+   "(to) realise, achieve"
+  ]
+ },
+ {
+  "id": 1335,
+  "fr": "voix (f)",
+  "en": [
+   "voice"
+  ]
+ },
+ {
+  "id": 1336,
+  "fr": "plupart (de) (f)",
+  "en": [
+   "most, the majority (of)"
+  ]
+ },
+ {
+  "id": 1337,
+  "fr": "notamment",
+  "en": [
+   "notably"
+  ]
+ },
+ {
+  "id": 1338,
+  "fr": "type (m)",
+  "en": [
+   "type, guy"
+  ]
+ },
+ {
+  "id": 1339,
+  "fr": "étude (f)",
+  "en": [
+   "study"
+  ]
+ },
+ {
+  "id": 1340,
+  "fr": "remplacer (par + noun)",
+  "en": [
+   "(to) replace (with + noun)"
+  ]
+ },
+ {
+  "id": 1341,
+  "fr": "entier (m)",
+  "en": [
+   "whole, full"
+  ]
+ },
+ {
+  "id": 1342,
+  "fr": "principal (m)",
+  "en": [
+   "main"
+  ]
+ },
+ {
+  "id": 1343,
+  "fr": "pourtant",
+  "en": [
+   "yet, nonetheless, nevertheless"
+  ]
+ },
+ {
+  "id": 1344,
+  "fr": "époque (f)",
+  "en": [
+   "era, period, time"
+  ]
+ },
+ {
+  "id": 1345,
+  "fr": "œil (m)",
+  "en": [
+   "eye"
+  ]
+ },
+ {
+  "id": 1346,
+  "fr": "milieu (m)",
+  "en": [
+   "middle"
+  ]
+ },
+ {
+  "id": 1347,
+  "fr": "demande (f)",
+  "en": [
+   "request, demand"
+  ]
+ },
+ {
+  "id": 1348,
+  "fr": "disparaître",
+  "en": [
+   "(to) disappear"
+  ]
+ },
+ {
+  "id": 1349,
+  "fr": "accord (m)",
+  "en": [
+   "agreement"
+  ]
+ },
+ {
+  "id": 1350,
+  "fr": "obliger",
+  "en": [
+   "(to) require, force, oblige"
+  ]
+ },
+ {
+  "id": 1351,
+  "fr": "déclarer",
+  "en": [
+   "(to) announce, report"
+  ]
+ },
+ {
+  "id": 1352,
+  "fr": "troisième (f)",
+  "en": [
+   "year 10"
+  ]
+ },
+ {
+  "id": 1353,
+  "fr": "responsable (m, f)",
+  "en": [
+   "responsible"
+  ]
+ },
+ {
+  "id": 1354,
+  "fr": "lancer",
+  "en": [
+   "(to) throw, launch"
+  ]
+ },
+ {
+  "id": 1355,
+  "fr": "limite (f)",
+  "en": [
+   "limit"
+  ]
+ },
+ {
+  "id": 1356,
+  "fr": "objectif (m)",
+  "en": [
+   "objective, aim, goal"
+  ]
+ },
+ {
+  "id": 1357,
+  "fr": "annoncer",
+  "en": [
+   "(to) announce, make public"
+  ]
+ },
+ {
+  "id": 1358,
+  "fr": "lui-même",
+  "en": [
+   "himself"
+  ]
+ },
+ {
+  "id": 1359,
+  "fr": "volonté (f)",
+  "en": [
+   "will"
+  ]
+ },
+ {
+  "id": 1360,
+  "fr": "puisque",
+  "en": [
+   "as, because"
+  ]
+ },
+ {
+  "id": 1361,
+  "fr": "changement (m)",
+  "en": [
+   "change"
+  ]
+ },
+ {
+  "id": 1362,
+  "fr": "garder",
+  "en": [
+   "(to) keep, take care of, look after"
+  ]
+ },
+ {
+  "id": 1363,
+  "fr": "placer; se placer",
+  "en": [
+   "(to) put, place"
+  ]
+ },
+ {
+  "id": 1364,
+  "fr": "sentir; se sentir",
+  "en": [
+   "(to) smell"
+  ]
+ },
+ {
+  "id": 1365,
+  "fr": "esprit (m)",
+  "en": [
+   "mind, spirit"
+  ]
+ },
+ {
+  "id": 1366,
+  "fr": "diriger; se diriger",
+  "en": [
+   "(to) direct, guide"
+  ]
+ },
+ {
+  "id": 1367,
+  "fr": "noter",
+  "en": [
+   "(to) mark, write down, notice"
+  ]
+ },
+ {
+  "id": 1368,
+  "fr": "régime (m)",
+  "en": [
+   "diet"
+  ]
+ },
+ {
+  "id": 1369,
+  "fr": "mondial (m)",
+  "en": [
+   "worldwide, global"
+  ]
+ },
+ {
+  "id": 1370,
+  "fr": "genre (m)",
+  "en": [
+   "type, kind, sort"
+  ]
+ },
+ {
+  "id": 1371,
+  "fr": "communauté (f)",
+  "en": [
+   "community"
+  ]
+ },
+ {
+  "id": 1372,
+  "fr": "c'est-à-dire",
+  "en": [
+   "in other words, that is to say"
+  ]
+ },
+ {
+  "id": 1373,
+  "fr": "appel (m)",
+  "en": [
+   "call"
+  ]
+ },
+ {
+  "id": 1374,
+  "fr": "conseil (m)",
+  "en": [
+   "advice, counsel, council"
+  ]
+ },
+ {
+  "id": 1375,
+  "fr": "soutenir",
+  "en": [
+   "(to) support"
+  ]
+ },
+ {
+  "id": 1376,
+  "fr": "paix (f)",
+  "en": [
+   "peace"
+  ]
+ },
+ {
+  "id": 1377,
+  "fr": "direction (f)",
+  "en": [
+   "direction, management"
+  ]
+ },
+ {
+  "id": 1378,
+  "fr": "manquer",
+  "en": [
+   "(to) fail to catch, be missing, miss"
+  ]
+ },
+ {
+  "id": 1379,
+  "fr": "indiquer",
+  "en": [
+   "(to) indicate, show"
+  ]
+ },
+ {
+  "id": 1380,
+  "fr": "technique (m, f)",
+  "en": [
+   "technical"
+  ]
+ },
+ {
+  "id": 1381,
+  "fr": "autour",
+  "en": [
+   "around"
+  ]
+ },
+ {
+  "id": 1382,
+  "fr": "qualité (f)",
+  "en": [
+   "quality"
+  ]
+ },
+ {
+  "id": 1383,
+  "fr": "voie (f)",
+  "en": [
+   "street, route, way"
+  ]
+ },
+ {
+  "id": 1384,
+  "fr": "livrer",
+  "en": [
+   "(to) deliver"
+  ]
+ },
+ {
+  "id": 1385,
+  "fr": "simplement",
+  "en": [
+   "simply"
+  ]
+ },
+ {
+  "id": 1386,
+  "fr": "conséquence (f)",
+  "en": [
+   "consequence"
+  ]
+ },
+ {
+  "id": 1387,
+  "fr": "contraire (f)",
+  "en": [
+   "opposite, contrary"
+  ]
+ },
+ {
+  "id": 1388,
+  "fr": "débat (m)",
+  "en": [
+   "debate"
+  ]
+ },
+ {
+  "id": 1389,
+  "fr": "profiter de + noun",
+  "en": [
+   "(to) make the most of + noun, enjoy + noun"
+  ]
+ },
+ {
+  "id": 1390,
+  "fr": "production (f)",
+  "en": [
+   "production"
+  ]
+ },
+ {
+  "id": 1391,
+  "fr": "souffrir",
+  "en": [
+   "(to) suffer"
+  ]
+ },
+ {
+  "id": 1392,
+  "fr": "précis (m)",
+  "en": [
+   "precise, accurate"
+  ]
+ },
+ {
+  "id": 1393,
+  "fr": "risque (m)",
+  "en": [
+   "risk"
+  ]
+ },
+ {
+  "id": 1394,
+  "fr": "arme (m)",
+  "en": [
+   "weapon, arms"
+  ]
+ },
+ {
+  "id": 1395,
+  "fr": "amener",
+  "en": [
+   "(to) bring (someone)"
+  ]
+ },
+ {
+  "id": 1396,
+  "fr": "image (f)",
+  "en": [
+   "picture, image"
+  ]
+ },
+ {
+  "id": 1397,
+  "fr": "contrôle (m)",
+  "en": [
+   "test, check, inspection"
+  ]
+ },
+ {
+  "id": 1398,
+  "fr": "réel (m, f)",
+  "en": [
+   "real"
+  ]
+ },
+ {
+  "id": 1399,
+  "fr": "tourner",
+  "en": [
+   "(to) turn, go round"
+  ]
+ },
+ {
+  "id": 1400,
+  "fr": "respecter",
+  "en": [
+   "(to) respect"
+  ]
+ },
+ {
+  "id": 1401,
+  "fr": "admettre",
+  "en": [
+   "(to) admit, confess"
+  ]
+ },
+ {
+  "id": 1402,
+  "fr": "assister",
+  "en": [
+   "(to) assist"
+  ]
+ },
+ {
+  "id": 1403,
+  "fr": "industrie (f)",
+  "en": [
+   "industry"
+  ]
+ },
+ {
+  "id": 1404,
+  "fr": "responsabilité (f)",
+  "en": [
+   "responsibility"
+  ]
+ },
+ {
+  "id": 1405,
+  "fr": "victime (f)",
+  "en": [
+   "victim"
+  ]
+ },
+ {
+  "id": 1406,
+  "fr": "taux (m)",
+  "en": [
+   "rate"
+  ]
+ },
+ {
+  "id": 1407,
+  "fr": "origine (f)",
+  "en": [
+   "origin, source"
+  ]
+ },
+ {
+  "id": 1408,
+  "fr": "accompagner",
+  "en": [
+   "(to) accompany"
+  ]
+ },
+ {
+  "id": 1409,
+  "fr": "actuellement",
+  "en": [
+   "at present, at the moment"
+  ]
+ },
+ {
+  "id": 1410,
+  "fr": "ceci",
+  "en": [
+   "this"
+  ]
+ },
+ {
+  "id": 1411,
+  "fr": "abandonner",
+  "en": [
+   "(to) give up, abandon"
+  ]
+ },
+ {
+  "id": 1412,
+  "fr": "battre; se battre",
+  "en": [
+   "(to) beat, hit"
+  ]
+ },
+ {
+  "id": 1413,
+  "fr": "le pire/la pire/les pires (m/f/pl)",
+  "en": [
+   "the worst"
+  ]
+ },
+ {
+  "id": 1414,
+  "fr": "le pire",
+  "en": [
+   "the worst, the least well"
+  ]
+ },
+ {
+  "id": 1415,
+  "fr": "chiffre (m)",
+  "en": [
+   "figure, number"
+  ]
+ },
+ {
+  "id": 1416,
+  "fr": "divers (m)",
+  "en": [
+   "varied, diverse"
+  ]
+ },
+ {
+  "id": 1417,
+  "fr": "parlement (m)",
+  "en": [
+   "parliament"
+  ]
+ },
+ {
+  "id": 1418,
+  "fr": "lutte (f)",
+  "en": [
+   "struggle, fight, conflict"
+  ]
+ },
+ {
+  "id": 1419,
+  "fr": "air (m)",
+  "en": [
+   "air, appearance"
+  ]
+ },
+ {
+  "id": 1420,
+  "fr": "instant (m)",
+  "en": [
+   "instant, moment"
+  ]
+ },
+ {
+  "id": 1421,
+  "fr": "reposer; se reposer",
+  "en": [
+   "(to) put down"
+  ]
+ },
+ {
+  "id": 1422,
+  "fr": "particulièrement",
+  "en": [
+   "particularly"
+  ]
+ },
+ {
+  "id": 1423,
+  "fr": "commun (m, f)",
+  "en": [
+   "common"
+  ]
+ },
+ {
+  "id": 1424,
+  "fr": "dépendre de",
+  "en": [
+   "(to) depend on + noun, depending on + noun"
+  ]
+ },
+ {
+  "id": 1425,
+  "fr": "scène (f)",
+  "en": [
+   "stage, scene"
+  ]
+ },
+ {
+  "id": 1426,
+  "fr": "secret (m)",
+  "en": [
+   "secret"
+  ]
+ },
+ {
+  "id": 1427,
+  "fr": "secrète (f)",
+  "en": [
+   "secret"
+  ]
+ },
+ {
+  "id": 1428,
+  "fr": "plaisir (m)",
+  "en": [
+   "pleasure"
+  ]
+ },
+ {
+  "id": 1429,
+  "fr": "absence (f)",
+  "en": [
+   "absence"
+  ]
+ },
+ {
+  "id": 1430,
+  "fr": "connaissance (f)",
+  "en": [
+   "knowledge, acquaintance"
+  ]
+ },
+ {
+  "id": 1431,
+  "fr": "souligner",
+  "en": [
+   "(to) underline, stress"
+  ]
+ },
+ {
+  "id": 1432,
+  "fr": "respect (m)",
+  "en": [
+   "respect"
+  ]
+ },
+ {
+  "id": 1433,
+  "fr": "crime (m)",
+  "en": [
+   "crime"
+  ]
+ },
+ {
+  "id": 1434,
+  "fr": "police (f)",
+  "en": [
+   "police"
+  ]
+ },
+ {
+  "id": 1435,
+  "fr": "coût (m)",
+  "en": [
+   "cost"
+  ]
+ },
+ {
+  "id": 1436,
+  "fr": "formation (f)",
+  "en": [
+   "training"
+  ]
+ },
+ {
+  "id": 1437,
+  "fr": "attitude (f)",
+  "en": [
+   "attitude"
+  ]
+ },
+ {
+  "id": 1438,
+  "fr": "série (f)",
+  "en": [
+   "series"
+  ]
+ },
+ {
+  "id": 1439,
+  "fr": "direct (m)",
+  "en": [
+   "direct"
+  ]
+ },
+ {
+  "id": 1440,
+  "fr": "champ (m)",
+  "en": [
+   "field, realm"
+  ]
+ },
+ {
+  "id": 1441,
+  "fr": "concentrer",
+  "en": [
+   "(to) concentrate"
+  ]
+ },
+ {
+  "id": 1442,
+  "fr": "exactement",
+  "en": [
+   "exactly"
+  ]
+ },
+ {
+  "id": 1443,
+  "fr": "province (f)",
+  "en": [
+   "province"
+  ]
+ },
+ {
+  "id": 1444,
+  "fr": "élection (f)",
+  "en": [
+   "election"
+  ]
+ },
+ {
+  "id": 1445,
+  "fr": "conflit (m)",
+  "en": [
+   "conflict"
+  ]
+ },
+ {
+  "id": 1446,
+  "fr": "enquête (f)",
+  "en": [
+   "survey, investigation"
+  ]
+ },
+ {
+  "id": 1447,
+  "fr": "terrain (m)",
+  "en": [
+   "ground, terrain"
+  ]
+ },
+ {
+  "id": 1448,
+  "fr": "remarquer",
+  "en": [
+   "(to) remark, notice"
+  ]
+ },
+ {
+  "id": 1449,
+  "fr": "lien (m)",
+  "en": [
+   "link, bond"
+  ]
+ },
+ {
+  "id": 1450,
+  "fr": "directement",
+  "en": [
+   "directly"
+  ]
+ },
+ {
+  "id": 1451,
+  "fr": "critique (f)",
+  "en": [
+   "criticism, critic"
+  ]
+ },
+ {
+  "id": 1452,
+  "fr": "définir",
+  "en": [
+   "(to) define, defining"
+  ]
+ },
+ {
+  "id": 1453,
+  "fr": "mémoire (f)",
+  "en": [
+   "memory"
+  ]
+ },
+ {
+  "id": 1454,
+  "fr": "nécessité (f)",
+  "en": [
+   "necessity, need"
+  ]
+ },
+ {
+  "id": 1455,
+  "fr": "commerce (m)",
+  "en": [
+   "trade, commerce"
+  ]
+ },
+ {
+  "id": 1456,
+  "fr": "attente (f)",
+  "en": [
+   "wait"
+  ]
+ },
+ {
+  "id": 1457,
+  "fr": "papier (m)",
+  "en": [
+   "paper"
+  ]
+ },
+ {
+  "id": 1458,
+  "fr": "protection (f)",
+  "en": [
+   "protection"
+  ]
+ },
+ {
+  "id": 1459,
+  "fr": "indépendant (m)",
+  "en": [
+   "independent"
+  ]
+ },
+ {
+  "id": 1460,
+  "fr": "association (f)",
+  "en": [
+   "association"
+  ]
+ },
+ {
+  "id": 1461,
+  "fr": "commander",
+  "en": [
+   "(to) order"
+  ]
+ },
+ {
+  "id": 1462,
+  "fr": "complète (f)",
+  "en": [
+   "full, complete"
+  ]
+ },
+ {
+  "id": 1463,
+  "fr": "manifester",
+  "en": [
+   "(to) protest, demonstrate"
+  ]
+ },
+ {
+  "id": 1464,
+  "fr": "conseiller (à … de + infinitive)",
+  "en": [
+   "(to) advise, recommend (to someone + verb)"
+  ]
+ },
+ {
+  "id": 1465,
+  "fr": "presse (f)",
+  "en": [
+   "press"
+  ]
+ },
+ {
+  "id": 1466,
+  "fr": "majorité (f)",
+  "en": [
+   "majority"
+  ]
+ },
+ {
+  "id": 1467,
+  "fr": "central (m)",
+  "en": [
+   "central"
+  ]
+ },
+ {
+  "id": 1468,
+  "fr": "officiel (m)",
+  "en": [
+   "official"
+  ]
+ },
+ {
+  "id": 1469,
+  "fr": "document (m)",
+  "en": [
+   "document"
+  ]
+ },
+ {
+  "id": 1470,
+  "fr": "professionnel (m)",
+  "en": [
+   "professional"
+  ]
+ },
+ {
+  "id": 1471,
+  "fr": "inscrire; s'inscrire à + noun",
+  "en": [
+   "(to) write down"
+  ]
+ },
+ {
+  "id": 1472,
+  "fr": "concurrence (f)",
+  "en": [
+   "competition"
+  ]
+ },
+ {
+  "id": 1473,
+  "fr": "absolument",
+  "en": [
+   "absolutely"
+  ]
+ },
+ {
+  "id": 1474,
+  "fr": "complètement",
+  "en": [
+   "completely"
+  ]
+ },
+ {
+  "id": 1475,
+  "fr": "contribuer",
+  "en": [
+   "(to) contribute"
+  ]
+ },
+ {
+  "id": 1476,
+  "fr": "attaquer",
+  "en": [
+   "(to) attack"
+  ]
+ },
+ {
+  "id": 1477,
+  "fr": "autrement",
+  "en": [
+   "differently, another way"
+  ]
+ },
+ {
+  "id": 1478,
+  "fr": "lourd (m)",
+  "en": [
+   "heavy"
+  ]
+ },
+ {
+  "id": 1479,
+  "fr": "république (f)",
+  "en": [
+   "republic"
+  ]
+ },
+ {
+  "id": 1480,
+  "fr": "lutter",
+  "en": [
+   "(to) fight, struggle"
+  ]
+ },
+ {
+  "id": 1481,
+  "fr": "contenir",
+  "en": [
+   "(to) contain, include"
+  ]
+ },
+ {
+  "id": 1482,
+  "fr": "échec (m)",
+  "en": [
+   "failure"
+  ]
+ },
+ {
+  "id": 1483,
+  "fr": "transformer (en + noun)",
+  "en": [
+   "(to) transform (into + noun)"
+  ]
+ },
+ {
+  "id": 1484,
+  "fr": "renvoyer",
+  "en": [
+   "(to) send back, resend"
+  ]
+ },
+ {
+  "id": 1485,
+  "fr": "espèce (f)",
+  "en": [
+   "species"
+  ]
+ },
+ {
+  "id": 1486,
+  "fr": "réagir",
+  "en": [
+   "(to) react"
+  ]
+ },
+ {
+  "id": 1487,
+  "fr": "réfléchir (à + noun)",
+  "en": [
+   "(to) reflect (on), think (about)"
+  ]
+ },
+ {
+  "id": 1488,
+  "fr": "apprécier",
+  "en": [
+   "(to) appreciate, like"
+  ]
+ },
+ {
+  "id": 1489,
+  "fr": "sensible (m, f)",
+  "en": [
+   "sensitive"
+  ]
+ },
+ {
+  "id": 1490,
+  "fr": "vitesse (f)",
+  "en": [
+   "speed"
+  ]
+ },
+ {
+  "id": 1491,
+  "fr": "contrôler",
+  "en": [
+   "(to) check, inspect, control"
+  ]
+ },
+ {
+  "id": 1492,
+  "fr": "certainement",
+  "en": [
+   "certainly"
+  ]
+ },
+ {
+  "id": 1493,
+  "fr": "puissance (f)",
+  "en": [
+   "power"
+  ]
+ },
+ {
+  "id": 1494,
+  "fr": "perte (f)",
+  "en": [
+   "loss"
+  ]
+ },
+ {
+  "id": 1495,
+  "fr": "libéral (m)",
+  "en": [
+   "liberal"
+  ]
+ },
+ {
+  "id": 1496,
+  "fr": "citoyen (m)",
+  "en": [
+   "citizen"
+  ]
+ },
+ {
+  "id": 1497,
+  "fr": "établissement (m)",
+  "en": [
+   "establishment, organisation"
+  ]
+ },
+ {
+  "id": 1498,
+  "fr": "causer",
+  "en": [
+   "(to) cause"
+  ]
+ },
+ {
+  "id": 1499,
+  "fr": "soldat (m)",
+  "en": [
+   "soldier"
+  ]
+ },
+ {
+  "id": 1500,
+  "fr": "traitement (m)",
+  "en": [
+   "treatment"
+  ]
+ },
+ {
+  "id": 1501,
+  "fr": "individu (m)",
+  "en": [
+   "individual"
+  ]
+ },
+ {
+  "id": 1502,
+  "fr": "mériter (de + infinitive); se mériter",
+  "en": [
+   "(to) deserve (+ verb)"
+  ]
+ },
+ {
+  "id": 1503,
+  "fr": "sang (m)",
+  "en": [
+   "blood"
+  ]
+ },
+ {
+  "id": 1504,
+  "fr": "nucléaire (m, f)",
+  "en": [
+   "nuclear"
+  ]
+ },
+ {
+  "id": 1505,
+  "fr": "vif (m)",
+  "en": [
+   "lively"
+  ]
+ },
+ {
+  "id": 1506,
+  "fr": "exact (m)",
+  "en": [
+   "exact, correct"
+  ]
+ },
+ {
+  "id": 1507,
+  "fr": "étape (f)",
+  "en": [
+   "stage, step"
+  ]
+ },
+ {
+  "id": 1508,
+  "fr": "parfaitement",
+  "en": [
+   "perfectly"
+  ]
+ },
+ {
+  "id": 1509,
+  "fr": "distribuer",
+  "en": [
+   "(to) hand out, give out"
+  ]
+ },
+ {
+  "id": 1510,
+  "fr": "global (m)",
+  "en": [
+   "global"
+  ]
+ },
+ {
+  "id": 1511,
+  "fr": "règlement (m)",
+  "en": [
+   "rule, regulation"
+  ]
+ },
+ {
+  "id": 1512,
+  "fr": "art (m)",
+  "en": [
+   "art"
+  ]
+ },
+ {
+  "id": 1513,
+  "fr": "frontière (f)",
+  "en": [
+   "border"
+  ]
+ },
+ {
+  "id": 1514,
+  "fr": "promesse (f)",
+  "en": [
+   "promise"
+  ]
+ },
+ {
+  "id": 1515,
+  "fr": "avocat (m)",
+  "en": [
+   "lawyer"
+  ]
+ },
+ {
+  "id": 1516,
+  "fr": "vivant (m)",
+  "en": [
+   "alive, living"
+  ]
+ },
+ {
+  "id": 1517,
+  "fr": "soutien (m)",
+  "en": [
+   "support"
+  ]
+ },
+ {
+  "id": 1518,
+  "fr": "prévenir",
+  "en": [
+   "(to) let know, warn"
+  ]
+ },
+ {
+  "id": 1519,
+  "fr": "sauver; se sauver",
+  "en": [
+   "(to) rescue, save"
+  ]
+ },
+ {
+  "id": 1520,
+  "fr": "remercier",
+  "en": [
+   "(to) thank"
+  ]
+ },
+ {
+  "id": 1521,
+  "fr": "puissant (m)",
+  "en": [
+   "powerful"
+  ]
+ },
+ {
+  "id": 1522,
+  "fr": "rare (m, f)",
+  "en": [
+   "rare"
+  ]
+ },
+ {
+  "id": 1523,
+  "fr": "impôt (m)",
+  "en": [
+   "tax"
+  ]
+ },
+ {
+  "id": 1524,
+  "fr": "efficace (m, f)",
+  "en": [
+   "efficient, effective"
+  ]
+ },
+ {
+  "id": 1525,
+  "fr": "cité (f)",
+  "en": [
+   "council estate"
+  ]
+ },
+ {
+  "id": 1526,
+  "fr": "libération (f)",
+  "en": [
+   "liberation"
+  ]
+ },
+ {
+  "id": 1527,
+  "fr": "nourrir",
+  "en": [
+   "(to) feed"
+  ]
+ },
+ {
+  "id": 1528,
+  "fr": "échelle (f)",
+  "en": [
+   "ladder, scale"
+  ]
+ },
+ {
+  "id": 1529,
+  "fr": "pratiquer",
+  "en": [
+   "(to) do, play, practise (a language)"
+  ]
+ },
+ {
+  "id": 1530,
+  "fr": "pensée (f)",
+  "en": [
+   "thought"
+  ]
+ },
+ {
+  "id": 1531,
+  "fr": "extrême",
+  "en": [
+   "extreme"
+  ]
+ },
+ {
+  "id": 1532,
+  "fr": "bénéficier de + noun",
+  "en": [
+   "(to) get, receive, benefit from + noun"
+  ]
+ },
+ {
+  "id": 1533,
+  "fr": "retard (m)",
+  "en": [
+   "delay"
+  ]
+ },
+ {
+  "id": 1534,
+  "fr": "démocratie (f)",
+  "en": [
+   "democracy"
+  ]
+ },
+ {
+  "id": 1535,
+  "fr": "silence (m)",
+  "en": [
+   "silence"
+  ]
+ },
+ {
+  "id": 1536,
+  "fr": "décevoir",
+  "en": [
+   "(to) disappoint"
+  ]
+ },
+ {
+  "id": 1537,
+  "fr": "déçois",
+  "en": [
+   "disappoint"
+  ]
+ },
+ {
+  "id": 1538,
+  "fr": "déçoit",
+  "en": [
+   "disappoints"
+  ]
+ },
+ {
+  "id": 1539,
+  "fr": "déçu",
+  "en": [
+   "disappointed"
+  ]
+ },
+ {
+  "id": 1540,
+  "fr": "bataille (f)",
+  "en": [
+   "battle"
+  ]
+ },
+ {
+  "id": 1541,
+  "fr": "hôpitaux (mpl)",
+  "en": [
+   "hospitals"
+  ]
+ },
+ {
+  "id": 1542,
+  "fr": "inspirer; s'inspirer de + noun",
+  "en": [
+   "(to) inspire"
+  ]
+ },
+ {
+  "id": 1543,
+  "fr": "entièrement",
+  "en": [
+   "entirely, completely"
+  ]
+ },
+ {
+  "id": 1544,
+  "fr": "chapitre (m)",
+  "en": [
+   "chapter"
+  ]
+ },
+ {
+  "id": 1545,
+  "fr": "ordinaire (m, f)",
+  "en": [
+   "ordinary"
+  ]
+ },
+ {
+  "id": 1546,
+  "fr": "évidemment",
+  "en": [
+   "obviously"
+  ]
+ },
+ {
+  "id": 1547,
+  "fr": "marque (f)",
+  "en": [
+   "brand, mark"
+  ]
+ },
+ {
+  "id": 1548,
+  "fr": "utilisation (f)",
+  "en": [
+   "use"
+  ]
+ },
+ {
+  "id": 1549,
+  "fr": "évolution (f)",
+  "en": [
+   "evolution"
+  ]
+ },
+ {
+  "id": 1550,
+  "fr": "gérer",
+  "en": [
+   "(to) manage, handle, deal with"
+  ]
+ },
+ {
+  "id": 1551,
+  "fr": "asseoir; s'asseoir",
+  "en": [
+   "(to) sit"
+  ]
+ },
+ {
+  "id": 1552,
+  "fr": "assieds/assois; m'assieds/m'assois",
+  "en": [
+   "sit"
+  ]
+ },
+ {
+  "id": 1553,
+  "fr": "assied/assoit; s'assied/s'assoit",
+  "en": [
+   "sits"
+  ]
+ },
+ {
+  "id": 1554,
+  "fr": "assis; s'assis",
+  "en": [
+   "sat"
+  ]
+ },
+ {
+  "id": 1555,
+  "fr": "roi (m)",
+  "en": [
+   "king"
+  ]
+ },
+ {
+  "id": 1556,
+  "fr": "foi (f)",
+  "en": [
+   "faith"
+  ]
+ },
+ {
+  "id": 1557,
+  "fr": "victoire (f)",
+  "en": [
+   "victory"
+  ]
+ },
+ {
+  "id": 1558,
+  "fr": "elle-même",
+  "en": [
+   "herself"
+  ]
+ },
+ {
+  "id": 1559,
+  "fr": "démocratique (m, f)",
+  "en": [
+   "democratic"
+  ]
+ },
+ {
+  "id": 1560,
+  "fr": "largement",
+  "en": [
+   "widely"
+  ]
+ },
+ {
+  "id": 1561,
+  "fr": "centaine (f)",
+  "en": [
+   "hundred"
+  ]
+ },
+ {
+  "id": 1562,
+  "fr": "explication (f)",
+  "en": [
+   "explanation"
+  ]
+ },
+ {
+  "id": 1563,
+  "fr": "contexte (m)",
+  "en": [
+   "context"
+  ]
+ },
+ {
+  "id": 1564,
+  "fr": "ouverture (f)",
+  "en": [
+   "opening"
+  ]
+ },
+ {
+  "id": 1565,
+  "fr": "durée (f)",
+  "en": [
+   "length, duration"
+  ]
+ },
+ {
+  "id": 1566,
+  "fr": "élire",
+  "en": [
+   "(to) elect"
+  ]
+ },
+ {
+  "id": 1567,
+  "fr": "élu",
+  "en": [
+   "elected"
+  ]
+ },
+ {
+  "id": 1568,
+  "fr": "pareil (m)",
+  "en": [
+   "the same"
+  ]
+ },
+ {
+  "id": 1569,
+  "fr": "pareille (f)",
+  "en": [
+   "the same"
+  ]
+ },
+ {
+  "id": 1570,
+  "fr": "essai (m)",
+  "en": [
+   "attempt, try, test"
+  ]
+ },
+ {
+  "id": 1571,
+  "fr": "souris",
+  "en": [
+   "smile"
+  ]
+ },
+ {
+  "id": 1572,
+  "fr": "souri",
+  "en": [
+   "smiled"
+  ]
+ },
+ {
+  "id": 1573,
+  "fr": "interrompre",
+  "en": [
+   "(to) interrupt, halt"
+  ]
+ },
+ {
+  "id": 1574,
+  "fr": "unir",
+  "en": [
+   "(to) unite, join"
+  ]
+ },
+ {
+  "id": 1575,
+  "fr": "comportement (m)",
+  "en": [
+   "behaviour"
+  ]
+ },
+ {
+  "id": 1576,
+  "fr": "sol (m)",
+  "en": [
+   "floor, ground"
+  ]
+ },
+ {
+  "id": 1577,
+  "fr": "vague (f)",
+  "en": [
+   "wave"
+  ]
+ },
+ {
+  "id": 1578,
+  "fr": "coopération (f)",
+  "en": [
+   "cooperation"
+  ]
+ },
+ {
+  "id": 1579,
+  "fr": "leader (m, f)",
+  "en": [
+   "leader"
+  ]
+ },
+ {
+  "id": 1580,
+  "fr": "contenu (m)",
+  "en": [
+   "contents"
+  ]
+ },
+ {
+  "id": 1581,
+  "fr": "distance (f)",
+  "en": [
+   "distance"
+  ]
+ },
+ {
+  "id": 1582,
+  "fr": "démontrer",
+  "en": [
+   "(to) demonstrate"
+  ]
+ },
+ {
+  "id": 1583,
+  "fr": "humanité (f)",
+  "en": [
+   "humanity"
+  ]
+ },
+ {
+  "id": 1584,
+  "fr": "moi-même",
+  "en": [
+   "myself"
+  ]
+ },
+ {
+  "id": 1585,
+  "fr": "occidental (m)",
+  "en": [
+   "western"
+  ]
+ },
+ {
+  "id": 1586,
+  "fr": "suffisant (m)",
+  "en": [
+   "sufficient"
+  ]
+ },
+ {
+  "id": 1587,
+  "fr": "tromper; se tromper",
+  "en": [
+   "(to) cheat, deceive"
+  ]
+ },
+ {
+  "id": 1588,
+  "fr": "effectivement",
+  "en": [
+   "effectively"
+  ]
+ },
+ {
+  "id": 1589,
+  "fr": "adapter; s'adapter",
+  "en": [
+   "(to) adapt, adjust"
+  ]
+ },
+ {
+  "id": 1590,
+  "fr": "relativement",
+  "en": [
+   "relatively"
+  ]
+ },
+ {
+  "id": 1591,
+  "fr": "conscient (m)",
+  "en": [
+   "conscious, aware"
+  ]
+ },
+ {
+  "id": 1592,
+  "fr": "patient (m)",
+  "en": [
+   "patient"
+  ]
+ },
+ {
+  "id": 1593,
+  "fr": "siège (m)",
+  "en": [
+   "seat, bench"
+  ]
+ },
+ {
+  "id": 1594,
+  "fr": "catholique (m, f)",
+  "en": [
+   "Catholic"
+  ]
+ },
+ {
+  "id": 1595,
+  "fr": "définition (f)",
+  "en": [
+   "definition"
+  ]
+ },
+ {
+  "id": 1596,
+  "fr": "hésiter",
+  "en": [
+   "(to) be unsure, hesitate"
+  ]
+ },
+ {
+  "id": 1597,
+  "fr": "avouer",
+  "en": [
+   "(to) admit to, confess to"
+  ]
+ },
+ {
+  "id": 1598,
+  "fr": "étonnant (m)",
+  "en": [
+   "surprising, amazing, incredible"
+  ]
+ },
+ {
+  "id": 1599,
+  "fr": "dizaine (f)",
+  "en": [
+   "approximately ten"
+  ]
+ },
+ {
+  "id": 1600,
+  "fr": "instruction (f)",
+  "en": [
+   "instruction, direction"
+  ]
+ },
+ {
+  "id": 1601,
+  "fr": "oser",
+  "en": [
+   "(to) dare"
+  ]
+ },
+ {
+  "id": 1602,
+  "fr": "désir (m)",
+  "en": [
+   "desire"
+  ]
+ },
+ {
+  "id": 1603,
+  "fr": "prier",
+  "en": [
+   "(to) pray"
+  ]
+ },
+ {
+  "id": 1604,
+  "fr": "critiquer",
+  "en": [
+   "(to) criticise"
+  ]
+ },
+ {
+  "id": 1605,
+  "fr": "attaque (f)",
+  "en": [
+   "attack"
+  ]
+ },
+ {
+  "id": 1606,
+  "fr": "rythme (m)",
+  "en": [
+   "rhythm, rate"
+  ]
+ },
+ {
+  "id": 1607,
+  "fr": "consommateur (m)",
+  "en": [
+   "consumer, customer"
+  ]
+ },
+ {
+  "id": 1608,
+  "fr": "quantité (f)",
+  "en": [
+   "quantity"
+  ]
+ },
+ {
+  "id": 1609,
+  "fr": "persuader de + infinitive",
+  "en": [
+   "(to) persuade + verb"
+  ]
+ },
+ {
+  "id": 1610,
+  "fr": "annuel (m)",
+  "en": [
+   "annual, yearly"
+  ]
+ },
+ {
+  "id": 1611,
+  "fr": "commentaire (m)",
+  "en": [
+   "comment, remark"
+  ]
+ },
+ {
+  "id": 1612,
+  "fr": "sexe (m)",
+  "en": [
+   "sex"
+  ]
+ },
+ {
+  "id": 1613,
+  "fr": "ennemi (m)",
+  "en": [
+   "enemy"
+  ]
+ },
+ {
+  "id": 1614,
+  "fr": "porte-parole (m, f)",
+  "en": [
+   "spokesperson, spokeswoman, spokesman"
+  ]
+ },
+ {
+  "id": 1615,
+  "fr": "suffisamment",
+  "en": [
+   "sufficiently"
+  ]
+ },
+ {
+  "id": 1616,
+  "fr": "apparemment",
+  "en": [
+   "apparently"
+  ]
+ },
+ {
+  "id": 1617,
+  "fr": "indispensable (m, f)",
+  "en": [
+   "essential"
+  ]
+ },
+ {
+  "id": 1618,
+  "fr": "féliciter",
+  "en": [
+   "(to) congratulate"
+  ]
+ },
+ {
+  "id": 1619,
+  "fr": "pierre (f)",
+  "en": [
+   "stone"
+  ]
+ },
+ {
+  "id": 1620,
+  "fr": "régulier (m)",
+  "en": [
+   "regular"
+  ]
+ },
+ {
+  "id": 1621,
+  "fr": "achat (m)",
+  "en": [
+   "purchase"
+  ]
+ },
+ {
+  "id": 1622,
+  "fr": "original (m)",
+  "en": [
+   "original"
+  ]
+ },
+ {
+  "id": 1623,
+  "fr": "étroit (m)",
+  "en": [
+   "narrow, tight"
+  ]
+ },
+ {
+  "id": 1624,
+  "fr": "plainte (f)",
+  "en": [
+   "moan, complaint"
+  ]
+ },
+ {
+  "id": 1625,
+  "fr": "émotion (f)",
+  "en": [
+   "emotion, feeling"
+  ]
+ },
+ {
+  "id": 1626,
+  "fr": "souffrance (f)",
+  "en": [
+   "suffering"
+  ]
+ },
+ {
+  "id": 1627,
+  "fr": "passion (f)",
+  "en": [
+   "passion"
+  ]
+ },
+ {
+  "id": 1628,
+  "fr": "argument (m)",
+  "en": [
+   "argument"
+  ]
+ },
+ {
+  "id": 1629,
+  "fr": "attentat (m)",
+  "en": [
+   "attack, assassination attempt"
+  ]
+ },
+ {
+  "id": 1630,
+  "fr": "richesse (f)",
+  "en": [
+   "wealth"
+  ]
+ },
+ {
+  "id": 1631,
+  "fr": "héros (m)",
+  "en": [
+   "hero"
+  ]
+ },
+ {
+  "id": 1632,
+  "fr": "héroïne (f)",
+  "en": [
+   "hero"
+  ]
+ },
+ {
+  "id": 1633,
+  "fr": "incident (m)",
+  "en": [
+   "incident"
+  ]
+ },
+ {
+  "id": 1634,
+  "fr": "régulièrement",
+  "en": [
+   "regularly"
+  ]
+ },
+ {
+  "id": 1635,
+  "fr": "bouger",
+  "en": [
+   "(to) move"
+  ]
+ },
+ {
+  "id": 1636,
+  "fr": "préserver",
+  "en": [
+   "(to) preserve, protect"
+  ]
+ },
+ {
+  "id": 1637,
+  "fr": "tragédie (f)",
+  "en": [
+   "tragedy"
+  ]
+ },
+ {
+  "id": 1638,
+  "fr": "scandale (m)",
+  "en": [
+   "scandal, uproar"
+  ]
+ },
+ {
+  "id": 1639,
+  "fr": "chinois (m)",
+  "en": [
+   "Chinese"
+  ]
+ },
+ {
+  "id": 1640,
+  "fr": "choc (m)",
+  "en": [
+   "shock, clash"
+  ]
+ },
+ {
+  "id": 1641,
+  "fr": "destruction (f)",
+  "en": [
+   "destruction"
+  ]
+ },
+ {
+  "id": 1642,
+  "fr": "réception (f)",
+  "en": [
+   "reception"
+  ]
+ },
+ {
+  "id": 1643,
+  "fr": "brûler",
+  "en": [
+   "(to) burn, be on fire"
+  ]
+ },
+ {
+  "id": 1644,
+  "fr": "grandir",
+  "en": [
+   "(to) get bigger, get taller, grow"
+  ]
+ },
+ {
+  "id": 1645,
+  "fr": "poche (f)",
+  "en": [
+   "pocket"
+  ]
+ },
+ {
+  "id": 1646,
+  "fr": "honte (f)",
+  "en": [
+   "shame"
+  ]
+ },
+ {
+  "id": 1647,
+  "fr": "bonheur (m)",
+  "en": [
+   "happiness"
+  ]
+ },
+ {
+  "id": 1648,
+  "fr": "crier",
+  "en": [
+   "(to) shout, scream, cry out"
+  ]
+ },
+ {
+  "id": 1649,
+  "fr": "électeur (m)",
+  "en": [
+   "elector, voter"
+  ]
+ },
+ {
+  "id": 1650,
+  "fr": "chercheur (m)",
+  "en": [
+   "researcher"
+  ]
+ },
+ {
+  "id": 1651,
+  "fr": "inventer",
+  "en": [
+   "(to) invent, make up"
+  ]
+ },
+ {
+  "id": 1652,
+  "fr": "québécois (m)",
+  "en": [
+   "from Quebec"
+  ]
+ },
+ {
+  "id": 1653,
+  "fr": "joie (f)",
+  "en": [
+   "joy"
+  ]
+ },
+ {
+  "id": 1654,
+  "fr": "arabe (m, f)",
+  "en": [
+   "Arabic, Arab"
+  ]
+ },
+ {
+  "id": 1655,
+  "fr": "diffuser",
+  "en": [
+   "(to) diffuse, broadcast"
+  ]
+ },
+ {
+  "id": 1656,
+  "fr": "inclure",
+  "en": [
+   "(to) include"
+  ]
+ },
+ {
+  "id": 1657,
+  "fr": "inclus",
+  "en": [
+   "included"
+  ]
+ },
+ {
+  "id": 1658,
+  "fr": "annuler",
+  "en": [
+   "(to) cancel, undo"
+  ]
+ },
+ {
+  "id": 1659,
+  "fr": "séjour (m)",
+  "en": [
+   "stay"
+  ]
+ },
+ {
+  "id": 1660,
+  "fr": "blesser",
+  "en": [
+   "(to) hurt, injure"
+  ]
+ },
+ {
+  "id": 1661,
+  "fr": "dessiner",
+  "en": [
+   "(to) draw"
+  ]
+ },
+ {
+  "id": 1662,
+  "fr": "publicité/pub (f)",
+  "en": [
+   "advert"
+  ]
+ },
+ {
+  "id": 1663,
+  "fr": "peau (f)",
+  "en": [
+   "skin"
+  ]
+ },
+ {
+  "id": 1664,
+  "fr": "enseigner (à ... à + infinitive)",
+  "en": [
+   "(to) teach (someone + verb)"
+  ]
+ },
+ {
+  "id": 1665,
+  "fr": "plat (m)",
+  "en": [
+   "dish"
+  ]
+ },
+ {
+  "id": 1666,
+  "fr": "maman (f)",
+  "en": [
+   "mum, mummy"
+  ]
+ },
+ {
+  "id": 1667,
+  "fr": "verre (m)",
+  "en": [
+   "glass"
+  ]
+ },
+ {
+  "id": 1668,
+  "fr": "casser; se casser",
+  "en": [
+   "(to) break"
+  ]
+ },
+ {
+  "id": 1669,
+  "fr": "salut",
+  "en": [
+   "hi, bye"
+  ]
+ },
+ {
+  "id": 1670,
+  "fr": "enfance (f)",
+  "en": [
+   "childhood"
+  ]
+ },
+ {
+  "id": 1671,
+  "fr": "pluie (f)",
+  "en": [
+   "rain"
+  ]
+ },
+ {
+  "id": 1672,
+  "fr": "rivière (f)",
+  "en": [
+   "river"
+  ]
+ },
+ {
+  "id": 1673,
+  "fr": "dieu (m)",
+  "en": [
+   "god"
+  ]
+ },
+ {
+  "id": 1674,
+  "fr": "étage (m)",
+  "en": [
+   "floor"
+  ]
+ },
+ {
+  "id": 1675,
+  "fr": "africain (m)",
+  "en": [
+   "African"
+  ]
+ },
+ {
+  "id": 1676,
+  "fr": "circulation (f)",
+  "en": [
+   "traffic"
+  ]
+ },
+ {
+  "id": 1677,
+  "fr": "numérique (m, f)",
+  "en": [
+   "digital"
+  ]
+ },
+ {
+  "id": 1678,
+  "fr": "heureusement",
+  "en": [
+   "fortunately, luckily"
+  ]
+ },
+ {
+  "id": 1679,
+  "fr": "tabac (m)",
+  "en": [
+   "tobacco"
+  ]
+ },
+ {
+  "id": 1680,
+  "fr": "oiseau (m)",
+  "en": [
+   "bird"
+  ]
+ },
+ {
+  "id": 1681,
+  "fr": "feuille (f)",
+  "en": [
+   "leaf, sheet"
+  ]
+ },
+ {
+  "id": 1682,
+  "fr": "diversité (f)",
+  "en": [
+   "diversity"
+  ]
+ },
+ {
+  "id": 1683,
+  "fr": "accueil (m)",
+  "en": [
+   "welcome, reception"
+  ]
+ },
+ {
+  "id": 1684,
+  "fr": "tranquille (m, f)",
+  "en": [
+   "quiet"
+  ]
+ },
+ {
+  "id": 1685,
+  "fr": "paysage (m)",
+  "en": [
+   "landscape, scenery, countryside"
+  ]
+ },
+ {
+  "id": 1686,
+  "fr": "mentir",
+  "en": [
+   "(to) lie"
+  ]
+ },
+ {
+  "id": 1687,
+  "fr": "tournée (f)",
+  "en": [
+   "tour, round"
+  ]
+ },
+ {
+  "id": 1688,
+  "fr": "plante (f)",
+  "en": [
+   "plant"
+  ]
+ },
+ {
+  "id": 1689,
+  "fr": "formidable (m,f)",
+  "en": [
+   "terrific, astounding"
+  ]
+ },
+ {
+  "id": 1690,
+  "fr": "gris (m,f)",
+  "en": [
+   "grey"
+  ]
+ },
+ {
+  "id": 1691,
+  "fr": "ranger",
+  "en": [
+   "(to) tidy, put away"
+  ]
+ },
+ {
+  "id": 1692,
+  "fr": "étoile (f)",
+  "en": [
+   "star"
+  ]
+ },
+ {
+  "id": 1693,
+  "fr": "belge (m, f)",
+  "en": [
+   "Belgian"
+  ]
+ },
+ {
+  "id": 1694,
+  "fr": "affiche (f)",
+  "en": [
+   "poster"
+  ]
+ },
+ {
+  "id": 1695,
+  "fr": "chapeau (m)",
+  "en": [
+   "hat"
+  ]
+ },
+ {
+  "id": 1696,
+  "fr": "banlieue (f)",
+  "en": [
+   "suburbs, outskirts"
+  ]
+ },
+ {
+  "id": 1697,
+  "fr": "rentrée (f)",
+  "en": [
+   "reopening, return, start of the school year"
+  ]
+ },
+ {
+  "id": 1698,
+  "fr": "poème (m)",
+  "en": [
+   "poem"
+  ]
+ },
+ {
+  "id": 1699,
+  "fr": "francophone (m, f)",
+  "en": [
+   "French-speaking"
+  ]
+ },
+ {
+  "id": 1700,
+  "fr": "lac (m)",
+  "en": [
+   "lake"
+  ]
+ },
+ {
+  "id": 1701,
+  "fr": "allumer",
+  "en": [
+   "(to) turn on"
+  ]
+ },
+ {
+  "id": 1702,
+  "fr": "métro (m)",
+  "en": [
+   "underground, metro"
+  ]
+ },
+ {
+  "id": 1703,
+  "fr": "marocain (m)",
+  "en": [
+   "Moroccan"
+  ]
+ },
+ {
+  "id": 1704,
+  "fr": "bagage (m)",
+  "en": [
+   "luggage, baggage"
+  ]
+ },
+ {
+  "id": 1705,
+  "fr": "couteau (m)",
+  "en": [
+   "knife"
+  ]
+ },
+ {
+  "id": 1706,
+  "fr": "manteau (m)",
+  "en": [
+   "coat"
+  ]
+ },
+ {
+  "id": 1707,
+  "fr": "nettoyer",
+  "en": [
+   "(to) clean"
+  ]
+ },
+ {
+  "id": 1708,
+  "fr": "handicap (m)",
+  "en": [
+   "disability"
+  ]
+ },
+ {
+  "id": 1709,
+  "fr": "joyeux (m)",
+  "en": [
+   "merry, joyful, happy"
+  ]
+ },
+ {
+  "id": 1710,
+  "fr": "harceler",
+  "en": [
+   "(to) bully, harass"
+  ]
+ },
+ {
+  "id": 1711,
+  "fr": "cahier (m)",
+  "en": [
+   "exercise book"
+  ]
+ },
+ {
+  "id": 1712,
+  "fr": "poulet (m)",
+  "en": [
+   "chicken"
+  ]
+ },
+ {
+  "id": 1713,
+  "fr": "valise (f)",
+  "en": [
+   "suitcase"
+  ]
+ },
+ {
+  "id": 1714,
+  "fr": "météo (f)",
+  "en": [
+   "weather forecast"
+  ]
+ },
+ {
+  "id": 1715,
+  "fr": "raciste (m, f)",
+  "en": [
+   "racist"
+  ]
+ },
+ {
+  "id": 1716,
+  "fr": "blague (f)",
+  "en": [
+   "joke"
+  ]
+ },
+ {
+  "id": 1717,
+  "fr": "addition (f)",
+  "en": [
+   "bill"
+  ]
+ },
+ {
+  "id": 1718,
+  "fr": "Afrique (f)",
+  "en": [
+   "Africa"
+  ]
+ },
+ {
+  "id": 1719,
+  "fr": "Asie (f)",
+  "en": [
+   "Asia"
+  ]
+ },
+ {
+  "id": 1720,
+  "fr": "cliquer",
+  "en": [
+   "(to) click"
+  ]
+ },
+ {
+  "id": 1721,
+  "fr": "Corse (f)",
+  "en": [
+   "Corsica"
+  ]
+ },
+ {
+  "id": 1722,
+  "fr": "enchanté!",
+  "en": [
+   "pleased to meet you!"
+  ]
+ },
+ {
+  "id": 1723,
+  "fr": "Europe (f)",
+  "en": [
+   "Europe"
+  ]
+ },
+ {
+  "id": 1724,
+  "fr": "Londres (m)",
+  "en": [
+   "London"
+  ]
+ },
+ {
+  "id": 1725,
+  "fr": "nager",
+  "en": [
+   "(to) swim"
+  ]
+ },
+ {
+  "id": 1726,
+  "fr": "recharger",
+  "en": [
+   "(to) charge (an appliance)"
+  ]
+ },
+ {
+  "id": 1727,
+  "fr": "sabbatique (m, f)",
+  "en": [
+   "sabbatical, gap"
+  ]
+ },
+ {
+  "id": 1728,
+  "fr": "ticket (m)",
+  "en": [
+   "ticket"
+  ]
+ },
+ {
+  "id": 1729,
+  "fr": "toi-même",
+  "en": [
+   "yourself [singular]"
+  ]
+ },
+ {
+  "id": 1730,
+  "fr": "Tunisie (f)",
+  "en": [
+   "Tunisia"
+  ]
+ },
+ {
+  "id": 1731,
+  "fr": "mariage du même sexe",
+  "en": [
+   "same sex marriage"
+  ]
+ },
+ {
+  "id": 1732,
+  "fr": "après avoir + pp",
+  "en": [
+   "after having + pp"
+  ]
+ },
+ {
+  "id": 1733,
+  "fr": "en plus",
+  "en": [
+   "in addition, also"
+  ]
+ },
+ {
+  "id": 1734,
+  "fr": "être en train de + infinitive",
+  "en": [
+   "(to) be in the middle of + verb"
+  ]
+ },
+ {
+  "id": 1735,
+  "fr": "il est (difficile) de + infinitive",
+  "en": [
+   "it is/it's (difficult) + verb"
+  ]
+ },
+ {
+  "id": 1736,
+  "fr": "il manque…",
+  "en": [
+   "…is missing"
+  ]
+ },
+ {
+  "id": 1737,
+  "fr": "il vaut la peine de + infinitive",
+  "en": [
+   "it is/it's worth + verb"
+  ]
+ },
+ {
+  "id": 1738,
+  "fr": "il vaut mieux + infinitive",
+  "en": [
+   "it is/it's better + verb"
+  ]
+ },
+ {
+  "id": 1739,
+  "fr": "il y (en) a; il y (en) avait; il y (en) aura (m, f)",
+  "en": [
+   "there is (of it)"
+  ]
+ },
+ {
+  "id": 1740,
+  "fr": "ne… ni",
+  "en": [
+   "neither…nor"
+  ]
+ },
+ {
+  "id": 1741,
+  "fr": "ne… plus",
+  "en": [
+   "not anymore, no longer"
+  ]
+ },
+ {
+  "id": 1742,
+  "fr": "venir de + infinitive",
+  "en": [
+   "(to) have just + pp"
+  ]
+ }
+]

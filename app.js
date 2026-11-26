@@ -10,6 +10,77 @@ import { SchedulerConfig } from "./js/scheduler.js";
     "use strict";
 
     const $ = (id) => document.getElementById(id);
+
+    // Every practice direction is its own deck, progress log and settings.
+    const MODES = {
+        de_en: {
+            label: "DE → EN",
+            name: "German → English",
+            deck: "data/de_en/words.json",
+            promptKey: "de",
+            answerKey: "en",
+            placeholder: "Type the definition here...",
+            promptAria: "Type the definition",
+            accents: ["ä", "ö", "ü", "ß"],
+        },
+        en_de: {
+            label: "EN → DE",
+            name: "English → German",
+            deck: "data/en_de/words.json",
+            promptKey: "prompt",
+            answerKey: "answers",
+            placeholder: "Type the German word here...",
+            promptAria: "Type the German word",
+            accents: ["ä", "ö", "ü", "ß"],
+        },
+        fr_en: {
+            label: "FR → EN",
+            name: "French → English",
+            deck: "data/fr_en/words.json",
+            promptKey: "fr",
+            answerKey: "en",
+            placeholder: "Type the definition here...",
+            promptAria: "Type the definition",
+            accents: ["é", "è", "ê", "à", "ç", "ù", "î", "ô", "û", "œ"],
+        },
+        la_en: {
+            label: "LA → EN",
+            name: "Latin → English",
+            deck: "data/la_en/words.json",
+            promptKey: "la",
+            answerKey: "en",
+            placeholder: "Type the definition here...",
+            promptAria: "Type the definition",
+            accents: [],
+        },
+    };
+    const MODE_ORDER = ["de_en", "en_de", "fr_en", "la_en"];
+
+    // The last practice direction is part of the local settings.  Scheduler
+    // settings are separate: saveConfig/loadConfig already key them by mode.
+    const MODE_STORAGE_KEY = "vtp7:mode";
+
+    function storedMode() {
+        try {
+            const value = globalThis.localStorage
+                ? globalThis.localStorage.getItem(MODE_STORAGE_KEY)
+                : null;
+            return MODES[value] ? value : "de_en";
+        } catch {
+            return "de_en";
+        }
+    }
+
+    function rememberMode(id) {
+        try {
+            if (globalThis.localStorage) {
+                globalThis.localStorage.setItem(MODE_STORAGE_KEY, id);
+            }
+        } catch {
+            // A blocked settings store must not stop practice.
+        }
+    }
+
     const els = {
         progressBar: $("progress-bar"),
         progressText: $("progress-bar-text"),
@@ -44,7 +115,9 @@ import { SchedulerConfig } from "./js/scheduler.js";
         reset: $("reset-button"),
         dataHint: $("data-hint"),
         toast: $("toast"),
+        accentsLabel: $("accents-label"),
         accents: $("accents"),
+        modeMenu: $("mode-menu"),
     };
 
     const configFields = {
@@ -71,7 +144,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
     let toastTimer = null;
     let resetArmed = false;
     let resetTimer = null;
-    let mode = "de_en";
+    let mode = storedMode();
     let cardShownAt = 0;
     let firstEnterAt = null;
     let cardHidden = false;
@@ -137,28 +210,77 @@ import { SchedulerConfig } from "./js/scheduler.js";
         els.input.value = "";
     }
 
+    function modeInfo(id = mode) {
+        return MODES[id] || MODES.de_en;
+    }
+
     function defaultPlaceholder() {
-        return mode === "en_de"
-            ? "Type the German word here..."
-            : "Type the definition here...";
+        return modeInfo().placeholder;
+    }
+
+    // The accent row follows the language being typed, so French never shows
+    // German umlauts and Latin has no row at all.
+    function renderAccents(accents) {
+        const list = Array.isArray(accents) ? accents : [];
+        els.accents.hidden = !list.length;
+        els.accentsLabel.hidden = !list.length;
+        els.accents.replaceChildren(...list.map((char) => {
+            const button = document.createElement("span");
+            button.className = "accent-button";
+            button.dataset.char = char;
+            button.setAttribute("role", "button");
+            button.tabIndex = 0;
+            button.textContent = char;
+            return button;
+        }));
+    }
+
+    function renderModeMenu() {
+        els.modeMenu.replaceChildren(...MODE_ORDER.map((id) => {
+            const info = MODES[id];
+            const button = document.createElement("button");
+            button.type = "button";
+            button.className = "mode-option";
+            button.dataset.mode = id;
+            button.setAttribute("role", "menuitemradio");
+            button.setAttribute("aria-checked", String(id === mode));
+            const label = document.createElement("span");
+            label.className = "mode-option-label";
+            label.textContent = info.label;
+            const name = document.createElement("span");
+            name.className = "mode-option-name";
+            name.textContent = info.name;
+            button.append(label, name);
+            return button;
+        }));
+    }
+
+    function setModeMenu(open) {
+        els.modeMenu.hidden = !open;
+        els.modeSwitch.setAttribute("aria-expanded", String(Boolean(open)));
+        if (!open) return;
+        const active = els.modeMenu.querySelector('[aria-checked="true"]');
+        const first = active || els.modeMenu.firstElementChild;
+        if (first) first.focus();
     }
 
     function applyMode(nextMode) {
-        mode = nextMode === "en_de" ? "en_de" : "de_en";
-        const isEnglishToGerman = mode === "en_de";
-        els.modeSwitch.textContent = isEnglishToGerman ? "EN → DE" : "DE → EN";
-        const target = isEnglishToGerman ? "German → English" : "English → German";
-        els.modeSwitch.title = `Switch to ${target}`;
-        els.modeSwitch.setAttribute("aria-label", `Switch to ${target}`);
-        els.input.placeholder = defaultPlaceholder();
-        els.input.setAttribute(
+        mode = MODES[nextMode] ? nextMode : "de_en";
+        const info = MODES[mode];
+        els.modeSwitch.textContent = info.label;
+        els.modeSwitch.title = `Practice direction: ${info.name}`;
+        els.modeSwitch.setAttribute(
             "aria-label",
-            isEnglishToGerman ? "Type the German word" : "Type the definition"
+            `Practice direction: ${info.name}. Choose another.`
         );
-        els.dataHint.textContent = isEnglishToGerman
-            ? "Progress and timing for EN → DE are stored in this browser (IndexedDB). Back up downloads a copy; reset archives the old log first."
-            : "Progress and timing for DE → EN are stored in this browser (IndexedDB). Back up downloads a copy; reset archives the old log first.";
+        els.input.placeholder = info.placeholder;
+        els.input.setAttribute("aria-label", info.promptAria);
+        els.dataHint.textContent =
+            `Progress and timing for ${info.label} are stored in this browser `
+            + "(IndexedDB). Back up downloads a copy; reset archives the old log first.";
         document.body.dataset.mode = mode;
+        renderAccents(info.accents);
+        renderModeMenu();
     }
 
     function renderProgress(progress) {
@@ -458,12 +580,12 @@ import { SchedulerConfig } from "./js/scheduler.js";
         }
     }
 
-    async function switchMode() {
-        if (!api || busy) return;
+    async function selectMode(target) {
+        setModeMenu(false);
+        if (!api || busy || !MODES[target] || target === mode) return;
         closeSettings();
         cancelAdvance();
         pendingNext = undefined;
-        const target = mode === "de_en" ? "en_de" : "de_en";
         busy = true;
         els.modeSwitch.disabled = true;
         els.input.disabled = true;
@@ -473,6 +595,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
                 throw new Error((result && result.error) || "Could not switch direction.");
             }
             applyMode(result.mode);
+            rememberMode(result.mode);
             setFeedback(null, "");
             renderResult(result);
             showCard(result.card);
@@ -546,7 +669,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
 
     function renderDebugList(result) {
         const cards = Array.isArray(result.cards) ? result.cards : [];
-        const direction = result.mode === "en_de" ? "EN → DE" : "DE → EN";
+        const direction = modeInfo(result.mode).label;
         els.debugSummary.textContent =
             `Showing ${cards.length} of ${result.total} cards in the ${direction} order.`;
         els.debugList.replaceChildren();
@@ -696,6 +819,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             } else if (event.key === "Escape") {
                 if (!els.debugPanel.hidden) closeDebug();
                 else if (!els.settingsPanel.hidden) closeSettings();
+                else if (!els.modeMenu.hidden) setModeMenu(false);
             }
         });
         els.input.addEventListener("input", () => {
@@ -705,7 +829,18 @@ import { SchedulerConfig } from "./js/scheduler.js";
         });
         els.skip.addEventListener("click", skipCard);
         els.hintButton.addEventListener("click", revealHint);
-        els.modeSwitch.addEventListener("click", switchMode);
+        els.modeSwitch.addEventListener("click", () => {
+            setModeMenu(els.modeMenu.hidden);
+        });
+        els.modeMenu.addEventListener("click", (event) => {
+            const option = event.target.closest(".mode-option");
+            if (option) selectMode(option.dataset.mode);
+        });
+        document.addEventListener("click", (event) => {
+            if (els.modeMenu.hidden) return;
+            if (event.target.closest("#mode-switch, #mode-menu")) return;
+            setModeMenu(false);
+        });
         els.settingsButton.addEventListener("click", openSettings);
         els.settingsClose.addEventListener("click", closeSettings);
         els.settingsSave.addEventListener("click", saveSettings);
@@ -757,40 +892,29 @@ import { SchedulerConfig } from "./js/scheduler.js";
         if (booted) return;
         booted = true;
         try {
-            const [deWords, enWords] = await Promise.all([
-                loadWords("data/de_en/words.json"),
-                loadWords("data/en_de/words.json"),
-            ]);
+            const decks = await Promise.all(
+                MODE_ORDER.map((id) => loadWords(MODES[id].deck))
+            );
             const clock = new AppClock();
-            const deConfig = resolveConfig(
-                "de_en", loadConfig("de_en", SchedulerConfig)
-            );
-            const enConfig = resolveConfig(
-                "en_de", loadConfig("en_de", SchedulerConfig)
-            );
-            const [deTrainer, enTrainer] = await Promise.all([
-                Trainer.create(
-                    deWords,
-                    new BrowserStore("de_en"),
-                    deConfig,
-                    clock,
-                    { mode: "de_en" },
-                ),
-                Trainer.create(
-                    enWords,
-                    new BrowserStore("en_de"),
-                    enConfig,
+            const pairs = await Promise.all(MODE_ORDER.map(async (id, index) => {
+                const info = MODES[id];
+                const config = resolveConfig(
+                    id, loadConfig(id, SchedulerConfig)
+                );
+                const trainer = await Trainer.create(
+                    decks[index],
+                    new BrowserStore(id),
+                    config,
                     clock,
                     {
-                        mode: "en_de",
-                        promptKey: "prompt",
-                        answerKey: "answers",
+                        mode: id,
+                        promptKey: info.promptKey,
+                        answerKey: info.answerKey,
                     },
-                ),
-            ]);
-            api = new Api(new ModeTrainer(
-                { de_en: deTrainer, en_de: enTrainer }, "de_en"
-            ));
+                );
+                return [id, trainer];
+            }));
+            api = new Api(new ModeTrainer(Object.fromEntries(pairs), mode));
             wireEvents();
             const [started, config] = await Promise.all([
                 bridgeCall("start"),

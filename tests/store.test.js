@@ -8,8 +8,11 @@ import {
     encodeRecord,
     encodeSkip,
     encodeTiming,
+    loadConfig,
+    saveConfig,
     sidecarHeader,
 } from "../js/store.js";
+import { SchedulerConfig } from "../js/scheduler.js";
 
 const fixture = JSON.parse(readFileSync(
     new URL("./fixtures/reference.json", import.meta.url), "utf8"
@@ -94,4 +97,27 @@ test("a sidecar with no answer log is stale", () => {
         ...encodeTiming(0, { ts: 1, wordId: 0, right: true }, 500, 500),
     ]);
     assert.equal(decodeSidecar(bytes, [], [0]).stale, true);
+});
+
+test("scheduler settings are stored per practice direction", () => {
+    const entries = new Map();
+    const storage = {
+        getItem: (key) => (entries.has(key) ? entries.get(key) : null),
+        setItem: (key, value) => entries.set(key, value),
+    };
+    const base = new SchedulerConfig().toDict();
+    saveConfig("de_en", { ...base, k_strong: 3 }, storage);
+    saveConfig("fr_en", { ...base, k_strong: 7 }, storage);
+
+    assert.equal(loadConfig("de_en", SchedulerConfig, storage).k_strong, 3);
+    assert.equal(loadConfig("fr_en", SchedulerConfig, storage).k_strong, 7);
+    // A direction that was never changed keeps the defaults.
+    assert.equal(
+        loadConfig("la_en", SchedulerConfig, storage).k_strong,
+        new SchedulerConfig().k_strong
+    );
+    assert.deepEqual([...entries.keys()].sort(), [
+        "vtp7:config:de_en",
+        "vtp7:config:fr_en",
+    ]);
 });

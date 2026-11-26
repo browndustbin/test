@@ -49,23 +49,18 @@
                 <p id="typo-text">&nbsp;</p>
 
                 <p id="accents-label">Accents:</p>
-                <div id="accents">
-                    <span class="accent-button accent-german" data-char="ä"
-                          role="button" tabindex="0">ä</span>
-                    <span class="accent-button accent-german" data-char="ö"
-                          role="button" tabindex="0">ö</span>
-                    <span class="accent-button accent-german" data-char="ü"
-                          role="button" tabindex="0">ü</span>
-                    <span class="accent-button accent-german" data-char="ß"
-                          role="button" tabindex="0">ß</span>
-                </div>
+                <div id="accents"></div>
             </div>
         </div>
     </div>
 
     <button type="button" id="mode-switch" class="mode-switch"
-            title="Switch to English → German"
-            aria-label="Switch to English → German">DE → EN</button>
+            title="Practice direction: German → English"
+            aria-label="Practice direction: German → English. Choose another."
+            aria-haspopup="true" aria-expanded="false"
+            aria-controls="mode-menu">DE → EN</button>
+    <div id="mode-menu" class="mode-menu" role="menu"
+         aria-label="Practice direction" hidden></div>
 
     <div id="stats-strip" aria-label="Vocabulary statistics">
         <span>New <b id="stat-new">0</b></span>
