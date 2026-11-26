@@ -155,6 +155,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
     let resetArmed = false;
     let resetTimer = null;
     let mode = storedMode();
+    let requireAllActive = false;
     let activeBoxIndex = 0;
     let cardShownAt = 0;
     let firstEnterAt = null;
@@ -216,10 +217,11 @@ import { SchedulerConfig } from "./js/scheduler.js";
         setFeedback("wrong", "Wrong:", detail);
     }
 
-    // The all-definitions result keeps every box visible with a tick or cross,
-    // followed by the definitions the card expected.
+    // Match VTP6's wrong-answer line: red "Wrong:" and the accepted
+    // definitions in normal ink.  The tick/cross marks are inline so each box
+    // still shows whether it was right, without turning the line into chips.
     function renderBoxFeedback(result) {
-        setFeedback("wrong", "Wrong:");
+        setFeedback("wrong", "Wrong:", result.display_answer || "");
         const boxes = Array.isArray(result.box_results) ? result.box_results : [];
         const wrap = document.createElement("span");
         wrap.className = "feedback-boxes";
@@ -232,10 +234,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             chip.append(mark, document.createTextNode(` ${safeText(box.text)}`));
             wrap.append(chip);
         }
-        const expected = document.createElement("span");
-        expected.className = "feedback-expected";
-        expected.textContent = `Expected: ${result.display_answer || ""}`;
-        els.feedback.append(wrap, expected);
+        els.feedback.append(wrap);
     }
 
     function answerBoxes() {
@@ -594,6 +593,9 @@ import { SchedulerConfig } from "./js/scheduler.js";
 
     function renderResult(payload) {
         if (payload.mode) applyMode(payload.mode);
+        if (payload.require_all !== undefined) {
+            requireAllActive = Boolean(payload.require_all);
+        }
         renderStats(payload.stats);
         renderProgress(payload.progress);
     }
@@ -781,6 +783,9 @@ import { SchedulerConfig } from "./js/scheduler.js";
 
     function openSettings() {
         els.settingsPanel.hidden = false;
+        // The card payload already carries the current value, so the box
+        // never flashes yesterday's state while get_config is in flight.
+        els.requireAll.checked = requireAllActive;
         bridgeCall("get_config").then((result) => {
             if (!result || result.ok === false) return;
             for (const [key, id] of Object.entries(configFields)) {
@@ -788,7 +793,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
                 if (value !== undefined) $(id).value = value;
             }
             if (result.require_all !== undefined) {
-                els.requireAll.checked = Boolean(result.require_all);
+                requireAllActive = Boolean(result.require_all);
+                els.requireAll.checked = requireAllActive;
             }
             const first = $(Object.values(configFields)[0]);
             if (first) first.focus();

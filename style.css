@@ -416,38 +416,32 @@ body {
 #typo-text .feedback-note { color: var(--muted); }
 
 #typo-text .feedback-boxes {
-    display: inline-flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px;
-    margin-left: 4px;
-    font-style: normal;
+    display: inline;
+    margin-left: 6px;
+    font-style: inherit;
+}
+
+#typo-text .feedback-boxes::before {
+    content: "· ";
+    color: var(--muted);
 }
 
 #typo-text .feedback-box {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 4px;
-    max-width: 100%;
-    padding: 1px 8px;
-    border: 1px solid #526767;
-    border-radius: 7px;
+    display: inline;
     color: var(--ink);
-    font-size: 14px;
+    font-size: inherit;
+    font-style: inherit;
     overflow-wrap: anywhere;
 }
 
-#typo-text .feedback-box.right { border-color: #3f7a58; color: var(--good); }
-#typo-text .feedback-box.wrong { border-color: #7a3f3f; color: var(--danger); }
-#typo-text .feedback-mark { font-weight: 700; }
-
-#typo-text .feedback-expected {
-    display: block;
-    margin-top: 4px;
+#typo-text .feedback-box + .feedback-box::before {
+    content: " · ";
     color: var(--muted);
-    font-size: 13px;
-    font-style: normal;
 }
+
+#typo-text .feedback-box.right { color: var(--good); }
+#typo-text .feedback-box.wrong { color: var(--danger); }
+#typo-text .feedback-mark { font-weight: inherit; }
 #typo-text.feedback-typo { color: var(--warn); }
 #typo-text.feedback-error { color: var(--danger); }
 #typo-text.feedback-clickable { cursor: pointer; }

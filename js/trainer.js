@@ -1,5 +1,5 @@
 /* Trainer, direction router and UI boundary for the browser build. */
-import { check, casefold } from "./checker.js";
+import { check, casefold, splitDefinitions } from "./checker.js";
 import {
     EPOCH,
     Event,
@@ -201,6 +201,19 @@ export class Trainer {
         return word ? Array.from(word[this.answerKey] || [], String) : [];
     }
 
+    // English definitions are authored as arrays, but many entries also pack
+    // several glosses into one comma-separated string.  VTP6 counts each of
+    // those as a definition, so the all-definitions mode does the same.
+    _definitions(wordId) {
+        const definitions = [];
+        for (const answer of this._answers(wordId)) {
+            definitions.push(...splitDefinitions(answer));
+        }
+        return definitions.length
+            ? definitions
+            : this._answers(wordId);
+    }
+
     static cleanedAnswer(answer) {
         let cleaned = String(answer).trim();
         const folded = cleaned.toLowerCase();
@@ -214,7 +227,10 @@ export class Trainer {
     }
 
     _answerLength(wordId) {
-        const lengths = this._answers(wordId)
+        const answers = this.multi
+            ? this._definitions(wordId)
+            : this._answers(wordId);
+        const lengths = answers
             .map((answer) => Trainer.cleanedAnswer(answer).length)
             .filter((length) => length > 0);
         if (!lengths.length) return 1;
@@ -274,7 +290,7 @@ export class Trainer {
             id: Number(word.id),
             prompt: String(word[this.promptKey]),
         };
-        if (this.multi) card.box_count = this._answers(wordId).length;
+        if (this.multi) card.box_count = this._definitions(wordId).length;
         if (state.state === UNSEEN) {
             card.is_new = true;
         } else if (SchedulerEngine.isFirstTry(state)) {
@@ -309,7 +325,10 @@ export class Trainer {
         ) {
             return null;
         }
-        for (const answer of this._answers(wordId)) {
+        const answers = this.multi
+            ? this._definitions(wordId)
+            : this._answers(wordId);
+        for (const answer of answers) {
             const hint = Trainer.outerLetters(
                 Trainer.cleanedAnswer(answer)
             );
@@ -321,7 +340,10 @@ export class Trainer {
     _displayAnswer(wordId) {
         const answers = [];
         const seen = new Set();
-        for (const raw of this._answers(wordId)) {
+        const source = this.multi
+            ? this._definitions(wordId)
+            : this._answers(wordId);
+        for (const raw of source) {
             const text = String(raw).trim();
             const key = casefold(text);
             if (!text || seen.has(key)) continue;
@@ -347,6 +369,7 @@ export class Trainer {
         return {
             ok: true,
             mode: this.mode,
+            require_all: this.multi,
             card,
             stats,
             progress: Trainer.progress(stats),
@@ -369,6 +392,9 @@ export class Trainer {
         const word = this.byId.get(wordId);
         if (!word) return { ok: false, error: "Unknown word id." };
         const answers = this._answers(wordId);
+        const definitions = this.multi
+            ? this._definitions(wordId)
+            : answers;
         let result;
         let boxResults = null;
         if (this.multi) {
@@ -377,7 +403,7 @@ export class Trainer {
                 : null;
             if (
                 !boxes
-                || boxes.length !== answers.length
+                || boxes.length !== definitions.length
                 || boxes.some((value) => !value.trim())
             ) {
                 return {
@@ -385,7 +411,7 @@ export class Trainer {
                     error: "Every definition needs its own filled box.",
                 };
             }
-            boxResults = matchDefinitions(boxes, answers);
+            boxResults = matchDefinitions(boxes, definitions);
             result = {
                 outcome: boxResults.every((box) => box.right)
                     ? "right"
@@ -406,6 +432,7 @@ export class Trainer {
             return {
                 ok: true,
                 mode: this.mode,
+                require_all: this.multi,
                 outcome: "typo",
                 correct_answers: null,
                 display_answer: null,
@@ -468,8 +495,9 @@ export class Trainer {
         return {
             ok: true,
             mode: this.mode,
+            require_all: this.multi,
             outcome,
-            correct_answers: answers,
+            correct_answers: definitions,
             display_answer: this._displayAnswer(wordId),
             box_results: boxResults,
             card: this._card(wordId),

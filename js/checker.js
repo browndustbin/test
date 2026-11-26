@@ -75,6 +75,37 @@ export function typoLimit(length) {
     return 0;
 }
 
+// VTP6's all-definitions mode treats commas, slashes and semicolons as
+// separators between definitions.  Parentheses stay with their definition, so
+// a comma inside "(sport, music)" does not start a new one.
+export function splitDefinitions(answers) {
+    const list = typeof answers === "string"
+        ? [answers]
+        : Array.from(answers || [], String);
+    const result = [];
+    for (const answer of list) {
+        let current = "";
+        let depth = 0;
+        for (const character of String(answer)) {
+            if (character === "(") depth += 1;
+            if (character === ")" && depth > 0) depth -= 1;
+            if (
+                depth === 0
+                && (character === ","
+                    || character === "/"
+                    || character === ";")
+            ) {
+                if (current.trim()) result.push(current.trim());
+                current = "";
+            } else {
+                current += character;
+            }
+        }
+        if (current.trim()) result.push(current.trim());
+    }
+    return result;
+}
+
 export function check(typed, answers) {
     const list = typeof answers === "string" ? [answers] : Array.from(answers || []);
     const typedNormalized = normalize(typed);

@@ -126,10 +126,14 @@ configuration are not served.
   every German translation stored for that prompt is accepted.
 - **Require all definitions** is a per-direction setting, off by default
   except in **LA → EN**, where it starts on. When it is on, the card shows one
-  box per English definition; the boxes can be filled in any order, and a
-  definition cannot be reused unless the card lists it twice. **Enter** moves to
-  the next box and only submits from the last one, once every box is filled. A
-  wrong attempt marks each box green or red and lists the expected definitions.
+  box per English definition. Commas, slashes and semicolons separate
+  definitions, while text inside parentheses stays with its definition; this is
+  the same split VTP6 uses, and it is why most Latin entries have more than one
+  box. The boxes can be filled in any order, and a definition cannot be reused
+  unless the card lists it twice. **Enter** moves to the next box and only
+  submits from the last one, once every box is filled. A wrong attempt keeps
+  VTP6's italic red `Wrong:` line, shows the accepted definitions after it, then
+  adds a green ✓ or red ✗ for each box.
 - **Right** shows green `Correct!` and moves on after a short pause. **Wrong**
   shows red `Wrong:` with the accepted definitions.
 - A **typo** is not logged. It gives one retry on the same card. A second typo
