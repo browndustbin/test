@@ -78,10 +78,10 @@
     --progress-high: green;
 }
 
-/* Classic is the palette above.  These palettes are selected by the theme
-   links in Settings; :target keeps the choice in the URL hash, so switching
-   needs no JavaScript and survives reloads. */
-body:has(#theme-midnight:target) {
+/* Classic is the palette above.  The theme links put their choice in the URL
+   hash; the small script in index.html applies it before the body is drawn,
+   and app.js keeps it in sync with back/forward navigation. */
+html[data-theme="midnight"] {
     color-scheme: dark;
     --bg: #090f1e;
     --surface: #141d34;
@@ -133,7 +133,7 @@ body:has(#theme-midnight:target) {
     --progress-high: #4ade80;
 }
 
-body:has(#theme-paper:target) {
+html[data-theme="paper"] {
     color-scheme: light;
     --bg: #f6efe2;
     --surface: #fffaf0;
@@ -185,7 +185,7 @@ body:has(#theme-paper:target) {
     --progress-high: #2f7d52;
 }
 
-body:has(#theme-forest:target) {
+html[data-theme="forest"] {
     color-scheme: dark;
     --bg: #0f1712;
     --surface: #18241b;
@@ -421,10 +421,11 @@ body {
 
 #progress-bar-text {
     flex: 0 0 auto;
-    min-width: 154px;
+    min-width: 200px;
     text-align: right;
-    font-size: 20px;
+    font-size: 18px;
     letter-spacing: 0;
+    white-space: nowrap;
     color: var(--ink);
     font-variant-numeric: tabular-nums;
 }
@@ -861,8 +862,10 @@ body {
     outline-offset: -2px;
 }
 
-.theme-option:target,
-body:not(:has(.theme-option:target)) #theme-classic {
+html[data-theme="classic"] #theme-classic,
+html[data-theme="midnight"] #theme-midnight,
+html[data-theme="paper"] #theme-paper,
+html[data-theme="forest"] #theme-forest {
     background: var(--teal);
     color: var(--on-accent);
 }
@@ -1012,7 +1015,12 @@ body:not(:has(.theme-option:target)) #theme-classic {
         margin-top: 20px;
     }
     .start-button { padding: 2px 24px; }
-    #progress-bar-text { font-size: 20px; min-width: 130px; }
+    #progress-bar-text { font-size: 16px; min-width: 170px; }
+}
+
+@media (max-width: 520px) {
+    #progress-bar-div { gap: 10px; padding: 12px 10px 0; }
+    #progress-bar-text { font-size: 14px; min-width: 148px; }
 }
 
 @media (max-height: 700px) {

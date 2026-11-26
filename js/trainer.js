@@ -368,11 +368,23 @@ export class Trainer {
         return this.engine.stats(this.clock.minutes());
     }
 
-    static progress(stats) {
-        const total = Number(stats.today_total);
-        const right = Number(stats.today_right);
+    static progress(stats, records = null) {
+        // The top bar is cumulative.  Today's counts remain available in the
+        // stats strip, but this summary must not reset at midnight or reload.
+        let total;
+        let right;
+        if (records) {
+            total = records.length;
+            right = records.reduce(
+                (count, record) => count + (record.right ? 1 : 0), 0
+            );
+        } else {
+            total = Number(stats.today_total) || 0;
+            right = Number(stats.today_right) || 0;
+        }
+        const wrong = Math.max(0, total - right);
         const percent = total ? Math.round((right / total) * 10000) / 100 : 0;
-        return { right, total, percent };
+        return { right, total, wrong, percent };
     }
 
     _payload(card) {
@@ -383,7 +395,7 @@ export class Trainer {
             require_all: this.multi,
             card,
             stats,
-            progress: Trainer.progress(stats),
+            progress: Trainer.progress(stats, this.records),
         };
     }
 
@@ -451,7 +463,7 @@ export class Trainer {
                 card: this._card(wordId),
                 next_card: this._card(wordId),
                 stats,
-                progress: Trainer.progress(stats),
+                progress: Trainer.progress(stats, this.records),
             };
         }
 
@@ -514,7 +526,7 @@ export class Trainer {
             card: this._card(wordId),
             next_card: this._nextCard(),
             stats,
-            progress: Trainer.progress(stats),
+            progress: Trainer.progress(stats, this.records),
         };
     }
 
@@ -573,7 +585,7 @@ export class Trainer {
             ok: true,
             mode: this.mode,
             stats,
-            progress: Trainer.progress(stats),
+            progress: Trainer.progress(stats, this.records),
         };
     }
 

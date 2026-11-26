@@ -73,6 +73,7 @@ import {
         },
     };
     const MODE_ORDER = ["de_en", "en_de", "fr_en", "la_en"];
+    const THEMES = ["classic", "midnight", "paper", "forest"];
 
     // The last practice direction is part of the local settings.  Scheduler
     // settings are separate: saveConfig/loadConfig already key them by mode.
@@ -402,11 +403,24 @@ import {
         if (first) first.focus();
     }
 
+    function themeFromHash() {
+        const match = /^#theme-(classic|midnight|paper|forest)$/.exec(
+            window.location.hash
+        );
+        return match ? match[1] : "classic";
+    }
+
+    function applyTheme(theme = themeFromHash()) {
+        if (!THEMES.includes(theme)) theme = "classic";
+        document.documentElement.dataset.theme = theme;
+    }
+
     function setThemeMenu(open) {
         els.themeMenu.hidden = !open;
         els.themeButton.setAttribute("aria-expanded", String(Boolean(open)));
         if (!open) return;
-        const active = els.themeMenu.querySelector(":target")
+        const current = document.documentElement.dataset.theme || "classic";
+        const active = $(`theme-${current}`)
             || els.themeMenu.firstElementChild;
         if (active) active.focus();
     }
@@ -434,11 +448,15 @@ import {
 
     function renderProgress(progress) {
         if (!progress) return;
-        const right = Number(progress.right || 0);
         const total = Number(progress.total || 0);
+        const wrong = Number(progress.wrong || 0);
         const percent = Number(progress.percent || 0);
-        els.progressText.textContent =
-            `${right}/${total} (${percent.toFixed(2)}%)`;
+        const accuracy = total ? ` · ${percent.toFixed(2)}%` : "";
+        els.progressText.textContent = `${wrong} wrong all time${accuracy}`;
+        els.progressText.title = total
+            ? `${wrong} wrong answer${wrong === 1 ? "" : "s"} out of `
+                + `${total} all-time; ${percent.toFixed(2)}% right.`
+            : "No answers yet.";
         // The bar is the dark cover over VTP6's red-to-green track.
         const covered = 100 - Math.max(0, Math.min(100, percent));
         els.progressBar.style.width = `${covered}%`;
@@ -1367,10 +1385,13 @@ import {
             setThemeMenu(els.themeMenu.hidden);
         });
         els.themeMenu.addEventListener("click", (event) => {
-            if (!event.target.closest(".theme-option")) return;
+            const option = event.target.closest(".theme-option");
+            if (!option) return;
+            applyTheme(option.id.replace(/^theme-/, ""));
             setThemeMenu(false);
             els.themeButton.focus();
         });
+        window.addEventListener("hashchange", () => applyTheme());
         document.addEventListener("click", (event) => {
             if (
                 !els.modeMenu.hidden
@@ -1455,6 +1476,7 @@ import {
     async function boot() {
         if (booted) return;
         booted = true;
+        applyTheme();
         try {
             const decks = await Promise.all(
                 MODE_ORDER.map((id) => loadWords(MODES[id].deck))

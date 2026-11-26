@@ -6,6 +6,15 @@
     <title>vtp7</title>
     <link rel="icon" href="icon.ico">
     <link rel="stylesheet" href="style.css">
+    <script>
+        (() => {
+            const match = /^#theme-(classic|midnight|paper|forest)$/.exec(
+                location.hash
+            );
+            document.documentElement.dataset.theme = match
+                ? match[1] : "classic";
+        })();
+    </script>
 </head>
 <body class="dark-theme">
     <div id="app">
@@ -13,7 +22,7 @@
             <div id="progress-bar-container">
                 <div id="progress-bar"></div>
             </div>
-            <span id="progress-bar-text">0/0 (0.00%)</span>
+            <span id="progress-bar-text">0 wrong all time</span>
         </div>
 
         <div id="content">

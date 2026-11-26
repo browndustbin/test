@@ -109,6 +109,24 @@ function answerFor(card, words = WORDS) {
     return words.find((word) => word.id === card.id).en[0];
 }
 
+test("the top-bar summary counts every wrong answer in the log", () => {
+    const progress = Trainer.progress(
+        { today_right: 0, today_total: 0 },
+        [
+            { ts: 1, wordId: 0, right: false },
+            { ts: 2, wordId: 0, right: true },
+            { ts: 3, wordId: 1, right: false },
+            { ts: 5000, wordId: 1, right: true },
+        ],
+    );
+    assert.deepEqual(progress, {
+        right: 2,
+        total: 4,
+        wrong: 2,
+        percent: 50,
+    });
+});
+
 test("answers are written, replayed and counted", async () => {
     const store = new MemoryStore("de_en");
     const trainer = await makeTrainer(store);

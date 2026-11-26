@@ -152,9 +152,9 @@ configuration are not served.
   require-all choice. Every direction keeps its own values, saved under
   `vtp7:config:<mode>`; require-all is saved under `vtp7:require-all:<mode>`.
 - **Theme** (the ◐ button next to Settings) switches between Classic (the
-  original VTP6 palette), Midnight, Paper and Forest. It is CSS-only and the
-  choice lives in the URL hash, so it survives reloads without a JavaScript
-  setting.
+  original VTP6 palette), Midnight, Paper and Forest. The palettes are CSS and
+  the choice lives in the URL hash; it survives reloads and works with
+  back/forward navigation.
 - **Settings → Debug: next 100** shows the next 100 cards without changing the
   order. **Back up progress** downloads the active direction's binary log and
   timing sidecar. **Import backup** restores a downloaded `.bin` (with an
@@ -168,8 +168,10 @@ configuration are not served.
 - **Settings → Sync** is optional. Signed in, answers are pushed in the
   background and merged when you open the site, switch direction, or press
   **Sync now**. The sync name is the only credential.
-- The footer shows new / first try / learning / due / strong / stale counts and
-  today's right and wrong answers. The progress bar shows today's accuracy.
+- The top bar shows the cumulative number of wrong answers in the current log
+  and all-time accuracy. It does not reset at midnight or when the page is
+  reloaded. The footer separately shows new / first try / learning / due /
+  strong / stale counts and today's right and wrong answers.
 
 ### Suggestions
 
