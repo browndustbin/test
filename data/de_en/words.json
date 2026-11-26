@@ -1,0 +1,13034 @@
+[
+ {
+  "id": 0,
+  "de": "(der) Wochentag, (die) Wochentage",
+  "en": [
+   "(the) day of the week"
+  ]
+ },
+ {
+  "id": 1,
+  "de": "Montag",
+  "en": [
+   "Monday"
+  ]
+ },
+ {
+  "id": 2,
+  "de": "Dienstag",
+  "en": [
+   "Tuesday"
+  ]
+ },
+ {
+  "id": 3,
+  "de": "Mittwoch",
+  "en": [
+   "Wednesday"
+  ]
+ },
+ {
+  "id": 4,
+  "de": "Donnerstag",
+  "en": [
+   "Thursday"
+  ]
+ },
+ {
+  "id": 5,
+  "de": "Freitag",
+  "en": [
+   "Friday"
+  ]
+ },
+ {
+  "id": 6,
+  "de": "Samstag",
+  "en": [
+   "Saturday"
+  ]
+ },
+ {
+  "id": 7,
+  "de": "Sonntag",
+  "en": [
+   "Sunday"
+  ]
+ },
+ {
+  "id": 8,
+  "de": "(das) Jahr, (die) Jahre",
+  "en": [
+   "(the) year"
+  ]
+ },
+ {
+  "id": 9,
+  "de": "(die) Jahreszeit, (die) Jahreszeiten",
+  "en": [
+   "(the) season"
+  ]
+ },
+ {
+  "id": 10,
+  "de": "(der) Frühling, (die) Frühlinge",
+  "en": [
+   "(the) spring"
+  ]
+ },
+ {
+  "id": 11,
+  "de": "(der) Sommer, (die) Sommer",
+  "en": [
+   "(the) summer"
+  ]
+ },
+ {
+  "id": 12,
+  "de": "(der) Herbst, (die) Herbste",
+  "en": [
+   "(the) autumn",
+   "(the) fall"
+  ]
+ },
+ {
+  "id": 13,
+  "de": "(der) Winter, (die) Winter",
+  "en": [
+   "(the) winter"
+  ]
+ },
+ {
+  "id": 14,
+  "de": "(der) Monat, (die) Monate",
+  "en": [
+   "(the) month"
+  ]
+ },
+ {
+  "id": 15,
+  "de": "Januar",
+  "en": [
+   "January"
+  ]
+ },
+ {
+  "id": 16,
+  "de": "Februar",
+  "en": [
+   "February"
+  ]
+ },
+ {
+  "id": 17,
+  "de": "März",
+  "en": [
+   "March"
+  ]
+ },
+ {
+  "id": 18,
+  "de": "April",
+  "en": [
+   "April"
+  ]
+ },
+ {
+  "id": 19,
+  "de": "Mai",
+  "en": [
+   "May"
+  ]
+ },
+ {
+  "id": 20,
+  "de": "Juni",
+  "en": [
+   "June"
+  ]
+ },
+ {
+  "id": 21,
+  "de": "Juli",
+  "en": [
+   "July"
+  ]
+ },
+ {
+  "id": 22,
+  "de": "August",
+  "en": [
+   "August"
+  ]
+ },
+ {
+  "id": 23,
+  "de": "September",
+  "en": [
+   "September"
+  ]
+ },
+ {
+  "id": 24,
+  "de": "Oktober",
+  "en": [
+   "October"
+  ]
+ },
+ {
+  "id": 25,
+  "de": "November",
+  "en": [
+   "November"
+  ]
+ },
+ {
+  "id": 26,
+  "de": "Dezember",
+  "en": [
+   "December"
+  ]
+ },
+ {
+  "id": 27,
+  "de": "Ordnungszahlen",
+  "en": [
+   "ordinal numbers"
+  ]
+ },
+ {
+  "id": 28,
+  "de": "erster",
+  "en": [
+   "first"
+  ]
+ },
+ {
+  "id": 29,
+  "de": "zweiter",
+  "en": [
+   "second"
+  ]
+ },
+ {
+  "id": 30,
+  "de": "dritter",
+  "en": [
+   "third"
+  ]
+ },
+ {
+  "id": 31,
+  "de": "vierter",
+  "en": [
+   "fourth"
+  ]
+ },
+ {
+  "id": 32,
+  "de": "fünfter",
+  "en": [
+   "fifth"
+  ]
+ },
+ {
+  "id": 33,
+  "de": "zwanzigster",
+  "en": [
+   "twentieth"
+  ]
+ },
+ {
+  "id": 34,
+  "de": "einundzwanzigster",
+  "en": [
+   "twenty first"
+  ]
+ },
+ {
+  "id": 35,
+  "de": "(die) Zahl, (die) Zahlen",
+  "en": [
+   "(the) number"
+  ]
+ },
+ {
+  "id": 36,
+  "de": "null",
+  "en": [
+   "zero"
+  ]
+ },
+ {
+  "id": 37,
+  "de": "eins",
+  "en": [
+   "one"
+  ]
+ },
+ {
+  "id": 38,
+  "de": "zwei",
+  "en": [
+   "two"
+  ]
+ },
+ {
+  "id": 39,
+  "de": "zwo",
+  "en": [
+   "two (coll)"
+  ]
+ },
+ {
+  "id": 40,
+  "de": "Brüche",
+  "en": [
+   "Fractions"
+  ]
+ },
+ {
+  "id": 41,
+  "de": "halb",
+  "en": [
+   "half"
+  ]
+ },
+ {
+  "id": 42,
+  "de": "(die) Hälfte, (die) Hälften",
+  "en": [
+   "(the) half"
+  ]
+ },
+ {
+  "id": 43,
+  "de": "(das) Drittel, (die) Drittel",
+  "en": [
+   "(the) third"
+  ]
+ },
+ {
+  "id": 44,
+  "de": "(das) Viertel, (die) Viertel",
+  "en": [
+   "(the) fourth",
+   "(the) quarter"
+  ]
+ },
+ {
+  "id": 45,
+  "de": "(das) Fünftel, (die) Fünftel",
+  "en": [
+   "(the) fifth"
+  ]
+ },
+ {
+  "id": 46,
+  "de": "anderthalb",
+  "en": [
+   "one and a half"
+  ]
+ },
+ {
+  "id": 47,
+  "de": "(das) Ganze",
+  "en": [
+   "(the) whole"
+  ]
+ },
+ {
+  "id": 48,
+  "de": "(das) Dutzend, (die) Dutzende",
+  "en": [
+   "(the) dozen"
+  ]
+ },
+ {
+  "id": 49,
+  "de": "(die) Nummer, (die) Nummern",
+  "en": [
+   "(the) number"
+  ]
+ },
+ {
+  "id": 50,
+  "de": "(das) Paar, (die) Paare",
+  "en": [
+   "(the) pair",
+   "couple"
+  ]
+ },
+ {
+  "id": 51,
+  "de": "(die) Zahl, (die) Zahlen",
+  "en": [
+   "(the) number",
+   "figure",
+   "digit"
+  ]
+ },
+ {
+  "id": 52,
+  "de": "weiß",
+  "en": [
+   "white"
+  ]
+ },
+ {
+  "id": 53,
+  "de": "blau",
+  "en": [
+   "blue"
+  ]
+ },
+ {
+  "id": 54,
+  "de": "braun",
+  "en": [
+   "brown"
+  ]
+ },
+ {
+  "id": 55,
+  "de": "grau",
+  "en": [
+   "grey",
+   "gray"
+  ]
+ },
+ {
+  "id": 56,
+  "de": "gelb",
+  "en": [
+   "yellow"
+  ]
+ },
+ {
+  "id": 57,
+  "de": "schwarz",
+  "en": [
+   "black"
+  ]
+ },
+ {
+  "id": 58,
+  "de": "orange",
+  "en": [
+   "orange"
+  ]
+ },
+ {
+  "id": 59,
+  "de": "rosa",
+  "en": [
+   "pink"
+  ]
+ },
+ {
+  "id": 60,
+  "de": "rot",
+  "en": [
+   "red"
+  ]
+ },
+ {
+  "id": 61,
+  "de": "grün",
+  "en": [
+   "green"
+  ]
+ },
+ {
+  "id": 62,
+  "de": "lila",
+  "en": [
+   "purple"
+  ]
+ },
+ {
+  "id": 63,
+  "de": "(der) Kompass, (die) Kompasse",
+  "en": [
+   "(the) compass"
+  ]
+ },
+ {
+  "id": 64,
+  "de": "(der) Norden",
+  "en": [
+   "(the) North"
+  ]
+ },
+ {
+  "id": 65,
+  "de": "(der) Osten",
+  "en": [
+   "(the) East"
+  ]
+ },
+ {
+  "id": 66,
+  "de": "(der) Süden",
+  "en": [
+   "(the) South"
+  ]
+ },
+ {
+  "id": 67,
+  "de": "(der) Westen",
+  "en": [
+   "(the) West"
+  ]
+ },
+ {
+  "id": 68,
+  "de": "Afrika",
+  "en": [
+   "Africa"
+  ]
+ },
+ {
+  "id": 69,
+  "de": "Amerika",
+  "en": [
+   "America"
+  ]
+ },
+ {
+  "id": 70,
+  "de": "Nordamerika",
+  "en": [
+   "North America"
+  ]
+ },
+ {
+  "id": 71,
+  "de": "Südamerika",
+  "en": [
+   "South America"
+  ]
+ },
+ {
+  "id": 72,
+  "de": "Europa",
+  "en": [
+   "Europe"
+  ]
+ },
+ {
+  "id": 73,
+  "de": "Asien",
+  "en": [
+   "Asia"
+  ]
+ },
+ {
+  "id": 74,
+  "de": "Australien",
+  "en": [
+   "Australia"
+  ]
+ },
+ {
+  "id": 75,
+  "de": "Antarktis",
+  "en": [
+   "Antarctica"
+  ]
+ },
+ {
+  "id": 76,
+  "de": "Arktis",
+  "en": [
+   "Arctic"
+  ]
+ },
+ {
+  "id": 77,
+  "de": "(das) Gramm, (die) Gramme",
+  "en": [
+   "(the) gram"
+  ]
+ },
+ {
+  "id": 78,
+  "de": "(das) Kilo, (die) Kilo",
+  "en": [
+   "(the) kilo"
+  ]
+ },
+ {
+  "id": 79,
+  "de": "(das) Pfund, (die) Pfunde",
+  "en": [
+   "(the) pound"
+  ]
+ },
+ {
+  "id": 80,
+  "de": "(der) Liter, (die) Liter",
+  "en": [
+   "(the) litre",
+   "(the) liter"
+  ]
+ },
+ {
+  "id": 81,
+  "de": "(die) Sekunde, (die) Sekunden",
+  "en": [
+   "(the) second"
+  ]
+ },
+ {
+  "id": 82,
+  "de": "(die) Minute, (die) Minuten",
+  "en": [
+   "(the) minute"
+  ]
+ },
+ {
+  "id": 83,
+  "de": "(die) Stunde, (die) Stunden",
+  "en": [
+   "(the) hour",
+   "(the) lesson"
+  ]
+ },
+ {
+  "id": 84,
+  "de": "(der) Meter, (die) Meter",
+  "en": [
+   "(the) metre",
+   "(the) meter"
+  ]
+ },
+ {
+  "id": 85,
+  "de": "(der) Kilometer, (die) Kilometer",
+  "en": [
+   "(the) kilometre",
+   "(the) kilometer"
+  ]
+ },
+ {
+  "id": 86,
+  "de": "(die) Meile, (die) Meilen",
+  "en": [
+   "(the) mile"
+  ]
+ },
+ {
+  "id": 87,
+  "de": "CD",
+  "en": [
+   "CD"
+  ]
+ },
+ {
+  "id": 88,
+  "de": "d.h. (das heißt)",
+  "en": [
+   "that means",
+   "ie"
+  ]
+ },
+ {
+  "id": 89,
+  "de": "einschl. (einschließlich)",
+  "en": [
+   "including"
+  ]
+ },
+ {
+  "id": 90,
+  "de": "geb. (geboren)",
+  "en": [
+   "born"
+  ]
+ },
+ {
+  "id": 91,
+  "de": "inkl. (inklusive)",
+  "en": [
+   "including"
+  ]
+ },
+ {
+  "id": 92,
+  "de": "usw. (und so weiter)",
+  "en": [
+   "and so on"
+  ]
+ },
+ {
+  "id": 93,
+  "de": "z.B. (zum Beispiel)",
+  "en": [
+   "eg"
+  ]
+ },
+ {
+  "id": 94,
+  "de": "(der) Buchstabe, (die) Buchstaben",
+  "en": [
+   "(the) letter"
+  ]
+ },
+ {
+  "id": 95,
+  "de": "buchstabieren, buchstabierte, buchstabiert",
+  "en": [
+   "(to) spell"
+  ]
+ },
+ {
+  "id": 96,
+  "de": "(das) Geld, (die) Gelder",
+  "en": [
+   "(the) money"
+  ]
+ },
+ {
+  "id": 97,
+  "de": "(das) Bargeld",
+  "en": [
+   "(the) cash"
+  ]
+ },
+ {
+  "id": 98,
+  "de": "ein Euro-Stück",
+  "en": [
+   "a Euro coin"
+  ]
+ },
+ {
+  "id": 99,
+  "de": "ein Euro-Schein",
+  "en": [
+   "a Euro note",
+   "a Euro bill"
+  ]
+ },
+ {
+  "id": 100,
+  "de": "(der) Geldschein, (die) Geldscheine",
+  "en": [
+   "(the) note",
+   "(the) bill"
+  ]
+ },
+ {
+  "id": 101,
+  "de": "(das) Geldstück, (die) Geldstücke",
+  "en": [
+   "(the) coin"
+  ]
+ },
+ {
+  "id": 102,
+  "de": "(das) Kleingeld",
+  "en": [
+   "(the) small change"
+  ]
+ },
+ {
+  "id": 103,
+  "de": "(die) Münze, (die) Münzen",
+  "en": [
+   "(the) coin"
+  ]
+ },
+ {
+  "id": 104,
+  "de": "(das) Taschengeld, (die) Taschengelder",
+  "en": [
+   "(the) pocket money"
+  ]
+ },
+ {
+  "id": 105,
+  "de": "wechseln, wechselte, gewechselt",
+  "en": [
+   "(to) change"
+  ]
+ },
+ {
+  "id": 106,
+  "de": "ähnlich",
+  "en": [
+   "similar"
+  ]
+ },
+ {
+  "id": 107,
+  "de": "(das) Gegenteil, (die) Gegenteile",
+  "en": [
+   "(the) opposite"
+  ]
+ },
+ {
+  "id": 108,
+  "de": "im Großen und Ganzen",
+  "en": [
+   "by and large"
+  ]
+ },
+ {
+  "id": 109,
+  "de": "so … wie",
+  "en": [
+   "as as"
+  ]
+ },
+ {
+  "id": 110,
+  "de": "so viel(e) … wie",
+  "en": [
+   "as much",
+   "many as"
+  ]
+ },
+ {
+  "id": 111,
+  "de": "unterschiedlich",
+  "en": [
+   "different"
+  ]
+ },
+ {
+  "id": 112,
+  "de": "vergleichen, verglich, verglichen",
+  "en": [
+   "(to) compare"
+  ]
+ },
+ {
+  "id": 113,
+  "de": "(der) Vergleich, (die) Vergleiche",
+  "en": [
+   "(the) comparison"
+  ]
+ },
+ {
+  "id": 114,
+  "de": "verschieden",
+  "en": [
+   "different"
+  ]
+ },
+ {
+  "id": 115,
+  "de": "viel, mehr, am meisten",
+  "en": [
+   "much",
+   "more",
+   "most"
+  ]
+ },
+ {
+  "id": 116,
+  "de": "wenigstens",
+  "en": [
+   "at least"
+  ]
+ },
+ {
+  "id": 117,
+  "de": "als",
+  "en": [
+   "when"
+  ]
+ },
+ {
+  "id": 118,
+  "de": "als ob",
+  "en": [
+   "as if"
+  ]
+ },
+ {
+  "id": 119,
+  "de": "bevor",
+  "en": [
+   "before"
+  ]
+ },
+ {
+  "id": 120,
+  "de": "bis",
+  "en": [
+   "until",
+   "to",
+   "up to"
+  ]
+ },
+ {
+  "id": 121,
+  "de": "da",
+  "en": [
+   "as",
+   "because"
+  ]
+ },
+ {
+  "id": 122,
+  "de": "damit",
+  "en": [
+   "so that",
+   "in order that"
+  ]
+ },
+ {
+  "id": 123,
+  "de": "denn",
+  "en": [
+   "as",
+   "since",
+   "because"
+  ]
+ },
+ {
+  "id": 124,
+  "de": "entweder … oder …",
+  "en": [
+   "either or"
+  ]
+ },
+ {
+  "id": 125,
+  "de": "nachdem",
+  "en": [
+   "after",
+   "afterwards",
+   "afterward"
+  ]
+ },
+ {
+  "id": 126,
+  "de": "ob",
+  "en": [
+   "whether"
+  ]
+ },
+ {
+  "id": 127,
+  "de": "obwohl",
+  "en": [
+   "although"
+  ]
+ },
+ {
+  "id": 128,
+  "de": "seitdem",
+  "en": [
+   "since",
+   "since then"
+  ]
+ },
+ {
+  "id": 129,
+  "de": "sodass (so … dass)",
+  "en": [
+   "so that"
+  ]
+ },
+ {
+  "id": 130,
+  "de": "während",
+  "en": [
+   "while",
+   "during"
+  ]
+ },
+ {
+  "id": 131,
+  "de": "sowohl … als auch …",
+  "en": [
+   "both and"
+  ]
+ },
+ {
+  "id": 132,
+  "de": "um … zu",
+  "en": [
+   "(in order) to"
+  ]
+ },
+ {
+  "id": 133,
+  "de": "weder … noch",
+  "en": [
+   "neither nor"
+  ]
+ },
+ {
+  "id": 134,
+  "de": "abgesehen davon",
+  "en": [
+   "apart from this"
+  ]
+ },
+ {
+  "id": 135,
+  "de": "angenommen dass",
+  "en": [
+   "assuming that"
+  ]
+ },
+ {
+  "id": 136,
+  "de": "außer",
+  "en": [
+   "besides",
+   "apart from",
+   "except"
+  ]
+ },
+ {
+  "id": 137,
+  "de": "außerdem",
+  "en": [
+   "besides",
+   "furthermore",
+   "in addition",
+   "additionally"
+  ]
+ },
+ {
+  "id": 138,
+  "de": "danach",
+  "en": [
+   "afterwards",
+   "after",
+   "afterward"
+  ]
+ },
+ {
+  "id": 139,
+  "de": "dennoch",
+  "en": [
+   "nevertheless"
+  ]
+ },
+ {
+  "id": 140,
+  "de": "deshalb",
+  "en": [
+   "therefore",
+   "because of that"
+  ]
+ },
+ {
+  "id": 141,
+  "de": "deswegen",
+  "en": [
+   "therefore",
+   "because of that"
+  ]
+ },
+ {
+  "id": 142,
+  "de": "doch",
+  "en": [
+   "after all",
+   "on the contrary",
+   "but",
+   "however"
+  ]
+ },
+ {
+  "id": 143,
+  "de": "drittens",
+  "en": [
+   "thirdly"
+  ]
+ },
+ {
+  "id": 144,
+  "de": "eigentlich",
+  "en": [
+   "actually",
+   "really"
+  ]
+ },
+ {
+  "id": 145,
+  "de": "erstens",
+  "en": [
+   "firstly"
+  ]
+ },
+ {
+  "id": 146,
+  "de": "jedoch",
+  "en": [
+   "however"
+  ]
+ },
+ {
+  "id": 147,
+  "de": "leider",
+  "en": [
+   "unfortunately"
+  ]
+ },
+ {
+  "id": 148,
+  "de": "natürlich",
+  "en": [
+   "of course",
+   "naturally"
+  ]
+ },
+ {
+  "id": 149,
+  "de": "ohne Zweifel",
+  "en": [
+   "without a doubt"
+  ]
+ },
+ {
+  "id": 150,
+  "de": "schließlich",
+  "en": [
+   "eventually",
+   "finally"
+  ]
+ },
+ {
+  "id": 151,
+  "de": "sonst",
+  "en": [
+   "otherwise",
+   "or else",
+   "else"
+  ]
+ },
+ {
+  "id": 152,
+  "de": "sowieso",
+  "en": [
+   "anyhow",
+   "in any case"
+  ]
+ },
+ {
+  "id": 153,
+  "de": "trotzdem",
+  "en": [
+   "nevertheless"
+  ]
+ },
+ {
+  "id": 154,
+  "de": "vorausgesetzt dass",
+  "en": [
+   "provided that"
+  ]
+ },
+ {
+  "id": 155,
+  "de": "zuerst",
+  "en": [
+   "(at) first",
+   "first",
+   "first of all"
+  ]
+ },
+ {
+  "id": 156,
+  "de": "zufällig",
+  "en": [
+   "by chance"
+  ]
+ },
+ {
+  "id": 157,
+  "de": "zweitens",
+  "en": [
+   "secondly"
+  ]
+ },
+ {
+  "id": 158,
+  "de": "ab",
+  "en": [
+   "from",
+   "from (time)"
+  ]
+ },
+ {
+  "id": 159,
+  "de": "an",
+  "en": [
+   "at",
+   "to",
+   "on",
+   "close by"
+  ]
+ },
+ {
+  "id": 160,
+  "de": "auf",
+  "en": [
+   "on",
+   "upon",
+   "onto",
+   "on top of",
+   "at",
+   "to"
+  ]
+ },
+ {
+  "id": 161,
+  "de": "aus",
+  "en": [
+   "from",
+   "out of"
+  ]
+ },
+ {
+  "id": 162,
+  "de": "bei",
+  "en": [
+   "near",
+   "at",
+   "at the house of",
+   "with"
+  ]
+ },
+ {
+  "id": 163,
+  "de": "durch",
+  "en": [
+   "through"
+  ]
+ },
+ {
+  "id": 164,
+  "de": "entlang",
+  "en": [
+   "along"
+  ]
+ },
+ {
+  "id": 165,
+  "de": "gegen",
+  "en": [
+   "against",
+   "at about",
+   "around"
+  ]
+ },
+ {
+  "id": 166,
+  "de": "gegenüber",
+  "en": [
+   "opposite"
+  ]
+ },
+ {
+  "id": 167,
+  "de": "hinter",
+  "en": [
+   "behind"
+  ]
+ },
+ {
+  "id": 168,
+  "de": "nach",
+  "en": [
+   "after",
+   "to",
+   "according to",
+   "towards",
+   "toward"
+  ]
+ },
+ {
+  "id": 169,
+  "de": "neben",
+  "en": [
+   "next to"
+  ]
+ },
+ {
+  "id": 170,
+  "de": "ohne",
+  "en": [
+   "without"
+  ]
+ },
+ {
+  "id": 171,
+  "de": "über",
+  "en": [
+   "over",
+   "above",
+   "about"
+  ]
+ },
+ {
+  "id": 172,
+  "de": "um",
+  "en": [
+   "around",
+   "at"
+  ]
+ },
+ {
+  "id": 173,
+  "de": "unter",
+  "en": [
+   "under",
+   "below",
+   "among"
+  ]
+ },
+ {
+  "id": 174,
+  "de": "von",
+  "en": [
+   "from",
+   "by",
+   "of"
+  ]
+ },
+ {
+  "id": 175,
+  "de": "vor",
+  "en": [
+   "in front of",
+   "before",
+   "ago"
+  ]
+ },
+ {
+  "id": 176,
+  "de": "vorbei",
+  "en": [
+   "over",
+   "past",
+   "by"
+  ]
+ },
+ {
+  "id": 177,
+  "de": "wegen",
+  "en": [
+   "because of",
+   "due to"
+  ]
+ },
+ {
+  "id": 178,
+  "de": "zu",
+  "en": [
+   "to",
+   "at",
+   "for",
+   "too"
+  ]
+ },
+ {
+  "id": 179,
+  "de": "zwischen",
+  "en": [
+   "between"
+  ]
+ },
+ {
+  "id": 180,
+  "de": "Negatives",
+  "en": [
+   "negatives"
+  ]
+ },
+ {
+  "id": 181,
+  "de": "gar nicht",
+  "en": [
+   "not at all"
+  ]
+ },
+ {
+  "id": 182,
+  "de": "nicht einmal",
+  "en": [
+   "not even"
+  ]
+ },
+ {
+  "id": 183,
+  "de": "nicht mehr",
+  "en": [
+   "no longer"
+  ]
+ },
+ {
+  "id": 184,
+  "de": "nichts",
+  "en": [
+   "nothing"
+  ]
+ },
+ {
+  "id": 185,
+  "de": "nie",
+  "en": [
+   "never"
+  ]
+ },
+ {
+  "id": 186,
+  "de": "niemals",
+  "en": [
+   "never"
+  ]
+ },
+ {
+  "id": 187,
+  "de": "niemand",
+  "en": [
+   "nobody",
+   "no one"
+  ]
+ },
+ {
+  "id": 188,
+  "de": "nirgend…",
+  "en": [
+   "no"
+  ]
+ },
+ {
+  "id": 189,
+  "de": "noch nicht",
+  "en": [
+   "not yet",
+   "still not"
+  ]
+ },
+ {
+  "id": 190,
+  "de": "überhaupt nicht",
+  "en": [
+   "not at all"
+  ]
+ },
+ {
+  "id": 191,
+  "de": "Wann?",
+  "en": [
+   "When"
+  ]
+ },
+ {
+  "id": 192,
+  "de": "Warum?",
+  "en": [
+   "Why"
+  ]
+ },
+ {
+  "id": 193,
+  "de": "Was für...?",
+  "en": [
+   "What sort",
+   "type of"
+  ]
+ },
+ {
+  "id": 194,
+  "de": "Was?",
+  "en": [
+   "What"
+  ]
+ },
+ {
+  "id": 195,
+  "de": "Welcher/Welche/Welches?",
+  "en": [
+   "Which"
+  ]
+ },
+ {
+  "id": 196,
+  "de": "Wer?",
+  "en": [
+   "Who"
+  ]
+ },
+ {
+  "id": 197,
+  "de": "Wie lang(e)?",
+  "en": [
+   "How long"
+  ]
+ },
+ {
+  "id": 198,
+  "de": "Wie viel(e)?",
+  "en": [
+   "How much",
+   "many"
+  ]
+ },
+ {
+  "id": 199,
+  "de": "Wie?",
+  "en": [
+   "How"
+  ]
+ },
+ {
+  "id": 200,
+  "de": "Wieso?",
+  "en": [
+   "Why How come"
+  ]
+ },
+ {
+  "id": 201,
+  "de": "Wo?",
+  "en": [
+   "Where"
+  ]
+ },
+ {
+  "id": 202,
+  "de": "Woher?",
+  "en": [
+   "Where from"
+  ]
+ },
+ {
+  "id": 203,
+  "de": "Wohin?",
+  "en": [
+   "Where to"
+  ]
+ },
+ {
+  "id": 204,
+  "de": "Womit?",
+  "en": [
+   "What with"
+  ]
+ },
+ {
+  "id": 205,
+  "de": "Alles Gute!",
+  "en": [
+   "All the best"
+  ]
+ },
+ {
+  "id": 206,
+  "de": "Bis bald!",
+  "en": [
+   "See you later"
+  ]
+ },
+ {
+  "id": 207,
+  "de": "Entschuldigung!",
+  "en": [
+   "Excuse me",
+   "Sorry"
+  ]
+ },
+ {
+  "id": 208,
+  "de": "Frohe Weihnachten!",
+  "en": [
+   "Merry Christmas"
+  ]
+ },
+ {
+  "id": 209,
+  "de": "Gern geschehen!",
+  "en": [
+   "Dont mention it"
+  ]
+ },
+ {
+  "id": 210,
+  "de": "Herzlich willkommen!",
+  "en": [
+   "Welcome"
+  ]
+ },
+ {
+  "id": 211,
+  "de": "Herzlichen Glückwunsch!",
+  "en": [
+   "Congratulations"
+  ]
+ },
+ {
+  "id": 212,
+  "de": "Prost!",
+  "en": [
+   "Cheers"
+  ]
+ },
+ {
+  "id": 213,
+  "de": "Schöne Ferien!",
+  "en": [
+   "Have a good holiday",
+   "Have a good vacation"
+  ]
+ },
+ {
+  "id": 214,
+  "de": "Viel Glück!",
+  "en": [
+   "Good luck"
+  ]
+ },
+ {
+  "id": 215,
+  "de": "(die) Ahnung, (die) Ahnungen",
+  "en": [
+   "(the) idea",
+   "suspicion"
+  ]
+ },
+ {
+  "id": 216,
+  "de": "amüsant",
+  "en": [
+   "amusing",
+   "funny"
+  ]
+ },
+ {
+  "id": 217,
+  "de": "angenehm",
+  "en": [
+   "pleasant",
+   "agreeable"
+  ]
+ },
+ {
+  "id": 218,
+  "de": "Angst haben, hatte Angst, Angst gehabt",
+  "en": [
+   "(to) be afraid",
+   "scared"
+  ]
+ },
+ {
+  "id": 219,
+  "de": "ängstlich",
+  "en": [
+   "anxious",
+   "apprehensive"
+  ]
+ },
+ {
+  "id": 220,
+  "de": "ausgezeichnet",
+  "en": [
+   "excellent"
+  ]
+ },
+ {
+  "id": 221,
+  "de": "bequem",
+  "en": [
+   "comfortable"
+  ]
+ },
+ {
+  "id": 222,
+  "de": "bestimmt",
+  "en": [
+   "definite(ly)",
+   "certain(ly)"
+  ]
+ },
+ {
+  "id": 223,
+  "de": "billig",
+  "en": [
+   "cheap"
+  ]
+ },
+ {
+  "id": 224,
+  "de": "blöd",
+  "en": [
+   "stupid",
+   "silly"
+  ]
+ },
+ {
+  "id": 225,
+  "de": "(der) Blödsinn",
+  "en": [
+   "(the) nonsense",
+   "rubbish"
+  ]
+ },
+ {
+  "id": 226,
+  "de": "böse",
+  "en": [
+   "naughty",
+   "evil",
+   "angry"
+  ]
+ },
+ {
+  "id": 227,
+  "de": "dafür (sein)",
+  "en": [
+   "(to be) in favour of smth",
+   "(to be) in favor of smth"
+  ]
+ },
+ {
+  "id": 228,
+  "de": "dagegen (sein)",
+  "en": [
+   "(to be) against smth"
+  ]
+ },
+ {
+  "id": 229,
+  "de": "(das) ist mir egal",
+  "en": [
+   "it doesnt matter",
+   "its the same to me"
+  ]
+ },
+ {
+  "id": 230,
+  "de": "denken, dachte, gedacht",
+  "en": [
+   "(to) think"
+  ]
+ },
+ {
+  "id": 231,
+  "de": "deprimiert",
+  "en": [
+   "depressed"
+  ]
+ },
+ {
+  "id": 232,
+  "de": "die Nase voll haben, hatte die Nase voll, die Nase voll gehabt",
+  "en": [
+   "(to) be fed up"
+  ]
+ },
+ {
+  "id": 233,
+  "de": "doof",
+  "en": [
+   "stupid"
+  ]
+ },
+ {
+  "id": 234,
+  "de": "eindrucksvoll",
+  "en": [
+   "impressive"
+  ]
+ },
+ {
+  "id": 235,
+  "de": "einfach",
+  "en": [
+   "simple",
+   "simply",
+   "easy"
+  ]
+ },
+ {
+  "id": 236,
+  "de": "entsetzlich",
+  "en": [
+   "terrible",
+   "awful",
+   "appalling"
+  ]
+ },
+ {
+  "id": 237,
+  "de": "es gefällt mir",
+  "en": [
+   "I like it (it pleases me)"
+  ]
+ },
+ {
+  "id": 238,
+  "de": "es satt haben, hatte es satt, es satt gehabt",
+  "en": [
+   "(to) be fed up with something",
+   "(to) be fed up with",
+   "(to) be fed up with it"
+  ]
+ },
+ {
+  "id": 239,
+  "de": "froh",
+  "en": [
+   "happy",
+   "glad",
+   "pleased"
+  ]
+ },
+ {
+  "id": 240,
+  "de": "furchtbar",
+  "en": [
+   "terrible",
+   "dreadful",
+   "awful"
+  ]
+ },
+ {
+  "id": 241,
+  "de": "gefallen, gefiel, gefallen",
+  "en": [
+   "(to) please",
+   "(to) like"
+  ]
+ },
+ {
+  "id": 242,
+  "de": "gemütlich",
+  "en": [
+   "cosy",
+   "comfortable",
+   "cozy"
+  ]
+ },
+ {
+  "id": 243,
+  "de": "genießen, genoss, genossen",
+  "en": [
+   "(to) enjoy"
+  ]
+ },
+ {
+  "id": 244,
+  "de": "glauben, glaubte, geglaubt",
+  "en": [
+   "(to) believe"
+  ]
+ },
+ {
+  "id": 245,
+  "de": "hassen, hasste, gehasst",
+  "en": [
+   "(to) hate"
+  ]
+ },
+ {
+  "id": 246,
+  "de": "herrlich",
+  "en": [
+   "marvellous",
+   "magnificent",
+   "marvelous"
+  ]
+ },
+ {
+  "id": 247,
+  "de": "hervorragend",
+  "en": [
+   "excellent",
+   "outstanding"
+  ]
+ },
+ {
+  "id": 248,
+  "de": "keine Ahnung haben, hatte keine Ahnung, keine Ahnung gehabt",
+  "en": [
+   "(to) have no idea"
+  ]
+ },
+ {
+  "id": 249,
+  "de": "klasse",
+  "en": [
+   "brilliant",
+   "great"
+  ]
+ },
+ {
+  "id": 250,
+  "de": "kompliziert",
+  "en": [
+   "complicated"
+  ]
+ },
+ {
+  "id": 251,
+  "de": "sich langweilen, langweilte mich, sich gelangweilt",
+  "en": [
+   "(to) be bored"
+  ]
+ },
+ {
+  "id": 252,
+  "de": "leicht",
+  "en": [
+   "easy",
+   "light",
+   "easily"
+  ]
+ },
+ {
+  "id": 253,
+  "de": "lieb",
+  "en": [
+   "kind",
+   "lovely",
+   "dear"
+  ]
+ },
+ {
+  "id": 254,
+  "de": "lieben, liebte, geliebt",
+  "en": [
+   "(to) love"
+  ]
+ },
+ {
+  "id": 255,
+  "de": "lustig",
+  "en": [
+   "funny",
+   "fun",
+   "enjoyable"
+  ]
+ },
+ {
+  "id": 256,
+  "de": "meinen, meinte, gemeint",
+  "en": [
+   "(to) think",
+   "(to) mean"
+  ]
+ },
+ {
+  "id": 257,
+  "de": "(die) Meinung, (die) Meinungen",
+  "en": [
+   "(the) opinion"
+  ]
+ },
+ {
+  "id": 258,
+  "de": "mies",
+  "en": [
+   "rotten",
+   "lousy",
+   "awful"
+  ]
+ },
+ {
+  "id": 259,
+  "de": "möglich",
+  "en": [
+   "possible"
+  ]
+ },
+ {
+  "id": 260,
+  "de": "mühelos",
+  "en": [
+   "effortless"
+  ]
+ },
+ {
+  "id": 261,
+  "de": "mühsam",
+  "en": [
+   "arduous",
+   "laborious",
+   "with difficulty"
+  ]
+ },
+ {
+  "id": 262,
+  "de": "nützlich",
+  "en": [
+   "useful"
+  ]
+ },
+ {
+  "id": 263,
+  "de": "nutzlos",
+  "en": [
+   "useless"
+  ]
+ },
+ {
+  "id": 264,
+  "de": "prima",
+  "en": [
+   "great",
+   "fantastic"
+  ]
+ },
+ {
+  "id": 265,
+  "de": "sauer sein, war sauer, sauer gewesen",
+  "en": [
+   "(to) be cross",
+   "annoyed",
+   "(to) be annoyed"
+  ]
+ },
+ {
+  "id": 266,
+  "de": "schade",
+  "en": [
+   "its a shame",
+   "pity",
+   "a shame"
+  ]
+ },
+ {
+  "id": 267,
+  "de": "schrecklich",
+  "en": [
+   "terrible",
+   "horrible",
+   "awful"
+  ]
+ },
+ {
+  "id": 268,
+  "de": "schwierig",
+  "en": [
+   "difficult"
+  ]
+ },
+ {
+  "id": 269,
+  "de": "sensibel",
+  "en": [
+   "sensitive"
+  ]
+ },
+ {
+  "id": 270,
+  "de": "sicher",
+  "en": [
+   "sure",
+   "safe",
+   "secure",
+   "certain"
+  ]
+ },
+ {
+  "id": 271,
+  "de": "sogar",
+  "en": [
+   "even"
+  ]
+ },
+ {
+  "id": 272,
+  "de": "Spitze!",
+  "en": [
+   "great"
+  ]
+ },
+ {
+  "id": 273,
+  "de": "teuer",
+  "en": [
+   "expensive",
+   "dear"
+  ]
+ },
+ {
+  "id": 274,
+  "de": "typisch",
+  "en": [
+   "typical(ly)"
+  ]
+ },
+ {
+  "id": 275,
+  "de": "überrascht",
+  "en": [
+   "surprised"
+  ]
+ },
+ {
+  "id": 276,
+  "de": "unglaublich",
+  "en": [
+   "unbelievable",
+   "unbelievably"
+  ]
+ },
+ {
+  "id": 277,
+  "de": "unmöglich",
+  "en": [
+   "impossible"
+  ]
+ },
+ {
+  "id": 278,
+  "de": "unsicher",
+  "en": [
+   "unsure"
+  ]
+ },
+ {
+  "id": 279,
+  "de": "vielleicht",
+  "en": [
+   "perhaps",
+   "maybe"
+  ]
+ },
+ {
+  "id": 280,
+  "de": "völlig",
+  "en": [
+   "completely"
+  ]
+ },
+ {
+  "id": 281,
+  "de": "vorziehen, zog vor, vorgezogen",
+  "en": [
+   "(to) prefer"
+  ]
+ },
+ {
+  "id": 282,
+  "de": "wahrscheinlich",
+  "en": [
+   "probably",
+   "probable"
+  ]
+ },
+ {
+  "id": 283,
+  "de": "wichtig",
+  "en": [
+   "important"
+  ]
+ },
+ {
+  "id": 284,
+  "de": "wirklich",
+  "en": [
+   "real(ly)"
+  ]
+ },
+ {
+  "id": 285,
+  "de": "wunderbar",
+  "en": [
+   "wonderful"
+  ]
+ },
+ {
+  "id": 286,
+  "de": "wunderschön",
+  "en": [
+   "very beautiful"
+  ]
+ },
+ {
+  "id": 287,
+  "de": "sich wünschen, wünschte mir, sich gewünscht",
+  "en": [
+   "(to) wish"
+  ]
+ },
+ {
+  "id": 288,
+  "de": "zufrieden",
+  "en": [
+   "content",
+   "happy"
+  ]
+ },
+ {
+  "id": 289,
+  "de": "zustimmen, stimmte zu, zugestimmt",
+  "en": [
+   "(to) agree"
+  ]
+ },
+ {
+  "id": 290,
+  "de": "(die) Zeit, (die) Zeiten",
+  "en": [
+   "(the) time"
+  ]
+ },
+ {
+  "id": 291,
+  "de": "genau",
+  "en": [
+   "exactly",
+   "exact"
+  ]
+ },
+ {
+  "id": 292,
+  "de": "(der) Mittag, (die) Mittage",
+  "en": [
+   "(the) midday"
+  ]
+ },
+ {
+  "id": 293,
+  "de": "(die) Mitternacht, (die) Mitternächte",
+  "en": [
+   "(the) midnight"
+  ]
+ },
+ {
+  "id": 294,
+  "de": "nachgehen, ging nach, nachgegangen",
+  "en": [
+   "(to) be slow"
+  ]
+ },
+ {
+  "id": 295,
+  "de": "pünktlich",
+  "en": [
+   "punctual",
+   "on time"
+  ]
+ },
+ {
+  "id": 296,
+  "de": "spät",
+  "en": [
+   "late"
+  ]
+ },
+ {
+  "id": 297,
+  "de": "(die) Uhr, (die) Uhren",
+  "en": [
+   "(the) clock",
+   "watch",
+   "oclock"
+  ]
+ },
+ {
+  "id": 298,
+  "de": "Um wie viel Uhr?",
+  "en": [
+   "at what time",
+   "when"
+  ]
+ },
+ {
+  "id": 299,
+  "de": "vorgehen, ging vor, vorgegangen",
+  "en": [
+   "(to) be fast"
+  ]
+ },
+ {
+  "id": 300,
+  "de": "Wie spät ist es?",
+  "en": [
+   "What time is it"
+  ]
+ },
+ {
+  "id": 301,
+  "de": "Wie viel Uhr ist es?",
+  "en": [
+   "What time is it"
+  ]
+ },
+ {
+  "id": 302,
+  "de": "ab und zu",
+  "en": [
+   "now and again",
+   "every now and then"
+  ]
+ },
+ {
+  "id": 303,
+  "de": "(der) Abend, (die) Abende",
+  "en": [
+   "(the) evening"
+  ]
+ },
+ {
+  "id": 304,
+  "de": "abends",
+  "en": [
+   "in the evenings",
+   "in the evening"
+  ]
+ },
+ {
+  "id": 305,
+  "de": "(der) Anfang, (die) Anfänge",
+  "en": [
+   "(the) beginning",
+   "(the) start"
+  ]
+ },
+ {
+  "id": 306,
+  "de": "(der) Augenblick, (die) Augenblicke",
+  "en": [
+   "(the) moment",
+   "instant"
+  ]
+ },
+ {
+  "id": 307,
+  "de": "aus sein, war aus, aus gewesen",
+  "en": [
+   "(to) be over",
+   "(to) be finished"
+  ]
+ },
+ {
+  "id": 308,
+  "de": "bald",
+  "en": [
+   "soon"
+  ]
+ },
+ {
+  "id": 309,
+  "de": "damals",
+  "en": [
+   "then",
+   "in those days"
+  ]
+ },
+ {
+  "id": 310,
+  "de": "(das) Datum, (die) Daten",
+  "en": [
+   "(the) date"
+  ]
+ },
+ {
+  "id": 311,
+  "de": "dauern, dauerte, gedauert",
+  "en": [
+   "(to) last"
+  ]
+ },
+ {
+  "id": 312,
+  "de": "ehemalig",
+  "en": [
+   "former"
+  ]
+ },
+ {
+  "id": 313,
+  "de": "einmal",
+  "en": [
+   "once"
+  ]
+ },
+ {
+  "id": 314,
+  "de": "endlich",
+  "en": [
+   "finally"
+  ]
+ },
+ {
+  "id": 315,
+  "de": "erst",
+  "en": [
+   "(at) first",
+   "only"
+  ]
+ },
+ {
+  "id": 316,
+  "de": "fast",
+  "en": [
+   "almost",
+   "nearly"
+  ]
+ },
+ {
+  "id": 317,
+  "de": "früh",
+  "en": [
+   "early"
+  ]
+ },
+ {
+  "id": 318,
+  "de": "(die) Gegenwart",
+  "en": [
+   "(the) present"
+  ]
+ },
+ {
+  "id": 319,
+  "de": "gerade",
+  "en": [
+   "just"
+  ]
+ },
+ {
+  "id": 320,
+  "de": "gestern",
+  "en": [
+   "yesterday"
+  ]
+ },
+ {
+  "id": 321,
+  "de": "gewöhnlich",
+  "en": [
+   "usually",
+   "normally"
+  ]
+ },
+ {
+  "id": 322,
+  "de": "gleich",
+  "en": [
+   "immediately",
+   "in a minute"
+  ]
+ },
+ {
+  "id": 323,
+  "de": "heute",
+  "en": [
+   "today"
+  ]
+ },
+ {
+  "id": 324,
+  "de": "heutzutage",
+  "en": [
+   "nowadays",
+   "these days"
+  ]
+ },
+ {
+  "id": 325,
+  "de": "im Voraus",
+  "en": [
+   "in advance"
+  ]
+ },
+ {
+  "id": 326,
+  "de": "immer",
+  "en": [
+   "always"
+  ]
+ },
+ {
+  "id": 327,
+  "de": "immer wieder",
+  "en": [
+   "again and again"
+  ]
+ },
+ {
+  "id": 328,
+  "de": "inzwischen",
+  "en": [
+   "in the meantime",
+   "in between"
+  ]
+ },
+ {
+  "id": 329,
+  "de": "jetzt",
+  "en": [
+   "now"
+  ]
+ },
+ {
+  "id": 330,
+  "de": "kürzlich",
+  "en": [
+   "recently",
+   "lately"
+  ]
+ },
+ {
+  "id": 331,
+  "de": "langsam",
+  "en": [
+   "slow",
+   "slowly"
+  ]
+ },
+ {
+  "id": 332,
+  "de": "letzt(er/e/es)",
+  "en": [
+   "last"
+  ]
+ },
+ {
+  "id": 333,
+  "de": "(das) Mal, (die) Male",
+  "en": [
+   "(the) time"
+  ]
+ },
+ {
+  "id": 334,
+  "de": "~mal",
+  "en": [
+   "times"
+  ]
+ },
+ {
+  "id": 335,
+  "de": "manchmal",
+  "en": [
+   "sometimes"
+  ]
+ },
+ {
+  "id": 336,
+  "de": "montags",
+  "en": [
+   "on Mondays",
+   "Mondays"
+  ]
+ },
+ {
+  "id": 337,
+  "de": "morgen",
+  "en": [
+   "tomorrow"
+  ]
+ },
+ {
+  "id": 338,
+  "de": "(der) Morgen, (die) Morgen",
+  "en": [
+   "(the) morning"
+  ]
+ },
+ {
+  "id": 339,
+  "de": "morgen früh",
+  "en": [
+   "tomorrow morning"
+  ]
+ },
+ {
+  "id": 340,
+  "de": "morgens",
+  "en": [
+   "in the mornings",
+   "in the morning"
+  ]
+ },
+ {
+  "id": 341,
+  "de": "nachher",
+  "en": [
+   "afterwards",
+   "afterward"
+  ]
+ },
+ {
+  "id": 342,
+  "de": "(der) Nachmittag, (die) Nachmittage",
+  "en": [
+   "(the) afternoon"
+  ]
+ },
+ {
+  "id": 343,
+  "de": "nächst(er/e/es)",
+  "en": [
+   "next"
+  ]
+ },
+ {
+  "id": 344,
+  "de": "(die) Nacht, (die) Nächte",
+  "en": [
+   "(the) night"
+  ]
+ },
+ {
+  "id": 345,
+  "de": "nachts",
+  "en": [
+   "at night"
+  ]
+ },
+ {
+  "id": 346,
+  "de": "neulich",
+  "en": [
+   "recently",
+   "the other day"
+  ]
+ },
+ {
+  "id": 347,
+  "de": "noch einmal",
+  "en": [
+   "once again",
+   "once more"
+  ]
+ },
+ {
+  "id": 348,
+  "de": "normalerweise",
+  "en": [
+   "normally",
+   "usually"
+  ]
+ },
+ {
+  "id": 349,
+  "de": "nun",
+  "en": [
+   "now"
+  ]
+ },
+ {
+  "id": 350,
+  "de": "plötzlich",
+  "en": [
+   "suddenly"
+  ]
+ },
+ {
+  "id": 351,
+  "de": "regelmäßig",
+  "en": [
+   "regular(ly)"
+  ]
+ },
+ {
+  "id": 352,
+  "de": "schnell",
+  "en": [
+   "quick(ly)",
+   "fast"
+  ]
+ },
+ {
+  "id": 353,
+  "de": "schon",
+  "en": [
+   "already"
+  ]
+ },
+ {
+  "id": 354,
+  "de": "seit",
+  "en": [
+   "since",
+   "for (length of time)",
+   "for"
+  ]
+ },
+ {
+  "id": 355,
+  "de": "selten",
+  "en": [
+   "seldom",
+   "rarely"
+  ]
+ },
+ {
+  "id": 356,
+  "de": "sofort",
+  "en": [
+   "immediately",
+   "straight away"
+  ]
+ },
+ {
+  "id": 357,
+  "de": "täglich",
+  "en": [
+   "daily"
+  ]
+ },
+ {
+  "id": 358,
+  "de": "übermorgen",
+  "en": [
+   "the day after tomorrow"
+  ]
+ },
+ {
+  "id": 359,
+  "de": "(die) Vergangenheit, (die) Vergangenheiten",
+  "en": [
+   "(the) past"
+  ]
+ },
+ {
+  "id": 360,
+  "de": "(bis) vor kurzem",
+  "en": [
+   "(until) recently"
+  ]
+ },
+ {
+  "id": 361,
+  "de": "vorgestern",
+  "en": [
+   "the day before yesterday"
+  ]
+ },
+ {
+  "id": 362,
+  "de": "vorher",
+  "en": [
+   "before(hand)"
+  ]
+ },
+ {
+  "id": 363,
+  "de": "(der) Vormittag, (die) Vormittage",
+  "en": [
+   "(the) morning"
+  ]
+ },
+ {
+  "id": 364,
+  "de": "wieder",
+  "en": [
+   "again"
+  ]
+ },
+ {
+  "id": 365,
+  "de": "(der) Zeitpunkt, (die) Zeitpunkte",
+  "en": [
+   "(the) point in time"
+  ]
+ },
+ {
+  "id": 366,
+  "de": "zu Ende sein, war zu Ende, zu Ende gewesen",
+  "en": [
+   "(to) come to an end"
+  ]
+ },
+ {
+  "id": 367,
+  "de": "(die) Zukunft, (die) Zukünfte",
+  "en": [
+   "(the) future"
+  ]
+ },
+ {
+  "id": 368,
+  "de": "außen",
+  "en": [
+   "outside"
+  ]
+ },
+ {
+  "id": 369,
+  "de": "außerhalb",
+  "en": [
+   "outside of"
+  ]
+ },
+ {
+  "id": 370,
+  "de": "drüben",
+  "en": [
+   "over there"
+  ]
+ },
+ {
+  "id": 371,
+  "de": "geradeaus",
+  "en": [
+   "straight ahead"
+  ]
+ },
+ {
+  "id": 372,
+  "de": "her~",
+  "en": [
+   "from (towards the speaker)",
+   "from (toward the speaker)"
+  ]
+ },
+ {
+  "id": 373,
+  "de": "hin und her",
+  "en": [
+   "(to) and fro"
+  ]
+ },
+ {
+  "id": 374,
+  "de": "hin und zurück",
+  "en": [
+   "there and back"
+  ]
+ },
+ {
+  "id": 375,
+  "de": "hin~",
+  "en": [
+   "away (from the speaker)"
+  ]
+ },
+ {
+  "id": 376,
+  "de": "in der Nähe von",
+  "en": [
+   "nearby",
+   "close to",
+   "near to"
+  ]
+ },
+ {
+  "id": 377,
+  "de": "irgendwo",
+  "en": [
+   "somewhere"
+  ]
+ },
+ {
+  "id": 378,
+  "de": "liegen, lag, gelegen",
+  "en": [
+   "(to) lie",
+   "to be situated (in)"
+  ]
+ },
+ {
+  "id": 379,
+  "de": "mitten in",
+  "en": [
+   "in the middle of"
+  ]
+ },
+ {
+  "id": 380,
+  "de": "nah",
+  "en": [
+   "near"
+  ]
+ },
+ {
+  "id": 381,
+  "de": "nirgendwo",
+  "en": [
+   "nowhere"
+  ]
+ },
+ {
+  "id": 382,
+  "de": "oben",
+  "en": [
+   "above",
+   "up"
+  ]
+ },
+ {
+  "id": 383,
+  "de": "(der) Ort, (die) Orte",
+  "en": [
+   "(the) place",
+   "town",
+   "location"
+  ]
+ },
+ {
+  "id": 384,
+  "de": "(die) Seite, (die) Seiten",
+  "en": [
+   "(the) side"
+  ]
+ },
+ {
+  "id": 385,
+  "de": "überall",
+  "en": [
+   "everywhere"
+  ]
+ },
+ {
+  "id": 386,
+  "de": "unten",
+  "en": [
+   "at the bottom",
+   "below",
+   "down"
+  ]
+ },
+ {
+  "id": 387,
+  "de": "vorwärts",
+  "en": [
+   "forwards",
+   "forward"
+  ]
+ },
+ {
+  "id": 388,
+  "de": "weg",
+  "en": [
+   "away"
+  ]
+ },
+ {
+  "id": 389,
+  "de": "weit",
+  "en": [
+   "wide",
+   "far"
+  ]
+ },
+ {
+  "id": 390,
+  "de": "zurück",
+  "en": [
+   "back"
+  ]
+ },
+ {
+  "id": 391,
+  "de": "Gewichte+Maße",
+  "en": [
+   "weights measures"
+  ]
+ },
+ {
+  "id": 392,
+  "de": "alle (-r, -s)",
+  "en": [
+   "all",
+   "all the"
+  ]
+ },
+ {
+  "id": 393,
+  "de": "alle sein, war alle, alle gewesen",
+  "en": [
+   "(to) be all gone",
+   "to have run out (of)"
+  ]
+ },
+ {
+  "id": 394,
+  "de": "alles",
+  "en": [
+   "everything"
+  ]
+ },
+ {
+  "id": 395,
+  "de": "anderer/andere/anderes",
+  "en": [
+   "other",
+   "different"
+  ]
+ },
+ {
+  "id": 396,
+  "de": "beide",
+  "en": [
+   "both"
+  ]
+ },
+ {
+  "id": 397,
+  "de": "breit",
+  "en": [
+   "wide",
+   "broad"
+  ]
+ },
+ {
+  "id": 398,
+  "de": "dick",
+  "en": [
+   "thick",
+   "fat"
+  ]
+ },
+ {
+  "id": 399,
+  "de": "(das) Ding, (die) Dinge",
+  "en": [
+   "(the) thing"
+  ]
+ },
+ {
+  "id": 400,
+  "de": "(die) Dose, (die) Dosen",
+  "en": [
+   "(the) can",
+   "tin"
+  ]
+ },
+ {
+  "id": 401,
+  "de": "dünn",
+  "en": [
+   "thin"
+  ]
+ },
+ {
+  "id": 402,
+  "de": "ein bisschen",
+  "en": [
+   "a little",
+   "a bit"
+  ]
+ },
+ {
+  "id": 403,
+  "de": "ein paar",
+  "en": [
+   "a few",
+   "a couple"
+  ]
+ },
+ {
+  "id": 404,
+  "de": "eine Menge",
+  "en": [
+   "a lot of",
+   "lots"
+  ]
+ },
+ {
+  "id": 405,
+  "de": "einige",
+  "en": [
+   "some",
+   "a few"
+  ]
+ },
+ {
+  "id": 406,
+  "de": "einzeln",
+  "en": [
+   "single"
+  ]
+ },
+ {
+  "id": 407,
+  "de": "etwa",
+  "en": [
+   "about",
+   "roughly",
+   "approximately"
+  ]
+ },
+ {
+  "id": 408,
+  "de": "(die) Flasche, (die) Flaschen",
+  "en": [
+   "(the) bottle"
+  ]
+ },
+ {
+  "id": 409,
+  "de": "ganz",
+  "en": [
+   "whole",
+   "complete",
+   "quite",
+   "complete(ly)",
+   "completely",
+   "all the"
+  ]
+ },
+ {
+  "id": 410,
+  "de": "genug",
+  "en": [
+   "enough"
+  ]
+ },
+ {
+  "id": 411,
+  "de": "gewaltig",
+  "en": [
+   "enormously"
+  ]
+ },
+ {
+  "id": 412,
+  "de": "(das) Gewicht, (die) Gewichte",
+  "en": [
+   "(the) weight"
+  ]
+ },
+ {
+  "id": 413,
+  "de": "(die) Größe, (die) Größen",
+  "en": [
+   "(the) size"
+  ]
+ },
+ {
+  "id": 414,
+  "de": "irgend…",
+  "en": [
+   "some"
+  ]
+ },
+ {
+  "id": 415,
+  "de": "(der) Karton, (die) Kartons",
+  "en": [
+   "(the) cardboard box"
+  ]
+ },
+ {
+  "id": 416,
+  "de": "(der) Kasten, (die) Kästen",
+  "en": [
+   "(the) box",
+   "case",
+   "crate"
+  ]
+ },
+ {
+  "id": 417,
+  "de": "kaum",
+  "en": [
+   "hardly"
+  ]
+ },
+ {
+  "id": 418,
+  "de": "leer",
+  "en": [
+   "empty"
+  ]
+ },
+ {
+  "id": 419,
+  "de": "(das) Maß, (die) Maße",
+  "en": [
+   "(the) measure"
+  ]
+ },
+ {
+  "id": 420,
+  "de": "mehrere",
+  "en": [
+   "several"
+  ]
+ },
+ {
+  "id": 421,
+  "de": "messen, maß, gemessen",
+  "en": [
+   "(to) measure"
+  ]
+ },
+ {
+  "id": 422,
+  "de": "mindestens",
+  "en": [
+   "at least"
+  ]
+ },
+ {
+  "id": 423,
+  "de": "mittelgroß",
+  "en": [
+   "medium sized"
+  ]
+ },
+ {
+  "id": 424,
+  "de": "noch",
+  "en": [
+   "still",
+   "yet"
+  ]
+ },
+ {
+  "id": 425,
+  "de": "(das) Päckchen, (die) Päckchen",
+  "en": [
+   "(the) small parcel",
+   "(the) small package"
+  ]
+ },
+ {
+  "id": 426,
+  "de": "(die) Packung, (die) Packungen",
+  "en": [
+   "(the) packet",
+   "pack"
+  ]
+ },
+ {
+  "id": 427,
+  "de": "(das) Paket, (die) Pakete",
+  "en": [
+   "(the) parcel",
+   "(the) package"
+  ]
+ },
+ {
+  "id": 428,
+  "de": "pro",
+  "en": [
+   "per"
+  ]
+ },
+ {
+  "id": 429,
+  "de": "(die) Schachtel, (die) Schachteln",
+  "en": [
+   "(the) box",
+   "packet"
+  ]
+ },
+ {
+  "id": 430,
+  "de": "(die) Scheibe, (die) Scheiben",
+  "en": [
+   "(the) slice"
+  ]
+ },
+ {
+  "id": 431,
+  "de": "schwer",
+  "en": [
+   "heavy"
+  ]
+ },
+ {
+  "id": 432,
+  "de": "(das) Stück, (die) Stücke",
+  "en": [
+   "(the) piece"
+  ]
+ },
+ {
+  "id": 433,
+  "de": "(die) Tüte, (die) Tüten",
+  "en": [
+   "(the) bag"
+  ]
+ },
+ {
+  "id": 434,
+  "de": "ungefähr",
+  "en": [
+   "about",
+   "approximately"
+  ]
+ },
+ {
+  "id": 435,
+  "de": "voll",
+  "en": [
+   "full"
+  ]
+ },
+ {
+  "id": 436,
+  "de": "wenig",
+  "en": [
+   "little",
+   "not much",
+   "little few"
+  ]
+ },
+ {
+  "id": 437,
+  "de": "wiegen, wog, gewogen",
+  "en": [
+   "(to) weigh"
+  ]
+ },
+ {
+  "id": 438,
+  "de": "(der) Kreis, (die) Kreise",
+  "en": [
+   "(the) circle"
+  ]
+ },
+ {
+  "id": 439,
+  "de": "rund",
+  "en": [
+   "round"
+  ]
+ },
+ {
+  "id": 440,
+  "de": "viereckig",
+  "en": [
+   "square"
+  ]
+ },
+ {
+  "id": 441,
+  "de": "(das) Wetter, (die) Wetter",
+  "en": [
+   "(the) weather"
+  ]
+ },
+ {
+  "id": 442,
+  "de": "bedeckt",
+  "en": [
+   "overcast",
+   "cloudy"
+  ]
+ },
+ {
+  "id": 443,
+  "de": "(der) Blitz, (die) Blitze",
+  "en": [
+   "(the) lightning"
+  ]
+ },
+ {
+  "id": 444,
+  "de": "(der) Donner, (die) Donner",
+  "en": [
+   "(the) thunder"
+  ]
+ },
+ {
+  "id": 445,
+  "de": "es blitzt",
+  "en": [
+   "theres lightning"
+  ]
+ },
+ {
+  "id": 446,
+  "de": "es donnert",
+  "en": [
+   "its thundering"
+  ]
+ },
+ {
+  "id": 447,
+  "de": "es hagelt",
+  "en": [
+   "its hailing"
+  ]
+ },
+ {
+  "id": 448,
+  "de": "feucht",
+  "en": [
+   "damp"
+  ]
+ },
+ {
+  "id": 449,
+  "de": "frieren, fror, gefroren",
+  "en": [
+   "(to) freeze"
+  ]
+ },
+ {
+  "id": 450,
+  "de": "frisch",
+  "en": [
+   "fresh"
+  ]
+ },
+ {
+  "id": 451,
+  "de": "(das) Gewitter, (die) Gewitter",
+  "en": [
+   "(the) thunderstorm"
+  ]
+ },
+ {
+  "id": 452,
+  "de": "(der) Grad, (die) Grade",
+  "en": [
+   "(the) degree"
+  ]
+ },
+ {
+  "id": 453,
+  "de": "(der) Hagel",
+  "en": [
+   "(the) hail"
+  ]
+ },
+ {
+  "id": 454,
+  "de": "heftig",
+  "en": [
+   "heavy",
+   "severe"
+  ]
+ },
+ {
+  "id": 455,
+  "de": "heiter",
+  "en": [
+   "bright",
+   "fine",
+   "clear",
+   "fair"
+  ]
+ },
+ {
+  "id": 456,
+  "de": "(der) Himmel, (die) Himmel",
+  "en": [
+   "(the) sky"
+  ]
+ },
+ {
+  "id": 457,
+  "de": "(das) Klima, (die) Klimas",
+  "en": [
+   "(the) climate"
+  ]
+ },
+ {
+  "id": 458,
+  "de": "kühl",
+  "en": [
+   "cool"
+  ]
+ },
+ {
+  "id": 459,
+  "de": "(der) Mond, (die) Monde",
+  "en": [
+   "(the) moon"
+  ]
+ },
+ {
+  "id": 460,
+  "de": "nass",
+  "en": [
+   "wet"
+  ]
+ },
+ {
+  "id": 461,
+  "de": "neblig",
+  "en": [
+   "foggy"
+  ]
+ },
+ {
+  "id": 462,
+  "de": "(der) Niederschlag, (die) Niederschläge",
+  "en": [
+   "(the) precipitation"
+  ]
+ },
+ {
+  "id": 463,
+  "de": "regnen, regnete, geregnet",
+  "en": [
+   "(to) rain"
+  ]
+ },
+ {
+  "id": 464,
+  "de": "(der) Schatten, (die) Schatten",
+  "en": [
+   "(the) shadow"
+  ]
+ },
+ {
+  "id": 465,
+  "de": "(der) Schauer, (die) Schauer",
+  "en": [
+   "(the) shower"
+  ]
+ },
+ {
+  "id": 466,
+  "de": "scheinen, schien, geschienen",
+  "en": [
+   "(to) shine",
+   "(to) seem"
+  ]
+ },
+ {
+  "id": 467,
+  "de": "schneien, schneite, geschneit",
+  "en": [
+   "(to) snow"
+  ]
+ },
+ {
+  "id": 468,
+  "de": "(der) Sturm, (die) Stürme",
+  "en": [
+   "(the) storm"
+  ]
+ },
+ {
+  "id": 469,
+  "de": "trocken",
+  "en": [
+   "dry"
+  ]
+ },
+ {
+  "id": 470,
+  "de": "(der) Wetterbericht, (die) Wetterberichte",
+  "en": [
+   "(the) weather report"
+  ]
+ },
+ {
+  "id": 471,
+  "de": "(die) Wettervorhersage, (die) Wettervorhersagen",
+  "en": [
+   "(the) weather forecast"
+  ]
+ },
+ {
+  "id": 472,
+  "de": "wolkig",
+  "en": [
+   "cloudy"
+  ]
+ },
+ {
+  "id": 473,
+  "de": "(der) Zugang, (die) Zugänge",
+  "en": [
+   "access"
+  ]
+ },
+ {
+  "id": 474,
+  "de": "auf sein, war auf, auf gewesen",
+  "en": [
+   "(to) be open"
+  ]
+ },
+ {
+  "id": 475,
+  "de": "aufmachen, machte auf, aufgemacht",
+  "en": [
+   "(to) open"
+  ]
+ },
+ {
+  "id": 476,
+  "de": "(die) Ausfahrt, (die) Ausfahrten",
+  "en": [
+   "(the) exit (motorway)"
+  ]
+ },
+ {
+  "id": 477,
+  "de": "(der) Ausgang, (die) Ausgänge",
+  "en": [
+   "(the) exit (building)"
+  ]
+ },
+ {
+  "id": 478,
+  "de": "besetzt",
+  "en": [
+   "occupied",
+   "engaged"
+  ]
+ },
+ {
+  "id": 479,
+  "de": "(die) Einfahrt, (die) Einfahrten",
+  "en": [
+   "(the) entry",
+   "entrance"
+  ]
+ },
+ {
+  "id": 480,
+  "de": "(der) Eingang, (die) Eingänge",
+  "en": [
+   "(the) entrance (building)"
+  ]
+ },
+ {
+  "id": 481,
+  "de": "(der) Eintritt, (die) Eintritte",
+  "en": [
+   "(the) admission",
+   "(the) entrance"
+  ]
+ },
+ {
+  "id": 482,
+  "de": "frei",
+  "en": [
+   "free"
+  ]
+ },
+ {
+  "id": 483,
+  "de": "geschlossen",
+  "en": [
+   "closed"
+  ]
+ },
+ {
+  "id": 484,
+  "de": "offen",
+  "en": [
+   "open"
+  ]
+ },
+ {
+  "id": 485,
+  "de": "öffnen, öffnete, geöffnet",
+  "en": [
+   "(to) open"
+  ]
+ },
+ {
+  "id": 486,
+  "de": "schließen, schloss, geschlossen",
+  "en": [
+   "(to) close"
+  ]
+ },
+ {
+  "id": 487,
+  "de": "verboten",
+  "en": [
+   "forbidden",
+   "(to) be forbidden"
+  ]
+ },
+ {
+  "id": 488,
+  "de": "zu sein, war zu, zu gewesen",
+  "en": [
+   "(to) be closed"
+  ]
+ },
+ {
+  "id": 489,
+  "de": "zumachen, machte zu, zugemacht",
+  "en": [
+   "(to) close"
+  ]
+ },
+ {
+  "id": 490,
+  "de": "falsch",
+  "en": [
+   "false",
+   "wrong",
+   "incorrect"
+  ]
+ },
+ {
+  "id": 491,
+  "de": "(der) Fehler, (die) Fehler",
+  "en": [
+   "(the) mistake",
+   "error"
+  ]
+ },
+ {
+  "id": 492,
+  "de": "Recht haben, hatte Recht, Recht gehabt",
+  "en": [
+   "(to) be right"
+  ]
+ },
+ {
+  "id": 493,
+  "de": "richtig",
+  "en": [
+   "right",
+   "correct"
+  ]
+ },
+ {
+  "id": 494,
+  "de": "Unrecht haben, hatte Unrecht, Unrecht gehabt",
+  "en": [
+   "(to) be wrong"
+  ]
+ },
+ {
+  "id": 495,
+  "de": "verbessern, verbesserte, verbessert",
+  "en": [
+   "(to) correct",
+   "(to) improve"
+  ]
+ },
+ {
+  "id": 496,
+  "de": "(die) Verbesserung, (die) Verbesserungen",
+  "en": [
+   "(the) correction"
+  ]
+ },
+ {
+  "id": 497,
+  "de": "(die) Baumwolle, (die) Baumwollen",
+  "en": [
+   "(the) cotton"
+  ]
+ },
+ {
+  "id": 498,
+  "de": "bestehen aus, bestand aus, bestanden",
+  "en": [
+   "(to) consist of"
+  ]
+ },
+ {
+  "id": 499,
+  "de": "(das) Eisen, (die) Eisen",
+  "en": [
+   "(the) iron"
+  ]
+ },
+ {
+  "id": 500,
+  "de": "(das) Holz, (die) Hölzer",
+  "en": [
+   "(the) wood"
+  ]
+ },
+ {
+  "id": 501,
+  "de": "(das) Leder, (die) Leder",
+  "en": [
+   "(the) leather"
+  ]
+ },
+ {
+  "id": 502,
+  "de": "(die) Pappe, (die) Pappen",
+  "en": [
+   "(the) cardboard"
+  ]
+ },
+ {
+  "id": 503,
+  "de": "(die) Seide, (die) Seiden",
+  "en": [
+   "(the) silk"
+  ]
+ },
+ {
+  "id": 504,
+  "de": "(der) Stoff, (die) Stoffe",
+  "en": [
+   "(the) material"
+  ]
+ },
+ {
+  "id": 505,
+  "de": "(die) Wolle, (die) Wollen",
+  "en": [
+   "(the) wool"
+  ]
+ },
+ {
+  "id": 506,
+  "de": "schlank",
+  "en": [
+   "slim",
+   "lanky"
+  ]
+ },
+ {
+  "id": 507,
+  "de": "interessant",
+  "en": [
+   "interesting"
+  ]
+ },
+ {
+  "id": 508,
+  "de": "praktisch",
+  "en": [
+   "practical"
+  ]
+ },
+ {
+  "id": 509,
+  "de": "eklig",
+  "en": [
+   "disgusting"
+  ]
+ },
+ {
+  "id": 510,
+  "de": "lecker",
+  "en": [
+   "tasty",
+   "delicious"
+  ]
+ },
+ {
+  "id": 511,
+  "de": "genial",
+  "en": [
+   "brilliant"
+  ]
+ },
+ {
+  "id": 512,
+  "de": "geil",
+  "en": [
+   "awesome"
+  ]
+ },
+ {
+  "id": 513,
+  "de": "(das) Auge, (die) Augen",
+  "en": [
+   "(the) eye"
+  ]
+ },
+ {
+  "id": 514,
+  "de": "(die) Nase, (die) Nasen",
+  "en": [
+   "(the) nose"
+  ]
+ },
+ {
+  "id": 515,
+  "de": "(das) Haar, (die) Haare",
+  "en": [
+   "(the) hair"
+  ]
+ },
+ {
+  "id": 516,
+  "de": "(das) Ohr, (die) Ohren",
+  "en": [
+   "(the) ear"
+  ]
+ },
+ {
+  "id": 517,
+  "de": "(der) Arm, (die) Arme",
+  "en": [
+   "(the) arm"
+  ]
+ },
+ {
+  "id": 518,
+  "de": "(die) Hand, (die) Hände",
+  "en": [
+   "(the) hand"
+  ]
+ },
+ {
+  "id": 519,
+  "de": "(der) Finger, (die) Finger",
+  "en": [
+   "(the) finger"
+  ]
+ },
+ {
+  "id": 520,
+  "de": "(das) Bein, (die) Beine",
+  "en": [
+   "(the) leg"
+  ]
+ },
+ {
+  "id": 521,
+  "de": "(der) Fuß, (die) Füße",
+  "en": [
+   "(the) foot"
+  ]
+ },
+ {
+  "id": 522,
+  "de": "(der) Rücken, (die) Rücken",
+  "en": [
+   "(the) back"
+  ]
+ },
+ {
+  "id": 523,
+  "de": "(das) Gesicht, (die) Gesichter",
+  "en": [
+   "(the) face"
+  ]
+ },
+ {
+  "id": 524,
+  "de": "(die) Brille, (die) Brillen",
+  "en": [
+   "(the) glasses"
+  ]
+ },
+ {
+  "id": 525,
+  "de": "(das) Lächeln, (die) Lächeln",
+  "en": [
+   "(the) smile"
+  ]
+ },
+ {
+  "id": 526,
+  "de": "pummelig",
+  "en": [
+   "chubby"
+  ]
+ },
+ {
+  "id": 527,
+  "de": "gut aussehend",
+  "en": [
+   "good looking"
+  ]
+ },
+ {
+  "id": 528,
+  "de": "(die) Sommersprosse, (die) Sommersprossen",
+  "en": [
+   "(the) freckle"
+  ]
+ },
+ {
+  "id": 529,
+  "de": "klein",
+  "en": [
+   "small",
+   "short"
+  ]
+ },
+ {
+  "id": 530,
+  "de": "winzig",
+  "en": [
+   "tiny"
+  ]
+ },
+ {
+  "id": 531,
+  "de": "freundlich",
+  "en": [
+   "friendly"
+  ]
+ },
+ {
+  "id": 532,
+  "de": "langweilig",
+  "en": [
+   "boring"
+  ]
+ },
+ {
+  "id": 533,
+  "de": "intelligent",
+  "en": [
+   "intelligent"
+  ]
+ },
+ {
+  "id": 534,
+  "de": "fleißig",
+  "en": [
+   "hard working"
+  ]
+ },
+ {
+  "id": 535,
+  "de": "dumm",
+  "en": [
+   "dumb"
+  ]
+ },
+ {
+  "id": 536,
+  "de": "faul",
+  "en": [
+   "lazy"
+  ]
+ },
+ {
+  "id": 537,
+  "de": "laut",
+  "en": [
+   "loud",
+   "noisy"
+  ]
+ },
+ {
+  "id": 538,
+  "de": "schüchtern",
+  "en": [
+   "shy"
+  ]
+ },
+ {
+  "id": 539,
+  "de": "launisch",
+  "en": [
+   "moody"
+  ]
+ },
+ {
+  "id": 540,
+  "de": "sportlich",
+  "en": [
+   "sporty"
+  ]
+ },
+ {
+  "id": 541,
+  "de": "musikalisch",
+  "en": [
+   "musical"
+  ]
+ },
+ {
+  "id": 542,
+  "de": "romantisch",
+  "en": [
+   "romantic"
+  ]
+ },
+ {
+  "id": 543,
+  "de": "kreativ",
+  "en": [
+   "creative"
+  ]
+ },
+ {
+  "id": 544,
+  "de": "treu",
+  "en": [
+   "loyal"
+  ]
+ },
+ {
+  "id": 545,
+  "de": "optimistisch",
+  "en": [
+   "optimistic"
+  ]
+ },
+ {
+  "id": 546,
+  "de": "respektvoll",
+  "en": [
+   "respectful"
+  ]
+ },
+ {
+  "id": 547,
+  "de": "frech",
+  "en": [
+   "cheeky"
+  ]
+ },
+ {
+  "id": 548,
+  "de": "nervig",
+  "en": [
+   "annoying"
+  ]
+ },
+ {
+  "id": 549,
+  "de": "hilfreich",
+  "en": [
+   "helpful"
+  ]
+ },
+ {
+  "id": 550,
+  "de": "geduldig",
+  "en": [
+   "patient",
+   "patiently"
+  ]
+ },
+ {
+  "id": 551,
+  "de": "ruhig",
+  "en": [
+   "calm",
+   "quiet"
+  ]
+ },
+ {
+  "id": 552,
+  "de": "witzig",
+  "en": [
+   "funny",
+   "witty"
+  ]
+ },
+ {
+  "id": 553,
+  "de": "(das) Baby, (die) Babys",
+  "en": [
+   "(the) baby"
+  ]
+ },
+ {
+  "id": 554,
+  "de": "(der) Bruder, (die) Brüder",
+  "en": [
+   "(the) brother"
+  ]
+ },
+ {
+  "id": 555,
+  "de": "(der) Cousin, (die) Cousins",
+  "en": [
+   "(the) cousin (m)"
+  ]
+ },
+ {
+  "id": 556,
+  "de": "(die) Dame, (die) Damen",
+  "en": [
+   "(the) lady"
+  ]
+ },
+ {
+  "id": 557,
+  "de": "(das) Einzelkind, (die) Einzelkinder",
+  "en": [
+   "(the) only child"
+  ]
+ },
+ {
+  "id": 558,
+  "de": "(der) Elternteil, (die) Eltern",
+  "en": [
+   "(the) parent"
+  ]
+ },
+ {
+  "id": 559,
+  "de": "(der) Erwachsene, (die) Erwachsenen",
+  "en": [
+   "(the) adult",
+   "(the) grown up"
+  ]
+ },
+ {
+  "id": 560,
+  "de": "(die) Frau, (die) Frauen",
+  "en": [
+   "(the) woman"
+  ]
+ },
+ {
+  "id": 561,
+  "de": "(das) Fräulein, (die) Fräulein",
+  "en": [
+   "(the) miss"
+  ]
+ },
+ {
+  "id": 562,
+  "de": "(das) Geschwister, (die) Geschwister",
+  "en": [
+   "(the) sibling"
+  ]
+ },
+ {
+  "id": 563,
+  "de": "(der) Großelternteil, (die) Großeltern",
+  "en": [
+   "(the) grandparent"
+  ]
+ },
+ {
+  "id": 564,
+  "de": "(die) Großmutter, (die) Großmütter",
+  "en": [
+   "(the) grandmother"
+  ]
+ },
+ {
+  "id": 565,
+  "de": "(der) Großvater, (die) Großväter",
+  "en": [
+   "(the) grandfather"
+  ]
+ },
+ {
+  "id": 566,
+  "de": "(der) Halbbruder, (die) Halbbrüder",
+  "en": [
+   "(the) half brother"
+  ]
+ },
+ {
+  "id": 567,
+  "de": "(die) Halbschwester, (die) Halbschwestern",
+  "en": [
+   "(the) half sister"
+  ]
+ },
+ {
+  "id": 568,
+  "de": "(der) Herr, (die) Herren",
+  "en": [
+   "(the) Mr",
+   "sir"
+  ]
+ },
+ {
+  "id": 569,
+  "de": "(der) Junge, (die) Jungen",
+  "en": [
+   "(the) boy"
+  ]
+ },
+ {
+  "id": 570,
+  "de": "(das) Kind, (die) Kinder",
+  "en": [
+   "(the) child"
+  ]
+ },
+ {
+  "id": 571,
+  "de": "(die) Cousine, (die) Cousinen",
+  "en": [
+   "(the) cousin (f)"
+  ]
+ },
+ {
+  "id": 572,
+  "de": "(das) Mädchen, (die) Mädchen",
+  "en": [
+   "(the) girl"
+  ]
+ },
+ {
+  "id": 573,
+  "de": "(der) Mann, (die) Männer",
+  "en": [
+   "(the) man",
+   "husband"
+  ]
+ },
+ {
+  "id": 574,
+  "de": "(die) Mutter, (die) Mütter",
+  "en": [
+   "(the) mother"
+  ]
+ },
+ {
+  "id": 575,
+  "de": "(die) Mutti, (die) Muttis",
+  "en": [
+   "mum",
+   "mom"
+  ]
+ },
+ {
+  "id": 576,
+  "de": "(die) Oma, (die) Omas",
+  "en": [
+   "(the) grandma"
+  ]
+ },
+ {
+  "id": 577,
+  "de": "(der) Onkel, (die) Onkel",
+  "en": [
+   "(the) uncle"
+  ]
+ },
+ {
+  "id": 578,
+  "de": "(der) Opa, (die) Opas",
+  "en": [
+   "(the) grandad"
+  ]
+ },
+ {
+  "id": 579,
+  "de": "(die) Schwester, (die) Schwestern",
+  "en": [
+   "(the) sister"
+  ]
+ },
+ {
+  "id": 580,
+  "de": "Stief...",
+  "en": [
+   "step"
+  ]
+ },
+ {
+  "id": 581,
+  "de": "(der) Sohn, (die) Söhne",
+  "en": [
+   "(the) son"
+  ]
+ },
+ {
+  "id": 582,
+  "de": "(die) Tante, (die) Tanten",
+  "en": [
+   "(the) aunt"
+  ]
+ },
+ {
+  "id": 583,
+  "de": "(die) Tochter, (die) Töchter",
+  "en": [
+   "(the) daughter"
+  ]
+ },
+ {
+  "id": 584,
+  "de": "(der) Vater, (die) Väter",
+  "en": [
+   "(the) father"
+  ]
+ },
+ {
+  "id": 585,
+  "de": "(der) Vati, (die) Vatis",
+  "en": [
+   "dad"
+  ]
+ },
+ {
+  "id": 586,
+  "de": "(der/die) Verwandte, (die) Verwandten",
+  "en": [
+   "relative"
+  ]
+ },
+ {
+  "id": 587,
+  "de": "(der) Vetter, (die) Vettern",
+  "en": [
+   "(the) cousin"
+  ]
+ },
+ {
+  "id": 588,
+  "de": "(der) Zwilling, (die) Zwillinge",
+  "en": [
+   "(the) twin"
+  ]
+ },
+ {
+  "id": 589,
+  "de": "(die) Witwe, (die) Witwen",
+  "en": [
+   "(the) widow"
+  ]
+ },
+ {
+  "id": 590,
+  "de": "(der) Witwer, (die) Witwer",
+  "en": [
+   "(the) widower"
+  ]
+ },
+ {
+  "id": 591,
+  "de": "(der) Neffe, (die) Neffen",
+  "en": [
+   "(the) nephew"
+  ]
+ },
+ {
+  "id": 592,
+  "de": "(die) Nichte, (die) Nichten",
+  "en": [
+   "(the) niece"
+  ]
+ },
+ {
+  "id": 593,
+  "de": "männlich",
+  "en": [
+   "male"
+  ]
+ },
+ {
+  "id": 594,
+  "de": "weiblich",
+  "en": [
+   "female"
+  ]
+ },
+ {
+  "id": 595,
+  "de": "(der) Schwager, (die) Schwäger",
+  "en": [
+   "(the) brother in law"
+  ]
+ },
+ {
+  "id": 596,
+  "de": "(die) Schwägerin, (die) Schwägerinnen",
+  "en": [
+   "(the) sister in law"
+  ]
+ },
+ {
+  "id": 597,
+  "de": "verheiratet",
+  "en": [
+   "married"
+  ]
+ },
+ {
+  "id": 598,
+  "de": "geschieden",
+  "en": [
+   "divorced"
+  ]
+ },
+ {
+  "id": 599,
+  "de": "ledig",
+  "en": [
+   "single"
+  ]
+ },
+ {
+  "id": 600,
+  "de": "(die) Hochzeit, (die) Hochzeiten",
+  "en": [
+   "(the) wedding"
+  ]
+ },
+ {
+  "id": 601,
+  "de": "(die) Ehe, (die) Ehen",
+  "en": [
+   "(the) marriage"
+  ]
+ },
+ {
+  "id": 602,
+  "de": "auskommen mit, kam aus, ausgekommen",
+  "en": [
+   "(to) get on with"
+  ]
+ },
+ {
+  "id": 603,
+  "de": "sich verstehen mit, verstand mich mit, sich verstanden",
+  "en": [
+   "(to) get on with"
+  ]
+ },
+ {
+  "id": 604,
+  "de": "älter/jünger als",
+  "en": [
+   "older",
+   "younger than"
+  ]
+ },
+ {
+  "id": 605,
+  "de": "tragen, trug, getragen",
+  "en": [
+   "(to) wear"
+  ]
+ },
+ {
+  "id": 606,
+  "de": "fahren, fuhr, gefahren",
+  "en": [
+   "(to) drive",
+   "(to) travel",
+   "(to) go"
+  ]
+ },
+ {
+  "id": 607,
+  "de": "helfen, half, geholfen",
+  "en": [
+   "(to) help"
+  ]
+ },
+ {
+  "id": 608,
+  "de": "geben, gab, gegeben",
+  "en": [
+   "(to) give"
+  ]
+ },
+ {
+  "id": 609,
+  "de": "hoch",
+  "en": [
+   "high"
+  ]
+ },
+ {
+  "id": 610,
+  "de": "niedrig",
+  "en": [
+   "low"
+  ]
+ },
+ {
+  "id": 611,
+  "de": "(die) Bevölkerung, (die) Bevölkerungen",
+  "en": [
+   "(the) population"
+  ]
+ },
+ {
+  "id": 612,
+  "de": "etwa/ circa",
+  "en": [
+   "about"
+  ]
+ },
+ {
+  "id": 613,
+  "de": "beeinflussen, beeinflusste, beeinflusst",
+  "en": [
+   "(to) influence"
+  ]
+ },
+ {
+  "id": 614,
+  "de": "riechen, roch, gerochen",
+  "en": [
+   "(to) smell"
+  ]
+ },
+ {
+  "id": 615,
+  "de": "kriechen, kroch, gekrochen",
+  "en": [
+   "(to) crawl"
+  ]
+ },
+ {
+  "id": 616,
+  "de": "reichen, reichte, gereicht",
+  "en": [
+   "(to) reach",
+   "to be enough"
+  ]
+ },
+ {
+  "id": 617,
+  "de": "beschreiben, beschrieb, beschrieben",
+  "en": [
+   "(to) describe"
+  ]
+ },
+ {
+  "id": 618,
+  "de": "(die) Familie, (die) Familien",
+  "en": [
+   "(the) family"
+  ]
+ },
+ {
+  "id": 619,
+  "de": "(die) Freundin, (die) Freundinnen",
+  "en": [
+   "(the) girlfriend"
+  ]
+ },
+ {
+  "id": 620,
+  "de": "(die) Gemeinschaft, (die) Gemeinschaften",
+  "en": [
+   "(the) community",
+   "group"
+  ]
+ },
+ {
+  "id": 621,
+  "de": "(das) Geschenk, (die) Geschenke",
+  "en": [
+   "(the) present",
+   "gift"
+  ]
+ },
+ {
+  "id": 622,
+  "de": "es gibt",
+  "en": [
+   "there is",
+   "are"
+  ]
+ },
+ {
+  "id": 623,
+  "de": "Glück haben, hatte Glück, Glück gehabt",
+  "en": [
+   "(to) be lucky"
+  ]
+ },
+ {
+  "id": 624,
+  "de": "glücklich",
+  "en": [
+   "happy",
+   "lucky"
+  ]
+ },
+ {
+  "id": 625,
+  "de": "jeder / jede / jedes",
+  "en": [
+   "each",
+   "every"
+  ]
+ },
+ {
+  "id": 626,
+  "de": "liebevoll",
+  "en": [
+   "loving",
+   "affectionate"
+  ]
+ },
+ {
+  "id": 627,
+  "de": "(die) Person, (die) Personen",
+  "en": [
+   "(the) person"
+  ]
+ },
+ {
+  "id": 628,
+  "de": "(die) Stadt, (die) Städte",
+  "en": [
+   "(the) town"
+  ]
+ },
+ {
+  "id": 629,
+  "de": "(das) Verhältnis, (die) Verhältnisse",
+  "en": [
+   "(the) relationship"
+  ]
+ },
+ {
+  "id": 630,
+  "de": "vorbeikommen, kam vorbei, vorbeigekommen",
+  "en": [
+   "(to) call in",
+   "drop by"
+  ]
+ },
+ {
+  "id": 631,
+  "de": "wohnen, wohnte, gewohnt",
+  "en": [
+   "(to) live",
+   "reside"
+  ]
+ },
+ {
+  "id": 632,
+  "de": "zu dritt",
+  "en": [
+   "three (of us)"
+  ]
+ },
+ {
+  "id": 633,
+  "de": "zusammen",
+  "en": [
+   "together"
+  ]
+ },
+ {
+  "id": 634,
+  "de": "draußen",
+  "en": [
+   "outside"
+  ]
+ },
+ {
+  "id": 635,
+  "de": "drinnen",
+  "en": [
+   "inside"
+  ]
+ },
+ {
+  "id": 636,
+  "de": "versuchen, versuchte, versucht",
+  "en": [
+   "(to) try"
+  ]
+ },
+ {
+  "id": 637,
+  "de": "hoffen, hoffte, gehofft",
+  "en": [
+   "(to) hope"
+  ]
+ },
+ {
+  "id": 638,
+  "de": "verbringen, verbrachte, verbracht",
+  "en": [
+   "(to) spend (time)"
+  ]
+ },
+ {
+  "id": 639,
+  "de": "arbeiten, arbeitete, gearbeitet",
+  "en": [
+   "(to) work"
+  ]
+ },
+ {
+  "id": 640,
+  "de": "auf dem Land",
+  "en": [
+   "in the countryside"
+  ]
+ },
+ {
+  "id": 641,
+  "de": "(das) Land, (die) Länder",
+  "en": [
+   "(the) country",
+   "(the) countryside"
+  ]
+ },
+ {
+  "id": 642,
+  "de": "beginnen, begann, begonnen",
+  "en": [
+   "(to) begin"
+  ]
+ },
+ {
+  "id": 643,
+  "de": "(die) Schweiz",
+  "en": [
+   "Switzerland"
+  ]
+ },
+ {
+  "id": 644,
+  "de": "dunkel",
+  "en": [
+   "dark"
+  ]
+ },
+ {
+  "id": 645,
+  "de": "(die) Farbe, (die) Farben",
+  "en": [
+   "(the) colour",
+   "(the) color"
+  ]
+ },
+ {
+  "id": 646,
+  "de": "(die) Ferien",
+  "en": [
+   "(the) holiday",
+   "school break",
+   "(the) vacation"
+  ]
+ },
+ {
+  "id": 647,
+  "de": "im Moment",
+  "en": [
+   "at the moment"
+  ]
+ },
+ {
+  "id": 648,
+  "de": "(die) Kleidung",
+  "en": [
+   "(the) clothing"
+  ]
+ },
+ {
+  "id": 649,
+  "de": "klettern, kletterte, geklettert",
+  "en": [
+   "(to) climb"
+  ]
+ },
+ {
+  "id": 650,
+  "de": "(das) Konzert, (die) Konzerte",
+  "en": [
+   "(the) concert"
+  ]
+ },
+ {
+  "id": 651,
+  "de": "lernen, lernte, gelernt",
+  "en": [
+   "(to) learn"
+  ]
+ },
+ {
+  "id": 652,
+  "de": "lesen, las, gelesen",
+  "en": [
+   "(to) read"
+  ]
+ },
+ {
+  "id": 653,
+  "de": "(das) Wochenende, (die) Wochenenden",
+  "en": [
+   "(the) weekend"
+  ]
+ },
+ {
+  "id": 654,
+  "de": "(die) Lebenspartnerschaft, (die) Lebenspartnerschaften",
+  "en": [
+   "(the) life partnership"
+  ]
+ },
+ {
+  "id": 655,
+  "de": "(die) Wohnung, (die) Wohnungen",
+  "en": [
+   "(the) flat",
+   "apartment"
+  ]
+ },
+ {
+  "id": 656,
+  "de": "(die) Verlobte, (die) Verlobten",
+  "en": [
+   "(the) fiancée",
+   "(the) fiancee"
+  ]
+ },
+ {
+  "id": 657,
+  "de": "(das) Leben, (die) Leben",
+  "en": [
+   "(the) life"
+  ]
+ },
+ {
+  "id": 658,
+  "de": "(die) Beziehung, (die) Beziehungen",
+  "en": [
+   "(the) relationship"
+  ]
+ },
+ {
+  "id": 659,
+  "de": "(die) Lebensweise, (die) Lebensweisen",
+  "en": [
+   "(the) way of life"
+  ]
+ },
+ {
+  "id": 660,
+  "de": "sich kennen, kannte, gekannt",
+  "en": [
+   "(to) know each other"
+  ]
+ },
+ {
+  "id": 661,
+  "de": "sich amüsieren, amüsierte mich, sich amüsiert",
+  "en": [
+   "(to) have fun"
+  ]
+ },
+ {
+  "id": 662,
+  "de": "sich freuen, freute mich, sich gefreut",
+  "en": [
+   "(to) look forward to"
+  ]
+ },
+ {
+  "id": 663,
+  "de": "sich sehen, sah, gesehen",
+  "en": [
+   "(to) see each other"
+  ]
+ },
+ {
+  "id": 664,
+  "de": "sich trennen, trennte mich, sich getrennt",
+  "en": [
+   "(to) separate"
+  ]
+ },
+ {
+  "id": 665,
+  "de": "sich treffen, traf, getroffen",
+  "en": [
+   "(to) meet"
+  ]
+ },
+ {
+  "id": 666,
+  "de": "sich kümmern um, kümmerte mich um, sich gekümmert",
+  "en": [
+   "(to) care for"
+  ]
+ },
+ {
+  "id": 667,
+  "de": "sich interessieren für, interessierte mich für, sich interessiert",
+  "en": [
+   "(to) be interested in"
+  ]
+ },
+ {
+  "id": 668,
+  "de": "sich beschäftigen mit, beschäftigte mich mit, sich beschäftigt",
+  "en": [
+   "(to) keep busy"
+  ]
+ },
+ {
+  "id": 669,
+  "de": "sich streiten, stritt, gestritten",
+  "en": [
+   "(to) argue"
+  ]
+ },
+ {
+  "id": 670,
+  "de": "nicht weit von uns",
+  "en": [
+   "not far from us"
+  ]
+ },
+ {
+  "id": 671,
+  "de": "seit langem",
+  "en": [
+   "for a long time"
+  ]
+ },
+ {
+  "id": 672,
+  "de": "sondern",
+  "en": [
+   "but",
+   "rather"
+  ]
+ },
+ {
+  "id": 673,
+  "de": "zuverlässig",
+  "en": [
+   "reliable"
+  ]
+ },
+ {
+  "id": 674,
+  "de": "sich Sorgen machen, machte mir Sorgen, sich Sorgen gemacht",
+  "en": [
+   "(to) be worried"
+  ]
+ },
+ {
+  "id": 675,
+  "de": "(die) Angewohnheit, (die) Angewohnheiten",
+  "en": [
+   "(the) habit"
+  ]
+ },
+ {
+  "id": 676,
+  "de": "ständig",
+  "en": [
+   "constantly"
+  ]
+ },
+ {
+  "id": 677,
+  "de": "(der) Krach, (die) Kräche",
+  "en": [
+   "(the) noise",
+   "(the) argument"
+  ]
+ },
+ {
+  "id": 678,
+  "de": "angespannt",
+  "en": [
+   "tense"
+  ]
+ },
+ {
+  "id": 679,
+  "de": "besonders",
+  "en": [
+   "particularly"
+  ]
+ },
+ {
+  "id": 680,
+  "de": "zwar",
+  "en": [
+   "admittedly"
+  ]
+ },
+ {
+  "id": 681,
+  "de": "unerträglich",
+  "en": [
+   "unbearable"
+  ]
+ },
+ {
+  "id": 682,
+  "de": "ich muss zugeben",
+  "en": [
+   "I must admit"
+  ]
+ },
+ {
+  "id": 683,
+  "de": "(der) Grund, (die) Gründe",
+  "en": [
+   "(the) reason"
+  ]
+ },
+ {
+  "id": 684,
+  "de": "notwendig",
+  "en": [
+   "necessary"
+  ]
+ },
+ {
+  "id": 685,
+  "de": "ehrlich",
+  "en": [
+   "honest"
+  ]
+ },
+ {
+  "id": 686,
+  "de": "sich verlassen, verließ mich, sich verlassen",
+  "en": [
+   "(to) rely on"
+  ]
+ },
+ {
+  "id": 687,
+  "de": "entspannt",
+  "en": [
+   "relaxed"
+  ]
+ },
+ {
+  "id": 688,
+  "de": "ich habe Glück",
+  "en": [
+   "I am lucky"
+  ]
+ },
+ {
+  "id": 689,
+  "de": "meistens",
+  "en": [
+   "mostly"
+  ]
+ },
+ {
+  "id": 690,
+  "de": "sie raucht",
+  "en": [
+   "she smokes"
+  ]
+ },
+ {
+  "id": 691,
+  "de": "mitmachen, machte mit, mitgemacht",
+  "en": [
+   "(to) join in"
+  ]
+ },
+ {
+  "id": 692,
+  "de": "es verdirbt",
+  "en": [
+   "it spoils"
+  ]
+ },
+ {
+  "id": 693,
+  "de": "ausgeben, gab aus, ausgegeben",
+  "en": [
+   "(to) spend"
+  ]
+ },
+ {
+  "id": 694,
+  "de": "heiraten, heiratete, geheiratet",
+  "en": [
+   "(to) get married"
+  ]
+ },
+ {
+  "id": 695,
+  "de": "getrennt",
+  "en": [
+   "separated"
+  ]
+ },
+ {
+  "id": 696,
+  "de": "gemein",
+  "en": [
+   "mean"
+  ]
+ },
+ {
+  "id": 697,
+  "de": "kennen, kannte, gekannt",
+  "en": [
+   "(to) know (people)"
+  ]
+ },
+ {
+  "id": 698,
+  "de": "mit wem",
+  "en": [
+   "with whom"
+  ]
+ },
+ {
+  "id": 699,
+  "de": "(die) Partnerschaft, (die) Partnerschaften",
+  "en": [
+   "(the) partnership"
+  ]
+ },
+ {
+  "id": 700,
+  "de": "streiten, stritt, gestritten",
+  "en": [
+   "(to) argue"
+  ]
+ },
+ {
+  "id": 701,
+  "de": "ungeduldig",
+  "en": [
+   "impatient"
+  ]
+ },
+ {
+  "id": 702,
+  "de": "verlobt",
+  "en": [
+   "engaged"
+  ]
+ },
+ {
+  "id": 703,
+  "de": "warum",
+  "en": [
+   "why"
+  ]
+ },
+ {
+  "id": 704,
+  "de": "wer",
+  "en": [
+   "who"
+  ]
+ },
+ {
+  "id": 705,
+  "de": "wo",
+  "en": [
+   "where"
+  ]
+ },
+ {
+  "id": 706,
+  "de": "(die) Freiheit, (die) Freiheiten",
+  "en": [
+   "(the) freedom"
+  ]
+ },
+ {
+  "id": 707,
+  "de": "(die) Kleinigkeit, (die) Kleinigkeiten",
+  "en": [
+   "(the) trifle",
+   "small thing"
+  ]
+ },
+ {
+  "id": 708,
+  "de": "(mit)einander",
+  "en": [
+   "(with) each other"
+  ]
+ },
+ {
+  "id": 709,
+  "de": "erlauben, erlaubte, erlaubt",
+  "en": [
+   "(to) allow"
+  ]
+ },
+ {
+  "id": 710,
+  "de": "ich bin dagegen",
+  "en": [
+   "I am against"
+  ]
+ },
+ {
+  "id": 711,
+  "de": "(das) ist sicher",
+  "en": [
+   "that is for sure"
+  ]
+ },
+ {
+  "id": 712,
+  "de": "anders",
+  "en": [
+   "other",
+   "different"
+  ]
+ },
+ {
+  "id": 713,
+  "de": "veraltet",
+  "en": [
+   "old fashioned"
+  ]
+ },
+ {
+  "id": 714,
+  "de": "ab und an",
+  "en": [
+   "now and again"
+  ]
+ },
+ {
+  "id": 715,
+  "de": "aktiv",
+  "en": [
+   "active"
+  ]
+ },
+ {
+  "id": 716,
+  "de": "allein",
+  "en": [
+   "alone"
+  ]
+ },
+ {
+  "id": 717,
+  "de": "ankommen, kam an, angekommen",
+  "en": [
+   "(to) arrive"
+  ]
+ },
+ {
+  "id": 718,
+  "de": "anrufen, rief an, angerufen",
+  "en": [
+   "(to) phone",
+   "ring"
+  ]
+ },
+ {
+  "id": 719,
+  "de": "einkaufen, kaufte ein, eingekauft",
+  "en": [
+   "(to) shop"
+  ]
+ },
+ {
+  "id": 720,
+  "de": "etwas",
+  "en": [
+   "something"
+  ]
+ },
+ {
+  "id": 721,
+  "de": "(die) Gruppe, (die) Gruppen",
+  "en": [
+   "(the) group"
+  ]
+ },
+ {
+  "id": 722,
+  "de": "jemand",
+  "en": [
+   "someone"
+  ]
+ },
+ {
+  "id": 723,
+  "de": "nötig",
+  "en": [
+   "necessary"
+  ]
+ },
+ {
+  "id": 724,
+  "de": "traurig",
+  "en": [
+   "sad"
+  ]
+ },
+ {
+  "id": 725,
+  "de": "verantwortlich",
+  "en": [
+   "responsible"
+  ]
+ },
+ {
+  "id": 726,
+  "de": "wenn",
+  "en": [
+   "if",
+   "whenever",
+   "when"
+  ]
+ },
+ {
+  "id": 727,
+  "de": "zum Beispiel",
+  "en": [
+   "for example"
+  ]
+ },
+ {
+  "id": 728,
+  "de": "(die) Aktivität, (die) Aktivitäten",
+  "en": [
+   "(the) activity"
+  ]
+ },
+ {
+  "id": 729,
+  "de": "alt/älter",
+  "en": [
+   "old",
+   "older"
+  ]
+ },
+ {
+  "id": 730,
+  "de": "(die) Arbeit, (die) Arbeiten",
+  "en": [
+   "(the) work"
+  ]
+ },
+ {
+  "id": 731,
+  "de": "ärgerlich",
+  "en": [
+   "annoying"
+  ]
+ },
+ {
+  "id": 732,
+  "de": "(der) Arzt, (die) Ärzte / (die) Ärztin, (die) Ärztinnen",
+  "en": [
+   "(the) doctor"
+  ]
+ },
+ {
+  "id": 733,
+  "de": "(der) Autor, (die) Autoren",
+  "en": [
+   "(the) author"
+  ]
+ },
+ {
+  "id": 734,
+  "de": "(der) Bauer, (die) Bauern",
+  "en": [
+   "(the) farmer"
+  ]
+ },
+ {
+  "id": 735,
+  "de": "bekannt",
+  "en": [
+   "known",
+   "famous"
+  ]
+ },
+ {
+  "id": 736,
+  "de": "öffentlich",
+  "en": [
+   "public(ly)"
+  ]
+ },
+ {
+  "id": 737,
+  "de": "beliebt",
+  "en": [
+   "popular",
+   "beloved"
+  ]
+ },
+ {
+  "id": 738,
+  "de": "sich bekennen, bekannte mich, sich bekannt",
+  "en": [
+   "(to) own up to"
+  ]
+ },
+ {
+  "id": 739,
+  "de": "zögern, zögerte, gezögert",
+  "en": [
+   "(to) hesitate"
+  ]
+ },
+ {
+  "id": 740,
+  "de": "erproben, erprobte, erprobt",
+  "en": [
+   "(to) try"
+  ]
+ },
+ {
+  "id": 741,
+  "de": "verlieren, verlor, verloren",
+  "en": [
+   "(to) lose"
+  ]
+ },
+ {
+  "id": 742,
+  "de": "(der) Lebensbund, (die) Lebensbünde",
+  "en": [
+   "(the) lifelong union"
+  ]
+ },
+ {
+  "id": 743,
+  "de": "(die) Mode, (die) Moden",
+  "en": [
+   "(the) fashion"
+  ]
+ },
+ {
+  "id": 744,
+  "de": "(der) Forscher, (die) Forscher",
+  "en": [
+   "(the) researcher"
+  ]
+ },
+ {
+  "id": 745,
+  "de": "(der) Apfel, (die) Äpfel",
+  "en": [
+   "(the) apple"
+  ]
+ },
+ {
+  "id": 746,
+  "de": "(das) Brot, (die) Brote",
+  "en": [
+   "(the) bread"
+  ]
+ },
+ {
+  "id": 747,
+  "de": "(das) Ei, (die) Eier",
+  "en": [
+   "(the) egg"
+  ]
+ },
+ {
+  "id": 748,
+  "de": "(die) Ernährung, (die) Ernährungen",
+  "en": [
+   "(the) nutrition",
+   "diet"
+  ]
+ },
+ {
+  "id": 749,
+  "de": "(das) Lebensmittel, (die) Lebensmittel",
+  "en": [
+   "(the) foodstuff",
+   "groceries"
+  ]
+ },
+ {
+  "id": 750,
+  "de": "(das) Essen, (die) Essen",
+  "en": [
+   "(the) food",
+   "meal"
+  ]
+ },
+ {
+  "id": 751,
+  "de": "(das) Fastfood, (die) Fastfoods",
+  "en": [
+   "(the) fast food"
+  ]
+ },
+ {
+  "id": 752,
+  "de": "(der) Fisch, (die) Fische",
+  "en": [
+   "(the) fish"
+  ]
+ },
+ {
+  "id": 753,
+  "de": "(das) Fleisch",
+  "en": [
+   "(the) meat"
+  ]
+ },
+ {
+  "id": 754,
+  "de": "(das) Glas, (die) Gläser",
+  "en": [
+   "(the) glass"
+  ]
+ },
+ {
+  "id": 755,
+  "de": "(das) Hähnchen, (die) Hähnchen",
+  "en": [
+   "(the) chicken"
+  ]
+ },
+ {
+  "id": 756,
+  "de": "(das) Joghurt, (die) Joghurts",
+  "en": [
+   "(the) yoghurt"
+  ]
+ },
+ {
+  "id": 757,
+  "de": "(die) Kartoffel, (die) Kartoffeln",
+  "en": [
+   "(the) potato"
+  ]
+ },
+ {
+  "id": 758,
+  "de": "(der) Käse, (die) Käse",
+  "en": [
+   "(the) cheese"
+  ]
+ },
+ {
+  "id": 759,
+  "de": "(die) Milch",
+  "en": [
+   "(the) milk"
+  ]
+ },
+ {
+  "id": 760,
+  "de": "(die) Pizza, (die) Pizzas",
+  "en": [
+   "(the) pizza"
+  ]
+ },
+ {
+  "id": 761,
+  "de": "(die) Pommes",
+  "en": [
+   "(the) chip",
+   "(the) fry"
+  ]
+ },
+ {
+  "id": 762,
+  "de": "(der) Reis",
+  "en": [
+   "(the) rice"
+  ]
+ },
+ {
+  "id": 763,
+  "de": "(der) Salat, (die) Salate",
+  "en": [
+   "(the) salad"
+  ]
+ },
+ {
+  "id": 764,
+  "de": "(die) Wurst, (die) Würste",
+  "en": [
+   "(the) sausage"
+  ]
+ },
+ {
+  "id": 765,
+  "de": "kochen, kochte, gekocht",
+  "en": [
+   "(to) cook"
+  ]
+ },
+ {
+  "id": 766,
+  "de": "(die) Cola, (die) Colas",
+  "en": [
+   "(the) coke"
+  ]
+ },
+ {
+  "id": 767,
+  "de": "Lieblings-",
+  "en": [
+   "favourite",
+   "favorite"
+  ]
+ },
+ {
+  "id": 768,
+  "de": "(das) Frühstück, (die) Frühstücke",
+  "en": [
+   "(the) breakfast"
+  ]
+ },
+ {
+  "id": 769,
+  "de": "zweimal",
+  "en": [
+   "twice"
+  ]
+ },
+ {
+  "id": 770,
+  "de": "dreimal",
+  "en": [
+   "three times"
+  ]
+ },
+ {
+  "id": 771,
+  "de": "heute Morgen",
+  "en": [
+   "this morning"
+  ]
+ },
+ {
+  "id": 772,
+  "de": "(die) Information, (die) Informationen",
+  "en": [
+   "(the) information"
+  ]
+ },
+ {
+  "id": 773,
+  "de": "mager",
+  "en": [
+   "lean",
+   "skinny"
+  ]
+ },
+ {
+  "id": 774,
+  "de": "enthalten, enthielt, enthalten",
+  "en": [
+   "(to) contain"
+  ]
+ },
+ {
+  "id": 775,
+  "de": "(das) Gericht, (die) Gerichte",
+  "en": [
+   "(the) dish"
+  ]
+ },
+ {
+  "id": 776,
+  "de": "(der) Vielfraß, (die) Vielfraße",
+  "en": [
+   "(the) glutton"
+  ]
+ },
+ {
+  "id": 777,
+  "de": "umfangreich",
+  "en": [
+   "extensive"
+  ]
+ },
+ {
+  "id": 778,
+  "de": "knabbern, knabberte, geknabbert",
+  "en": [
+   "(to) nibble"
+  ]
+ },
+ {
+  "id": 779,
+  "de": "(die) Mahlzeit, (die) Mahlzeiten",
+  "en": [
+   "(the) mealtime",
+   "(the) meal"
+  ]
+ },
+ {
+  "id": 780,
+  "de": "vermeiden, vermied, vermieden",
+  "en": [
+   "(to) avoid"
+  ]
+ },
+ {
+  "id": 781,
+  "de": "finden, fand, gefunden",
+  "en": [
+   "(to) find"
+  ]
+ },
+ {
+  "id": 782,
+  "de": "österreichisch",
+  "en": [
+   "Austrian"
+  ]
+ },
+ {
+  "id": 783,
+  "de": "Österreich",
+  "en": [
+   "Austria"
+  ]
+ },
+ {
+  "id": 784,
+  "de": "(die) Tasse, (die) Tassen",
+  "en": [
+   "(the) cup",
+   "mug"
+  ]
+ },
+ {
+  "id": 785,
+  "de": "(die) Pyramide, (die) Pyramiden",
+  "en": [
+   "(the) pyramid"
+  ]
+ },
+ {
+  "id": 786,
+  "de": "sich amüsieren, amüsierte mich, sich amüsiert",
+  "en": [
+   "(to) enjoy"
+  ]
+ },
+ {
+  "id": 787,
+  "de": "sich freuen, freute mich, sich gefreut",
+  "en": [
+   "be glad"
+  ]
+ },
+ {
+  "id": 788,
+  "de": "sich erholen, erholte mich, sich erholt",
+  "en": [
+   "recover"
+  ]
+ },
+ {
+  "id": 789,
+  "de": "sich erkälten, erkältete mich, sich erkältet",
+  "en": [
+   "catch cold"
+  ]
+ },
+ {
+  "id": 790,
+  "de": "sich ärgern, ärgerte mich, sich geärgert",
+  "en": [
+   "get annoyed"
+  ]
+ },
+ {
+  "id": 791,
+  "de": "sich küssen, küsste, geküsst",
+  "en": [
+   "kiss"
+  ]
+ },
+ {
+  "id": 792,
+  "de": "sich treffen, traf, getroffen",
+  "en": [
+   "meet"
+  ]
+ },
+ {
+  "id": 793,
+  "de": "sich ernähren, ernährte mich, sich ernährt",
+  "en": [
+   "eat"
+  ]
+ },
+ {
+  "id": 794,
+  "de": "nehmen, nahm, genommen",
+  "en": [
+   "take"
+  ]
+ },
+ {
+  "id": 795,
+  "de": "bringen, brachte, gebracht",
+  "en": [
+   "bring"
+  ]
+ },
+ {
+  "id": 796,
+  "de": "sehen, sah, gesehen",
+  "en": [
+   "see"
+  ]
+ },
+ {
+  "id": 797,
+  "de": "essen, aß, gegessen",
+  "en": [
+   "eat"
+  ]
+ },
+ {
+  "id": 798,
+  "de": "trinken, trank, getrunken",
+  "en": [
+   "drink"
+  ]
+ },
+ {
+  "id": 799,
+  "de": "darstellen, stellte dar, dargestellt",
+  "en": [
+   "portray"
+  ]
+ },
+ {
+  "id": 800,
+  "de": "treiben, trieb, getrieben",
+  "en": [
+   "do (sport)"
+  ]
+ },
+ {
+  "id": 801,
+  "de": "denken, dachte, gedacht",
+  "en": [
+   "think"
+  ]
+ },
+ {
+  "id": 802,
+  "de": "fernsehen, sah fern, ferngesehen",
+  "en": [
+   "watch TV"
+  ]
+ },
+ {
+  "id": 803,
+  "de": "anfangen, fing an, angefangen",
+  "en": [
+   "begin"
+  ]
+ },
+ {
+  "id": 804,
+  "de": "aufräumen, räumte auf, aufgeräumt",
+  "en": [
+   "tidy up"
+  ]
+ },
+ {
+  "id": 805,
+  "de": "aufessen, aß auf, aufgegessen",
+  "en": [
+   "eat up"
+  ]
+ },
+ {
+  "id": 806,
+  "de": "staubsaugen, staubsaugte, staubgesaugt",
+  "en": [
+   "hoover"
+  ]
+ },
+ {
+  "id": 807,
+  "de": "umsehen, sah um, umgesehen",
+  "en": [
+   "look around"
+  ]
+ },
+ {
+  "id": 808,
+  "de": "einkaufen, kaufte ein, eingekauft",
+  "en": [
+   "buy"
+  ]
+ },
+ {
+  "id": 809,
+  "de": "einräumen, räumte ein, eingeräumt",
+  "en": [
+   "put away",
+   "tidy"
+  ]
+ },
+ {
+  "id": 810,
+  "de": "angucken, guckte an, angeguckt",
+  "en": [
+   "look at"
+  ]
+ },
+ {
+  "id": 811,
+  "de": "beginnen, begann, begonnen",
+  "en": [
+   "start"
+  ]
+ },
+ {
+  "id": 812,
+  "de": "bewegen, bewog, bewogen",
+  "en": [
+   "move"
+  ]
+ },
+ {
+  "id": 813,
+  "de": "besuchen, besuchte, besucht",
+  "en": [
+   "visit"
+  ]
+ },
+ {
+  "id": 814,
+  "de": "gefallen, gefiel, gefallen",
+  "en": [
+   "like"
+  ]
+ },
+ {
+  "id": 815,
+  "de": "genießen, genoss, genossen",
+  "en": [
+   "enjoy"
+  ]
+ },
+ {
+  "id": 816,
+  "de": "gehören, gehörte, gehört",
+  "en": [
+   "belong to"
+  ]
+ },
+ {
+  "id": 817,
+  "de": "vergessen, vergaß, vergessen",
+  "en": [
+   "forget"
+  ]
+ },
+ {
+  "id": 818,
+  "de": "verstehen, verstand, verstanden",
+  "en": [
+   "understand"
+  ]
+ },
+ {
+  "id": 819,
+  "de": "einschlafen, schlief ein, eingeschlafen",
+  "en": [
+   "fall asleep"
+  ]
+ },
+ {
+  "id": 820,
+  "de": "aufwachen, wachte auf, aufgewacht",
+  "en": [
+   "wake up"
+  ]
+ },
+ {
+  "id": 821,
+  "de": "wachsen, wuchs, gewachsen",
+  "en": [
+   "grow"
+  ]
+ },
+ {
+  "id": 822,
+  "de": "gebären, gebar, geboren",
+  "en": [
+   "be born"
+  ]
+ },
+ {
+  "id": 823,
+  "de": "sterben, starb, gestorben",
+  "en": [
+   "die"
+  ]
+ },
+ {
+  "id": 824,
+  "de": "aufstehen, stand auf, aufgestanden",
+  "en": [
+   "get up"
+  ]
+ },
+ {
+  "id": 825,
+  "de": "umfallen, fiel um, umgefallen",
+  "en": [
+   "fall over"
+  ]
+ },
+ {
+  "id": 826,
+  "de": "geschehen, geschah, geschehen",
+  "en": [
+   "happen"
+  ]
+ },
+ {
+  "id": 827,
+  "de": "passieren, passierte, passiert",
+  "en": [
+   "happen"
+  ]
+ },
+ {
+  "id": 828,
+  "de": "bleiben, blieb, geblieben",
+  "en": [
+   "stay"
+  ]
+ },
+ {
+  "id": 829,
+  "de": "werden, wurde, geworden",
+  "en": [
+   "become",
+   "will (future)"
+  ]
+ },
+ {
+  "id": 830,
+  "de": "sein, war, gewesen",
+  "en": [
+   "be"
+  ]
+ },
+ {
+  "id": 831,
+  "de": "fliegen, flog, geflogen",
+  "en": [
+   "fly"
+  ]
+ },
+ {
+  "id": 832,
+  "de": "gehen, ging, gegangen",
+  "en": [
+   "go"
+  ]
+ },
+ {
+  "id": 833,
+  "de": "rennen, rannte, gerannt",
+  "en": [
+   "run"
+  ]
+ },
+ {
+  "id": 834,
+  "de": "laufen, lief, gelaufen",
+  "en": [
+   "run",
+   "walk"
+  ]
+ },
+ {
+  "id": 835,
+  "de": "schwimmen, schwamm, geschwommen",
+  "en": [
+   "swim"
+  ]
+ },
+ {
+  "id": 836,
+  "de": "erklären, erklärte, erklärt",
+  "en": [
+   "(to) explain"
+  ]
+ },
+ {
+  "id": 837,
+  "de": "(die) ganze Zeit, (die) ganzen Zeiten",
+  "en": [
+   "(the) whole time"
+  ]
+ },
+ {
+  "id": 838,
+  "de": "(das) erste Mal, (die) ersten Male",
+  "en": [
+   "(the) first time"
+  ]
+ },
+ {
+  "id": 839,
+  "de": "eines Tages",
+  "en": [
+   "one day"
+  ]
+ },
+ {
+  "id": 840,
+  "de": "probieren, probierte, probiert",
+  "en": [
+   "(to) try"
+  ]
+ },
+ {
+  "id": 841,
+  "de": "(das) Mitglied, (die) Mitglieder",
+  "en": [
+   "(the) member"
+  ]
+ },
+ {
+  "id": 842,
+  "de": "(das) Gefühl, (die) Gefühle",
+  "en": [
+   "(the) feeling"
+  ]
+ },
+ {
+  "id": 843,
+  "de": "an der frischen Luft",
+  "en": [
+   "in the open air"
+  ]
+ },
+ {
+  "id": 844,
+  "de": "andere",
+  "en": [
+   "others",
+   "other"
+  ]
+ },
+ {
+  "id": 845,
+  "de": "besser",
+  "en": [
+   "better"
+  ]
+ },
+ {
+  "id": 846,
+  "de": "(der) Club, (die) Clubs",
+  "en": [
+   "(the) club"
+  ]
+ },
+ {
+  "id": 847,
+  "de": "(der) Computer, (die) Computer",
+  "en": [
+   "(the) computer"
+  ]
+ },
+ {
+  "id": 848,
+  "de": "(die) Energie, (die) Energien",
+  "en": [
+   "(the) energy"
+  ]
+ },
+ {
+  "id": 849,
+  "de": "(der) Fanatiker, (die) Fanatiker",
+  "en": [
+   "(the) fanatic"
+  ]
+ },
+ {
+  "id": 850,
+  "de": "faszinierend",
+  "en": [
+   "fascinating"
+  ]
+ },
+ {
+  "id": 851,
+  "de": "(die) Frage, (die) Fragen",
+  "en": [
+   "(the) question"
+  ]
+ },
+ {
+  "id": 852,
+  "de": "hoffentlich",
+  "en": [
+   "hopefully"
+  ]
+ },
+ {
+  "id": 853,
+  "de": "in der Nähe",
+  "en": [
+   "near"
+  ]
+ },
+ {
+  "id": 854,
+  "de": "jeden Tag",
+  "en": [
+   "every day"
+  ]
+ },
+ {
+  "id": 855,
+  "de": "(der/die) Jugendliche, (die) Jugendlichen",
+  "en": [
+   "young person",
+   "youth"
+  ]
+ },
+ {
+  "id": 856,
+  "de": "krank",
+  "en": [
+   "ill"
+  ]
+ },
+ {
+  "id": 857,
+  "de": "(der) Lebensstil, (die) Lebensstile",
+  "en": [
+   "(the) lifestyle"
+  ]
+ },
+ {
+  "id": 858,
+  "de": "(das) Meer, (die) Meere",
+  "en": [
+   "(the) sea",
+   "(the) ocean"
+  ]
+ },
+ {
+  "id": 859,
+  "de": "mehr",
+  "en": [
+   "more"
+  ]
+ },
+ {
+  "id": 860,
+  "de": "müde",
+  "en": [
+   "tired"
+  ]
+ },
+ {
+  "id": 861,
+  "de": "rauchen, rauchte, geraucht",
+  "en": [
+   "(to) smoke"
+  ]
+ },
+ {
+  "id": 862,
+  "de": "sagen, sagte, gesagt",
+  "en": [
+   "(to) say"
+  ]
+ },
+ {
+  "id": 863,
+  "de": "(der) Schock, (die) Schocke",
+  "en": [
+   "(the) shock"
+  ]
+ },
+ {
+  "id": 864,
+  "de": "später",
+  "en": [
+   "later"
+  ]
+ },
+ {
+  "id": 865,
+  "de": "(das) Spiel, (die) Spiele",
+  "en": [
+   "(the) game",
+   "match"
+  ]
+ },
+ {
+  "id": 866,
+  "de": "suchen, suchte, gesucht",
+  "en": [
+   "(to) seek",
+   "search"
+  ]
+ },
+ {
+  "id": 867,
+  "de": "surfen, surfte, gesurft",
+  "en": [
+   "(to) surf"
+  ]
+ },
+ {
+  "id": 868,
+  "de": "(das) Toastbrot, (die) Toastbrote",
+  "en": [
+   "(the) toast"
+  ]
+ },
+ {
+  "id": 869,
+  "de": "(der) Vegetarier, (die) Vegetarier",
+  "en": [
+   "(the) vegetarian"
+  ]
+ },
+ {
+  "id": 870,
+  "de": "vor einem Jahr",
+  "en": [
+   "a year ago"
+  ]
+ },
+ {
+  "id": 871,
+  "de": "(der) Weg, (die) Wege",
+  "en": [
+   "(the) path",
+   "(the) way"
+  ]
+ },
+ {
+  "id": 872,
+  "de": "(der) Aspekt, (die) Aspekte",
+  "en": [
+   "(the) aspect"
+  ]
+ },
+ {
+  "id": 873,
+  "de": "auch",
+  "en": [
+   "also"
+  ]
+ },
+ {
+  "id": 874,
+  "de": "auch ... nicht",
+  "en": [
+   "not either"
+  ]
+ },
+ {
+  "id": 875,
+  "de": "bekommen, bekam, bekommen",
+  "en": [
+   "(to) get",
+   "(to) receive"
+  ]
+ },
+ {
+  "id": 876,
+  "de": "(die) Bewegung, (die) Bewegungen",
+  "en": [
+   "(the) movement"
+  ]
+ },
+ {
+  "id": 877,
+  "de": "(das) Buch, (die) Bücher",
+  "en": [
+   "(the) book"
+  ]
+ },
+ {
+  "id": 878,
+  "de": "dann",
+  "en": [
+   "then"
+  ]
+ },
+ {
+  "id": 879,
+  "de": "einladen, lud ein, eingeladen",
+  "en": [
+   "(to) invite"
+  ]
+ },
+ {
+  "id": 880,
+  "de": "erleben, erlebte, erlebt",
+  "en": [
+   "(to) experience"
+  ]
+ },
+ {
+  "id": 881,
+  "de": "ernst nehmen, nahm ernst, ernst genommen",
+  "en": [
+   "(to) take seriously"
+  ]
+ },
+ {
+  "id": 882,
+  "de": "fliegen, flog, geflogen",
+  "en": [
+   "(to) fly"
+  ]
+ },
+ {
+  "id": 883,
+  "de": "(die) Freizeit, (die) Freizeiten",
+  "en": [
+   "(the) free time"
+  ]
+ },
+ {
+  "id": 884,
+  "de": "hören, hörte, gehört",
+  "en": [
+   "(to) hear",
+   "(to) listen"
+  ]
+ },
+ {
+  "id": 885,
+  "de": "kaufen, kaufte, gekauft",
+  "en": [
+   "(to) buy"
+  ]
+ },
+ {
+  "id": 886,
+  "de": "lachen, lachte, gelacht",
+  "en": [
+   "(to) laugh"
+  ]
+ },
+ {
+  "id": 887,
+  "de": "laufen, lief, gelaufen",
+  "en": [
+   "(to) run",
+   "(to) walk"
+  ]
+ },
+ {
+  "id": 888,
+  "de": "letzte Woche",
+  "en": [
+   "last week"
+  ]
+ },
+ {
+  "id": 889,
+  "de": "lösen, löste, gelöst",
+  "en": [
+   "(to) solve"
+  ]
+ },
+ {
+  "id": 890,
+  "de": "meiner Meinung nach",
+  "en": [
+   "in my opinion"
+  ]
+ },
+ {
+  "id": 891,
+  "de": "müssen, musste, gemusst",
+  "en": [
+   "must",
+   "(to) have to"
+  ]
+ },
+ {
+  "id": 892,
+  "de": "nicht der Fall",
+  "en": [
+   "not the case"
+  ]
+ },
+ {
+  "id": 893,
+  "de": "(die) Regel, (die) Regeln",
+  "en": [
+   "(the) rule"
+  ]
+ },
+ {
+  "id": 894,
+  "de": "(der) Schlaf",
+  "en": [
+   "(the) sleep"
+  ]
+ },
+ {
+  "id": 895,
+  "de": "(die) Schularbeit, (die) Schularbeiten",
+  "en": [
+   "(the) school work"
+  ]
+ },
+ {
+  "id": 896,
+  "de": "sitzen, saß, gesessen",
+  "en": [
+   "(to) sit"
+  ]
+ },
+ {
+  "id": 897,
+  "de": "(der) Stress, (die) Stresse",
+  "en": [
+   "(the) stress"
+  ]
+ },
+ {
+  "id": 898,
+  "de": "stundenlang",
+  "en": [
+   "for hours"
+  ]
+ },
+ {
+  "id": 899,
+  "de": "teilen, teilte, geteilt",
+  "en": [
+   "(to) share"
+  ]
+ },
+ {
+  "id": 900,
+  "de": "um ... Uhr",
+  "en": [
+   "at oclock"
+  ]
+ },
+ {
+  "id": 901,
+  "de": "viele",
+  "en": [
+   "a lot",
+   "many"
+  ]
+ },
+ {
+  "id": 902,
+  "de": "werden, wurde, geworden",
+  "en": [
+   "(to) become",
+   "will (future)"
+  ]
+ },
+ {
+  "id": 903,
+  "de": "(das) Zimmer, (die) Zimmer",
+  "en": [
+   "(the) room"
+  ]
+ },
+ {
+  "id": 904,
+  "de": "zuletzt",
+  "en": [
+   "in the end"
+  ]
+ },
+ {
+  "id": 905,
+  "de": "(der) Schritt, (die) Schritte",
+  "en": [
+   "(the) step"
+  ]
+ },
+ {
+  "id": 906,
+  "de": "(die) Richtung, (die) Richtungen",
+  "en": [
+   "(the) direction"
+  ]
+ },
+ {
+  "id": 907,
+  "de": "(die) Änderung, (die) Änderungen",
+  "en": [
+   "(the) change"
+  ]
+ },
+ {
+  "id": 908,
+  "de": "(die) Kraft, (die) Kräfte",
+  "en": [
+   "(the) strength",
+   "power"
+  ]
+ },
+ {
+  "id": 909,
+  "de": "langfristig",
+  "en": [
+   "long term"
+  ]
+ },
+ {
+  "id": 910,
+  "de": "empfehlen, empfahl, empfohlen",
+  "en": [
+   "(to) recommend"
+  ]
+ },
+ {
+  "id": 911,
+  "de": "klingen, klang, geklungen",
+  "en": [
+   "(to) sound"
+  ]
+ },
+ {
+  "id": 912,
+  "de": "erreichen, erreichte, erreicht",
+  "en": [
+   "(to) reach",
+   "achieve"
+  ]
+ },
+ {
+  "id": 913,
+  "de": "weniger als",
+  "en": [
+   "fewer than",
+   "lesser than"
+  ]
+ },
+ {
+  "id": 914,
+  "de": "(der) Alltag, (die) Alltage",
+  "en": [
+   "(the) everyday life",
+   "(the) daily routine"
+  ]
+ },
+ {
+  "id": 915,
+  "de": "(der) Anfänger, (die) Anfänger",
+  "en": [
+   "(the) beginner"
+  ]
+ },
+ {
+  "id": 916,
+  "de": "dass",
+  "en": [
+   "that"
+  ]
+ },
+ {
+  "id": 917,
+  "de": "eifersüchtig",
+  "en": [
+   "jealous"
+  ]
+ },
+ {
+  "id": 918,
+  "de": "fernsehen, sah fern, ferngesehen",
+  "en": [
+   "(to) watch TV"
+  ]
+ },
+ {
+  "id": 919,
+  "de": "sich fühlen, fühlte mich, sich gefühlt",
+  "en": [
+   "(to) feel"
+  ]
+ },
+ {
+  "id": 920,
+  "de": "funktionieren, funktionierte, funktioniert",
+  "en": [
+   "(to) function",
+   "work"
+  ]
+ },
+ {
+  "id": 921,
+  "de": "für",
+  "en": [
+   "for"
+  ]
+ },
+ {
+  "id": 922,
+  "de": "halten, hielt, gehalten",
+  "en": [
+   "(to) stop",
+   "hold",
+   "keep"
+  ]
+ },
+ {
+  "id": 923,
+  "de": "hier",
+  "en": [
+   "here"
+  ]
+ },
+ {
+  "id": 924,
+  "de": "in letzter Zeit",
+  "en": [
+   "recently"
+  ]
+ },
+ {
+  "id": 925,
+  "de": "informieren, informierte, informiert",
+  "en": [
+   "(to) inform"
+  ]
+ },
+ {
+  "id": 926,
+  "de": "(die) Intensität, (die) Intensitäten",
+  "en": [
+   "(the) intensity"
+  ]
+ },
+ {
+  "id": 927,
+  "de": "können, konnte, gekonnt",
+  "en": [
+   "(to) be able to",
+   "can"
+  ]
+ },
+ {
+  "id": 928,
+  "de": "mental",
+  "en": [
+   "mental"
+  ]
+ },
+ {
+  "id": 929,
+  "de": "(die) Methode, (die) Methoden",
+  "en": [
+   "(the) method"
+  ]
+ },
+ {
+  "id": 930,
+  "de": "mittel",
+  "en": [
+   "medium"
+  ]
+ },
+ {
+  "id": 931,
+  "de": "Rad fahren, fuhr Rad, Rad gefahren",
+  "en": [
+   "(to) cycle"
+  ]
+ },
+ {
+  "id": 932,
+  "de": "sonnig",
+  "en": [
+   "sunny"
+  ]
+ },
+ {
+  "id": 933,
+  "de": "spazieren gehen, ging spazieren, spazieren gegangen",
+  "en": [
+   "(to) go for a walk"
+  ]
+ },
+ {
+  "id": 934,
+  "de": "steigen, stieg, gestiegen",
+  "en": [
+   "(to) climb",
+   "(to) rise",
+   "(to) increase"
+  ]
+ },
+ {
+  "id": 935,
+  "de": "(die) Treppe, (die) Treppen",
+  "en": [
+   "(the) stairs"
+  ]
+ },
+ {
+  "id": 936,
+  "de": "(der) Vorteil, (die) Vorteile",
+  "en": [
+   "(the) advantage"
+  ]
+ },
+ {
+  "id": 937,
+  "de": "warm",
+  "en": [
+   "warm"
+  ]
+ },
+ {
+  "id": 938,
+  "de": "(die) Wirkung, (die) Wirkungen",
+  "en": [
+   "(the) effect"
+  ]
+ },
+ {
+  "id": 939,
+  "de": "(das) Ziel, (die) Ziele",
+  "en": [
+   "(the) goal"
+  ]
+ },
+ {
+  "id": 940,
+  "de": "zu Fuß gehen, ging zu Fuß, zu Fuß gegangen",
+  "en": [
+   "(to) walk",
+   "to go on foot"
+  ]
+ },
+ {
+  "id": 941,
+  "de": "Deutsch",
+  "en": [
+   "German"
+  ]
+ },
+ {
+  "id": 942,
+  "de": "Englisch",
+  "en": [
+   "English"
+  ]
+ },
+ {
+  "id": 943,
+  "de": "Spanisch",
+  "en": [
+   "Spanish"
+  ]
+ },
+ {
+  "id": 944,
+  "de": "Französisch",
+  "en": [
+   "French"
+  ]
+ },
+ {
+  "id": 945,
+  "de": "Latein",
+  "en": [
+   "Latin"
+  ]
+ },
+ {
+  "id": 946,
+  "de": "Chemie",
+  "en": [
+   "Chemistry"
+  ]
+ },
+ {
+  "id": 947,
+  "de": "Biologie",
+  "en": [
+   "Biology"
+  ]
+ },
+ {
+  "id": 948,
+  "de": "Physik",
+  "en": [
+   "Physics"
+  ]
+ },
+ {
+  "id": 949,
+  "de": "Naturwissenschaften",
+  "en": [
+   "Science"
+  ]
+ },
+ {
+  "id": 950,
+  "de": "Werken",
+  "en": [
+   "Woodworks"
+  ]
+ },
+ {
+  "id": 951,
+  "de": "Geschichte",
+  "en": [
+   "History"
+  ]
+ },
+ {
+  "id": 952,
+  "de": "Erdkunde",
+  "en": [
+   "Geography"
+  ]
+ },
+ {
+  "id": 953,
+  "de": "Kunst",
+  "en": [
+   "Art"
+  ]
+ },
+ {
+  "id": 954,
+  "de": "Musik",
+  "en": [
+   "Music"
+  ]
+ },
+ {
+  "id": 955,
+  "de": "Mathe",
+  "en": [
+   "Maths",
+   "Math"
+  ]
+ },
+ {
+  "id": 956,
+  "de": "Sport",
+  "en": [
+   "Sports"
+  ]
+ },
+ {
+  "id": 957,
+  "de": "Theater",
+  "en": [
+   "Drama"
+  ]
+ },
+ {
+  "id": 958,
+  "de": "Informatik",
+  "en": [
+   "ICT"
+  ]
+ },
+ {
+  "id": 959,
+  "de": "Wirtschaft",
+  "en": [
+   "economics"
+  ]
+ },
+ {
+  "id": 960,
+  "de": "unterrichten, unterrichtete, unterrichtet",
+  "en": [
+   "(to) teach"
+  ]
+ },
+ {
+  "id": 961,
+  "de": "lehren, lehrte, gelehrt",
+  "en": [
+   "(to) teach"
+  ]
+ },
+ {
+  "id": 962,
+  "de": "(der) Unterricht, (die) Unterrichte",
+  "en": [
+   "(the) lesson(s)"
+  ]
+ },
+ {
+  "id": 963,
+  "de": "(die) Doppelstunde, (die) Doppelstunden",
+  "en": [
+   "(the) double lesson"
+  ]
+ },
+ {
+  "id": 964,
+  "de": "(der) Lehrer, (die) Lehrer",
+  "en": [
+   "(the) teacher"
+  ]
+ },
+ {
+  "id": 965,
+  "de": "(die) Note, (die) Noten",
+  "en": [
+   "(the) grade",
+   "(the) mark"
+  ]
+ },
+ {
+  "id": 966,
+  "de": "(das) Zeugnis, (die) Zeugnisse",
+  "en": [
+   "(the) report",
+   "school report",
+   "(the) report card"
+  ]
+ },
+ {
+  "id": 967,
+  "de": "(die) Grundschule, (die) Grundschulen",
+  "en": [
+   "(the) primary school",
+   "(the) elementary school"
+  ]
+ },
+ {
+  "id": 968,
+  "de": "(die) Hauptschule, (die) Hauptschulen",
+  "en": [
+   "(the) lower secondary school",
+   "(the) middle school"
+  ]
+ },
+ {
+  "id": 969,
+  "de": "(die) Gesamtschule, (die) Gesamtschulen",
+  "en": [
+   "(the) comprehensive school",
+   "(the) comprehensive high school"
+  ]
+ },
+ {
+  "id": 970,
+  "de": "(das) Gymnasium, (die) Gymnasien",
+  "en": [
+   "(the) grammar school",
+   "(the) high school"
+  ]
+ },
+ {
+  "id": 971,
+  "de": "(die) mittlere Reife",
+  "en": [
+   "(the) GCSEs"
+  ]
+ },
+ {
+  "id": 972,
+  "de": "(das) Abitur, (die) Abiture",
+  "en": [
+   "(the) A levels"
+  ]
+ },
+ {
+  "id": 973,
+  "de": "(die) Pause, (die) Pausen",
+  "en": [
+   "(the) break",
+   "(the) recess"
+  ]
+ },
+ {
+  "id": 974,
+  "de": "(das) Fach, (die) Fächer",
+  "en": [
+   "(the) subject"
+  ]
+ },
+ {
+  "id": 975,
+  "de": "(die) Bildung, (die) Bildungen",
+  "en": [
+   "(the) education"
+  ]
+ },
+ {
+  "id": 976,
+  "de": "(das) Gebäude, (die) Gebäude",
+  "en": [
+   "(the) building(s)"
+  ]
+ },
+ {
+  "id": 977,
+  "de": "dienstags",
+  "en": [
+   "on Tuesdays"
+  ]
+ },
+ {
+  "id": 978,
+  "de": "vormittags",
+  "en": [
+   "in the morning"
+  ]
+ },
+ {
+  "id": 979,
+  "de": "nachmittags",
+  "en": [
+   "in the afternoon",
+   "in the afternoons"
+  ]
+ },
+ {
+  "id": 980,
+  "de": "am Ende",
+  "en": [
+   "at the end"
+  ]
+ },
+ {
+  "id": 981,
+  "de": "zu Ende",
+  "en": [
+   "finished"
+  ]
+ },
+ {
+  "id": 982,
+  "de": "(das) Schulgelände, (die) Schulgelände",
+  "en": [
+   "(the) school grounds"
+  ]
+ },
+ {
+  "id": 983,
+  "de": "(der) Kaugummi, (die) Kaugummis",
+  "en": [
+   "(the) chewing gum"
+  ]
+ },
+ {
+  "id": 984,
+  "de": "(der) Verkehr, (die) Verkehre",
+  "en": [
+   "(the) traffic"
+  ]
+ },
+ {
+  "id": 985,
+  "de": "in Ordnung sein, war in Ordnung, in Ordnung gewesen",
+  "en": [
+   "(to) be alright"
+  ]
+ },
+ {
+  "id": 986,
+  "de": "(die) Klassenarbeit, (die) Klassenarbeiten",
+  "en": [
+   "(the) class test"
+  ]
+ },
+ {
+  "id": 987,
+  "de": "befriedigend",
+  "en": [
+   "satisfactory"
+  ]
+ },
+ {
+  "id": 988,
+  "de": "ausreichend",
+  "en": [
+   "sufficient",
+   "adequate"
+  ]
+ },
+ {
+  "id": 989,
+  "de": "mangelhaft",
+  "en": [
+   "deficient",
+   "poor"
+  ]
+ },
+ {
+  "id": 990,
+  "de": "genügend",
+  "en": [
+   "enough"
+  ]
+ },
+ {
+  "id": 991,
+  "de": "strengstens",
+  "en": [
+   "strictly"
+  ]
+ },
+ {
+  "id": 992,
+  "de": "kauen, kaute, gekaut",
+  "en": [
+   "(to) chew"
+  ]
+ },
+ {
+  "id": 993,
+  "de": "verlassen, verließ, verlassen",
+  "en": [
+   "(to) leave"
+  ]
+ },
+ {
+  "id": 994,
+  "de": "(die) Adresse, (die) Adressen",
+  "en": [
+   "(the) address"
+  ]
+ },
+ {
+  "id": 995,
+  "de": "aufnehmen, nahm auf, aufgenommen",
+  "en": [
+   "(to) record",
+   "pick up"
+  ]
+ },
+ {
+  "id": 996,
+  "de": "direkt",
+  "en": [
+   "direct(ly)"
+  ]
+ },
+ {
+  "id": 997,
+  "de": "enttäuschend",
+  "en": [
+   "disappointing"
+  ]
+ },
+ {
+  "id": 998,
+  "de": "(das) Fahrrad, (die) Fahrräder",
+  "en": [
+   "(the) bike",
+   "bicycle"
+  ]
+ },
+ {
+  "id": 999,
+  "de": "(das) Foto, (die) Fotos",
+  "en": [
+   "(the) photo",
+   "photograph"
+  ]
+ },
+ {
+  "id": 1000,
+  "de": "gesamt",
+  "en": [
+   "whole"
+  ]
+ },
+ {
+  "id": 1001,
+  "de": "(das) Handy, (die) Handys",
+  "en": [
+   "(the) mobile phone",
+   "(the) cell phone"
+  ]
+ },
+ {
+  "id": 1002,
+  "de": "(die) Idee, (die) Ideen",
+  "en": [
+   "(the) idea"
+  ]
+ },
+ {
+  "id": 1003,
+  "de": "(die) Prüfung, (die) Prüfungen",
+  "en": [
+   "(the) exam"
+  ]
+ },
+ {
+  "id": 1004,
+  "de": "schicken, schickte, geschickt",
+  "en": [
+   "(to) send"
+  ]
+ },
+ {
+  "id": 1005,
+  "de": "schlimm",
+  "en": [
+   "bad",
+   "terrible"
+  ]
+ },
+ {
+  "id": 1006,
+  "de": "(das) Video, (die) Videos",
+  "en": [
+   "(the) video"
+  ]
+ },
+ {
+  "id": 1007,
+  "de": "(der) Gang, (die) Gänge",
+  "en": [
+   "(the) corridor"
+  ]
+ },
+ {
+  "id": 1008,
+  "de": "(der) Schulhof, (die) Schulhöfe",
+  "en": [
+   "(the) school grounds"
+  ]
+ },
+ {
+  "id": 1009,
+  "de": "(die) Bibliothek, (die) Bibliotheken",
+  "en": [
+   "(the) library"
+  ]
+ },
+ {
+  "id": 1010,
+  "de": "(die) Bücherei, (die) Büchereien",
+  "en": [
+   "(the) library"
+  ]
+ },
+ {
+  "id": 1011,
+  "de": "(die) Turnhalle, (die) Turnhallen",
+  "en": [
+   "(the) sports hall"
+  ]
+ },
+ {
+  "id": 1012,
+  "de": "(die) Aula, (die) Aulen",
+  "en": [
+   "(the) assembly hall"
+  ]
+ },
+ {
+  "id": 1013,
+  "de": "(die) Mensa, (die) Mensen",
+  "en": [
+   "(the) refectory"
+  ]
+ },
+ {
+  "id": 1014,
+  "de": "(die) Kantine, (die) Kantinen",
+  "en": [
+   "(the) canteen"
+  ]
+ },
+ {
+  "id": 1015,
+  "de": "(der) Speisesaal, (die) Speisesäle",
+  "en": [
+   "(the) dining hall"
+  ]
+ },
+ {
+  "id": 1016,
+  "de": "(das) Klassenzimmer, (die) Klassenzimmer",
+  "en": [
+   "(the) classroom"
+  ]
+ },
+ {
+  "id": 1017,
+  "de": "(das) Lehrerzimmer, (die) Lehrerzimmer",
+  "en": [
+   "(the) staff room"
+  ]
+ },
+ {
+  "id": 1018,
+  "de": "(das) Sekretariat, (die) Sekretariate",
+  "en": [
+   "(the) office"
+  ]
+ },
+ {
+  "id": 1019,
+  "de": "(das) Labor, (die) Labore",
+  "en": [
+   "(the) laboratory"
+  ]
+ },
+ {
+  "id": 1020,
+  "de": "versetzt werden, wurde versetzt, versetzt geworden",
+  "en": [
+   "(to) be moved up a year"
+  ]
+ },
+ {
+  "id": 1021,
+  "de": "durchfallen, fiel durch, durchgefallen",
+  "en": [
+   "(to) fail (an exam)"
+  ]
+ },
+ {
+  "id": 1022,
+  "de": "sitzen bleiben, blieb sitzen, sitzen geblieben",
+  "en": [
+   "(to) repeat a school year"
+  ]
+ },
+ {
+  "id": 1023,
+  "de": "aufpassen, passte auf, aufgepasst",
+  "en": [
+   "(to) pay attention"
+  ]
+ },
+ {
+  "id": 1024,
+  "de": "blau machen, machte blau, blau gemacht",
+  "en": [
+   "(to) skip school"
+  ]
+ },
+ {
+  "id": 1025,
+  "de": "schwänzen, schwänzte, geschwänzt",
+  "en": [
+   "(to) skip school"
+  ]
+ },
+ {
+  "id": 1026,
+  "de": "passieren, passierte, passiert",
+  "en": [
+   "(to) happen"
+  ]
+ },
+ {
+  "id": 1027,
+  "de": "schaffen, schaffte, geschafft",
+  "en": [
+   "(to) accomplish",
+   "(to) create"
+  ]
+ },
+ {
+  "id": 1028,
+  "de": "(der) Druck, (die) Drücke",
+  "en": [
+   "(the) pressure",
+   "stress"
+  ]
+ },
+ {
+  "id": 1029,
+  "de": "(die) Klausur, (die) Klausuren",
+  "en": [
+   "(the) exam"
+  ]
+ },
+ {
+  "id": 1030,
+  "de": "auf jeden Fall",
+  "en": [
+   "definitely"
+  ]
+ },
+ {
+  "id": 1031,
+  "de": "auf keinen Fall",
+  "en": [
+   "no way"
+  ]
+ },
+ {
+  "id": 1032,
+  "de": "(der) Beruf, (die) Berufe",
+  "en": [
+   "(the) job",
+   "career"
+  ]
+ },
+ {
+  "id": 1033,
+  "de": "berühmt",
+  "en": [
+   "famous"
+  ]
+ },
+ {
+  "id": 1034,
+  "de": "(das) Büro, (die) Büros",
+  "en": [
+   "(the) office"
+  ]
+ },
+ {
+  "id": 1035,
+  "de": "(der) Busfahrer, (die) Busfahrer",
+  "en": [
+   "(the) bus driver"
+  ]
+ },
+ {
+  "id": 1036,
+  "de": "(das) Café, (die) Cafés",
+  "en": [
+   "(the) café"
+  ]
+ },
+ {
+  "id": 1037,
+  "de": "erfolgreich",
+  "en": [
+   "successful"
+  ]
+ },
+ {
+  "id": 1038,
+  "de": "(die) Firma, (die) Firmen",
+  "en": [
+   "(the) company",
+   "firm"
+  ]
+ },
+ {
+  "id": 1039,
+  "de": "(der) Flughafen, (die) Flughäfen",
+  "en": [
+   "(the) airport"
+  ]
+ },
+ {
+  "id": 1040,
+  "de": "gerecht",
+  "en": [
+   "just",
+   "fair"
+  ]
+ },
+ {
+  "id": 1041,
+  "de": "(das) Geschäft, (die) Geschäfte",
+  "en": [
+   "(the) business",
+   "shop",
+   "(the) store"
+  ]
+ },
+ {
+  "id": 1042,
+  "de": "(die) Gesellschaft, (die) Gesellschaften",
+  "en": [
+   "(the) society",
+   "company"
+  ]
+ },
+ {
+  "id": 1043,
+  "de": "gut bezahlt",
+  "en": [
+   "well paid"
+  ]
+ },
+ {
+  "id": 1044,
+  "de": "(das) Hotel, (die) Hotels",
+  "en": [
+   "(the) hotel"
+  ]
+ },
+ {
+  "id": 1045,
+  "de": "(der) Informatiker, (die) Informatiker",
+  "en": [
+   "(the) computer scientist"
+  ]
+ },
+ {
+  "id": 1046,
+  "de": "(der) Job, (die) Jobs",
+  "en": [
+   "(the) job"
+  ]
+ },
+ {
+  "id": 1047,
+  "de": "(der) Journalismus",
+  "en": [
+   "(the) journalism"
+  ]
+ },
+ {
+  "id": 1048,
+  "de": "(der) Journalist, (die) Journalisten",
+  "en": [
+   "(the) journalist"
+  ]
+ },
+ {
+  "id": 1049,
+  "de": "Jura",
+  "en": [
+   "law"
+  ]
+ },
+ {
+  "id": 1050,
+  "de": "(der) Kellner, (die) Kellner",
+  "en": [
+   "(the) waiter"
+  ]
+ },
+ {
+  "id": 1051,
+  "de": "(der) Kollege, (die) Kollegen",
+  "en": [
+   "(the) colleague"
+  ]
+ },
+ {
+  "id": 1052,
+  "de": "(das) Krankenhaus, (die) Krankenhäuser",
+  "en": [
+   "(the) hospital"
+  ]
+ },
+ {
+  "id": 1053,
+  "de": "(das) Medium, (die) Medien",
+  "en": [
+   "(the) media"
+  ]
+ },
+ {
+  "id": 1054,
+  "de": "(der) Nebenjob, (die) Nebenjobs",
+  "en": [
+   "(the) side job"
+  ]
+ },
+ {
+  "id": 1055,
+  "de": "(die) Oberschule, (die) Oberschulen",
+  "en": [
+   "(the) grammar school",
+   "(the) high school"
+  ]
+ },
+ {
+  "id": 1056,
+  "de": "pflegen, pflegte, gepflegt",
+  "en": [
+   "(to) care",
+   "cultivate",
+   "nurse"
+  ]
+ },
+ {
+  "id": 1057,
+  "de": "(die) Post, (die) Posten",
+  "en": [
+   "(the) post",
+   "mail",
+   "post office"
+  ]
+ },
+ {
+  "id": 1058,
+  "de": "(die) Regierung, (die) Regierungen",
+  "en": [
+   "(the) government"
+  ]
+ },
+ {
+  "id": 1059,
+  "de": "reich",
+  "en": [
+   "rich"
+  ]
+ },
+ {
+  "id": 1060,
+  "de": "studieren, studierte, studiert",
+  "en": [
+   "(to) study"
+  ]
+ },
+ {
+  "id": 1061,
+  "de": "(die) Tagung, (die) Tagungen",
+  "en": [
+   "(the) conference",
+   "session"
+  ]
+ },
+ {
+  "id": 1062,
+  "de": "(die) Technologie, (die) Technologien",
+  "en": [
+   "(the) technology"
+  ]
+ },
+ {
+  "id": 1063,
+  "de": "(der) Termin, (die) Termine",
+  "en": [
+   "(the) appointment",
+   "date",
+   "meeting"
+  ]
+ },
+ {
+  "id": 1064,
+  "de": "(das) Theater, (die) Theater",
+  "en": [
+   "(the) theatre",
+   "(the) theater"
+  ]
+ },
+ {
+  "id": 1065,
+  "de": "(die) Vielfalt",
+  "en": [
+   "(the) variety"
+  ]
+ },
+ {
+  "id": 1066,
+  "de": "Vollzeit",
+  "en": [
+   "full time"
+  ]
+ },
+ {
+  "id": 1067,
+  "de": "weil",
+  "en": [
+   "because"
+  ]
+ },
+ {
+  "id": 1068,
+  "de": "willkommen",
+  "en": [
+   "welcome"
+  ]
+ },
+ {
+  "id": 1069,
+  "de": "wissenschaftlich",
+  "en": [
+   "scientific"
+  ]
+ },
+ {
+  "id": 1070,
+  "de": "(der) Zusteller, (die) Zusteller",
+  "en": [
+   "(the) delivery agent"
+  ]
+ },
+ {
+  "id": 1071,
+  "de": "(der) Traum, (die) Träume",
+  "en": [
+   "(the) dream"
+  ]
+ },
+ {
+  "id": 1072,
+  "de": "(der) Kurs, (die) Kurse",
+  "en": [
+   "(the) course"
+  ]
+ },
+ {
+  "id": 1073,
+  "de": "(der) Arbeitsplatz, (die) Arbeitsplätze",
+  "en": [
+   "(the) workplace",
+   "job"
+  ]
+ },
+ {
+  "id": 1074,
+  "de": "(der) Tourismus",
+  "en": [
+   "(the) tourism"
+  ]
+ },
+ {
+  "id": 1075,
+  "de": "(der) Charakter, (die) Charaktere",
+  "en": [
+   "(the) character"
+  ]
+ },
+ {
+  "id": 1076,
+  "de": "(die) Abendschule, (die) Abendschulen",
+  "en": [
+   "(the) evening school",
+   "(the) night school"
+  ]
+ },
+ {
+  "id": 1077,
+  "de": "(die) Fremdsprache, (die) Fremdsprachen",
+  "en": [
+   "(the) foreign language"
+  ]
+ },
+ {
+  "id": 1078,
+  "de": "(die) Kultur, (die) Kulturen",
+  "en": [
+   "(the) culture"
+  ]
+ },
+ {
+  "id": 1079,
+  "de": "(die) Industrie, (die) Industrien",
+  "en": [
+   "(the) industry"
+  ]
+ },
+ {
+  "id": 1080,
+  "de": "(die) Kenntnis, (die) Kenntnisse",
+  "en": [
+   "(the) knowledge"
+  ]
+ },
+ {
+  "id": 1081,
+  "de": "(die) Lust, (die) Lüste",
+  "en": [
+   "(the) desire"
+  ]
+ },
+ {
+  "id": 1082,
+  "de": "(die) Eigenschaft, (die) Eigenschaften",
+  "en": [
+   "(the) quality"
+  ]
+ },
+ {
+  "id": 1083,
+  "de": "(die) Fähigkeit, (die) Fähigkeiten",
+  "en": [
+   "(the) ability"
+  ]
+ },
+ {
+  "id": 1084,
+  "de": "(die) Zufriedenheit",
+  "en": [
+   "(the) contentment"
+  ]
+ },
+ {
+  "id": 1085,
+  "de": "(die) Stelle, (die) Stellen",
+  "en": [
+   "(the) place",
+   "job"
+  ]
+ },
+ {
+  "id": 1086,
+  "de": "(die) Reise, (die) Reisen",
+  "en": [
+   "(the) journey",
+   "trip"
+  ]
+ },
+ {
+  "id": 1087,
+  "de": "(das) Vorstellungsgespräch, (die) Vorstellungsgespräche",
+  "en": [
+   "(the) interview"
+  ]
+ },
+ {
+  "id": 1088,
+  "de": "(das) Reisebüro, (die) Reisebüros",
+  "en": [
+   "(the) travel agency"
+  ]
+ },
+ {
+  "id": 1089,
+  "de": "(das) Auto, (die) Autos",
+  "en": [
+   "(the) car"
+  ]
+ },
+ {
+  "id": 1090,
+  "de": "eigen",
+  "en": [
+   "own"
+  ]
+ },
+ {
+  "id": 1091,
+  "de": "fördern, förderte, gefördert",
+  "en": [
+   "(to) promote"
+  ]
+ },
+ {
+  "id": 1092,
+  "de": "früher",
+  "en": [
+   "earlier"
+  ]
+ },
+ {
+  "id": 1093,
+  "de": "geboren",
+  "en": [
+   "born"
+  ]
+ },
+ {
+  "id": 1094,
+  "de": "genannt",
+  "en": [
+   "called"
+  ]
+ },
+ {
+  "id": 1095,
+  "de": "heutig",
+  "en": [
+   "current"
+  ]
+ },
+ {
+  "id": 1096,
+  "de": "(der) Kapitän, (die) Kapitäne",
+  "en": [
+   "(the) captain"
+  ]
+ },
+ {
+  "id": 1097,
+  "de": "(die) Linie, (die) Linien",
+  "en": [
+   "(the) line",
+   "route"
+  ]
+ },
+ {
+  "id": 1098,
+  "de": "(die) Mannschaft, (die) Mannschaften",
+  "en": [
+   "(the) team"
+  ]
+ },
+ {
+  "id": 1099,
+  "de": "(der) Pfleger, (die) Pfleger",
+  "en": [
+   "(the) carer",
+   "nurse"
+  ]
+ },
+ {
+  "id": 1100,
+  "de": "privat",
+  "en": [
+   "private"
+  ]
+ },
+ {
+  "id": 1101,
+  "de": "(das) Privatleben, (die) Privatleben",
+  "en": [
+   "(the) private life"
+  ]
+ },
+ {
+  "id": 1102,
+  "de": "(der) Profi, (die) Profis",
+  "en": [
+   "(the) professional"
+  ]
+ },
+ {
+  "id": 1103,
+  "de": "sanft",
+  "en": [
+   "gentle"
+  ]
+ },
+ {
+  "id": 1104,
+  "de": "(der) Schwarzwald",
+  "en": [
+   "(the) Black Forest"
+  ]
+ },
+ {
+  "id": 1105,
+  "de": "Spaß machen, machte Spaß, Spaß gemacht",
+  "en": [
+   "(to) be fun"
+  ]
+ },
+ {
+  "id": 1106,
+  "de": "(der) Spieler, (die) Spieler",
+  "en": [
+   "(the) player"
+  ]
+ },
+ {
+  "id": 1107,
+  "de": "(das) Tier, (die) Tiere",
+  "en": [
+   "(the) animal"
+  ]
+ },
+ {
+  "id": 1108,
+  "de": "(das) Tor, (die) Tore",
+  "en": [
+   "(the) goal",
+   "(the) gate"
+  ]
+ },
+ {
+  "id": 1109,
+  "de": "traditionell",
+  "en": [
+   "traditional",
+   "traditionally"
+  ]
+ },
+ {
+  "id": 1110,
+  "de": "(der) Verband, (die) Verbände",
+  "en": [
+   "(the) association"
+  ]
+ },
+ {
+  "id": 1111,
+  "de": "(der) Wasserfall, (die) Wasserfälle",
+  "en": [
+   "(the) waterfall"
+  ]
+ },
+ {
+  "id": 1112,
+  "de": "(der) Wettbewerb, (die) Wettbewerbe",
+  "en": [
+   "(the) competition"
+  ]
+ },
+ {
+  "id": 1113,
+  "de": "sich anschließen, schloss mich an, sich angeschlossen",
+  "en": [
+   "(to) join"
+  ]
+ },
+ {
+  "id": 1114,
+  "de": "ausgehen, ging aus, ausgegangen",
+  "en": [
+   "(to) go out"
+  ]
+ },
+ {
+  "id": 1115,
+  "de": "aussehen, sah aus, ausgesehen",
+  "en": [
+   "(to) look like"
+  ]
+ },
+ {
+  "id": 1116,
+  "de": "(die) Band, (die) Bands",
+  "en": [
+   "(the) band",
+   "group (music)"
+  ]
+ },
+ {
+  "id": 1117,
+  "de": "brauchen, brauchte, gebraucht",
+  "en": [
+   "(to) need"
+  ]
+ },
+ {
+  "id": 1118,
+  "de": "(der) Chor, (die) Chöre",
+  "en": [
+   "(the) choir"
+  ]
+ },
+ {
+  "id": 1119,
+  "de": "cool",
+  "en": [
+   "cool"
+  ]
+ },
+ {
+  "id": 1120,
+  "de": "(das) macht nichts",
+  "en": [
+   "that doesnt matter"
+  ]
+ },
+ {
+  "id": 1121,
+  "de": "dort",
+  "en": [
+   "there"
+  ]
+ },
+ {
+  "id": 1122,
+  "de": "donnerstags",
+  "en": [
+   "on Thursdays"
+  ]
+ },
+ {
+  "id": 1123,
+  "de": "(die) Einheit, (die) Einheiten",
+  "en": [
+   "(the) unity"
+  ]
+ },
+ {
+  "id": 1124,
+  "de": "einzig",
+  "en": [
+   "only",
+   "single"
+  ]
+ },
+ {
+  "id": 1125,
+  "de": "elektronisch",
+  "en": [
+   "electronic"
+  ]
+ },
+ {
+  "id": 1126,
+  "de": "entspannend",
+  "en": [
+   "relaxing"
+  ]
+ },
+ {
+  "id": 1127,
+  "de": "am liebsten",
+  "en": [
+   "best of all"
+  ]
+ },
+ {
+  "id": 1128,
+  "de": "dorthin",
+  "en": [
+   "there"
+  ]
+ },
+ {
+  "id": 1129,
+  "de": "(die) Eintrittskarte, (die) Eintrittskarten",
+  "en": [
+   "(the) entrance ticket"
+  ]
+ },
+ {
+  "id": 1130,
+  "de": "ich möchte",
+  "en": [
+   "I would like",
+   "I would like to"
+  ]
+ },
+ {
+  "id": 1131,
+  "de": "(die) Karte, (die) Karten",
+  "en": [
+   "(the) ticket",
+   "card"
+  ]
+ },
+ {
+  "id": 1132,
+  "de": "klassisch",
+  "en": [
+   "classical"
+  ]
+ },
+ {
+  "id": 1133,
+  "de": "(der) Künstler, (die) Künstler",
+  "en": [
+   "(the) artist"
+  ]
+ },
+ {
+  "id": 1134,
+  "de": "(das) Lied, (die) Lieder",
+  "en": [
+   "(the) song"
+  ]
+ },
+ {
+  "id": 1135,
+  "de": "mitsingen, sang mit, mitgesungen",
+  "en": [
+   "(to) sing along"
+  ]
+ },
+ {
+  "id": 1136,
+  "de": "mögen, mochte, gemocht",
+  "en": [
+   "(to) like"
+  ]
+ },
+ {
+  "id": 1137,
+  "de": "(die) Popmusik, (die) Popmusiken",
+  "en": [
+   "(the) pop music"
+  ]
+ },
+ {
+  "id": 1138,
+  "de": "(das) Publikum, (die) Publika",
+  "en": [
+   "(the) audience",
+   "(the) public"
+  ]
+ },
+ {
+  "id": 1139,
+  "de": "(der) Rap, (die) Raps",
+  "en": [
+   "(the) rap"
+  ]
+ },
+ {
+  "id": 1140,
+  "de": "(der) Sänger, (die) Sänger",
+  "en": [
+   "(the) singer"
+  ]
+ },
+ {
+  "id": 1141,
+  "de": "total",
+  "en": [
+   "total",
+   "totally",
+   "completely"
+  ]
+ },
+ {
+  "id": 1142,
+  "de": "wann",
+  "en": [
+   "when"
+  ]
+ },
+ {
+  "id": 1143,
+  "de": "was",
+  "en": [
+   "what"
+  ]
+ },
+ {
+  "id": 1144,
+  "de": "wie",
+  "en": [
+   "how"
+  ]
+ },
+ {
+  "id": 1145,
+  "de": "wollen, wollte, gewollt",
+  "en": [
+   "(to) want"
+  ]
+ },
+ {
+  "id": 1146,
+  "de": "(das) Apartment, (die) Apartments",
+  "en": [
+   "(the) flat",
+   "apartment"
+  ]
+ },
+ {
+  "id": 1147,
+  "de": "Basketball",
+  "en": [
+   "basketball"
+  ]
+ },
+ {
+  "id": 1148,
+  "de": "(die) Chance, (die) Chancen",
+  "en": [
+   "(the) chance",
+   "opportunity"
+  ]
+ },
+ {
+  "id": 1149,
+  "de": "einmalig",
+  "en": [
+   "unique"
+  ]
+ },
+ {
+  "id": 1150,
+  "de": "sich freuen auf, freute mich auf, sich gefreut",
+  "en": [
+   "(to) look forward to"
+  ]
+ },
+ {
+  "id": 1151,
+  "de": "(die) Freundschaft, (die) Freundschaften",
+  "en": [
+   "(the) friendship"
+  ]
+ },
+ {
+  "id": 1152,
+  "de": "Fußball",
+  "en": [
+   "football",
+   "soccer"
+  ]
+ },
+ {
+  "id": 1153,
+  "de": "gern(e)",
+  "en": [
+   "gladly",
+   "(with a verb) like to"
+  ]
+ },
+ {
+  "id": 1154,
+  "de": "international",
+  "en": [
+   "international"
+  ]
+ },
+ {
+  "id": 1155,
+  "de": "leisten, leistete, geleistet",
+  "en": [
+   "(to) perform",
+   "to achieve"
+  ]
+ },
+ {
+  "id": 1156,
+  "de": "lieber",
+  "en": [
+   "more gladly",
+   "rather"
+  ]
+ },
+ {
+  "id": 1157,
+  "de": "(die) Medaille, (die) Medaillen",
+  "en": [
+   "(the) medal"
+  ]
+ },
+ {
+  "id": 1158,
+  "de": "nervös",
+  "en": [
+   "nervous"
+  ]
+ },
+ {
+  "id": 1159,
+  "de": "schießen, schoss, geschossen",
+  "en": [
+   "(to) shoot"
+  ]
+ },
+ {
+  "id": 1160,
+  "de": "Spanien",
+  "en": [
+   "Spain"
+  ]
+ },
+ {
+  "id": 1161,
+  "de": "spielen, spielte, gespielt",
+  "en": [
+   "(to) play"
+  ]
+ },
+ {
+  "id": 1162,
+  "de": "talentiert",
+  "en": [
+   "talented"
+  ]
+ },
+ {
+  "id": 1163,
+  "de": "(das) Team, (die) Teams",
+  "en": [
+   "(the) team"
+  ]
+ },
+ {
+  "id": 1164,
+  "de": "(die) Technik, (die) Techniken",
+  "en": [
+   "(the) technology",
+   "technique"
+  ]
+ },
+ {
+  "id": 1165,
+  "de": "teilnehmen, nahm teil, teilgenommen",
+  "en": [
+   "(to) take part"
+  ]
+ },
+ {
+  "id": 1166,
+  "de": "(der) Trainer, (die) Trainer",
+  "en": [
+   "(the) trainer"
+  ]
+ },
+ {
+  "id": 1167,
+  "de": "trainieren, trainierte, trainiert",
+  "en": [
+   "(to) train"
+  ]
+ },
+ {
+  "id": 1168,
+  "de": "(das) Training, (die) Trainings",
+  "en": [
+   "(the) training"
+  ]
+ },
+ {
+  "id": 1169,
+  "de": "(das) Trainingslager, (die) Trainingslager",
+  "en": [
+   "(the) training camp"
+  ]
+ },
+ {
+  "id": 1170,
+  "de": "treffen, traf, getroffen",
+  "en": [
+   "(to) meet"
+  ]
+ },
+ {
+  "id": 1171,
+  "de": "(der) Verein, (die) Vereine",
+  "en": [
+   "(the) association",
+   "club"
+  ]
+ },
+ {
+  "id": 1172,
+  "de": "(die) Woche, (die) Wochen",
+  "en": [
+   "(the) week"
+  ]
+ },
+ {
+  "id": 1173,
+  "de": "zuschauen, schaute zu, zugeschaut",
+  "en": [
+   "(to) watch"
+  ]
+ },
+ {
+  "id": 1174,
+  "de": "(die) Angst, (die) Ängste",
+  "en": [
+   "(the) fear"
+  ]
+ },
+ {
+  "id": 1175,
+  "de": "aufgeben, gab auf, aufgegeben",
+  "en": [
+   "(to) give up"
+  ]
+ },
+ {
+  "id": 1176,
+  "de": "(das) Beste",
+  "en": [
+   "(the) best"
+  ]
+ },
+ {
+  "id": 1177,
+  "de": "brechen, brach, gebrochen",
+  "en": [
+   "(to) break"
+  ]
+ },
+ {
+  "id": 1178,
+  "de": "(das) Bungeespringen",
+  "en": [
+   "(the) bungee jumping"
+  ]
+ },
+ {
+  "id": 1179,
+  "de": "egoistisch",
+  "en": [
+   "selfish"
+  ]
+ },
+ {
+  "id": 1180,
+  "de": "sich entspannen, entspannte mich, sich entspannt",
+  "en": [
+   "(to) relax"
+  ]
+ },
+ {
+  "id": 1181,
+  "de": "(das) Eis",
+  "en": [
+   "(the) ice",
+   "ice cream"
+  ]
+ },
+ {
+  "id": 1182,
+  "de": "explodieren, explodierte, explodiert",
+  "en": [
+   "(to) explode"
+  ]
+ },
+ {
+  "id": 1183,
+  "de": "(das) Fitness-Studio, (die) Fitness-Studios",
+  "en": [
+   "(the) gym"
+  ]
+ },
+ {
+  "id": 1184,
+  "de": "(der) Geburtstag, (die) Geburtstage",
+  "en": [
+   "(the) birthday"
+  ]
+ },
+ {
+  "id": 1185,
+  "de": "gefährlich",
+  "en": [
+   "dangerous"
+  ]
+ },
+ {
+  "id": 1186,
+  "de": "(die) Geschwindigkeit, (die) Geschwindigkeiten",
+  "en": [
+   "(the) speed"
+  ]
+ },
+ {
+  "id": 1187,
+  "de": "gewinnen, gewann, gewonnen",
+  "en": [
+   "(to) win"
+  ]
+ },
+ {
+  "id": 1188,
+  "de": "(die) Gymnastik",
+  "en": [
+   "(the) gymnastics"
+  ]
+ },
+ {
+  "id": 1189,
+  "de": "(der) Helm, (die) Helme",
+  "en": [
+   "(the) helmet"
+  ]
+ },
+ {
+  "id": 1190,
+  "de": "(die) Herausforderung, (die) Herausforderungen",
+  "en": [
+   "(the) challenge"
+  ]
+ },
+ {
+  "id": 1191,
+  "de": "(das) Herz, (die) Herzen",
+  "en": [
+   "(the) heart"
+  ]
+ },
+ {
+  "id": 1192,
+  "de": "(die) Konzentration, (die) Konzentrationen",
+  "en": [
+   "(the) concentration"
+  ]
+ },
+ {
+  "id": 1193,
+  "de": "kosten, kostete, gekostet",
+  "en": [
+   "(to) cost"
+  ]
+ },
+ {
+  "id": 1194,
+  "de": "nerven, nervte, genervt",
+  "en": [
+   "(to) annoy",
+   "to irritate"
+  ]
+ },
+ {
+  "id": 1195,
+  "de": "(das) Problem, (die) Probleme",
+  "en": [
+   "(the) problem"
+  ]
+ },
+ {
+  "id": 1196,
+  "de": "riskant",
+  "en": [
+   "risky"
+  ]
+ },
+ {
+  "id": 1197,
+  "de": "(das) Schlimmste",
+  "en": [
+   "(the) worst"
+  ]
+ },
+ {
+  "id": 1198,
+  "de": "schwimmen, schwamm, geschwommen",
+  "en": [
+   "(to) swim"
+  ]
+ },
+ {
+  "id": 1199,
+  "de": "(das) Skateboarden",
+  "en": [
+   "(the) skateboarding"
+  ]
+ },
+ {
+  "id": 1200,
+  "de": "(das) Snowboarden",
+  "en": [
+   "(the) snowboarding"
+  ]
+ },
+ {
+  "id": 1201,
+  "de": "(die) Sorge, (die) Sorgen",
+  "en": [
+   "(the) worry",
+   "care"
+  ]
+ },
+ {
+  "id": 1202,
+  "de": "(der) Sport, (die) Sporte",
+  "en": [
+   "(the) sport",
+   "PE"
+  ]
+ },
+ {
+  "id": 1203,
+  "de": "(das) ist (gar nicht) mein Ding",
+  "en": [
+   "that is (not at all) my thing"
+  ]
+ },
+ {
+  "id": 1204,
+  "de": "(das) ist ein Ohrwurm",
+  "en": [
+   "its a catchy tune"
+  ]
+ },
+ {
+  "id": 1205,
+  "de": "so ein Blödsinn/Quatsch",
+  "en": [
+   "rubbish",
+   "nonsense"
+  ]
+ },
+ {
+  "id": 1206,
+  "de": "(das) geht mir auf den Keks",
+  "en": [
+   "its annoying",
+   "it gets on my nerves",
+   "that gets on my nerves",
+   "that is annoying",
+   "that annoys me"
+  ]
+ },
+ {
+  "id": 1207,
+  "de": "es steht außer Frage",
+  "en": [
+   "without question"
+  ]
+ },
+ {
+  "id": 1208,
+  "de": "(das) ist voll krass",
+  "en": [
+   "thats sick"
+  ]
+ },
+ {
+  "id": 1209,
+  "de": "ich interessiere mich für",
+  "en": [
+   "Im interested in"
+  ]
+ },
+ {
+  "id": 1210,
+  "de": "modern",
+  "en": [
+   "modern"
+  ]
+ },
+ {
+  "id": 1211,
+  "de": "unterhaltsam",
+  "en": [
+   "entertaining"
+  ]
+ },
+ {
+  "id": 1212,
+  "de": "spannend",
+  "en": [
+   "exciting"
+  ]
+ },
+ {
+  "id": 1213,
+  "de": "lächerlich",
+  "en": [
+   "ridiculous"
+  ]
+ },
+ {
+  "id": 1214,
+  "de": "kindisch",
+  "en": [
+   "childish"
+  ]
+ },
+ {
+  "id": 1215,
+  "de": "kitschig",
+  "en": [
+   "cheesy"
+  ]
+ },
+ {
+  "id": 1216,
+  "de": "altmodisch",
+  "en": [
+   "old fashioned"
+  ]
+ },
+ {
+  "id": 1217,
+  "de": "(der) Kuchen, (die) Kuchen",
+  "en": [
+   "(the) cake"
+  ]
+ },
+ {
+  "id": 1218,
+  "de": "(das) Licht, (die) Lichter",
+  "en": [
+   "(the) light"
+  ]
+ },
+ {
+  "id": 1219,
+  "de": "mir ist schlecht",
+  "en": [
+   "I feel sick"
+  ]
+ },
+ {
+  "id": 1220,
+  "de": "(der) Nachbar, (die) Nachbarn",
+  "en": [
+   "(the) neighbour",
+   "(the) neighbor"
+  ]
+ },
+ {
+  "id": 1221,
+  "de": "organisieren, organisierte, organisiert",
+  "en": [
+   "(to) organise",
+   "(to) organize"
+  ]
+ },
+ {
+  "id": 1222,
+  "de": "(die) Party, (die) Partys",
+  "en": [
+   "(the) party"
+  ]
+ },
+ {
+  "id": 1223,
+  "de": "schenken, schenkte, geschenkt",
+  "en": [
+   "(to) give as a present"
+  ]
+ },
+ {
+  "id": 1224,
+  "de": "(das) Schiff, (die) Schiffe",
+  "en": [
+   "(the) ship",
+   "boat"
+  ]
+ },
+ {
+  "id": 1225,
+  "de": "tausend",
+  "en": [
+   "a thousand"
+  ]
+ },
+ {
+  "id": 1226,
+  "de": "übernachten, übernachtete, übernachtet",
+  "en": [
+   "(to) spend the night"
+  ]
+ },
+ {
+  "id": 1227,
+  "de": "überraschen, überraschte, überrascht",
+  "en": [
+   "(to) surprise"
+  ]
+ },
+ {
+  "id": 1228,
+  "de": "vorbereiten, bereitete vor, vorbereitet",
+  "en": [
+   "(to) prepare"
+  ]
+ },
+ {
+  "id": 1229,
+  "de": "zum Lachen bringen, brachte zum Lachen, zum Lachen gebracht",
+  "en": [
+   "(to) make (sb) laugh"
+  ]
+ },
+ {
+  "id": 1230,
+  "de": "albern",
+  "en": [
+   "silly"
+  ]
+ },
+ {
+  "id": 1231,
+  "de": "anschauen, schaute an, angeschaut",
+  "en": [
+   "(to) watch"
+  ]
+ },
+ {
+  "id": 1232,
+  "de": "(die) Atmosphäre, (die) Atmosphären",
+  "en": [
+   "(the) atmosphere"
+  ]
+ },
+ {
+  "id": 1233,
+  "de": "dies-",
+  "en": [
+   "this",
+   "that"
+  ]
+ },
+ {
+  "id": 1234,
+  "de": "(der) Effekt, (die) Effekte",
+  "en": [
+   "(the) effect"
+  ]
+ },
+ {
+  "id": 1235,
+  "de": "erzählen, erzählte, erzählt",
+  "en": [
+   "(to) tell",
+   "to narrate"
+  ]
+ },
+ {
+  "id": 1236,
+  "de": "fantastisch",
+  "en": [
+   "fantastic"
+  ]
+ },
+ {
+  "id": 1237,
+  "de": "(die) Geschichte, (die) Geschichten",
+  "en": [
+   "(the) story",
+   "history"
+  ]
+ },
+ {
+  "id": 1238,
+  "de": "gute / schlechte Laune haben, hatte gute / schlechte Laune, gute / schlechte Laune gehabt",
+  "en": [
+   "(to) be in a good",
+   "bad mood"
+  ]
+ },
+ {
+  "id": 1239,
+  "de": "gute Laune machen, machte gute Laune, gute Laune gemacht",
+  "en": [
+   "(to) put in a good mood"
+  ]
+ },
+ {
+  "id": 1240,
+  "de": "insgesamt",
+  "en": [
+   "in all",
+   "altogether",
+   "in total"
+  ]
+ },
+ {
+  "id": 1241,
+  "de": "(das) Kino, (die) Kinos",
+  "en": [
+   "(the) cinema",
+   "(the) movie theater"
+  ]
+ },
+ {
+  "id": 1242,
+  "de": "(das) Kostüm, (die) Kostüme",
+  "en": [
+   "(the) costume"
+  ]
+ },
+ {
+  "id": 1243,
+  "de": "(die) Kritik, (die) Kritiken",
+  "en": [
+   "(the) criticism",
+   "review"
+  ]
+ },
+ {
+  "id": 1244,
+  "de": "leiden, litt, gelitten",
+  "en": [
+   "(to) suffer",
+   "to stand",
+   "to bear"
+  ]
+ },
+ {
+  "id": 1245,
+  "de": "(der) Preis, (die) Preise",
+  "en": [
+   "(the) price",
+   "prize"
+  ]
+ },
+ {
+  "id": 1246,
+  "de": "(die) Qualität, (die) Qualitäten",
+  "en": [
+   "(the) quality"
+  ]
+ },
+ {
+  "id": 1247,
+  "de": "(die) Romanze, (die) Romanzen",
+  "en": [
+   "(the) romance"
+  ]
+ },
+ {
+  "id": 1248,
+  "de": "(der) Sieg, (die) Siege",
+  "en": [
+   "(the) victory"
+  ]
+ },
+ {
+  "id": 1249,
+  "de": "(der) Soundtrack, (die) Soundtracks",
+  "en": [
+   "(the) soundtrack"
+  ]
+ },
+ {
+  "id": 1250,
+  "de": "(die) Spannung, (die) Spannungen",
+  "en": [
+   "(the) tension"
+  ]
+ },
+ {
+  "id": 1251,
+  "de": "(der) Spezialeffekt, (die) Spezialeffekte",
+  "en": [
+   "(the) special effect"
+  ]
+ },
+ {
+  "id": 1252,
+  "de": "(der) Ton, (die) Töne",
+  "en": [
+   "(the) sound",
+   "tone"
+  ]
+ },
+ {
+  "id": 1253,
+  "de": "überzeugend",
+  "en": [
+   "convincing"
+  ]
+ },
+ {
+  "id": 1254,
+  "de": "und",
+  "en": [
+   "and"
+  ]
+ },
+ {
+  "id": 1255,
+  "de": "ziemlich",
+  "en": [
+   "quite"
+  ]
+ },
+ {
+  "id": 1256,
+  "de": "(die) Sportsendung, (die) Sportsendungen",
+  "en": [
+   "(the) sports programme",
+   "(the) sports program"
+  ]
+ },
+ {
+  "id": 1257,
+  "de": "(der) Fantasiefilm, (die) Fantasiefilme",
+  "en": [
+   "(the) fantasy film",
+   "(the) fantasy movie"
+  ]
+ },
+ {
+  "id": 1258,
+  "de": "(der) Abonnent, (die) Abonnenten",
+  "en": [
+   "(the) subscriber"
+  ]
+ },
+ {
+  "id": 1259,
+  "de": "(der) Actionfilm, (die) Actionfilme",
+  "en": [
+   "(the) action film",
+   "(the) action movie"
+  ]
+ },
+ {
+  "id": 1260,
+  "de": "(der) Liebesfilm, (die) Liebesfilme",
+  "en": [
+   "(the) romance film",
+   "(the) romance movie"
+  ]
+ },
+ {
+  "id": 1261,
+  "de": "(das) Lokal, (die) Lokale",
+  "en": [
+   "(the) inn",
+   "restaurant",
+   "bar"
+  ]
+ },
+ {
+  "id": 1262,
+  "de": "mein",
+  "en": [
+   "my"
+  ]
+ },
+ {
+  "id": 1263,
+  "de": "meiste",
+  "en": [
+   "most"
+  ]
+ },
+ {
+  "id": 1264,
+  "de": "am meisten",
+  "en": [
+   "the most"
+  ]
+ },
+ {
+  "id": 1265,
+  "de": "mit",
+  "en": [
+   "with"
+  ]
+ },
+ {
+  "id": 1266,
+  "de": "mittags",
+  "en": [
+   "at midday"
+  ]
+ },
+ {
+  "id": 1267,
+  "de": "mittwochs",
+  "en": [
+   "on Wednesdays"
+  ]
+ },
+ {
+  "id": 1268,
+  "de": "(die) Musik, (die) Musiken",
+  "en": [
+   "(the) music"
+  ]
+ },
+ {
+  "id": 1269,
+  "de": "nett",
+  "en": [
+   "nice"
+  ]
+ },
+ {
+  "id": 1270,
+  "de": "neu",
+  "en": [
+   "new"
+  ]
+ },
+ {
+  "id": 1271,
+  "de": "oft",
+  "en": [
+   "often"
+  ]
+ },
+ {
+  "id": 1272,
+  "de": "(das) Oktoberfest, (die) Oktoberfeste",
+  "en": [
+   "(the) Munich beer festival",
+   "(the) Oktoberfest",
+   "Octoberfest"
+  ]
+ },
+ {
+  "id": 1273,
+  "de": "(das) Orchester, (die) Orchester",
+  "en": [
+   "(the) orchestra"
+  ]
+ },
+ {
+  "id": 1274,
+  "de": "(die) Politik, (die) Politiken",
+  "en": [
+   "(the) politics"
+  ]
+ },
+ {
+  "id": 1275,
+  "de": "(der) Pullover, (die) Pullover",
+  "en": [
+   "(the) pullover",
+   "(the) sweater",
+   "(the) jumper"
+  ]
+ },
+ {
+  "id": 1276,
+  "de": "(der) Rock, (die) Röcke",
+  "en": [
+   "(the) skirt",
+   "rock music"
+  ]
+ },
+ {
+  "id": 1277,
+  "de": "samstags",
+  "en": [
+   "on Saturdays"
+  ]
+ },
+ {
+  "id": 1278,
+  "de": "gruselschön",
+  "en": [
+   "eerily beautiful"
+  ]
+ },
+ {
+  "id": 1279,
+  "de": "schreiben, schrieb, geschrieben",
+  "en": [
+   "(to) write"
+  ]
+ },
+ {
+  "id": 1280,
+  "de": "sehen, sah, gesehen",
+  "en": [
+   "(to) see"
+  ]
+ },
+ {
+  "id": 1281,
+  "de": "(die) Sendung, (die) Sendungen",
+  "en": [
+   "(the) programme",
+   "(the) program"
+  ]
+ },
+ {
+  "id": 1282,
+  "de": "beeindruckend",
+  "en": [
+   "impressive"
+  ]
+ },
+ {
+  "id": 1283,
+  "de": "gruselig",
+  "en": [
+   "scary"
+  ]
+ },
+ {
+  "id": 1284,
+  "de": "(der) Alptraum, (die) Alpträume",
+  "en": [
+   "(the) nightmare"
+  ]
+ },
+ {
+  "id": 1285,
+  "de": "actiongeladen",
+  "en": [
+   "action packed"
+  ]
+ },
+ {
+  "id": 1286,
+  "de": "retten, rettete, gerettet",
+  "en": [
+   "(to) save",
+   "to rescue"
+  ]
+ },
+ {
+  "id": 1287,
+  "de": "stattfinden, fand statt, stattgefunden",
+  "en": [
+   "(to) take place"
+  ]
+ },
+ {
+  "id": 1288,
+  "de": "gründen, gründete, gegründet",
+  "en": [
+   "(to) found"
+  ]
+ },
+ {
+  "id": 1289,
+  "de": "sollte",
+  "en": [
+   "should"
+  ]
+ },
+ {
+  "id": 1290,
+  "de": "könnte",
+  "en": [
+   "could"
+  ]
+ },
+ {
+  "id": 1291,
+  "de": "würde",
+  "en": [
+   "would"
+  ]
+ },
+ {
+  "id": 1292,
+  "de": "wäre",
+  "en": [
+   "would be"
+  ]
+ },
+ {
+  "id": 1293,
+  "de": "feiern, feierte, gefeiert",
+  "en": [
+   "(to) celebrate"
+  ]
+ },
+ {
+  "id": 1294,
+  "de": "(die) Feier, (die) Feiern",
+  "en": [
+   "(the) celebration"
+  ]
+ },
+ {
+  "id": 1295,
+  "de": "(der) Umzug, (die) Umzüge",
+  "en": [
+   "(the) procession",
+   "parade"
+  ]
+ },
+ {
+  "id": 1296,
+  "de": "meine ganze Familie",
+  "en": [
+   "my whole family"
+  ]
+ },
+ {
+  "id": 1297,
+  "de": "heilig",
+  "en": [
+   "holy"
+  ]
+ },
+ {
+  "id": 1298,
+  "de": "sehr",
+  "en": [
+   "very"
+  ]
+ },
+ {
+  "id": 1299,
+  "de": "sein, war, gewesen",
+  "en": [
+   "(to) be"
+  ]
+ },
+ {
+  "id": 1300,
+  "de": "Silvester",
+  "en": [
+   "New Years Eve"
+  ]
+ },
+ {
+  "id": 1301,
+  "de": "singen, sang, gesungen",
+  "en": [
+   "(to) sing"
+  ]
+ },
+ {
+  "id": 1302,
+  "de": "sonntags",
+  "en": [
+   "on Sundays"
+  ]
+ },
+ {
+  "id": 1303,
+  "de": "sprechen, sprach, gesprochen",
+  "en": [
+   "(to) speak"
+  ]
+ },
+ {
+  "id": 1304,
+  "de": "stark",
+  "en": [
+   "strong",
+   "strongly"
+  ]
+ },
+ {
+  "id": 1305,
+  "de": "(der) Tag, (die) Tage",
+  "en": [
+   "(the) day"
+  ]
+ },
+ {
+  "id": 1306,
+  "de": "tanzen, tanzte, getanzt",
+  "en": [
+   "(to) dance"
+  ]
+ },
+ {
+  "id": 1307,
+  "de": "(der) Text, (die) Texte",
+  "en": [
+   "(the) text",
+   "lyrics"
+  ]
+ },
+ {
+  "id": 1308,
+  "de": "toll",
+  "en": [
+   "great"
+  ]
+ },
+ {
+  "id": 1309,
+  "de": "üben, übte, geübt",
+  "en": [
+   "(to) practise",
+   "(to) practice"
+  ]
+ },
+ {
+  "id": 1310,
+  "de": "(die) Universität, (die) Universitäten",
+  "en": [
+   "(the) university"
+  ]
+ },
+ {
+  "id": 1311,
+  "de": "(der) Valentinstag, (die) Valentinstage",
+  "en": [
+   "Valentines Day"
+  ]
+ },
+ {
+  "id": 1312,
+  "de": "vollziehen, vollzog, vollzogen",
+  "en": [
+   "(to) complete"
+  ]
+ },
+ {
+  "id": 1313,
+  "de": "Weihnachten",
+  "en": [
+   "Christmas"
+  ]
+ },
+ {
+  "id": 1314,
+  "de": "(die) Wiedervereinigung, (die) Wiedervereinigungen",
+  "en": [
+   "(the) reunification"
+  ]
+ },
+ {
+  "id": 1315,
+  "de": "(der) Zeichentrickfilm, (die) Zeichentrickfilme",
+  "en": [
+   "(the) cartoon"
+  ]
+ },
+ {
+  "id": 1316,
+  "de": "sich erinnern, erinnerte mich, sich erinnert",
+  "en": [
+   "(to) remember"
+  ]
+ },
+ {
+  "id": 1317,
+  "de": "(das) Plätzchen, (die) Plätzchen",
+  "en": [
+   "(the) biscuit(s)",
+   "(the) cookie",
+   "(the) cookies"
+  ]
+ },
+ {
+  "id": 1318,
+  "de": "(der) Heiligabend, (die) Heiligabende",
+  "en": [
+   "(the) Christmas Eve"
+  ]
+ },
+ {
+  "id": 1319,
+  "de": "(die) Erde, (die) Erden",
+  "en": [
+   "(the) earth",
+   "ground",
+   "soil"
+  ]
+ },
+ {
+  "id": 1320,
+  "de": "(der) Mensch, (die) Menschen",
+  "en": [
+   "(the) human",
+   "person"
+  ]
+ },
+ {
+  "id": 1321,
+  "de": "(der) Gast, (die) Gäste",
+  "en": [
+   "(the) guest"
+  ]
+ },
+ {
+  "id": 1322,
+  "de": "(die) Gans, (die) Gänse",
+  "en": [
+   "(the) goose"
+  ]
+ },
+ {
+  "id": 1323,
+  "de": "(die) Nuss, (die) Nüsse",
+  "en": [
+   "(the) nut"
+  ]
+ },
+ {
+  "id": 1324,
+  "de": "schmücken, schmückte, geschmückt",
+  "en": [
+   "(to) decorate"
+  ]
+ },
+ {
+  "id": 1325,
+  "de": "anfangen, fing an, angefangen",
+  "en": [
+   "(to) start",
+   "(to) begin"
+  ]
+ },
+ {
+  "id": 1326,
+  "de": "still",
+  "en": [
+   "silent"
+  ]
+ },
+ {
+  "id": 1327,
+  "de": "es handelt sich um",
+  "en": [
+   "it is about",
+   "it concerns"
+  ]
+ },
+ {
+  "id": 1328,
+  "de": "es geht um",
+  "en": [
+   "it is about"
+  ]
+ },
+ {
+  "id": 1329,
+  "de": "giftig",
+  "en": [
+   "poisonous"
+  ]
+ },
+ {
+  "id": 1330,
+  "de": "schmelzen, schmolz, geschmolzen",
+  "en": [
+   "(to) melt"
+  ]
+ },
+ {
+  "id": 1331,
+  "de": "(die) Kerze, (die) Kerzen",
+  "en": [
+   "(the) candle"
+  ]
+ },
+ {
+  "id": 1332,
+  "de": "(der) Löffel, (die) Löffel",
+  "en": [
+   "(the) spoon"
+  ]
+ },
+ {
+  "id": 1333,
+  "de": "(die) Schüssel, (die) Schüsseln",
+  "en": [
+   "(the) bowl"
+  ]
+ },
+ {
+  "id": 1334,
+  "de": "(der) Stiefel, (die) Stiefel",
+  "en": [
+   "(the) boot"
+  ]
+ },
+ {
+  "id": 1335,
+  "de": "(der) Dämon, (die) Dämonen",
+  "en": [
+   "(the) demon"
+  ]
+ },
+ {
+  "id": 1336,
+  "de": "(die) Mütze, (die) Mützen",
+  "en": [
+   "(the) hat"
+  ]
+ },
+ {
+  "id": 1337,
+  "de": "(der) Bart, (die) Bärte",
+  "en": [
+   "(the) beard"
+  ]
+ },
+ {
+  "id": 1338,
+  "de": "(die) Hexe, (die) Hexen",
+  "en": [
+   "(the) witch"
+  ]
+ },
+ {
+  "id": 1339,
+  "de": "durch die … ziehen, zog durch die …, durch die … gezogen",
+  "en": [
+   "(to) walk through"
+  ]
+ },
+ {
+  "id": 1340,
+  "de": "sich verkleiden, verkleidete mich, sich verkleidet",
+  "en": [
+   "(to) dress up"
+  ]
+ },
+ {
+  "id": 1341,
+  "de": "arm",
+  "en": [
+   "poor"
+  ]
+ },
+ {
+  "id": 1342,
+  "de": "(der) Umschlag, (die) Umschläge",
+  "en": [
+   "(the) envelope"
+  ]
+ },
+ {
+  "id": 1343,
+  "de": "(der) Drache, (die) Drachen",
+  "en": [
+   "(the) dragon"
+  ]
+ },
+ {
+  "id": 1344,
+  "de": "(der) Träger, (die) Träger",
+  "en": [
+   "(the) carrier"
+  ]
+ },
+ {
+  "id": 1345,
+  "de": "(die) Erfahrung, (die) Erfahrungen",
+  "en": [
+   "(the) experience"
+  ]
+ },
+ {
+  "id": 1346,
+  "de": "putzen, putzte, geputzt",
+  "en": [
+   "(to) clean"
+  ]
+ },
+ {
+  "id": 1347,
+  "de": "je nach Region",
+  "en": [
+   "according to the area"
+  ]
+ },
+ {
+  "id": 1348,
+  "de": "(das) Pulver, (die) Pulver",
+  "en": [
+   "(the) powder"
+  ]
+ },
+ {
+  "id": 1349,
+  "de": "(die) Begleitung, (die) Begleitungen",
+  "en": [
+   "(the) accompaniment"
+  ]
+ },
+ {
+  "id": 1350,
+  "de": "bitten, bat, gebeten",
+  "en": [
+   "(to) request"
+  ]
+ },
+ {
+  "id": 1351,
+  "de": "bleiben, blieb, geblieben",
+  "en": [
+   "(to) stay"
+  ]
+ },
+ {
+  "id": 1352,
+  "de": "brennen, brannte, gebrannt",
+  "en": [
+   "(to) burn"
+  ]
+ },
+ {
+  "id": 1353,
+  "de": "einpacken, packte ein, eingepackt",
+  "en": [
+   "(to) wrap (up)"
+  ]
+ },
+ {
+  "id": 1354,
+  "de": "einsam",
+  "en": [
+   "lonely"
+  ]
+ },
+ {
+  "id": 1355,
+  "de": "es schneit",
+  "en": [
+   "its snowing"
+  ]
+ },
+ {
+  "id": 1356,
+  "de": "fertig",
+  "en": [
+   "ready",
+   "finished"
+  ]
+ },
+ {
+  "id": 1357,
+  "de": "(das) Gedicht, (die) Gedichte",
+  "en": [
+   "(the) poem"
+  ]
+ },
+ {
+  "id": 1358,
+  "de": "himmlisch",
+  "en": [
+   "heavenly"
+  ]
+ },
+ {
+  "id": 1359,
+  "de": "hold",
+  "en": [
+   "dear",
+   "sweet",
+   "fair"
+  ]
+ },
+ {
+  "id": 1360,
+  "de": "(der) Honig, (die) Honige",
+  "en": [
+   "(the) honey"
+  ]
+ },
+ {
+  "id": 1361,
+  "de": "(die) Kartoffel, (die) Kartoffeln",
+  "en": [
+   "(the) potato"
+  ]
+ },
+ {
+  "id": 1362,
+  "de": "(die) Kirche, (die) Kirchen",
+  "en": [
+   "(the) church"
+  ]
+ },
+ {
+  "id": 1363,
+  "de": "(der) Knabe, (die) Knaben",
+  "en": [
+   "(the) boy"
+  ]
+ },
+ {
+  "id": 1364,
+  "de": "lockig",
+  "en": [
+   "curly"
+  ]
+ },
+ {
+  "id": 1365,
+  "de": "(die) Melodie, (die) Melodien",
+  "en": [
+   "(the) melody"
+  ]
+ },
+ {
+  "id": 1366,
+  "de": "(der) Nachtisch, (die) Nachtische",
+  "en": [
+   "(the) pudding",
+   "dessert"
+  ]
+ },
+ {
+  "id": 1367,
+  "de": "nieder",
+  "en": [
+   "down"
+  ]
+ },
+ {
+  "id": 1368,
+  "de": "(der) Pfarrer, (die) Pfarrer",
+  "en": [
+   "(the) vicar"
+  ]
+ },
+ {
+  "id": 1369,
+  "de": "(der) Rotkohl, (die) Rotkohle",
+  "en": [
+   "(the) red cabbage"
+  ]
+ },
+ {
+  "id": 1370,
+  "de": "(die) Ruhe",
+  "en": [
+   "(the) peace",
+   "calm"
+  ]
+ },
+ {
+  "id": 1371,
+  "de": "schlafen, schlief, geschlafen",
+  "en": [
+   "(to) sleep"
+  ]
+ },
+ {
+  "id": 1372,
+  "de": "(der) Schnee",
+  "en": [
+   "(the) snow"
+  ]
+ },
+ {
+  "id": 1373,
+  "de": "(die) Sprache, (die) Sprachen",
+  "en": [
+   "(the) language"
+  ]
+ },
+ {
+  "id": 1374,
+  "de": "stehen, stand, gestanden",
+  "en": [
+   "(to) stand"
+  ]
+ },
+ {
+  "id": 1375,
+  "de": "(der) Titel, (die) Titel",
+  "en": [
+   "(the) title"
+  ]
+ },
+ {
+  "id": 1376,
+  "de": "(die) Tür, (die) Türen",
+  "en": [
+   "(the) door"
+  ]
+ },
+ {
+  "id": 1377,
+  "de": "wachen, wachte, gewacht",
+  "en": [
+   "(to) be awake",
+   "(to) watch"
+  ]
+ },
+ {
+  "id": 1378,
+  "de": "weihnachtlich",
+  "en": [
+   "festive"
+  ]
+ },
+ {
+  "id": 1379,
+  "de": "(der) Weihnachtsmarkt, (die) Weihnachtsmärkte",
+  "en": [
+   "(the) Christmas market"
+  ]
+ },
+ {
+  "id": 1380,
+  "de": "(die) Zutat, (die) Zutaten",
+  "en": [
+   "(the) ingredient"
+  ]
+ },
+ {
+  "id": 1381,
+  "de": "Angst machen, machte Angst, Angst gemacht",
+  "en": [
+   "(to) frighten"
+  ]
+ },
+ {
+  "id": 1382,
+  "de": "besondere(r/e/s)",
+  "en": [
+   "special"
+  ]
+ },
+ {
+  "id": 1383,
+  "de": "(das) Bier, (die) Biere",
+  "en": [
+   "(the) beer"
+  ]
+ },
+ {
+  "id": 1384,
+  "de": "Deutschland",
+  "en": [
+   "Germany"
+  ]
+ },
+ {
+  "id": 1385,
+  "de": "leben, lebte, gelebt",
+  "en": [
+   "(to) live"
+  ]
+ },
+ {
+  "id": 1386,
+  "de": "(die) Liste, (die) Listen",
+  "en": [
+   "(the) list"
+  ]
+ },
+ {
+  "id": 1387,
+  "de": "(das) Neujahr",
+  "en": [
+   "(the) New Year"
+  ]
+ },
+ {
+  "id": 1388,
+  "de": "nur",
+  "en": [
+   "only"
+  ]
+ },
+ {
+  "id": 1389,
+  "de": "(die) Schokolade, (die) Schokoladen",
+  "en": [
+   "(the) chocolate"
+  ]
+ },
+ {
+  "id": 1390,
+  "de": "sollen, sollte, gesollt",
+  "en": [
+   "should"
+  ]
+ },
+ {
+  "id": 1391,
+  "de": "stellen, stellte, gestellt",
+  "en": [
+   "(to) place",
+   "to put"
+  ]
+ },
+ {
+  "id": 1392,
+  "de": "(die) Straße, (die) Straßen",
+  "en": [
+   "(the) street"
+  ]
+ },
+ {
+  "id": 1393,
+  "de": "(die) Süßigkeit, (die) Süßigkeiten",
+  "en": [
+   "(the) sweet",
+   "(the) candy"
+  ]
+ },
+ {
+  "id": 1394,
+  "de": "(die) Tradition, (die) Traditionen",
+  "en": [
+   "(the) tradition"
+  ]
+ },
+ {
+  "id": 1395,
+  "de": "ziehen, zog, gezogen",
+  "en": [
+   "(to) move",
+   "to pull"
+  ]
+ },
+ {
+  "id": 1396,
+  "de": "beten, betete, gebetet",
+  "en": [
+   "(to) pray"
+  ]
+ },
+ {
+  "id": 1397,
+  "de": "(das) Böse",
+  "en": [
+   "(the) evil"
+  ]
+ },
+ {
+  "id": 1398,
+  "de": "bunt",
+  "en": [
+   "colourful",
+   "multicoloured",
+   "colorful",
+   "multicolored"
+  ]
+ },
+ {
+  "id": 1399,
+  "de": "chinesisch",
+  "en": [
+   "Chinese"
+  ]
+ },
+ {
+  "id": 1400,
+  "de": "(das) Feuer, (die) Feuer",
+  "en": [
+   "(the) fire"
+  ]
+ },
+ {
+  "id": 1401,
+  "de": "(das) Glück",
+  "en": [
+   "(the) luck",
+   "(the) happiness"
+  ]
+ },
+ {
+  "id": 1402,
+  "de": "(das) Haus, (die) Häuser",
+  "en": [
+   "(the) house"
+  ]
+ },
+ {
+  "id": 1403,
+  "de": "Indien",
+  "en": [
+   "India"
+  ]
+ },
+ {
+  "id": 1404,
+  "de": "je nach",
+  "en": [
+   "depending on"
+  ]
+ },
+ {
+  "id": 1405,
+  "de": "(der) Kalender, (die) Kalender",
+  "en": [
+   "(the) calendar"
+  ]
+ },
+ {
+  "id": 1406,
+  "de": "kurz vor",
+  "en": [
+   "shortly before"
+  ]
+ },
+ {
+  "id": 1407,
+  "de": "(die) Mitte, (die) Mitten",
+  "en": [
+   "(the) middle"
+  ]
+ },
+ {
+  "id": 1408,
+  "de": "(die) Puppe, (die) Puppen",
+  "en": [
+   "(the) doll"
+  ]
+ },
+ {
+  "id": 1409,
+  "de": "(das) Spektakel, (die) Spektakel",
+  "en": [
+   "(the) spectacle"
+  ]
+ },
+ {
+  "id": 1410,
+  "de": "stammen aus, stammte aus, gestammt",
+  "en": [
+   "(to) come from"
+  ]
+ },
+ {
+  "id": 1411,
+  "de": "(die) Welt, (die) Welten",
+  "en": [
+   "(the) world"
+  ]
+ },
+ {
+  "id": 1412,
+  "de": "(das) Abenteuer, (die) Abenteuer",
+  "en": [
+   "(the) adventure"
+  ]
+ },
+ {
+  "id": 1413,
+  "de": "abenteuerlustig",
+  "en": [
+   "adventurous"
+  ]
+ },
+ {
+  "id": 1414,
+  "de": "Algerien",
+  "en": [
+   "Algeria"
+  ]
+ },
+ {
+  "id": 1415,
+  "de": "alt",
+  "en": [
+   "old"
+  ]
+ },
+ {
+  "id": 1416,
+  "de": "bewundern, bewunderte, bewundert",
+  "en": [
+   "(to) admire"
+  ]
+ },
+ {
+  "id": 1417,
+  "de": "(der) Fan, (die) Fans",
+  "en": [
+   "(the) fan",
+   "supporter"
+  ]
+ },
+ {
+  "id": 1418,
+  "de": "großzügig",
+  "en": [
+   "generous"
+  ]
+ },
+ {
+  "id": 1419,
+  "de": "(die) Hilfe, (die) Hilfen",
+  "en": [
+   "(the) help"
+  ]
+ },
+ {
+  "id": 1420,
+  "de": "Italien",
+  "en": [
+   "Italy"
+  ]
+ },
+ {
+  "id": 1421,
+  "de": "(der) Krieg, (die) Kriege",
+  "en": [
+   "(the) war"
+  ]
+ },
+ {
+  "id": 1422,
+  "de": "(die) Leistung, (die) Leistungen",
+  "en": [
+   "(the) achievement"
+  ]
+ },
+ {
+  "id": 1423,
+  "de": "(die) Meisterschaft, (die) Meisterschaften",
+  "en": [
+   "(the) championship"
+  ]
+ },
+ {
+  "id": 1424,
+  "de": "mutig",
+  "en": [
+   "courageous"
+  ]
+ },
+ {
+  "id": 1425,
+  "de": "national",
+  "en": [
+   "national"
+  ]
+ },
+ {
+  "id": 1426,
+  "de": "(die) Olympiade, (die) Olympiaden",
+  "en": [
+   "(the) Olympics"
+  ]
+ },
+ {
+  "id": 1427,
+  "de": "(die) Partei, (die) Parteien",
+  "en": [
+   "(political) party"
+  ]
+ },
+ {
+  "id": 1428,
+  "de": "(der) Rassismus, (die) Rassismen",
+  "en": [
+   "(the) racism"
+  ]
+ },
+ {
+  "id": 1429,
+  "de": "(der) Sauerstoff",
+  "en": [
+   "(the) oxygen"
+  ]
+ },
+ {
+  "id": 1430,
+  "de": "(der) Soldat, (die) Soldaten",
+  "en": [
+   "(the) soldier"
+  ]
+ },
+ {
+  "id": 1431,
+  "de": "(der) Stern, (die) Sterne",
+  "en": [
+   "(the) star"
+  ]
+ },
+ {
+  "id": 1432,
+  "de": "sympathisch",
+  "en": [
+   "kind"
+  ]
+ },
+ {
+  "id": 1433,
+  "de": "unterhalten, unterhielt, unterhalten",
+  "en": [
+   "(to) entertain"
+  ]
+ },
+ {
+  "id": 1434,
+  "de": "(das) Vorbild, (die) Vorbilder",
+  "en": [
+   "(the) role model"
+  ]
+ },
+ {
+  "id": 1435,
+  "de": "(der) Wissenschaftler, (die) Wissenschaftler",
+  "en": [
+   "(the) scientist"
+  ]
+ },
+ {
+  "id": 1436,
+  "de": "(die) Wüste, (die) Wüsten",
+  "en": [
+   "(the) desert"
+  ]
+ },
+ {
+  "id": 1437,
+  "de": "(der) Zweck, (die) Zwecke",
+  "en": [
+   "(the) purpose"
+  ]
+ },
+ {
+  "id": 1438,
+  "de": "(das) Amt, (die) Ämter",
+  "en": [
+   "(the) post",
+   "position"
+  ]
+ },
+ {
+  "id": 1439,
+  "de": "(die) Armut",
+  "en": [
+   "(the) poverty"
+  ]
+ },
+ {
+  "id": 1440,
+  "de": "(die) Deutsche Demokratische Republik (DDR)",
+  "en": [
+   "(the) German Democratic Republic",
+   "(the) GDR",
+   "East Germany"
+  ]
+ },
+ {
+  "id": 1441,
+  "de": "sich einsetzen für, setzte mich ein, sich eingesetzt",
+  "en": [
+   "(to) fight for"
+  ]
+ },
+ {
+  "id": 1442,
+  "de": "sich engagieren für, engagierte mich, sich engagiert",
+  "en": [
+   "(to) be committed to"
+  ]
+ },
+ {
+  "id": 1443,
+  "de": "sich entscheiden, entschied mich, sich entschieden",
+  "en": [
+   "(to) decide"
+  ]
+ },
+ {
+  "id": 1444,
+  "de": "(die) Gleichberechtigung, (die) Gleichberechtigungen",
+  "en": [
+   "(the) equal rights"
+  ]
+ },
+ {
+  "id": 1445,
+  "de": "kämpfen, kämpfte, gekämpft",
+  "en": [
+   "(to) fight",
+   "to struggle"
+  ]
+ },
+ {
+  "id": 1446,
+  "de": "(der) Kanzler, (die) Kanzler",
+  "en": [
+   "(the) chancellor"
+  ]
+ },
+ {
+  "id": 1447,
+  "de": "nahe",
+  "en": [
+   "close to"
+  ]
+ },
+ {
+  "id": 1448,
+  "de": "nichts Besonderes",
+  "en": [
+   "nothing special",
+   "nothing particular"
+  ]
+ },
+ {
+  "id": 1449,
+  "de": "(der) Politiker, (die) Politiker",
+  "en": [
+   "(the) politician"
+  ]
+ },
+ {
+  "id": 1450,
+  "de": "(das) Recht, (die) Rechte",
+  "en": [
+   "(the) right",
+   "law"
+  ]
+ },
+ {
+  "id": 1451,
+  "de": "(die) Rolle, (die) Rollen",
+  "en": [
+   "(the) role"
+  ]
+ },
+ {
+  "id": 1452,
+  "de": "(der) Schutz, (die) Schutze",
+  "en": [
+   "(the) protection"
+  ]
+ },
+ {
+  "id": 1453,
+  "de": "spenden, spendete, gespendet",
+  "en": [
+   "(to) donate"
+  ]
+ },
+ {
+  "id": 1454,
+  "de": "(die) Umwelt, (die) Umwelten",
+  "en": [
+   "(the) environment"
+  ]
+ },
+ {
+  "id": 1455,
+  "de": "umziehen, zog um, umgezogen",
+  "en": [
+   "(to) move (house, location)"
+  ]
+ },
+ {
+  "id": 1456,
+  "de": "(die) Ungerechtigkeit, (die) Ungerechtigkeiten",
+  "en": [
+   "(the) injustice"
+  ]
+ },
+ {
+  "id": 1457,
+  "de": "verdienen, verdiente, verdient",
+  "en": [
+   "(to) earn"
+  ]
+ },
+ {
+  "id": 1458,
+  "de": "zurücktreten, trat zurück, zurückgetreten",
+  "en": [
+   "(to) resign",
+   "to step back"
+  ]
+ },
+ {
+  "id": 1459,
+  "de": "(das) Blatt, (die) Blätter",
+  "en": [
+   "(the) sheet",
+   "leaf"
+  ]
+ },
+ {
+  "id": 1460,
+  "de": "diszipliniert",
+  "en": [
+   "disciplined"
+  ]
+ },
+ {
+  "id": 1461,
+  "de": "hart",
+  "en": [
+   "hard"
+  ]
+ },
+ {
+  "id": 1462,
+  "de": "(das) Haustier, (die) Haustiere",
+  "en": [
+   "(the) pet"
+  ]
+ },
+ {
+  "id": 1463,
+  "de": "in den 80er Jahren",
+  "en": [
+   "in the eighties"
+  ]
+ },
+ {
+  "id": 1464,
+  "de": "(der) Luftballon, (die) Luftballons",
+  "en": [
+   "(the) balloon"
+  ]
+ },
+ {
+  "id": 1465,
+  "de": "miterleben, erlebte mit, miterlebt",
+  "en": [
+   "(to) experience",
+   "to live through"
+  ]
+ },
+ {
+  "id": 1466,
+  "de": "(der) Rollstuhl, (die) Rollstühle",
+  "en": [
+   "(the) wheelchair"
+  ]
+ },
+ {
+  "id": 1467,
+  "de": "(der) Sportler, (die) Sportler",
+  "en": [
+   "(the) sportsperson"
+  ]
+ },
+ {
+  "id": 1468,
+  "de": "(der) Stuhl, (die) Stühle",
+  "en": [
+   "(the) chair"
+  ]
+ },
+ {
+  "id": 1469,
+  "de": "(der) Unfall, (die) Unfälle",
+  "en": [
+   "(the) accident"
+  ]
+ },
+ {
+  "id": 1470,
+  "de": "weiter",
+  "en": [
+   "further"
+  ]
+ },
+ {
+  "id": 1471,
+  "de": "in der Öffentlichkeit",
+  "en": [
+   "in public"
+  ]
+ },
+ {
+  "id": 1472,
+  "de": "(der) Alkohol, (die) Alkohole",
+  "en": [
+   "(the) alcohol"
+  ]
+ },
+ {
+  "id": 1473,
+  "de": "benutzen, benutzte, benutzt",
+  "en": [
+   "(to) use"
+  ]
+ },
+ {
+  "id": 1474,
+  "de": "(die) Droge, (die) Drogen",
+  "en": [
+   "(the) drug"
+  ]
+ },
+ {
+  "id": 1475,
+  "de": "(die) Enttäuschung, (die) Enttäuschungen",
+  "en": [
+   "(the) disappointment"
+  ]
+ },
+ {
+  "id": 1476,
+  "de": "(der) Erfolg, (die) Erfolge",
+  "en": [
+   "(the) success"
+  ]
+ },
+ {
+  "id": 1477,
+  "de": "(der) Fall, (die) Fälle",
+  "en": [
+   "(the) case"
+  ]
+ },
+ {
+  "id": 1478,
+  "de": "(der) Fotograf, (die) Fotografen",
+  "en": [
+   "(the) photographer"
+  ]
+ },
+ {
+  "id": 1479,
+  "de": "glänzen, glänzte, geglänzt",
+  "en": [
+   "(to) shine",
+   "to glitter"
+  ]
+ },
+ {
+  "id": 1480,
+  "de": "jeder",
+  "en": [
+   "everyone"
+  ]
+ },
+ {
+  "id": 1481,
+  "de": "kaputt",
+  "en": [
+   "broken",
+   "ruined"
+  ]
+ },
+ {
+  "id": 1482,
+  "de": "sich leisten, leistete mir, sich geleistet",
+  "en": [
+   "(to) afford"
+  ]
+ },
+ {
+  "id": 1483,
+  "de": "(die) Marke, (die) Marken",
+  "en": [
+   "(the) brand"
+  ]
+ },
+ {
+  "id": 1484,
+  "de": "(der) Nachteil, (die) Nachteile",
+  "en": [
+   "(the) disadvantage"
+  ]
+ },
+ {
+  "id": 1485,
+  "de": "perfekt",
+  "en": [
+   "perfect"
+  ]
+ },
+ {
+  "id": 1486,
+  "de": "populär",
+  "en": [
+   "popular"
+  ]
+ },
+ {
+  "id": 1487,
+  "de": "(die) Realität, (die) Realitäten",
+  "en": [
+   "(the) reality"
+  ]
+ },
+ {
+  "id": 1488,
+  "de": "(der) Ruhm",
+  "en": [
+   "(the) fame"
+  ]
+ },
+ {
+  "id": 1489,
+  "de": "stressig",
+  "en": [
+   "stressful"
+  ]
+ },
+ {
+  "id": 1490,
+  "de": "verrückt",
+  "en": [
+   "mad",
+   "crazy"
+  ]
+ },
+ {
+  "id": 1491,
+  "de": "verstehen, verstand, verstanden",
+  "en": [
+   "(to) understand"
+  ]
+ },
+ {
+  "id": 1492,
+  "de": "sich vorstellen, stellte mir vor, sich vorgestellt",
+  "en": [
+   "(to) imagine"
+  ]
+ },
+ {
+  "id": 1493,
+  "de": "arabisch",
+  "en": [
+   "Arabic"
+  ]
+ },
+ {
+  "id": 1494,
+  "de": "aufwachsen, wuchs auf, aufgewachsen",
+  "en": [
+   "(to) grow up"
+  ]
+ },
+ {
+  "id": 1495,
+  "de": "(das) Autogramm, (die) Autogramme",
+  "en": [
+   "(the) autograph"
+  ]
+ },
+ {
+  "id": 1496,
+  "de": "(der) Automobilrennfahrer, (die) Automobilrennfahrer",
+  "en": [
+   "(the) racing driver"
+  ]
+ },
+ {
+  "id": 1497,
+  "de": "(die) Figur, (die) Figuren",
+  "en": [
+   "(the) figure"
+  ]
+ },
+ {
+  "id": 1498,
+  "de": "fließend",
+  "en": [
+   "fluent",
+   "fluently"
+  ]
+ },
+ {
+  "id": 1499,
+  "de": "gehören zu, gehörte zu, gehört",
+  "en": [
+   "(to) belong to"
+  ]
+ },
+ {
+  "id": 1500,
+  "de": "(die) Generation, (die) Generationen",
+  "en": [
+   "(the) generation"
+  ]
+ },
+ {
+  "id": 1501,
+  "de": "globalisiert",
+  "en": [
+   "globalised",
+   "globalized"
+  ]
+ },
+ {
+  "id": 1502,
+  "de": "(der) Hintergrund, (die) Hintergründe",
+  "en": [
+   "(the) background"
+  ]
+ },
+ {
+  "id": 1503,
+  "de": "immer mehr",
+  "en": [
+   "more and more"
+  ]
+ },
+ {
+  "id": 1504,
+  "de": "kulturell",
+  "en": [
+   "cultural"
+  ]
+ },
+ {
+  "id": 1505,
+  "de": "mehrsprachig",
+  "en": [
+   "multilingual"
+  ]
+ },
+ {
+  "id": 1506,
+  "de": "(die) Mehrsprachigkeit",
+  "en": [
+   "(the) multilingualism"
+  ]
+ },
+ {
+  "id": 1507,
+  "de": "meistgesprochen",
+  "en": [
+   "most spoken"
+  ]
+ },
+ {
+  "id": 1508,
+  "de": "(der) Migrant, (die) Migranten",
+  "en": [
+   "(the) migrant"
+  ]
+ },
+ {
+  "id": 1509,
+  "de": "(die) Migration, (die) Migrationen",
+  "en": [
+   "(the) migration"
+  ]
+ },
+ {
+  "id": 1510,
+  "de": "polnisch",
+  "en": [
+   "Polish"
+  ]
+ },
+ {
+  "id": 1511,
+  "de": "(das) Projekt, (die) Projekte",
+  "en": [
+   "(the) project"
+  ]
+ },
+ {
+  "id": 1512,
+  "de": "(der) Regisseur, (die) Regisseure",
+  "en": [
+   "(the) director"
+  ]
+ },
+ {
+  "id": 1513,
+  "de": "rumänisch",
+  "en": [
+   "Romanian"
+  ]
+ },
+ {
+  "id": 1514,
+  "de": "russisch",
+  "en": [
+   "Russian"
+  ]
+ },
+ {
+  "id": 1515,
+  "de": "(die) Staffel, (die) Staffeln",
+  "en": [
+   "(the) season",
+   "series"
+  ]
+ },
+ {
+  "id": 1516,
+  "de": "(der) Teilnehmer, (die) Teilnehmer",
+  "en": [
+   "(the) participant"
+  ]
+ },
+ {
+  "id": 1517,
+  "de": "trotz",
+  "en": [
+   "despite"
+  ]
+ },
+ {
+  "id": 1518,
+  "de": "türkisch",
+  "en": [
+   "Turkish"
+  ]
+ },
+ {
+  "id": 1519,
+  "de": "veröffentlichen, veröffentlichte, veröffentlicht",
+  "en": [
+   "(to) publish",
+   "to release"
+  ]
+ },
+ {
+  "id": 1520,
+  "de": "weiterhin",
+  "en": [
+   "furthermore",
+   "on top of that"
+  ]
+ },
+ {
+  "id": 1521,
+  "de": "zeigen, zeigte, gezeigt",
+  "en": [
+   "(to) show"
+  ]
+ },
+ {
+  "id": 1522,
+  "de": "ziehen nach, zog nach, gezogen",
+  "en": [
+   "(to) move to"
+  ]
+ },
+ {
+  "id": 1523,
+  "de": "springen, sprang, gesprungen",
+  "en": [
+   "(to) jump"
+  ]
+ },
+ {
+  "id": 1524,
+  "de": "(die) Stadtmitte, (die) Stadtmitten",
+  "en": [
+   "(the) town centre",
+   "(the) town center",
+   "(the) city center",
+   "downtown"
+  ]
+ },
+ {
+  "id": 1525,
+  "de": "tauchen, tauchte, getaucht",
+  "en": [
+   "(to) dive"
+  ]
+ },
+ {
+  "id": 1526,
+  "de": "tief",
+  "en": [
+   "deep"
+  ]
+ },
+ {
+  "id": 1527,
+  "de": "(das) Tieftauchen",
+  "en": [
+   "(the) deep diving"
+  ]
+ },
+ {
+  "id": 1528,
+  "de": "überwinden, überwand, überwunden",
+  "en": [
+   "(to) overcome"
+  ]
+ },
+ {
+  "id": 1529,
+  "de": "unvergesslich",
+  "en": [
+   "unforgettable"
+  ]
+ },
+ {
+  "id": 1530,
+  "de": "vergessen, vergaß, vergessen",
+  "en": [
+   "(to) forget"
+  ]
+ },
+ {
+  "id": 1531,
+  "de": "verletzen, verletzte, verletzt",
+  "en": [
+   "(to) injure"
+  ]
+ },
+ {
+  "id": 1532,
+  "de": "wandern, wanderte, gewandert",
+  "en": [
+   "(to) go for a walk",
+   "to hike"
+  ]
+ },
+ {
+  "id": 1533,
+  "de": "wissen, wusste, gewusst",
+  "en": [
+   "(to) know"
+  ]
+ },
+ {
+  "id": 1534,
+  "de": "(der) Zuschauer, (die) Zuschauer",
+  "en": [
+   "(the) viewer",
+   "spectator"
+  ]
+ },
+ {
+  "id": 1535,
+  "de": "aber",
+  "en": [
+   "but"
+  ]
+ },
+ {
+  "id": 1536,
+  "de": "alle",
+  "en": [
+   "everyone",
+   "everybody"
+  ]
+ },
+ {
+  "id": 1537,
+  "de": "(die) App, (die) Apps",
+  "en": [
+   "(the) app"
+  ]
+ },
+ {
+  "id": 1538,
+  "de": "(der) Berg, (die) Berge",
+  "en": [
+   "(the) mountain"
+  ]
+ },
+ {
+  "id": 1539,
+  "de": "bestellen, bestellte, bestellt",
+  "en": [
+   "(to) order"
+  ]
+ },
+ {
+  "id": 1540,
+  "de": "(die) Brücke, (die) Brücken",
+  "en": [
+   "(the) bridge"
+  ]
+ },
+ {
+  "id": 1541,
+  "de": "(das) Dorf, (die) Dörfer",
+  "en": [
+   "(the) village"
+  ]
+ },
+ {
+  "id": 1542,
+  "de": "dürfen, durfte, gedurft",
+  "en": [
+   "(to) be allowed to",
+   "may"
+  ]
+ },
+ {
+  "id": 1543,
+  "de": "(das) Feld, (die) Felder",
+  "en": [
+   "(the) field"
+  ]
+ },
+ {
+  "id": 1544,
+  "de": "(der) Fluss, (die) Flüsse",
+  "en": [
+   "(the) river"
+  ]
+ },
+ {
+  "id": 1545,
+  "de": "gehen, ging, gegangen",
+  "en": [
+   "(to) go"
+  ]
+ },
+ {
+  "id": 1546,
+  "de": "groß",
+  "en": [
+   "big",
+   "tall"
+  ]
+ },
+ {
+  "id": 1547,
+  "de": "gut",
+  "en": [
+   "good",
+   "well"
+  ]
+ },
+ {
+  "id": 1548,
+  "de": "heißen, hieß, geheißen",
+  "en": [
+   "(to) be called"
+  ]
+ },
+ {
+  "id": 1549,
+  "de": "hübsch",
+  "en": [
+   "pretty"
+  ]
+ },
+ {
+  "id": 1550,
+  "de": "jedes Wochenende",
+  "en": [
+   "every weekend"
+  ]
+ },
+ {
+  "id": 1551,
+  "de": "(die) Kamera, (die) Kameras",
+  "en": [
+   "(the) camera"
+  ]
+ },
+ {
+  "id": 1552,
+  "de": "(der) Krimi, (die) Krimis",
+  "en": [
+   "(the) crime drama",
+   "thriller"
+  ]
+ },
+ {
+  "id": 1553,
+  "de": "(der) Laptop, (die) Laptops",
+  "en": [
+   "(the) laptop"
+  ]
+ },
+ {
+  "id": 1554,
+  "de": "(die) Luft, (die) Lüfte",
+  "en": [
+   "(the) air"
+  ]
+ },
+ {
+  "id": 1555,
+  "de": "(der) Marktplatz, (die) Marktplätze",
+  "en": [
+   "(the) market square"
+  ]
+ },
+ {
+  "id": 1556,
+  "de": "mit dem Auto",
+  "en": [
+   "by car"
+  ]
+ },
+ {
+  "id": 1557,
+  "de": "mit dem Bus",
+  "en": [
+   "by bus"
+  ]
+ },
+ {
+  "id": 1558,
+  "de": "mit dem Flugzeug",
+  "en": [
+   "by plane"
+  ]
+ },
+ {
+  "id": 1559,
+  "de": "mit dem Zug",
+  "en": [
+   "by train"
+  ]
+ },
+ {
+  "id": 1560,
+  "de": "mit der Straßenbahn",
+  "en": [
+   "by tram",
+   "by streetcar"
+  ]
+ },
+ {
+  "id": 1561,
+  "de": "mit der U-Bahn",
+  "en": [
+   "by underground",
+   "by subway",
+   "by the underground"
+  ]
+ },
+ {
+  "id": 1562,
+  "de": "(die) Moschee, (die) Moscheen",
+  "en": [
+   "(the) mosque"
+  ]
+ },
+ {
+  "id": 1563,
+  "de": "(das) Museum, (die) Museen",
+  "en": [
+   "(the) museum"
+  ]
+ },
+ {
+  "id": 1564,
+  "de": "(die) Nähe",
+  "en": [
+   "(the) vicinity"
+  ]
+ },
+ {
+  "id": 1565,
+  "de": "(das) Papier, (die) Papiere",
+  "en": [
+   "(the) paper"
+  ]
+ },
+ {
+  "id": 1566,
+  "de": "recyceln, recycelte, recycelt",
+  "en": [
+   "(to) recycle"
+  ]
+ },
+ {
+  "id": 1567,
+  "de": "(der) Roman, (die) Romane",
+  "en": [
+   "(the) novel"
+  ]
+ },
+ {
+  "id": 1568,
+  "de": "schlecht",
+  "en": [
+   "bad"
+  ]
+ },
+ {
+  "id": 1569,
+  "de": "(das) Schloss, (die) Schlösser",
+  "en": [
+   "(the) castle"
+  ]
+ },
+ {
+  "id": 1570,
+  "de": "schön",
+  "en": [
+   "beautiful"
+  ]
+ },
+ {
+  "id": 1571,
+  "de": "schützen, schützte, geschützt",
+  "en": [
+   "(to) protect"
+  ]
+ },
+ {
+  "id": 1572,
+  "de": "sozial",
+  "en": [
+   "social"
+  ]
+ },
+ {
+  "id": 1573,
+  "de": "sparen, sparte, gespart",
+  "en": [
+   "(to) save"
+  ]
+ },
+ {
+  "id": 1574,
+  "de": "(der) Supermarkt, (die) Supermärkte",
+  "en": [
+   "(the) supermarket"
+  ]
+ },
+ {
+  "id": 1575,
+  "de": "(die) Synagoge, (die) Synagogen",
+  "en": [
+   "(the) synagogue"
+  ]
+ },
+ {
+  "id": 1576,
+  "de": "verschmutzen, verschmutzte, verschmutzt",
+  "en": [
+   "(to) pollute"
+  ]
+ },
+ {
+  "id": 1577,
+  "de": "(das) Zentrum, (die) Zentren",
+  "en": [
+   "(the) centre",
+   "(the) center"
+  ]
+ },
+ {
+  "id": 1578,
+  "de": "zerstören, zerstörte, zerstört",
+  "en": [
+   "(to) destroy"
+  ]
+ },
+ {
+  "id": 1579,
+  "de": "(der) Ausflug, (die) Ausflüge",
+  "en": [
+   "(the) excursion",
+   "trip"
+  ]
+ },
+ {
+  "id": 1580,
+  "de": "(der) Bahnhof, (die) Bahnhöfe",
+  "en": [
+   "(the) train station",
+   "(the) railway station",
+   "(the) railroad station"
+  ]
+ },
+ {
+  "id": 1581,
+  "de": "(der) Blick, (die) Blicke",
+  "en": [
+   "(the) view"
+  ]
+ },
+ {
+  "id": 1582,
+  "de": "(der) Campingplatz, (die) Campingplätze",
+  "en": [
+   "(the) campsite"
+  ]
+ },
+ {
+  "id": 1583,
+  "de": "(die) Küste, (die) Küsten",
+  "en": [
+   "(the) coast"
+  ]
+ },
+ {
+  "id": 1584,
+  "de": "(die) Pension, (die) Pensionen",
+  "en": [
+   "(the) guest house"
+  ]
+ },
+ {
+  "id": 1585,
+  "de": "scharf",
+  "en": [
+   "spicy",
+   "sharp",
+   "hot"
+  ]
+ },
+ {
+  "id": 1586,
+  "de": "(die) Schifffahrt, (die) Schifffahrten",
+  "en": [
+   "(the) boat trip"
+  ]
+ },
+ {
+  "id": 1587,
+  "de": "(der) See, (die) Seen",
+  "en": [
+   "(the) lake"
+  ]
+ },
+ {
+  "id": 1588,
+  "de": "(die) See, (die) Seen",
+  "en": [
+   "(the) sea"
+  ]
+ },
+ {
+  "id": 1589,
+  "de": "(die) Sehenswürdigkeit, (die) Sehenswürdigkeiten",
+  "en": [
+   "(the) sight",
+   "thing worth seeing"
+  ]
+ },
+ {
+  "id": 1590,
+  "de": "(die) Speisekarte, (die) Speisekarten",
+  "en": [
+   "(the) menu"
+  ]
+ },
+ {
+  "id": 1591,
+  "de": "stehlen, stahl, gestohlen",
+  "en": [
+   "(to) steal"
+  ]
+ },
+ {
+  "id": 1592,
+  "de": "(der) Strand, (die) Strände",
+  "en": [
+   "(the) beach"
+  ]
+ },
+ {
+  "id": 1593,
+  "de": "(die) Tasche, (die) Taschen",
+  "en": [
+   "(the) pocket",
+   "bag"
+  ]
+ },
+ {
+  "id": 1594,
+  "de": "(der) Urlaub, (die) Urlaube",
+  "en": [
+   "(the) holiday",
+   "(the) vacation"
+  ]
+ },
+ {
+  "id": 1595,
+  "de": "(der) Vogel, (die) Vögel",
+  "en": [
+   "(the) bird"
+  ]
+ },
+ {
+  "id": 1596,
+  "de": "(der) Wald, (die) Wälder",
+  "en": [
+   "(the) forest",
+   "wood"
+  ]
+ },
+ {
+  "id": 1597,
+  "de": "(die) Altstadt, (die) Altstädte",
+  "en": [
+   "(the) old town"
+  ]
+ },
+ {
+  "id": 1598,
+  "de": "(der) Aufenthalt, (die) Aufenthalte",
+  "en": [
+   "(the) stay"
+  ]
+ },
+ {
+  "id": 1599,
+  "de": "(der) Baum, (die) Bäume",
+  "en": [
+   "(the) tree"
+  ]
+ },
+ {
+  "id": 1600,
+  "de": "(die) Blume, (die) Blumen",
+  "en": [
+   "(the) flower"
+  ]
+ },
+ {
+  "id": 1601,
+  "de": "danken, dankte, gedankt",
+  "en": [
+   "(to) thank"
+  ]
+ },
+ {
+  "id": 1602,
+  "de": "(der) Flug, (die) Flüge",
+  "en": [
+   "(the) flight"
+  ]
+ },
+ {
+  "id": 1603,
+  "de": "günstig",
+  "en": [
+   "cheap",
+   "favourable",
+   "favorable"
+  ]
+ },
+ {
+  "id": 1604,
+  "de": "(die) Hauptstadt, (die) Hauptstädte",
+  "en": [
+   "(the) capital city"
+  ]
+ },
+ {
+  "id": 1605,
+  "de": "historisch",
+  "en": [
+   "historic"
+  ]
+ },
+ {
+  "id": 1606,
+  "de": "(die) Landschaft, (die) Landschaften",
+  "en": [
+   "(the) landscape"
+  ]
+ },
+ {
+  "id": 1607,
+  "de": "(die) Region, (die) Regionen",
+  "en": [
+   "(the) region"
+  ]
+ },
+ {
+  "id": 1608,
+  "de": "(der) Schlüssel, (die) Schlüssel",
+  "en": [
+   "(the) key"
+  ]
+ },
+ {
+  "id": 1609,
+  "de": "schmutzig",
+  "en": [
+   "dirty"
+  ]
+ },
+ {
+  "id": 1610,
+  "de": "(die) Schuld, (die) Schulden",
+  "en": [
+   "(the) blame",
+   "fault"
+  ]
+ },
+ {
+  "id": 1611,
+  "de": "umsteigen, stieg um, umgestiegen",
+  "en": [
+   "(to) change (transport)"
+  ]
+ },
+ {
+  "id": 1612,
+  "de": "(die) Verspätung, (die) Verspätungen",
+  "en": [
+   "(the) delay"
+  ]
+ },
+ {
+  "id": 1613,
+  "de": "(die) Wahrheit, (die) Wahrheiten",
+  "en": [
+   "(the) truth"
+  ]
+ },
+ {
+  "id": 1614,
+  "de": "warten auf, wartete auf, gewartet",
+  "en": [
+   "(to) wait for"
+  ]
+ },
+ {
+  "id": 1615,
+  "de": "(das) WLAN, (die) WLANs",
+  "en": [
+   "(the) wifi"
+  ]
+ },
+ {
+  "id": 1616,
+  "de": "(das) Wort, (die) Wörter",
+  "en": [
+   "(the) word"
+  ]
+ },
+ {
+  "id": 1617,
+  "de": "besuchen, besuchte, besucht",
+  "en": [
+   "(to) visit",
+   "(to) go to"
+  ]
+ },
+ {
+  "id": 1618,
+  "de": "(die) Bootsfahrt, (die) Bootsfahrten",
+  "en": [
+   "(the) boat trip"
+  ]
+ },
+ {
+  "id": 1619,
+  "de": "(die) E-Mail, (die) E-Mails",
+  "en": [
+   "(the) email"
+  ]
+ },
+ {
+  "id": 1620,
+  "de": "faulenzen, faulenzte, gefaulenzt",
+  "en": [
+   "(to) laze about"
+  ]
+ },
+ {
+  "id": 1621,
+  "de": "in Form bleiben, blieb in Form, in Form geblieben",
+  "en": [
+   "(to) keep fit"
+  ]
+ },
+ {
+  "id": 1622,
+  "de": "ihm",
+  "en": [
+   "him"
+  ]
+ },
+ {
+  "id": 1623,
+  "de": "ihn",
+  "en": [
+   "him"
+  ]
+ },
+ {
+  "id": 1624,
+  "de": "Ihnen",
+  "en": [
+   "you (formal)"
+  ]
+ },
+ {
+  "id": 1625,
+  "de": "(die) Insel, (die) Inseln",
+  "en": [
+   "(the) island"
+  ]
+ },
+ {
+  "id": 1626,
+  "de": "joggen, joggte, gejoggt",
+  "en": [
+   "(to) jog"
+  ]
+ },
+ {
+  "id": 1627,
+  "de": "(das) Ausland",
+  "en": [
+   "(the) foreign country",
+   "abroad"
+  ]
+ },
+ {
+  "id": 1628,
+  "de": "ausschlafen, schlief aus, ausgeschlafen",
+  "en": [
+   "(to) sleep in",
+   "to have a lie in"
+  ]
+ },
+ {
+  "id": 1629,
+  "de": "(der) Balkon, (die) Balkons",
+  "en": [
+   "(the) balcony"
+  ]
+ },
+ {
+  "id": 1630,
+  "de": "(der) Bärenpark, (die) Bärenparks",
+  "en": [
+   "(the) bear park"
+  ]
+ },
+ {
+  "id": 1631,
+  "de": "bieten, bot, geboten",
+  "en": [
+   "(to) offer"
+  ]
+ },
+ {
+  "id": 1632,
+  "de": "entfernt",
+  "en": [
+   "distant",
+   "away"
+  ]
+ },
+ {
+  "id": 1633,
+  "de": "(der) Garten, (die) Gärten",
+  "en": [
+   "(the) garden",
+   "(the) yard"
+  ]
+ },
+ {
+  "id": 1634,
+  "de": "japanisch",
+  "en": [
+   "Japanese"
+  ]
+ },
+ {
+  "id": 1635,
+  "de": "kennenlernen, lernte kennen, kennengelernt",
+  "en": [
+   "(to) get to know"
+  ]
+ },
+ {
+  "id": 1636,
+  "de": "(die) Möglichkeit, (die) Möglichkeiten",
+  "en": [
+   "(the) possibility"
+  ]
+ },
+ {
+  "id": 1637,
+  "de": "solange",
+  "en": [
+   "as long as"
+  ]
+ },
+ {
+  "id": 1638,
+  "de": "stimmen, stimmte, gestimmt",
+  "en": [
+   "(to) be correct"
+  ]
+ },
+ {
+  "id": 1639,
+  "de": "(der) Wasserpark, (die) Wasserparks",
+  "en": [
+   "(the) water park"
+  ]
+ },
+ {
+  "id": 1640,
+  "de": "zweistündig",
+  "en": [
+   "two hour"
+  ]
+ },
+ {
+  "id": 1641,
+  "de": "(das) Bett, (die) Betten",
+  "en": [
+   "(the) bed"
+  ]
+ },
+ {
+  "id": 1642,
+  "de": "(das) Bild, (die) Bilder",
+  "en": [
+   "(the) picture"
+  ]
+ },
+ {
+  "id": 1643,
+  "de": "chatten, chattete, gechattet",
+  "en": [
+   "(to) chat"
+  ]
+ },
+ {
+  "id": 1644,
+  "de": "(die) Gefahr, (die) Gefahren",
+  "en": [
+   "(the) danger",
+   "risk"
+  ]
+ },
+ {
+  "id": 1645,
+  "de": "(das) Gespräch, (die) Gespräche",
+  "en": [
+   "(the) conversation"
+  ]
+ },
+ {
+  "id": 1646,
+  "de": "hochladen, lud hoch, hochgeladen",
+  "en": [
+   "(to) upload"
+  ]
+ },
+ {
+  "id": 1647,
+  "de": "(der) Kontakt, (die) Kontakte",
+  "en": [
+   "(the) contact"
+  ]
+ },
+ {
+  "id": 1648,
+  "de": "(das) Mobbing",
+  "en": [
+   "(the) bullying"
+  ]
+ },
+ {
+  "id": 1649,
+  "de": "(die) Nachricht, (die) Nachrichten",
+  "en": [
+   "(the) news",
+   "message"
+  ]
+ },
+ {
+  "id": 1650,
+  "de": "reden, redete, geredet",
+  "en": [
+   "(to) talk"
+  ]
+ },
+ {
+  "id": 1651,
+  "de": "(die) Sicherheit, (die) Sicherheiten",
+  "en": [
+   "(the) safety",
+   "security"
+  ]
+ },
+ {
+  "id": 1652,
+  "de": "simsen, simste, gesimst",
+  "en": [
+   "(to) text"
+  ]
+ },
+ {
+  "id": 1653,
+  "de": "(der) Streit, (die) Streite",
+  "en": [
+   "(the) argument",
+   "fight"
+  ]
+ },
+ {
+  "id": 1654,
+  "de": "vorsichtig",
+  "en": [
+   "careful"
+  ]
+ },
+ {
+  "id": 1655,
+  "de": "(die) Wand, (die) Wände",
+  "en": [
+   "(the) wall"
+  ]
+ },
+ {
+  "id": 1656,
+  "de": "(die) Zeitung, (die) Zeitungen",
+  "en": [
+   "(the) newspaper"
+  ]
+ },
+ {
+  "id": 1657,
+  "de": "am",
+  "en": [
+   "on the",
+   "at the",
+   "in the process of",
+   "during"
+  ]
+ },
+ {
+  "id": 1658,
+  "de": "ans",
+  "en": [
+   "on(to) the",
+   "at the",
+   "onto the"
+  ]
+ },
+ {
+  "id": 1659,
+  "de": "(der) Brief, (die) Briefe",
+  "en": [
+   "(the) letter (mail)"
+  ]
+ },
+ {
+  "id": 1660,
+  "de": "(die) Daten",
+  "en": [
+   "(the) data"
+  ]
+ },
+ {
+  "id": 1661,
+  "de": "davon",
+  "en": [
+   "of it",
+   "of them"
+  ]
+ },
+ {
+  "id": 1662,
+  "de": "digital",
+  "en": [
+   "digital"
+  ]
+ },
+ {
+  "id": 1663,
+  "de": "(die) Gelegenheit, (die) Gelegenheiten",
+  "en": [
+   "(the) opportunity"
+  ]
+ },
+ {
+  "id": 1664,
+  "de": "gucken, guckte, geguckt",
+  "en": [
+   "(to) look",
+   "to watch"
+  ]
+ },
+ {
+  "id": 1665,
+  "de": "hacken, hackte, gehackt",
+  "en": [
+   "(to) hack"
+  ]
+ },
+ {
+  "id": 1666,
+  "de": "(das) Höchste",
+  "en": [
+   "(the) highest"
+  ]
+ },
+ {
+  "id": 1667,
+  "de": "am höchsten",
+  "en": [
+   "highest"
+  ]
+ },
+ {
+  "id": 1668,
+  "de": "(das) Internet",
+  "en": [
+   "(the) internet"
+  ]
+ },
+ {
+  "id": 1669,
+  "de": "(das) Netz, (die) Netze",
+  "en": [
+   "(the) net",
+   "network"
+  ]
+ },
+ {
+  "id": 1670,
+  "de": "persönlich",
+  "en": [
+   "personal"
+  ]
+ },
+ {
+  "id": 1671,
+  "de": "(das) Radio, (die) Radios",
+  "en": [
+   "(the) radio"
+  ]
+ },
+ {
+  "id": 1672,
+  "de": "(die) Sache, (die) Sachen",
+  "en": [
+   "(the) thing",
+   "matter"
+  ]
+ },
+ {
+  "id": 1673,
+  "de": "süchtig",
+  "en": [
+   "addicted"
+  ]
+ },
+ {
+  "id": 1674,
+  "de": "süß",
+  "en": [
+   "sweet"
+  ]
+ },
+ {
+  "id": 1675,
+  "de": "(das) Tablet, (die) Tablets",
+  "en": [
+   "(the) tablet (computer)"
+  ]
+ },
+ {
+  "id": 1676,
+  "de": "(das) Tierheim, (die) Tierheime",
+  "en": [
+   "(the) animal refuge"
+  ]
+ },
+ {
+  "id": 1677,
+  "de": "um sich herum",
+  "en": [
+   "around themselves"
+  ]
+ },
+ {
+  "id": 1678,
+  "de": "sich waschen, wusch mich, sich gewaschen",
+  "en": [
+   "(to) wash (oneself)"
+  ]
+ },
+ {
+  "id": 1679,
+  "de": "(das) Wohnzimmer, (die) Wohnzimmer",
+  "en": [
+   "(the) living room"
+  ]
+ },
+ {
+  "id": 1680,
+  "de": "zum, zur",
+  "en": [
+   "(to) the"
+  ]
+ },
+ {
+  "id": 1681,
+  "de": "darstellen, stellte dar, dargestellt",
+  "en": [
+   "(to) portray"
+  ]
+ },
+ {
+  "id": 1682,
+  "de": "ideal",
+  "en": [
+   "ideal"
+  ]
+ },
+ {
+  "id": 1683,
+  "de": "komisch",
+  "en": [
+   "funny"
+  ]
+ },
+ {
+  "id": 1684,
+  "de": "(das) Programm, (die) Programme",
+  "en": [
+   "(the) programme",
+   "(the) channel",
+   "(the) program"
+  ]
+ },
+ {
+  "id": 1685,
+  "de": "realistisch",
+  "en": [
+   "realistic",
+   "realistically"
+  ]
+ },
+ {
+  "id": 1686,
+  "de": "(die) Seifenoper, (die) Seifenopern",
+  "en": [
+   "(the) soap opera"
+  ]
+ },
+ {
+  "id": 1687,
+  "de": "streamen, streamte, gestreamt",
+  "en": [
+   "(to) stream"
+  ]
+ },
+ {
+  "id": 1688,
+  "de": "(das) Thema, (die) Themen",
+  "en": [
+   "(the) theme"
+  ]
+ },
+ {
+  "id": 1689,
+  "de": "ändern, änderte, geändert",
+  "en": [
+   "(to) change"
+  ]
+ },
+ {
+  "id": 1690,
+  "de": "(der) Arbeitgeber, (die) Arbeitgeber",
+  "en": [
+   "(the) employer"
+  ]
+ },
+ {
+  "id": 1691,
+  "de": "(der) Artikel, (die) Artikel",
+  "en": [
+   "(the) article"
+  ]
+ },
+ {
+  "id": 1692,
+  "de": "(die) Aufgabe, (die) Aufgaben",
+  "en": [
+   "(the) task"
+  ]
+ },
+ {
+  "id": 1693,
+  "de": "aufsetzen, setzte auf, aufgesetzt",
+  "en": [
+   "(to) put on"
+  ]
+ },
+ {
+  "id": 1694,
+  "de": "(der) Bestandteil, (die) Bestandteile",
+  "en": [
+   "(the) component",
+   "element"
+  ]
+ },
+ {
+  "id": 1695,
+  "de": "bisher",
+  "en": [
+   "until now",
+   "up to now",
+   "yet"
+  ]
+ },
+ {
+  "id": 1696,
+  "de": "(die) Bühne, (die) Bühnen",
+  "en": [
+   "(the) stage"
+  ]
+ },
+ {
+  "id": 1697,
+  "de": "dominieren, dominierte, dominiert",
+  "en": [
+   "(to) dominate"
+  ]
+ },
+ {
+  "id": 1698,
+  "de": "sich entwickeln, entwickelte mich, sich entwickelt",
+  "en": [
+   "(to) develop"
+  ]
+ },
+ {
+  "id": 1699,
+  "de": "(die) Entwicklung, (die) Entwicklungen",
+  "en": [
+   "(the) development"
+  ]
+ },
+ {
+  "id": 1700,
+  "de": "experimentieren, experimentierte, experimentiert",
+  "en": [
+   "(to) experiment"
+  ]
+ },
+ {
+  "id": 1701,
+  "de": "(das) Fenster, (die) Fenster",
+  "en": [
+   "(the) window"
+  ]
+ },
+ {
+  "id": 1702,
+  "de": "fest",
+  "en": [
+   "fixed"
+  ]
+ },
+ {
+  "id": 1703,
+  "de": "(der) Fortschritt, (die) Fortschritte",
+  "en": [
+   "(the) progress"
+  ]
+ },
+ {
+  "id": 1704,
+  "de": "immer noch",
+  "en": [
+   "still"
+  ]
+ },
+ {
+  "id": 1705,
+  "de": "(der) Kanal, (die) Kanäle",
+  "en": [
+   "(the) channel (TV)",
+   "canal"
+  ]
+ },
+ {
+  "id": 1706,
+  "de": "kommunizieren, kommunizierte, kommuniziert",
+  "en": [
+   "(to) communicate"
+  ]
+ },
+ {
+  "id": 1707,
+  "de": "(die) Maschine, (die) Maschinen",
+  "en": [
+   "(the) machine"
+  ]
+ },
+ {
+  "id": 1708,
+  "de": "(das) Potenzial, (die) Potenziale",
+  "en": [
+   "(the) potential"
+  ]
+ },
+ {
+  "id": 1709,
+  "de": "schulen, schulte, geschult",
+  "en": [
+   "(to) school",
+   "to train",
+   "to educate"
+  ]
+ },
+ {
+  "id": 1710,
+  "de": "(der) Stau, (die) Staus",
+  "en": [
+   "(the) traffic jam"
+  ]
+ },
+ {
+  "id": 1711,
+  "de": "(das) System, (die) Systeme",
+  "en": [
+   "(the) system"
+  ]
+ },
+ {
+  "id": 1712,
+  "de": "übernehmen, übernahm, übernommen",
+  "en": [
+   "(to) take over"
+  ]
+ },
+ {
+  "id": 1713,
+  "de": "virtuell",
+  "en": [
+   "virtual"
+  ]
+ },
+ {
+  "id": 1714,
+  "de": "bauen, baute, gebaut",
+  "en": [
+   "(to) build"
+  ]
+ },
+ {
+  "id": 1715,
+  "de": "(der) Müll",
+  "en": [
+   "(the) rubbish",
+   "waste",
+   "(the) garbage",
+   "(the) trash"
+  ]
+ },
+ {
+  "id": 1716,
+  "de": "(das) Plastik",
+  "en": [
+   "(the) plastic"
+  ]
+ },
+ {
+  "id": 1717,
+  "de": "(der) Platz, (die) Plätze",
+  "en": [
+   "(the) space",
+   "room",
+   "square"
+  ]
+ },
+ {
+  "id": 1718,
+  "de": "sauber",
+  "en": [
+   "clean"
+  ]
+ },
+ {
+  "id": 1719,
+  "de": "(die) Sonne, (die) Sonnen",
+  "en": [
+   "(the) sun"
+  ]
+ },
+ {
+  "id": 1720,
+  "de": "(die) Sonnenenergie",
+  "en": [
+   "(the) solar power"
+  ]
+ },
+ {
+  "id": 1721,
+  "de": "achten auf, achtete auf, geachtet",
+  "en": [
+   "(to) pay attention to"
+  ]
+ },
+ {
+  "id": 1722,
+  "de": "(die) Ausstellung, (die) Ausstellungen",
+  "en": [
+   "(the) exhibition"
+  ]
+ },
+ {
+  "id": 1723,
+  "de": "besitzen, besaß, besessen",
+  "en": [
+   "(to) possess",
+   "to own"
+  ]
+ },
+ {
+  "id": 1724,
+  "de": "(der) Einfluss, (die) Einflüsse",
+  "en": [
+   "(the) influence"
+  ]
+ },
+ {
+  "id": 1725,
+  "de": "ernst",
+  "en": [
+   "serious(ly)"
+  ]
+ },
+ {
+  "id": 1726,
+  "de": "etwas Gutes",
+  "en": [
+   "something good"
+  ]
+ },
+ {
+  "id": 1727,
+  "de": "(die) Fabrik, (die) Fabriken",
+  "en": [
+   "(the) factory"
+  ]
+ },
+ {
+  "id": 1728,
+  "de": "(die) Folge, (die) Folgen",
+  "en": [
+   "(the) consequence"
+  ]
+ },
+ {
+  "id": 1729,
+  "de": "(das) Händewaschen",
+  "en": [
+   "(the) handwashing"
+  ]
+ },
+ {
+  "id": 1730,
+  "de": "(der) Haushalt, (die) Haushalte",
+  "en": [
+   "(the) household"
+  ]
+ },
+ {
+  "id": 1731,
+  "de": "im Vergleich zu",
+  "en": [
+   "in comparison to"
+  ]
+ },
+ {
+  "id": 1732,
+  "de": "(der) Klimawandel, (die) Klimawandel",
+  "en": [
+   "(the) climate change"
+  ]
+ },
+ {
+  "id": 1733,
+  "de": "(die) Lösung, (die) Lösungen",
+  "en": [
+   "(the) solution"
+  ]
+ },
+ {
+  "id": 1734,
+  "de": "nutzen, nutzte, genutzt",
+  "en": [
+   "(to) use"
+  ]
+ },
+ {
+  "id": 1735,
+  "de": "(die) Organisation, (die) Organisationen",
+  "en": [
+   "(the) organisation",
+   "(the) organization"
+  ]
+ },
+ {
+  "id": 1736,
+  "de": "produzieren, produzierte, produziert",
+  "en": [
+   "(to) produce"
+  ]
+ },
+ {
+  "id": 1737,
+  "de": "statt",
+  "en": [
+   "instead of"
+  ]
+ },
+ {
+  "id": 1738,
+  "de": "sterben, starb, gestorben",
+  "en": [
+   "(to) die"
+  ]
+ },
+ {
+  "id": 1739,
+  "de": "(die) Temperatur, (die) Temperaturen",
+  "en": [
+   "(the) temperature"
+  ]
+ },
+ {
+  "id": 1740,
+  "de": "(die) Tiernahrung, (die) Tiernahrungen",
+  "en": [
+   "(the) animal feed"
+  ]
+ },
+ {
+  "id": 1741,
+  "de": "tun, tat, getan",
+  "en": [
+   "(to) do"
+  ]
+ },
+ {
+  "id": 1742,
+  "de": "überlegen, überlegte, überlegt",
+  "en": [
+   "(to) consider"
+  ]
+ },
+ {
+  "id": 1743,
+  "de": "unbedingt",
+  "en": [
+   "absolutely"
+  ]
+ },
+ {
+  "id": 1744,
+  "de": "(das) Unternehmen, (die) Unternehmen",
+  "en": [
+   "(the) company"
+  ]
+ },
+ {
+  "id": 1745,
+  "de": "(der) Unterschied, (die) Unterschiede",
+  "en": [
+   "(the) difference"
+  ]
+ },
+ {
+  "id": 1746,
+  "de": "(die) Verantwortung, (die) Verantwortungen",
+  "en": [
+   "(the) responsibility"
+  ]
+ },
+ {
+  "id": 1747,
+  "de": "verschwenden, verschwendete, verschwendet",
+  "en": [
+   "(to) waste"
+  ]
+ },
+ {
+  "id": 1748,
+  "de": "verschwinden, verschwand, verschwunden",
+  "en": [
+   "(to) disappear"
+  ]
+ },
+ {
+  "id": 1749,
+  "de": "versprechen, versprach, versprochen",
+  "en": [
+   "(to) promise"
+  ]
+ },
+ {
+  "id": 1750,
+  "de": "wegwerfen, warf weg, weggeworfen",
+  "en": [
+   "(to) throw away"
+  ]
+ },
+ {
+  "id": 1751,
+  "de": "(das) Bad, (die) Bäder",
+  "en": [
+   "(the) bath",
+   "bathroom"
+  ]
+ },
+ {
+  "id": 1752,
+  "de": "(der) Boden, (die) Böden",
+  "en": [
+   "(the) ground",
+   "floor",
+   "bottom"
+  ]
+ },
+ {
+  "id": 1753,
+  "de": "(der) Imbiss, (die) Imbisse",
+  "en": [
+   "(the) snack",
+   "snack bar"
+  ]
+ },
+ {
+  "id": 1754,
+  "de": "(die) Küche, (die) Küchen",
+  "en": [
+   "(the) kitchen"
+  ]
+ },
+ {
+  "id": 1755,
+  "de": "(das) Schwimmbad, (die) Schwimmbäder",
+  "en": [
+   "(the) swimming baths"
+  ]
+ },
+ {
+  "id": 1756,
+  "de": "(das) Stadion, (die) Stadien",
+  "en": [
+   "(the) stadium"
+  ]
+ },
+ {
+  "id": 1757,
+  "de": "(der) Tisch, (die) Tische",
+  "en": [
+   "(the) table"
+  ]
+ },
+ {
+  "id": 1758,
+  "de": "(die) Toilette, (die) Toiletten",
+  "en": [
+   "(the) toilet",
+   "(the) restroom"
+  ]
+ },
+ {
+  "id": 1759,
+  "de": "(die) Arbeitslosigkeit",
+  "en": [
+   "(the) unemployment"
+  ]
+ },
+ {
+  "id": 1760,
+  "de": "betrunken",
+  "en": [
+   "drunk"
+  ]
+ },
+ {
+  "id": 1761,
+  "de": "(der) Einwohner, (die) Einwohner",
+  "en": [
+   "(the) inhabitant"
+  ]
+ },
+ {
+  "id": 1762,
+  "de": "fallen, fiel, gefallen",
+  "en": [
+   "(to) fall"
+  ]
+ },
+ {
+  "id": 1763,
+  "de": "(der) Flüchtling, (die) Flüchtlinge",
+  "en": [
+   "(the) refugee"
+  ]
+ },
+ {
+  "id": 1764,
+  "de": "(die) Gewalt, (die) Gewalten",
+  "en": [
+   "(the) violence",
+   "force"
+  ]
+ },
+ {
+  "id": 1765,
+  "de": "(die) Heimat, (die) Heimaten",
+  "en": [
+   "(the) home",
+   "native country"
+  ]
+ },
+ {
+  "id": 1766,
+  "de": "(der) Lärm",
+  "en": [
+   "(the) noise"
+  ]
+ },
+ {
+  "id": 1767,
+  "de": "(die) Mehrheit, (die) Mehrheiten",
+  "en": [
+   "(the) majority"
+  ]
+ },
+ {
+  "id": 1768,
+  "de": "sammeln, sammelte, gesammelt",
+  "en": [
+   "(to) collect"
+  ]
+ },
+ {
+  "id": 1769,
+  "de": "(das) Schulgebäude, (die) Schulgebäude",
+  "en": [
+   "(the) school building"
+  ]
+ },
+ {
+  "id": 1770,
+  "de": "stören, störte, gestört",
+  "en": [
+   "(to) disturb"
+  ]
+ },
+ {
+  "id": 1771,
+  "de": "Syrien",
+  "en": [
+   "Syria"
+  ]
+ },
+ {
+  "id": 1772,
+  "de": "verändern, veränderte, verändert",
+  "en": [
+   "(to) change"
+  ]
+ },
+ {
+  "id": 1773,
+  "de": "(die) Veranstaltung, (die) Veranstaltungen",
+  "en": [
+   "(the) event"
+  ]
+ },
+ {
+  "id": 1774,
+  "de": "(die) Verschmutzung, (die) Verschmutzungen",
+  "en": [
+   "(the) pollution"
+  ]
+ },
+ {
+  "id": 1775,
+  "de": "verursachen, verursachte, verursacht",
+  "en": [
+   "(to) cause"
+  ]
+ },
+ {
+  "id": 1776,
+  "de": "viel",
+  "en": [
+   "a lot",
+   "much"
+  ]
+ },
+ {
+  "id": 1777,
+  "de": "(die) Wirtschaft, (die) Wirtschaften",
+  "en": [
+   "(the) economy",
+   "economics"
+  ]
+ },
+ {
+  "id": 1778,
+  "de": "(die) Druckpresse, (die) Druckpressen",
+  "en": [
+   "(the) printing press"
+  ]
+ },
+ {
+  "id": 1779,
+  "de": "entdecken, entdeckte, entdeckt",
+  "en": [
+   "(to) discover"
+  ]
+ },
+ {
+  "id": 1780,
+  "de": "(der) Entdecker, (die) Entdecker",
+  "en": [
+   "(the) discoverer"
+  ]
+ },
+ {
+  "id": 1781,
+  "de": "erfinden, erfand, erfunden",
+  "en": [
+   "(to) invent"
+  ]
+ },
+ {
+  "id": 1782,
+  "de": "(der) Erfinder, (die) Erfinder",
+  "en": [
+   "(the) inventor"
+  ]
+ },
+ {
+  "id": 1783,
+  "de": "erforschen, erforschte, erforscht",
+  "en": [
+   "(to) research"
+  ]
+ },
+ {
+  "id": 1784,
+  "de": "(der) Erforscher, (die) Erforscher",
+  "en": [
+   "(the) researcher"
+  ]
+ },
+ {
+  "id": 1785,
+  "de": "(der) Gleitflieger, (die) Gleitflieger",
+  "en": [
+   "(the) glider pilot"
+  ]
+ },
+ {
+  "id": 1786,
+  "de": "handeln von, handelte von, gehandelt",
+  "en": [
+   "(to) be about"
+  ]
+ },
+ {
+  "id": 1787,
+  "de": "profitabel",
+  "en": [
+   "profitable"
+  ]
+ },
+ {
+  "id": 1788,
+  "de": "unterwegs",
+  "en": [
+   "on the way"
+  ]
+ },
+ {
+  "id": 1789,
+  "de": "zugänglich",
+  "en": [
+   "available"
+  ]
+ }
+]

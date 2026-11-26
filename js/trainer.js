@@ -1,0 +1,632 @@
+/* Trainer, direction router and UI boundary for the browser build. */
+import { check, casefold } from "./checker.js";
+import {
+    EPOCH,
+    Event,
+    FLAG_RETRY,
+    LEARNING,
+    STRONG,
+    SchedulerConfig,
+    SchedulerEngine,
+    UNSEEN,
+    defaultSeed,
+    rebuild,
+} from "./scheduler.js";
+import {
+    decodeRecords,
+    decodeSidecar,
+    encodeSkip,
+    encodeTiming,
+    saveConfig,
+} from "./store.js";
+
+export const FLAG_HIDDEN = 1 << 1;
+
+function emptySidecar() {
+    return { timings: new Map(), skips: [], invalid: 0, stale: false };
+}
+
+export function snapToTenMinutes(value) {
+    const date = new Date(value.getTime());
+    date.setSeconds(0, 0);
+    date.setMinutes(Math.floor(date.getMinutes() / 10) * 10);
+    return date;
+}
+
+export function minutesSinceEpoch(value) {
+    const minutes = Math.floor(
+        (value.getTime() - EPOCH.getTime()) / 60000
+    );
+    if (minutes < 0) {
+        throw new Error("The reference time is before the review-log epoch.");
+    }
+    return minutes;
+}
+
+export class AppClock {
+    constructor(asof = null) {
+        if (asof) {
+            this.fixed = snapToTenMinutes(asof);
+            this.baseReal = 0;
+            this.baseVirtual = this.fixed;
+        } else {
+            this.fixed = null;
+            this.baseReal = globalThis.performance
+                ? globalThis.performance.now() : Date.now();
+            this.baseVirtual = snapToTenMinutes(new Date());
+        }
+    }
+
+    now() {
+        if (this.fixed) return new Date(this.fixed.getTime());
+        const current = globalThis.performance
+            ? globalThis.performance.now() : Date.now();
+        const elapsed = Math.max(0, (current - this.baseReal) / 1000);
+        const steps = Math.floor(elapsed / 600);
+        return new Date(this.baseVirtual.getTime() + steps * 600000);
+    }
+
+    minutes() {
+        return minutesSinceEpoch(this.now());
+    }
+}
+
+export function timestamp(date = new Date()) {
+    const pad = (value) => String(value).padStart(2, "0");
+    return `${date.getFullYear()}${pad(date.getMonth() + 1)}${pad(date.getDate())}`
+        + `-${pad(date.getHours())}${pad(date.getMinutes())}${pad(date.getSeconds())}`;
+}
+
+export function randomSeed64() {
+    const bytes = new Uint8Array(8);
+    if (globalThis.crypto && globalThis.crypto.getRandomValues) {
+        globalThis.crypto.getRandomValues(bytes);
+    } else {
+        for (let index = 0; index < bytes.length; index += 1) {
+            bytes[index] = Math.floor(Math.random() * 256);
+        }
+    }
+    let seed = 0n;
+    for (let index = 7; index >= 0; index -= 1) {
+        seed = (seed << 8n) | BigInt(bytes[index]);
+    }
+    return seed;
+}
+
+export function resolveConfig(mode, config) {
+    return config.seed === 0n ? config.withSeed(defaultSeed(mode)) : config;
+}
+
+export class Trainer {
+    constructor(words, store, config, clock, options = {}) {
+        this.words = Array.from(words);
+        this.byId = new Map(this.words.map((word) => [Number(word.id), word]));
+        this.store = store;
+        this.config = config;
+        this.clock = clock;
+        this.mode = options.mode || "de_en";
+        this.promptKey = options.promptKey || "de";
+        this.answerKey = options.answerKey || "en";
+        this.records = [];
+        this.sidecar = emptySidecar();
+        this.answerLengths = new Map();
+        for (const wordId of this.byId.keys()) {
+            this.answerLengths.set(wordId, this._answerLength(wordId));
+        }
+        this.promptGroups = this._promptGroups();
+        this.engine = new SchedulerEngine(
+            [...this.byId.keys()],
+            this.config,
+            this.answerLengths,
+            this.promptGroups,
+        );
+        // A typo buys exactly one retry on the current card.
+        this.typoUsedFor = null;
+    }
+
+    static async create(words, store, config, clock, options = {}) {
+        const trainer = new Trainer(words, store, config, clock, options);
+        await trainer.load();
+        return trainer;
+    }
+
+    async load() {
+        const { progress, sidecar } = await this.store.readAll();
+        this.records = decodeRecords(progress || new Uint8Array(0));
+        let decoded = decodeSidecar(
+            sidecar || new Uint8Array(0),
+            this.records,
+            [...this.byId.keys()],
+        );
+        if (decoded.stale) {
+            try {
+                await this.store.archiveSidecar(timestamp());
+            } catch (error) {
+                console.error(error);
+            }
+            decoded = emptySidecar();
+        }
+        this.sidecar = decoded;
+        this.engine = this._rebuildEngine();
+    }
+
+    // -- presentation helpers ------------------------------------------------
+    _answers(wordId) {
+        const word = this.byId.get(Number(wordId));
+        return word ? Array.from(word[this.answerKey] || [], String) : [];
+    }
+
+    static cleanedAnswer(answer) {
+        let cleaned = String(answer).trim();
+        const folded = cleaned.toLowerCase();
+        for (const prefix of ["(the) ", "(to) "]) {
+            if (folded.startsWith(prefix)) {
+                cleaned = cleaned.slice(prefix.length).trim();
+                break;
+            }
+        }
+        return cleaned.replace(/\s*\([^)]*\)/g, "").trim();
+    }
+
+    _answerLength(wordId) {
+        const lengths = this._answers(wordId)
+            .map((answer) => Trainer.cleanedAnswer(answer).length)
+            .filter((length) => length > 0);
+        return lengths.length ? Math.min(...lengths) : 1;
+    }
+
+    _promptGroups() {
+        const groups = new Map();
+        for (const word of this.words) {
+            const prompt = casefold(String(word[this.promptKey] ?? "").trim());
+            if (!prompt) continue;
+            if (!groups.has(prompt)) groups.set(prompt, []);
+            groups.get(prompt).push(Number(word.id));
+        }
+        return [...groups.values()].filter((ids) => ids.length > 1);
+    }
+
+    _rebuildEngine() {
+        const timings = new Map();
+        for (const [ordinal, timing] of this.sidecar.timings) {
+            timings.set(ordinal, [
+                timing.latFirstMs, timing.latTotalMs, timing.flags,
+            ]);
+        }
+        const skips = this.sidecar.skips.map((skip) => [
+            skip.ordinal, skip.wordId, skip.ts, skip.latFirstMs, skip.flags,
+        ]);
+        return rebuild(
+            [...this.byId.keys()],
+            this.config,
+            this.records,
+            timings,
+            skips,
+            this.answerLengths,
+            this.promptGroups,
+        );
+    }
+
+    _card(wordId) {
+        const word = this.byId.get(wordId);
+        if (!word) return null;
+        const state = this.engine.states.get(wordId);
+        const card = {
+            id: Number(word.id),
+            prompt: String(word[this.promptKey]),
+        };
+        if (state.state === UNSEEN) {
+            card.is_new = true;
+        } else if (SchedulerEngine.isFirstTry(state)) {
+            card.is_first_try_return = true;
+        } else if (state.state !== STRONG && state.lapses > 0) {
+            card.strong_streak = {
+                current: state.streak,
+                required: this.config.k_strong,
+            };
+        } else if (state.state === STRONG) {
+            card.is_strong = true;
+        }
+        const hint = this._hint(wordId);
+        if (hint !== null) card.hint = hint;
+        return card;
+    }
+
+    static outerLetters(text) {
+        const letters = Array.from(String(text)).filter(
+            (character) => /\p{L}/u.test(character)
+        );
+        if (!letters.length) return null;
+        return { first: letters[0], last: letters[letters.length - 1] };
+    }
+
+    _hint(wordId) {
+        const state = this.engine.states.get(wordId);
+        if (
+            state.state !== LEARNING
+            || state.lapses === 0
+            || (state.streak !== 0 && state.streak !== 1)
+        ) {
+            return null;
+        }
+        for (const answer of this._answers(wordId)) {
+            const hint = Trainer.outerLetters(
+                Trainer.cleanedAnswer(answer)
+            );
+            if (hint !== null) return hint;
+        }
+        return null;
+    }
+
+    _displayAnswer(wordId) {
+        const answers = [];
+        const seen = new Set();
+        for (const raw of this._answers(wordId)) {
+            const text = String(raw).trim();
+            const key = casefold(text);
+            if (!text || seen.has(key)) continue;
+            seen.add(key);
+            answers.push(text);
+        }
+        return answers.join(", ");
+    }
+
+    _stats() {
+        return this.engine.stats(this.clock.minutes());
+    }
+
+    static progress(stats) {
+        const total = Number(stats.today_total);
+        const right = Number(stats.today_right);
+        const percent = total ? Math.round((right / total) * 10000) / 100 : 0;
+        return { right, total, percent };
+    }
+
+    _payload(card) {
+        const stats = this._stats();
+        return {
+            ok: true,
+            mode: this.mode,
+            card,
+            stats,
+            progress: Trainer.progress(stats),
+        };
+    }
+
+    _nextCard() {
+        const wordId = this.engine.nextId();
+        return wordId === null ? null : this._card(wordId);
+    }
+
+    // -- API ------------------------------------------------------------------
+    start() {
+        this.typoUsedFor = null;
+        return this._payload(this._nextCard());
+    }
+
+    async submit(wordId, typed, latFirstMs = null, latTotalMs = null, flags = 0) {
+        wordId = Number(wordId);
+        const word = this.byId.get(wordId);
+        if (!word) return { ok: false, error: "Unknown word id." };
+        const answers = this._answers(wordId);
+        const result = check(String(typed), answers);
+        let outcome = result.outcome;
+
+        // The first typo is not logged and gets one retry.  A second typo on
+        // the same card counts as wrong and is logged as such.
+        const retryUsed = this.typoUsedFor === wordId;
+        if (outcome === "typo" && retryUsed) outcome = "wrong";
+        if (outcome === "typo") {
+            this.typoUsedFor = wordId;
+            const stats = this._stats();
+            return {
+                ok: true,
+                mode: this.mode,
+                outcome: "typo",
+                correct_answers: null,
+                display_answer: null,
+                card: this._card(wordId),
+                next_card: this._card(wordId),
+                stats,
+                progress: Trainer.progress(stats),
+            };
+        }
+
+        const record = {
+            ts: this.clock.minutes(),
+            wordId,
+            right: outcome === "right",
+        };
+        const ordinal = this.records.length;
+        try {
+            await this.store.appendRecord(record);
+        } catch (error) {
+            return { ok: false, error: String(error.message || error) };
+        }
+        this.records.push(record);
+
+        let allFlags = Number(flags) || 0;
+        if (retryUsed) allFlags |= FLAG_RETRY;
+        let timingSaved = false;
+        if (latFirstMs !== null && latFirstMs !== undefined) {
+            try {
+                await this.store.appendSidecar(
+                    encodeTiming(
+                        ordinal,
+                        record,
+                        Math.max(0, Math.trunc(Number(latFirstMs))),
+                        Math.max(0, Math.trunc(Number(
+                            latTotalMs !== null && latTotalMs !== undefined
+                                ? latTotalMs : latFirstMs
+                        ))),
+                        allFlags,
+                    ),
+                    record.ts,
+                );
+                timingSaved = true;
+            } catch (error) {
+                // The answer is already durable; timing is optional.
+                console.error(error);
+            }
+        }
+
+        this.engine.apply(Event.answer(
+            wordId,
+            record.right,
+            record.ts,
+            timingSaved ? latFirstMs : null,
+            timingSaved ? latTotalMs : null,
+            timingSaved ? allFlags : 0,
+        ));
+        this.typoUsedFor = null;
+        const stats = this._stats();
+        return {
+            ok: true,
+            mode: this.mode,
+            outcome,
+            correct_answers: answers,
+            display_answer: this._displayAnswer(wordId),
+            card: this._card(wordId),
+            next_card: this._nextCard(),
+            stats,
+            progress: Trainer.progress(stats),
+        };
+    }
+
+    async skip(wordId, latMs = null, flags = 0) {
+        wordId = Number(wordId);
+        if (!this.byId.has(wordId)) {
+            return { ok: false, error: "Unknown word id." };
+        }
+        const ts = this.clock.minutes();
+        try {
+            await this.store.appendSidecar(
+                encodeSkip(
+                    this.records.length,
+                    wordId,
+                    ts,
+                    latMs === null || latMs === undefined
+                        ? null : Math.max(0, Math.trunc(Number(latMs))),
+                    Number(flags) || 0,
+                ),
+                ts,
+            );
+        } catch (error) {
+            return { ok: false, error: String(error.message || error) };
+        }
+        this.engine.apply(Event.skip(wordId, ts, latMs, flags));
+        this.typoUsedFor = null;
+        return this._payload(this._nextCard());
+    }
+
+    debugOrder(limit = 100) {
+        let count = Number(limit);
+        count = Number.isFinite(count)
+            ? Math.max(0, Math.min(Math.trunc(count), 100))
+            : 100;
+        const cards = [];
+        this.engine.order.slice(0, count).forEach((wordId, index) => {
+            const word = this.byId.get(wordId);
+            if (!word) return;
+            cards.push({
+                position: index + 1,
+                id: Number(word.id),
+                prompt: String(word[this.promptKey]),
+            });
+        });
+        return {
+            ok: true,
+            mode: this.mode,
+            total: this.engine.order.length,
+            cards,
+        };
+    }
+
+    stats() {
+        const stats = this._stats();
+        return {
+            ok: true,
+            mode: this.mode,
+            stats,
+            progress: Trainer.progress(stats),
+        };
+    }
+
+    async backup() {
+        const { progress, sidecar } = await this.store.backupFiles();
+        const stamp = timestamp();
+        const files = [];
+        if (progress) {
+            files.push({ name: `progress-${stamp}.bin`, bytes: progress });
+        }
+        if (sidecar) {
+            files.push({
+                name: `progress-${stamp}.bin.tsc`, bytes: sidecar,
+            });
+        }
+        return {
+            ok: true,
+            mode: this.mode,
+            files,
+            message: files.length
+                ? "Progress backed up."
+                : "There is no progress to back up yet.",
+        };
+    }
+
+    async reset() {
+        const previous = this.config;
+        let newSeed = randomSeed64();
+        while (newSeed === 0n || newSeed === previous.seed) {
+            newSeed = randomSeed64();
+        }
+        const config = previous.withSeed(newSeed);
+        try {
+            saveConfig(this.mode, config.toDict());
+        } catch (error) {
+            return { ok: false, error: String(error.message || error) };
+        }
+        let archived = null;
+        try {
+            archived = await this.store.archiveAndClear(timestamp());
+        } catch (error) {
+            try {
+                saveConfig(this.mode, previous.toDict());
+            } catch {
+                // Nothing else to roll back.
+            }
+            return { ok: false, error: String(error.message || error) };
+        }
+        this.config = config;
+        this.records = [];
+        this.sidecar = emptySidecar();
+        this.engine = this._rebuildEngine();
+        this.typoUsedFor = null;
+        const payload = this._payload(this._nextCard());
+        payload.archived = archived;
+        return payload;
+    }
+
+    getConfig() {
+        return { ok: true, config: this.config.toDict() };
+    }
+
+    setConfig(values) {
+        const merged = { ...this.config.toDict(), ...(values || {}) };
+        let config;
+        try {
+            config = SchedulerConfig.fromMapping(merged);
+        } catch (error) {
+            return { ok: false, error: String(error.message || error) };
+        }
+        try {
+            saveConfig(this.mode, config.toDict());
+        } catch (error) {
+            return { ok: false, error: String(error.message || error) };
+        }
+        this.config = config;
+        this.engine.setConfig(config);
+        return { ok: true, config: config.toDict() };
+    }
+}
+
+export class ModeTrainer {
+    constructor(trainers, mode = "de_en") {
+        if (!(mode in trainers)) {
+            throw new Error(`Unknown practice direction: ${mode}`);
+        }
+        this.trainers = { ...trainers };
+        this.mode = mode;
+    }
+
+    get current() {
+        return this.trainers[this.mode];
+    }
+
+    _payload(payload) {
+        payload.mode = this.mode;
+        return payload;
+    }
+
+    setMode(mode) {
+        if (!(mode in this.trainers)) {
+            return { ok: false, error: "Unknown practice direction." };
+        }
+        this.mode = mode;
+        return this._payload(this.current.start());
+    }
+
+    start() {
+        return this._payload(this.current.start());
+    }
+
+    submit(...args) {
+        return this.current.submit(...args);
+    }
+
+    skip(...args) {
+        return this.current.skip(...args);
+    }
+
+    debugOrder(...args) {
+        return this.current.debugOrder(...args);
+    }
+
+    stats() {
+        return this._payload(this.current.stats());
+    }
+
+    backup() {
+        return this.current.backup();
+    }
+
+    reset() {
+        return this._payload(this.current.reset());
+    }
+
+    getConfig() {
+        return this.current.getConfig();
+    }
+
+    setConfig(values) {
+        return this.current.setConfig(values);
+    }
+}
+
+export class Api {
+    constructor(trainer) {
+        this.trainer = trainer;
+    }
+
+    async _call(method, ...args) {
+        try {
+            return await this.trainer[method](...args);
+        } catch (error) {
+            console.error(error);
+            return {
+                ok: false,
+                error: `${error.name || "Error"}: ${error.message || error}`,
+            };
+        }
+    }
+
+    start() { return this._call("start"); }
+
+    set_mode(mode) { return this._call("setMode", mode); }
+
+    submit(...args) { return this._call("submit", ...args); }
+
+    skip(...args) { return this._call("skip", ...args); }
+
+    debug_order(limit) { return this._call("debugOrder", limit); }
+
+    stats() { return this._call("stats"); }
+
+    backup() { return this._call("backup"); }
+
+    reset() { return this._call("reset"); }
+
+    get_config() { return this._call("getConfig"); }
+
+    set_config(values) { return this._call("setConfig", values); }
+}

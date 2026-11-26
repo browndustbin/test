@@ -1,0 +1,823 @@
+/* vtp7 front end.
+ * Scheduling and storage run locally in the browser; this file renders the
+ * card and calls the trainer API.
+ */
+import { AppClock, Api, ModeTrainer, Trainer, resolveConfig } from "./js/trainer.js";
+import { BrowserStore, loadConfig } from "./js/store.js";
+import { SchedulerConfig } from "./js/scheduler.js";
+
+(() => {
+    "use strict";
+
+    const $ = (id) => document.getElementById(id);
+    const els = {
+        progressBar: $("progress-bar"),
+        progressText: $("progress-bar-text"),
+        modeSwitch: $("mode-switch"),
+        question: $("classic-question-text"),
+        streakWrap: $("streak-bar-wrap"),
+        streakTrack: $("streak-bar-track"),
+        streakBar: $("streak-bar"),
+        streakText: $("streak-bar-text"),
+        hintWrap: $("hint-wrap"),
+        hintButton: $("hint-button"),
+        input: $("classic-input"),
+        feedback: $("typo-text"),
+        skip: $("skip-button"),
+        statsNew: $("stat-new"),
+        statsFirstTry: $("stat-first-try"),
+        statsLearning: $("stat-learning"),
+        statsDue: $("stat-due"),
+        statsStrong: $("stat-strong"),
+        statsStale: $("stat-stale"),
+        statsToday: $("stat-today"),
+        settingsButton: $("settings-button"),
+        settingsPanel: $("settings-panel"),
+        settingsSave: $("settings-save"),
+        settingsClose: $("settings-close"),
+        debugButton: $("debug-button"),
+        debugPanel: $("debug-panel"),
+        debugClose: $("debug-close"),
+        debugList: $("debug-list"),
+        debugSummary: $("debug-summary"),
+        backup: $("backup-button"),
+        reset: $("reset-button"),
+        dataHint: $("data-hint"),
+        toast: $("toast"),
+        accents: $("accents"),
+    };
+
+    const configFields = {
+        retention: "cfg-retention",
+        k_strong: "cfg-strong",
+        g_wrong: "cfg-wrong",
+        g_step1: "cfg-step1",
+        l_max: "cfg-learning-limit",
+        s_new: "cfg-new",
+        lambda0: "cfg-lambda",
+    };
+
+    const FLAG_HIDDEN = 2;
+    // Safety floor only; the deck fits above this at the minimum window size.
+    const QUESTION_MIN_FONT_SIZE = 12;
+
+    let api = null;
+    let booted = false;
+    let currentCard = null;
+    let pendingNext;
+    let advanceTimer = null;
+    let feedbackKind = null;
+    let busy = false;
+    let toastTimer = null;
+    let resetArmed = false;
+    let resetTimer = null;
+    let mode = "de_en";
+    let cardShownAt = 0;
+    let firstEnterAt = null;
+    let cardHidden = false;
+    let cardTimerFrame = null;
+    let cardFocusTimer = null;
+    let questionFitFrame = null;
+
+    const safeText = (value) => (value == null ? "" : String(value));
+
+    function bridgeCall(name, ...args) {
+        if (!api || typeof api[name] !== "function") {
+            return Promise.reject(
+                new Error("The trainer is still loading. Try again in a moment.")
+            );
+        }
+        return Promise.resolve(api[name](...args));
+    }
+
+    function showToast(message, isError = false) {
+        clearTimeout(toastTimer);
+        els.toast.textContent = message;
+        els.toast.classList.toggle("error", Boolean(isError));
+        els.toast.classList.add("show");
+        toastTimer = setTimeout(() => els.toast.classList.remove("show"), 3800);
+    }
+
+    function setFeedback(kind, message, detail = "") {
+        feedbackKind = kind || null;
+        els.feedback.className = "";
+        if (kind) els.feedback.classList.add(`feedback-${kind}`);
+        // Suggestion collection is not implemented yet.  Keep the wrong
+        // answer styling, but do not present it as a working control.
+        const clickable = kind === "wrong";
+        els.feedback.classList.toggle("feedback-clickable", clickable);
+        els.feedback.tabIndex = -1;
+        els.feedback.removeAttribute("role");
+        if (clickable) {
+            els.feedback.title = "Suggestion collection is coming in a later version.";
+        } else {
+            els.feedback.removeAttribute("title");
+            els.feedback.removeAttribute("aria-label");
+        }
+        els.feedback.textContent = "";
+        if (detail) {
+            const label = document.createElement("span");
+            label.className = "feedback-label";
+            label.textContent = message;
+            const answer = document.createElement("span");
+            answer.className = "feedback-answer";
+            answer.textContent = ` ${detail}`;
+            els.feedback.append(label, answer);
+        } else {
+            els.feedback.textContent = message || "\u00a0";
+        }
+    }
+
+    function renderWrongFeedback(detail) {
+        setFeedback("wrong", "Wrong:", detail);
+    }
+
+    function clearInputState() {
+        els.input.disabled = false;
+        els.input.value = "";
+    }
+
+    function defaultPlaceholder() {
+        return mode === "en_de"
+            ? "Type the German word here..."
+            : "Type the definition here...";
+    }
+
+    function applyMode(nextMode) {
+        mode = nextMode === "en_de" ? "en_de" : "de_en";
+        const isEnglishToGerman = mode === "en_de";
+        els.modeSwitch.textContent = isEnglishToGerman ? "EN → DE" : "DE → EN";
+        const target = isEnglishToGerman ? "German → English" : "English → German";
+        els.modeSwitch.title = `Switch to ${target}`;
+        els.modeSwitch.setAttribute("aria-label", `Switch to ${target}`);
+        els.input.placeholder = defaultPlaceholder();
+        els.input.setAttribute(
+            "aria-label",
+            isEnglishToGerman ? "Type the German word" : "Type the definition"
+        );
+        els.dataHint.textContent = isEnglishToGerman
+            ? "Progress and timing for EN → DE are stored in this browser (IndexedDB). Back up downloads a copy; reset archives the old log first."
+            : "Progress and timing for DE → EN are stored in this browser (IndexedDB). Back up downloads a copy; reset archives the old log first.";
+        document.body.dataset.mode = mode;
+    }
+
+    function renderProgress(progress) {
+        if (!progress) return;
+        const right = Number(progress.right || 0);
+        const total = Number(progress.total || 0);
+        const percent = Number(progress.percent || 0);
+        els.progressText.textContent =
+            `${right}/${total} (${percent.toFixed(2)}%)`;
+        // The bar is the dark cover over VTP6's red-to-green track.
+        const covered = 100 - Math.max(0, Math.min(100, percent));
+        els.progressBar.style.width = `${covered}%`;
+    }
+
+    function renderStats(stats) {
+        if (!stats) return;
+        els.statsNew.textContent = safeText(stats.new);
+        els.statsFirstTry.textContent = safeText(stats.first_try);
+        els.statsLearning.textContent = safeText(stats.learning);
+        els.statsDue.textContent = safeText(stats.due);
+        els.statsStrong.textContent = safeText(stats.strong ?? stats.learnt);
+        els.statsStale.textContent = safeText(stats.stale);
+        els.statsToday.textContent =
+            `✓ ${safeText(stats.today_right)} / ✗ ${safeText(stats.today_wrong)}`;
+    }
+
+    function cancelCardTiming() {
+        if (cardTimerFrame !== null) {
+            window.cancelAnimationFrame(cardTimerFrame);
+            cardTimerFrame = null;
+        }
+        clearTimeout(cardFocusTimer);
+        cardFocusTimer = null;
+        cardShownAt = 0;
+        firstEnterAt = null;
+        cardHidden = false;
+    }
+
+    function beginCardTiming() {
+        cancelCardTiming();
+        // Start after the card has rendered and the input has focus.
+        cardTimerFrame = window.requestAnimationFrame(() => {
+            cardTimerFrame = window.requestAnimationFrame(() => {
+                cardTimerFrame = null;
+                cardShownAt = window.performance.now();
+            });
+        });
+    }
+
+    function markCardHidden() {
+        if (currentCard && cardShownAt) cardHidden = true;
+    }
+
+    function latencyFlags() {
+        return cardHidden ? FLAG_HIDDEN : 0;
+    }
+
+    function cardOutThen(callback) {
+        els.question.classList.add("card-out");
+        setTimeout(() => {
+            els.question.classList.remove("card-out");
+            callback();
+        }, 100);
+    }
+
+    function renderCardMeta(card) {
+        els.question.classList.toggle("is-new", Boolean(card && card.is_new));
+        els.question.classList.toggle(
+            "is-first-try-return",
+            Boolean(card && card.is_first_try_return)
+        );
+        els.question.classList.toggle("is-strong", Boolean(card && card.is_strong));
+        const streak = card && card.strong_streak;
+        if (!streak) {
+            els.streakWrap.hidden = true;
+            return;
+        }
+        const current = Math.max(0, Number(streak.current) || 0);
+        const required = Math.max(1, Number(streak.required) || 1);
+        const shown = Math.min(current, required);
+        els.streakBar.style.width = `${(shown / required) * 100}%`;
+        els.streakText.textContent = `${shown} / ${required}`;
+        els.streakTrack.setAttribute("aria-valuemax", String(required));
+        els.streakTrack.setAttribute("aria-valuenow", String(shown));
+        els.streakTrack.setAttribute("aria-valuetext", `${shown} of ${required}`);
+        els.streakWrap.hidden = false;
+    }
+
+    function resetHint() {
+        els.hintWrap.hidden = true;
+        els.hintButton.hidden = false;
+        els.input.placeholder = defaultPlaceholder();
+    }
+
+    function renderHint(card) {
+        resetHint();
+        if (!card || !card.hint) return;
+        els.hintWrap.hidden = false;
+    }
+
+    function revealHint() {
+        if (!currentCard || !currentCard.hint) return;
+        const first = safeText(currentCard.hint.first);
+        const last = safeText(currentCard.hint.last);
+        if (!first || !last) return;
+        els.hintButton.hidden = true;
+        els.input.value = "";
+        els.input.placeholder = `${first} ... ${last}`;
+        els.input.focus();
+    }
+
+    // scrollWidth is never smaller than the element's own box, so measure the
+    // text itself; otherwise every prompt looks like it overflows.
+    function questionContentWidth(node) {
+        const range = document.createRange();
+        range.selectNodeContents(node);
+        return range.getBoundingClientRect().width;
+    }
+
+    // Long prompts shrink just enough to stay on one line.
+    function fitQuestionText() {
+        const node = els.question;
+        const previousWhiteSpace = node.style.whiteSpace;
+        node.style.fontSize = "";
+        node.style.whiteSpace = "nowrap";
+        try {
+            const baseSize = parseFloat(window.getComputedStyle(node).fontSize);
+            const available = node.clientWidth - 2;
+            if (!Number.isFinite(baseSize) || available <= 0) return;
+            const naturalWidth = questionContentWidth(node);
+            if (naturalWidth <= available) return;
+
+            let fitted = Math.max(
+                QUESTION_MIN_FONT_SIZE,
+                (baseSize * available) / naturalWidth
+            );
+            node.style.fontSize = `${fitted}px`;
+            while (
+                questionContentWidth(node) > available &&
+                fitted > QUESTION_MIN_FONT_SIZE
+            ) {
+                fitted = Math.max(QUESTION_MIN_FONT_SIZE, fitted - 0.5);
+                node.style.fontSize = `${fitted}px`;
+            }
+        } finally {
+            node.style.whiteSpace = previousWhiteSpace;
+        }
+    }
+
+    function scheduleQuestionFit() {
+        if (questionFitFrame !== null) return;
+        questionFitFrame = window.requestAnimationFrame(() => {
+            questionFitFrame = null;
+            fitQuestionText();
+        });
+    }
+
+    function showCard(card) {
+        cancelAdvance();
+        cancelCardTiming();
+        pendingNext = undefined;
+        currentCard = card || null;
+        if (!card) {
+            els.question.textContent = "No words available.";
+            fitQuestionText();
+            els.question.classList.remove("is-new");
+            els.question.classList.remove("is-first-try-return");
+            els.question.classList.remove("is-strong");
+            els.streakWrap.hidden = true;
+            resetHint();
+            els.input.disabled = true;
+            setFeedback("error", "Could not find a card to practise.");
+            return;
+        }
+        els.question.textContent = card.prompt || card.de || "";
+        fitQuestionText();
+        renderCardMeta(card);
+        renderHint(card);
+        els.question.classList.remove("card-out");
+        // Restart the entrance animation.
+        els.question.style.animation = "none";
+        void els.question.offsetWidth;
+        els.question.style.animation = "";
+        if (feedbackKind === "typo" || feedbackKind === "error") {
+            setFeedback(null, "");
+        }
+        clearInputState();
+        els.skip.disabled = false;
+        cardFocusTimer = window.setTimeout(() => {
+            cardFocusTimer = null;
+            els.input.focus();
+            beginCardTiming();
+        }, 30);
+    }
+
+    function renderResult(payload) {
+        if (payload.mode) applyMode(payload.mode);
+        renderStats(payload.stats);
+        renderProgress(payload.progress);
+    }
+
+    function cancelAdvance() {
+        if (advanceTimer !== null) {
+            clearTimeout(advanceTimer);
+            advanceTimer = null;
+        }
+    }
+
+    function scheduleAdvance() {
+        cancelAdvance();
+        advanceTimer = window.setTimeout(() => {
+            advanceTimer = null;
+            advance();
+        }, 150);
+    }
+
+    async function advance() {
+        cancelAdvance();
+        const next = pendingNext;
+        pendingNext = undefined;
+        els.input.disabled = true;
+        if (!next) {
+            try {
+                const result = await bridgeCall("start");
+                if (!result || result.ok === false) {
+                    throw new Error(
+                        (result && result.error) || "Could not load another card."
+                    );
+                }
+                renderResult(result);
+                showCard(result.card);
+            } catch (error) {
+                setFeedback("error", error.message || String(error));
+                showToast(error.message || String(error), true);
+            }
+            return;
+        }
+        cardOutThen(() => showCard(next));
+    }
+
+    async function submitAnswer() {
+        if (busy || advanceTimer !== null) return;
+        if (!currentCard) return;
+        const typed = els.input.value.trim();
+        if (!typed) {
+            els.input.focus();
+            return;
+        }
+        const now = window.performance.now();
+        if (cardShownAt && firstEnterAt === null) firstEnterAt = now;
+        const latFirst = cardShownAt && firstEnterAt !== null
+            ? Math.max(0, firstEnterAt - cardShownAt) : null;
+        const latTotal = cardShownAt ? Math.max(0, now - cardShownAt) : null;
+        busy = true;
+        els.input.disabled = true;
+        try {
+            const result = await bridgeCall(
+                "submit",
+                currentCard.id,
+                typed,
+                latFirst,
+                latTotal,
+                latencyFlags(),
+            );
+            if (!result || result.ok === false) {
+                throw new Error((result && result.error) || "Could not save the answer.");
+            }
+            renderResult(result);
+            if (result.outcome === "typo") {
+                busy = false;
+                els.input.disabled = false;
+                setFeedback("typo", "Typo? Try again.");
+                els.input.focus();
+                els.input.setSelectionRange(
+                    els.input.value.length, els.input.value.length
+                );
+                return;
+            }
+            busy = false;
+            pendingNext = result.next_card;
+            els.input.value = "";
+            els.input.disabled = true;
+            if (result.outcome === "right") {
+                setFeedback("correct", "Correct!");
+            } else {
+                const answer = result.display_answer ||
+                    (result.correct_answers || []).join(", ") || "";
+                renderWrongFeedback(answer);
+            }
+            scheduleAdvance();
+        } catch (error) {
+            busy = false;
+            els.input.disabled = false;
+            els.input.focus();
+            setFeedback("error", error.message || String(error));
+            showToast(error.message || String(error), true);
+        }
+    }
+
+    async function switchMode() {
+        if (!api || busy) return;
+        closeSettings();
+        cancelAdvance();
+        pendingNext = undefined;
+        const target = mode === "de_en" ? "en_de" : "de_en";
+        busy = true;
+        els.modeSwitch.disabled = true;
+        els.input.disabled = true;
+        try {
+            const result = await bridgeCall("set_mode", target);
+            if (!result || result.ok === false) {
+                throw new Error((result && result.error) || "Could not switch direction.");
+            }
+            applyMode(result.mode);
+            setFeedback(null, "");
+            renderResult(result);
+            showCard(result.card);
+        } catch (error) {
+            els.input.disabled = false;
+            els.input.focus();
+            setFeedback("error", error.message || String(error));
+            showToast(error.message || String(error), true);
+        } finally {
+            busy = false;
+            els.modeSwitch.disabled = false;
+        }
+    }
+
+    async function skipCard() {
+        if (busy || advanceTimer !== null || !currentCard) return;
+        const latMs = cardShownAt
+            ? Math.max(0, window.performance.now() - cardShownAt) : null;
+        busy = true;
+        els.skip.disabled = true;
+        try {
+            const result = await bridgeCall(
+                "skip", currentCard.id, latMs, latencyFlags()
+            );
+            if (!result || result.ok === false) {
+                throw new Error((result && result.error) || "Could not skip.");
+            }
+            renderResult(result);
+            cardOutThen(() => showCard(result.card));
+        } catch (error) {
+            showToast(error.message || String(error), true);
+        } finally {
+            busy = false;
+            els.skip.disabled = false;
+        }
+    }
+
+    function insertText(text) {
+        const input = els.input;
+        const start = input.selectionStart ?? input.value.length;
+        const end = input.selectionEnd ?? input.value.length;
+        input.setRangeText(text, start, end, "end");
+        input.focus();
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+    }
+
+    function openSettings() {
+        els.settingsPanel.hidden = false;
+        bridgeCall("get_config").then((result) => {
+            if (!result || result.ok === false) return;
+            for (const [key, id] of Object.entries(configFields)) {
+                const value = result.config[key];
+                if (value !== undefined) $(id).value = value;
+            }
+            const first = $(Object.values(configFields)[0]);
+            if (first) first.focus();
+        }).catch((error) => showToast(error.message, true));
+    }
+
+    function closeSettings() {
+        els.settingsPanel.hidden = true;
+        resetArmed = false;
+        clearTimeout(resetTimer);
+        els.reset.textContent = "Reset progress";
+        els.reset.classList.add("danger");
+    }
+
+    function closeDebug() {
+        els.debugPanel.hidden = true;
+    }
+
+    function renderDebugList(result) {
+        const cards = Array.isArray(result.cards) ? result.cards : [];
+        const direction = result.mode === "en_de" ? "EN → DE" : "DE → EN";
+        els.debugSummary.textContent =
+            `Showing ${cards.length} of ${result.total} cards in the ${direction} order.`;
+        els.debugList.replaceChildren();
+        if (!cards.length) {
+            els.debugSummary.textContent = "No cards in the current order.";
+            return;
+        }
+        const fragment = document.createDocumentFragment();
+        for (const card of cards) {
+            const item = document.createElement("li");
+            const position = document.createElement("span");
+            position.className = "debug-position";
+            position.textContent = `${card.position}.`;
+            const prompt = document.createElement("span");
+            prompt.className = "debug-prompt";
+            prompt.textContent = safeText(card.prompt);
+            const id = document.createElement("span");
+            id.className = "debug-id";
+            id.textContent = `#${safeText(card.id)}`;
+            item.append(position, prompt, id);
+            fragment.append(item);
+        }
+        els.debugList.append(fragment);
+    }
+
+    async function openDebug() {
+        closeSettings();
+        els.debugPanel.hidden = false;
+        els.debugList.replaceChildren();
+        els.debugSummary.textContent = "Loading...";
+        try {
+            const result = await bridgeCall("debug_order");
+            if (!result || result.ok === false) {
+                throw new Error((result && result.error) || "Could not load the order.");
+            }
+            renderDebugList(result);
+        } catch (error) {
+            els.debugSummary.textContent = error.message || String(error);
+            showToast(error.message || String(error), true);
+        }
+    }
+
+    async function saveSettings() {
+        const values = {};
+        for (const [key, id] of Object.entries(configFields)) {
+            const raw = $(id).value.trim();
+            if (raw === "") continue;
+            values[key] = Number(raw);
+        }
+        try {
+            const result = await bridgeCall("set_config", values);
+            if (!result || result.ok === false) {
+                throw new Error((result && result.error) || "Could not save settings.");
+            }
+            closeSettings();
+            showToast("Settings saved.");
+            const started = await bridgeCall("start");
+            if (started && started.ok !== false) {
+                renderResult(started);
+                showCard(started.card);
+            }
+        } catch (error) {
+            showToast(error.message || String(error), true);
+        }
+    }
+
+    async function backupProgress() {
+        try {
+            const result = await bridgeCall("backup");
+            if (!result || result.ok === false) {
+                throw new Error((result && result.error) || "Backup failed.");
+            }
+            const files = Array.isArray(result.files) ? result.files : [];
+            if (!files.length) {
+                showToast(result.message || "There is no progress to back up yet.");
+                return;
+            }
+            for (const file of files) {
+                const blob = new Blob([file.bytes], {
+                    type: "application/octet-stream",
+                });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement("a");
+                link.href = url;
+                link.download = file.name;
+                document.body.append(link);
+                link.click();
+                link.remove();
+                await new Promise((resolve) => setTimeout(resolve, 150));
+                URL.revokeObjectURL(url);
+            }
+            showToast(result.message || "Progress backed up.");
+            els.dataHint.textContent =
+                `Downloaded ${files.map((file) => file.name).join(" and ")}.`;
+        } catch (error) {
+            showToast(error.message || String(error), true);
+        }
+    }
+
+    function armReset() {
+        if (!resetArmed) {
+            resetArmed = true;
+            els.reset.textContent = "Click again to confirm reset";
+            resetTimer = setTimeout(() => {
+                resetArmed = false;
+                els.reset.textContent = "Reset progress";
+            }, 5000);
+            return;
+        }
+        clearTimeout(resetTimer);
+        resetArmed = false;
+        els.reset.textContent = "Reset progress";
+        resetProgress();
+    }
+
+    async function resetProgress() {
+        try {
+            const result = await bridgeCall("reset");
+            if (!result || result.ok === false) {
+                throw new Error((result && result.error) || "Reset failed.");
+            }
+            renderResult(result);
+            setFeedback(null, "");
+            closeSettings();
+            showToast(
+                result.archived
+                    ? "Progress reset. The old log was archived in this browser."
+                    : "Progress reset."
+            );
+            showCard(result.card);
+        } catch (error) {
+            showToast(error.message || String(error), true);
+        }
+    }
+
+    function wireEvents() {
+        els.input.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                submitAnswer();
+            }
+        });
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" && advanceTimer !== null) {
+                event.preventDefault();
+                advance();
+            } else if (event.key === "Escape") {
+                if (!els.debugPanel.hidden) closeDebug();
+                else if (!els.settingsPanel.hidden) closeSettings();
+            }
+        });
+        els.input.addEventListener("input", () => {
+            if (feedbackKind === "typo" || feedbackKind === "error") {
+                setFeedback(null, "");
+            }
+        });
+        els.skip.addEventListener("click", skipCard);
+        els.hintButton.addEventListener("click", revealHint);
+        els.modeSwitch.addEventListener("click", switchMode);
+        els.settingsButton.addEventListener("click", openSettings);
+        els.settingsClose.addEventListener("click", closeSettings);
+        els.settingsSave.addEventListener("click", saveSettings);
+        els.debugButton.addEventListener("click", openDebug);
+        els.debugClose.addEventListener("click", closeDebug);
+        els.backup.addEventListener("click", backupProgress);
+        els.reset.addEventListener("click", armReset);
+        els.settingsPanel.addEventListener("click", (event) => {
+            if (event.target === els.settingsPanel) closeSettings();
+        });
+        els.debugPanel.addEventListener("click", (event) => {
+            if (event.target === els.debugPanel) closeDebug();
+        });
+        window.addEventListener("blur", markCardHidden);
+        window.addEventListener("resize", scheduleQuestionFit);
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(scheduleQuestionFit);
+        }
+        document.addEventListener("visibilitychange", () => {
+            if (document.hidden) markCardHidden();
+        });
+        els.accents.addEventListener("click", (event) => {
+            const target = event.target.closest(".accent-button");
+            if (!target || els.input.disabled) return;
+            if (target.dataset.char) insertText(target.dataset.char);
+        });
+        els.accents.addEventListener("keydown", (event) => {
+            if (event.key !== "Enter" && event.key !== " ") return;
+            const target = event.target.closest(".accent-button");
+            if (!target) return;
+            event.preventDefault();
+            target.click();
+        });
+    }
+
+    async function loadWords(path) {
+        const response = await fetch(path, { cache: "no-cache" });
+        if (!response.ok) {
+            throw new Error(`Could not load ${path} (HTTP ${response.status}).`);
+        }
+        const words = await response.json();
+        if (!Array.isArray(words) || !words.length) {
+            throw new Error(`${path} is empty or malformed.`);
+        }
+        return words;
+    }
+
+    async function boot() {
+        if (booted) return;
+        booted = true;
+        try {
+            const [deWords, enWords] = await Promise.all([
+                loadWords("data/de_en/words.json"),
+                loadWords("data/en_de/words.json"),
+            ]);
+            const clock = new AppClock();
+            const deConfig = resolveConfig(
+                "de_en", loadConfig("de_en", SchedulerConfig)
+            );
+            const enConfig = resolveConfig(
+                "en_de", loadConfig("en_de", SchedulerConfig)
+            );
+            const [deTrainer, enTrainer] = await Promise.all([
+                Trainer.create(
+                    deWords,
+                    new BrowserStore("de_en"),
+                    deConfig,
+                    clock,
+                    { mode: "de_en" },
+                ),
+                Trainer.create(
+                    enWords,
+                    new BrowserStore("en_de"),
+                    enConfig,
+                    clock,
+                    {
+                        mode: "en_de",
+                        promptKey: "prompt",
+                        answerKey: "answers",
+                    },
+                ),
+            ]);
+            api = new Api(new ModeTrainer(
+                { de_en: deTrainer, en_de: enTrainer }, "de_en"
+            ));
+            wireEvents();
+            const [started, config] = await Promise.all([
+                bridgeCall("start"),
+                bridgeCall("get_config"),
+            ]);
+            if (!started || started.ok === false) {
+                throw new Error((started && started.error) || "Could not load the trainer.");
+            }
+            if (config && config.ok !== false) {
+                for (const [key, id] of Object.entries(configFields)) {
+                    const value = config.config[key];
+                    if (value !== undefined) $(id).value = value;
+                }
+            }
+            renderResult(started);
+            showCard(started.card);
+        } catch (error) {
+            els.question.textContent = "vtp7";
+            fitQuestionText();
+            setFeedback("error", error.message || String(error));
+            showToast(error.message || String(error), true);
+        }
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", boot);
+    } else {
+        boot();
+    }
+})();

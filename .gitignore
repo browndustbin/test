@@ -1,0 +1,15 @@
+# Personal progress and settings live in the browser now.  Keep any local
+# desktop-era copies out of the published site.
+data/*/progress.bin
+data/*/progress.bin.tsc
+data/*/progress.bin.lock
+data/*/progress.bin.tsc.lock
+data/*/config.json
+data/*/suggestions.txt
+data/*/backups/
+data/app.lock
+data/error.log
+
+# Tooling
+node_modules/
+.DS_Store
