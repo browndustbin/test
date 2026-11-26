@@ -98,7 +98,10 @@
 
     <div id="settings-panel" class="overlay" hidden>
         <section class="panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
-            <h2 id="settings-title">Settings</h2>
+            <div class="panel-heading">
+                <h2 id="settings-title">Settings</h2>
+                <button type="button" class="ghost-button" id="sync-button">Sync: Off</button>
+            </div>
             <p class="panel-note">Changes apply immediately and are saved in this browser for the current direction.</p>
             <div class="settings-grid">
                 <label class="settings-toggle" id="require-all-row" for="cfg-require-all">
@@ -150,7 +153,6 @@
                 <button type="button" class="ghost-button" id="backup-button">Back up progress</button>
                 <button type="button" class="ghost-button" id="import-button">Import backup</button>
                 <button type="button" class="ghost-button danger" id="reset-button">Reset progress</button>
-                <button type="button" class="ghost-button" id="sync-button">Sync: Off</button>
                 <input type="file" id="import-input"
                        accept=".bin,.tsc,application/octet-stream" multiple hidden>
             </div>

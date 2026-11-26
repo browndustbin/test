@@ -786,6 +786,17 @@ body {
     letter-spacing: 0.3px;
 }
 
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.panel-heading h2 { margin: 0; }
+.panel-heading .ghost-button { flex: 0 0 auto; }
+
 .panel-note {
     margin: 0 0 16px;
     color: var(--muted);
