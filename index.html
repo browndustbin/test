@@ -44,6 +44,7 @@
                            placeholder="Type the definition here..."
                            autocomplete="off" autocorrect="off" autocapitalize="off"
                            spellcheck="false" aria-label="Type the definition">
+                    <div id="answer-boxes" class="answer-boxes" hidden></div>
                 </div>
 
                 <p id="typo-text">&nbsp;</p>
@@ -80,6 +81,13 @@
             <h2 id="settings-title">Settings</h2>
             <p class="panel-note">Changes apply immediately and are saved in this browser for the current direction.</p>
             <div class="settings-grid">
+                <label class="settings-toggle" id="require-all-row" for="cfg-require-all">
+                    <span class="toggle-head">
+                        <input id="cfg-require-all" type="checkbox">
+                        Require all definitions
+                    </span>
+                    <small>One box per English definition, all required. On by default for LA → EN.</small>
+                </label>
                 <label for="cfg-retention">Target retention (‰)
                     <input id="cfg-retention" type="number" min="800" max="970" step="10">
                     <small>Due when recall chance falls below this.</small>

@@ -9,7 +9,9 @@ import {
     encodeSkip,
     encodeTiming,
     loadConfig,
+    loadRequireAll,
     saveConfig,
+    saveRequireAll,
     sidecarHeader,
 } from "../js/store.js";
 import { SchedulerConfig } from "../js/scheduler.js";
@@ -119,5 +121,26 @@ test("scheduler settings are stored per practice direction", () => {
     assert.deepEqual([...entries.keys()].sort(), [
         "vtp7:config:de_en",
         "vtp7:config:fr_en",
+    ]);
+});
+
+test("require-all is stored per direction with a default", () => {
+    const entries = new Map();
+    const storage = {
+        getItem: (key) => (entries.has(key) ? entries.get(key) : null),
+        setItem: (key, value) => entries.set(key, String(value)),
+    };
+
+    // Nothing saved yet: the caller's per-mode default wins.
+    assert.equal(loadRequireAll("la_en", true, storage), true);
+    assert.equal(loadRequireAll("de_en", false, storage), false);
+
+    saveRequireAll("la_en", false, storage);
+    saveRequireAll("fr_en", true, storage);
+    assert.equal(loadRequireAll("la_en", true, storage), false);
+    assert.equal(loadRequireAll("fr_en", false, storage), true);
+    assert.deepEqual([...entries.keys()].sort(), [
+        "vtp7:require-all:fr_en",
+        "vtp7:require-all:la_en",
     ]);
 });

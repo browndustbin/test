@@ -3,7 +3,7 @@
  * card and calls the trainer API.
  */
 import { AppClock, Api, ModeTrainer, Trainer, resolveConfig } from "./js/trainer.js";
-import { BrowserStore, loadConfig } from "./js/store.js";
+import { BrowserStore, loadConfig, loadRequireAll } from "./js/store.js";
 import { SchedulerConfig } from "./js/scheduler.js";
 
 (() => {
@@ -22,6 +22,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             placeholder: "Type the definition here...",
             promptAria: "Type the definition",
             accents: ["ä", "ö", "ü", "ß"],
+            definitions: true,
         },
         en_de: {
             label: "EN → DE",
@@ -32,6 +33,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             placeholder: "Type the German word here...",
             promptAria: "Type the German word",
             accents: ["ä", "ö", "ü", "ß"],
+            definitions: false,
         },
         fr_en: {
             label: "FR → EN",
@@ -42,6 +44,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             placeholder: "Type the definition here...",
             promptAria: "Type the definition",
             accents: ["é", "è", "ê", "à", "ç", "ù", "î", "ô", "û", "œ"],
+            definitions: true,
         },
         la_en: {
             label: "LA → EN",
@@ -52,6 +55,10 @@ import { SchedulerConfig } from "./js/scheduler.js";
             placeholder: "Type the definition here...",
             promptAria: "Type the definition",
             accents: [],
+            definitions: true,
+            // Latin starts with every definition required; the other
+            // directions keep the single-answer default.
+            requireAll: true,
         },
     };
     const MODE_ORDER = ["de_en", "en_de", "fr_en", "la_en"];
@@ -93,6 +100,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
         hintWrap: $("hint-wrap"),
         hintButton: $("hint-button"),
         input: $("classic-input"),
+        boxes: $("answer-boxes"),
         feedback: $("typo-text"),
         skip: $("skip-button"),
         statsNew: $("stat-new"),
@@ -117,6 +125,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
         toast: $("toast"),
         accentsLabel: $("accents-label"),
         accents: $("accents"),
+        requireAllRow: $("require-all-row"),
+        requireAll: $("cfg-require-all"),
         modeMenu: $("mode-menu"),
     };
 
@@ -145,6 +155,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
     let resetArmed = false;
     let resetTimer = null;
     let mode = storedMode();
+    let activeBoxIndex = 0;
     let cardShownAt = 0;
     let firstEnterAt = null;
     let cardHidden = false;
@@ -205,7 +216,107 @@ import { SchedulerConfig } from "./js/scheduler.js";
         setFeedback("wrong", "Wrong:", detail);
     }
 
+    // The all-definitions result keeps every box visible with a tick or cross,
+    // followed by the definitions the card expected.
+    function renderBoxFeedback(result) {
+        setFeedback("wrong", "Wrong:");
+        const boxes = Array.isArray(result.box_results) ? result.box_results : [];
+        const wrap = document.createElement("span");
+        wrap.className = "feedback-boxes";
+        for (const box of boxes) {
+            const chip = document.createElement("span");
+            chip.className = `feedback-box ${box.right ? "right" : "wrong"}`;
+            const mark = document.createElement("span");
+            mark.className = "feedback-mark";
+            mark.textContent = box.right ? "✓" : "✗";
+            chip.append(mark, document.createTextNode(` ${safeText(box.text)}`));
+            wrap.append(chip);
+        }
+        const expected = document.createElement("span");
+        expected.className = "feedback-expected";
+        expected.textContent = `Expected: ${result.display_answer || ""}`;
+        els.feedback.append(wrap, expected);
+    }
+
+    function answerBoxes() {
+        return Array.from(els.boxes.querySelectorAll(".answer-box"));
+    }
+
+    function hasAnswerBoxes() {
+        return Boolean(currentCard && currentCard.box_count);
+    }
+
+    function setAnswerEnabled(enabled) {
+        if (hasAnswerBoxes()) {
+            els.input.disabled = true;
+            for (const box of answerBoxes()) box.disabled = !enabled;
+            return;
+        }
+        els.input.disabled = !enabled;
+    }
+
+    function focusAnswer() {
+        if (hasAnswerBoxes()) {
+            const first = answerBoxes()[0];
+            if (first) {
+                first.focus();
+                return;
+            }
+        }
+        els.input.focus();
+    }
+
+    function activeAnswerInput() {
+        if (!hasAnswerBoxes()) return els.input;
+        const boxes = answerBoxes();
+        const index = Math.min(Math.max(0, activeBoxIndex), boxes.length - 1);
+        return boxes[index] || null;
+    }
+
+    // One input per definition.  The order is free; the trainer matches each
+    // box against a different definition when the answer is submitted.
+    function renderAnswerBoxes(card) {
+        const count = Math.max(0, Number(card && card.box_count) || 0);
+        activeBoxIndex = 0;
+        if (!count) {
+            els.boxes.hidden = true;
+            els.boxes.replaceChildren();
+            els.input.hidden = false;
+            return;
+        }
+        els.input.hidden = true;
+        els.input.disabled = true;
+        els.input.value = "";
+        els.boxes.hidden = false;
+        els.boxes.replaceChildren(...Array.from({ length: count }, (_, index) => {
+            const box = document.createElement("input");
+            box.type = "text";
+            box.className = "answer-box";
+            box.autocomplete = "off";
+            box.autocorrect = "off";
+            box.autocapitalize = "off";
+            box.spellcheck = false;
+            box.placeholder = "Definition";
+            box.setAttribute(
+                "aria-label",
+                count === 1
+                    ? "Definition"
+                    : `Definition ${index + 1} of ${count}`,
+            );
+            return box;
+        }));
+    }
+
     function clearInputState() {
+        if (hasAnswerBoxes()) {
+            els.input.disabled = true;
+            els.input.value = "";
+            for (const box of answerBoxes()) {
+                box.disabled = false;
+                box.value = "";
+            }
+            return;
+        }
         els.input.disabled = false;
         els.input.value = "";
     }
@@ -279,6 +390,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             `Progress and timing for ${info.label} are stored in this browser `
             + "(IndexedDB). Back up downloads a copy; reset archives the old log first.";
         document.body.dataset.mode = mode;
+        els.requireAllRow.hidden = !info.definitions;
         renderAccents(info.accents);
         renderModeMenu();
     }
@@ -373,6 +485,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
         els.hintWrap.hidden = true;
         els.hintButton.hidden = false;
         els.input.placeholder = defaultPlaceholder();
+        for (const box of answerBoxes()) box.placeholder = "Definition";
     }
 
     function renderHint(card) {
@@ -387,9 +500,11 @@ import { SchedulerConfig } from "./js/scheduler.js";
         const last = safeText(currentCard.hint.last);
         if (!first || !last) return;
         els.hintButton.hidden = true;
-        els.input.value = "";
-        els.input.placeholder = `${first} ... ${last}`;
-        els.input.focus();
+        const target = activeAnswerInput();
+        if (!target) return;
+        target.value = "";
+        target.placeholder = `${first} ... ${last}`;
+        target.focus();
     }
 
     // scrollWidth is never smaller than the element's own box, so measure the
@@ -443,6 +558,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
         cancelCardTiming();
         pendingNext = undefined;
         currentCard = card || null;
+        renderAnswerBoxes(card);
         if (!card) {
             els.question.textContent = "No words available.";
             fitQuestionText();
@@ -451,7 +567,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             els.question.classList.remove("is-strong");
             els.streakWrap.hidden = true;
             resetHint();
-            els.input.disabled = true;
+            setAnswerEnabled(false);
             setFeedback("error", "Could not find a card to practise.");
             return;
         }
@@ -471,7 +587,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
         els.skip.disabled = false;
         cardFocusTimer = window.setTimeout(() => {
             cardFocusTimer = null;
-            els.input.focus();
+            focusAnswer();
             beginCardTiming();
         }, 30);
     }
@@ -524,10 +640,24 @@ import { SchedulerConfig } from "./js/scheduler.js";
     async function submitAnswer() {
         if (busy || advanceTimer !== null) return;
         if (!currentCard) return;
-        const typed = els.input.value.trim();
-        if (!typed) {
-            els.input.focus();
-            return;
+        const multiCard = hasAnswerBoxes();
+        let typed;
+        if (multiCard) {
+            const boxes = answerBoxes();
+            const values = boxes.map((box) => box.value.trim());
+            const empty = values.findIndex((value) => !value);
+            if (empty !== -1) {
+                boxes[empty].focus();
+                setFeedback("typo", "Fill every definition box first.");
+                return;
+            }
+            typed = values;
+        } else {
+            typed = els.input.value.trim();
+            if (!typed) {
+                els.input.focus();
+                return;
+            }
         }
         const now = window.performance.now();
         if (cardShownAt && firstEnterAt === null) firstEnterAt = now;
@@ -535,7 +665,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             ? Math.max(0, firstEnterAt - cardShownAt) : null;
         const latTotal = cardShownAt ? Math.max(0, now - cardShownAt) : null;
         busy = true;
-        els.input.disabled = true;
+        setAnswerEnabled(false);
         try {
             const result = await bridgeCall(
                 "submit",
@@ -551,7 +681,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
             renderResult(result);
             if (result.outcome === "typo") {
                 busy = false;
-                els.input.disabled = false;
+                setAnswerEnabled(true);
                 setFeedback("typo", "Typo? Try again.");
                 els.input.focus();
                 els.input.setSelectionRange(
@@ -561,10 +691,16 @@ import { SchedulerConfig } from "./js/scheduler.js";
             }
             busy = false;
             pendingNext = result.next_card;
-            els.input.value = "";
-            els.input.disabled = true;
+            if (multiCard) {
+                for (const box of answerBoxes()) box.value = "";
+            } else {
+                els.input.value = "";
+            }
+            setAnswerEnabled(false);
             if (result.outcome === "right") {
                 setFeedback("correct", "Correct!");
+            } else if (Array.isArray(result.box_results)) {
+                renderBoxFeedback(result);
             } else {
                 const answer = result.display_answer ||
                     (result.correct_answers || []).join(", ") || "";
@@ -573,8 +709,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
             scheduleAdvance();
         } catch (error) {
             busy = false;
-            els.input.disabled = false;
-            els.input.focus();
+            setAnswerEnabled(true);
+            focusAnswer();
             setFeedback("error", error.message || String(error));
             showToast(error.message || String(error), true);
         }
@@ -588,7 +724,7 @@ import { SchedulerConfig } from "./js/scheduler.js";
         pendingNext = undefined;
         busy = true;
         els.modeSwitch.disabled = true;
-        els.input.disabled = true;
+        setAnswerEnabled(false);
         try {
             const result = await bridgeCall("set_mode", target);
             if (!result || result.ok === false) {
@@ -600,8 +736,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
             renderResult(result);
             showCard(result.card);
         } catch (error) {
-            els.input.disabled = false;
-            els.input.focus();
+            setAnswerEnabled(true);
+            focusAnswer();
             setFeedback("error", error.message || String(error));
             showToast(error.message || String(error), true);
         } finally {
@@ -634,7 +770,8 @@ import { SchedulerConfig } from "./js/scheduler.js";
     }
 
     function insertText(text) {
-        const input = els.input;
+        const input = activeAnswerInput();
+        if (!input || input.disabled) return;
         const start = input.selectionStart ?? input.value.length;
         const end = input.selectionEnd ?? input.value.length;
         input.setRangeText(text, start, end, "end");
@@ -649,6 +786,9 @@ import { SchedulerConfig } from "./js/scheduler.js";
             for (const [key, id] of Object.entries(configFields)) {
                 const value = result.config[key];
                 if (value !== undefined) $(id).value = value;
+            }
+            if (result.require_all !== undefined) {
+                els.requireAll.checked = Boolean(result.require_all);
             }
             const first = $(Object.values(configFields)[0]);
             if (first) first.focus();
@@ -718,6 +858,9 @@ import { SchedulerConfig } from "./js/scheduler.js";
             const raw = $(id).value.trim();
             if (raw === "") continue;
             values[key] = Number(raw);
+        }
+        if (modeInfo().definitions) {
+            values.require_all = els.requireAll.checked ? 1 : 0;
         }
         try {
             const result = await bridgeCall("set_config", values);
@@ -827,6 +970,33 @@ import { SchedulerConfig } from "./js/scheduler.js";
                 setFeedback(null, "");
             }
         });
+        els.boxes.addEventListener("keydown", (event) => {
+            if (event.key !== "Enter") return;
+            const box = event.target.closest(".answer-box");
+            if (!box) return;
+            event.preventDefault();
+            const boxes = answerBoxes();
+            const index = boxes.indexOf(box);
+            // Enter only submits from the last box; earlier boxes pass focus
+            // along so every definition gets entered first.
+            if (index !== -1 && index < boxes.length - 1) {
+                boxes[index + 1].focus();
+                return;
+            }
+            submitAnswer();
+        });
+        els.boxes.addEventListener("input", (event) => {
+            if (!event.target.classList.contains("answer-box")) return;
+            if (feedbackKind === "typo" || feedbackKind === "error") {
+                setFeedback(null, "");
+            }
+        });
+        els.boxes.addEventListener("focusin", (event) => {
+            const box = event.target.closest(".answer-box");
+            if (!box) return;
+            const index = answerBoxes().indexOf(box);
+            if (index !== -1) activeBoxIndex = index;
+        });
         els.skip.addEventListener("click", skipCard);
         els.hintButton.addEventListener("click", revealHint);
         els.modeSwitch.addEventListener("click", () => {
@@ -910,6 +1080,9 @@ import { SchedulerConfig } from "./js/scheduler.js";
                         mode: id,
                         promptKey: info.promptKey,
                         answerKey: info.answerKey,
+                        multi: loadRequireAll(
+                            id, Boolean(info.requireAll)
+                        ),
                     },
                 );
                 return [id, trainer];

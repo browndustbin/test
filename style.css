@@ -99,7 +99,7 @@ body {
     bottom: 10px;
     z-index: 6;
     appearance: none;
-    min-width: 104px;
+    min-width: 132px;
     height: 34px;
     padding: 0 14px;
     border: 1px solid #526767;
@@ -131,7 +131,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    min-width: 208px;
+    min-width: 232px;
     padding: 6px;
     border: 1px solid #526767;
     border-radius: 12px;
@@ -167,7 +167,7 @@ body {
 }
 
 .mode-option-label {
-    min-width: 62px;
+    min-width: 92px;
     font-weight: 700;
     letter-spacing: 0.4px;
 }
@@ -374,6 +374,30 @@ body {
 
 #classic-input:disabled { opacity: 1; }
 
+.answer-boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.answer-box {
+    width: 100%;
+    padding: 4px 10px;
+    border: 3px solid var(--focus);
+    border-radius: 15px;
+    background: var(--bg);
+    color: var(--ink);
+    caret-color: var(--ink);
+    font-family: Arial;
+    font-size: 22px;
+    font-weight: 400;
+    outline: none;
+    transition: border-color 80ms ease, background 80ms ease;
+}
+
+.answer-box::placeholder { color: var(--muted); }
+.answer-box:disabled { opacity: 1; }
+
 #typo-text {
     min-height: 26px;
     margin: 12px 0 2px;
@@ -390,6 +414,40 @@ body {
 #typo-text.feedback-wrong { color: var(--danger); }
 #typo-text .feedback-answer { color: var(--ink); }
 #typo-text .feedback-note { color: var(--muted); }
+
+#typo-text .feedback-boxes {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-left: 4px;
+    font-style: normal;
+}
+
+#typo-text .feedback-box {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+    max-width: 100%;
+    padding: 1px 8px;
+    border: 1px solid #526767;
+    border-radius: 7px;
+    color: var(--ink);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+#typo-text .feedback-box.right { border-color: #3f7a58; color: var(--good); }
+#typo-text .feedback-box.wrong { border-color: #7a3f3f; color: var(--danger); }
+#typo-text .feedback-mark { font-weight: 700; }
+
+#typo-text .feedback-expected {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 13px;
+    font-style: normal;
+}
 #typo-text.feedback-typo { color: var(--warn); }
 #typo-text.feedback-error { color: var(--danger); }
 #typo-text.feedback-clickable { cursor: pointer; }
@@ -535,6 +593,24 @@ body {
     font: inherit;
     font-size: 14px;
     outline: none;
+}
+
+.settings-grid .settings-toggle { grid-column: 1 / -1; }
+
+.settings-toggle .toggle-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #dfe9e9;
+    font-size: 14px;
+}
+
+.settings-grid .settings-toggle input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    accent-color: var(--teal-bright);
 }
 
 .settings-grid input:focus { border-color: var(--teal-bright); }

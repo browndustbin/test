@@ -119,11 +119,17 @@ configuration are not served.
   The last direction you picked is remembered the next time you open the site.
   Each direction has its own word deck, progress log and settings.
 - The accent buttons above the input follow the language being typed: German
-  umlauts for the German directions, French accents for FR → EN, and none for
+  umlauts for DE → EN and EN → DE, French accents for FR → EN, and none for
   Latin.
 - Read the German word and type its English definition. **Enter** submits.
   In EN → DE mode, read the English prompt and type the German word or phrase;
   every German translation stored for that prompt is accepted.
+- **Require all definitions** is a per-direction setting, off by default
+  except in **LA → EN**, where it starts on. When it is on, the card shows one
+  box per English definition; the boxes can be filled in any order, and a
+  definition cannot be reused unless the card lists it twice. **Enter** moves to
+  the next box and only submits from the last one, once every box is filled. A
+  wrong attempt marks each box green or red and lists the expected definitions.
 - **Right** shows green `Correct!` and moves on after a short pause. **Wrong**
   shows red `Wrong:` with the accepted definitions.
 - A **typo** is not logged. It gives one retry on the same card. A second typo
@@ -161,6 +167,7 @@ Nothing is sent anywhere. The site only loads its own static files.
 | Timing/skip sidecar | IndexedDB `vtp7` → `files` | `<mode>/progress.bin.tsc` |
 | Reset archives | IndexedDB `vtp7` → `backups` | `<mode>/progress-reset-...` |
 | Settings | localStorage | `vtp7:config:<mode>` |
+| Require all definitions | localStorage | `vtp7:require-all:<mode>` |
 | Last direction used | localStorage | `vtp7:mode` |
 
 - Progress is per browser and per origin. Clearing site data, using private

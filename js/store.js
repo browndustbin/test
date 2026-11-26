@@ -29,6 +29,7 @@ const DB_VERSION = 1;
 const FILE_STORE = "files";
 const BACKUP_STORE = "backups";
 const CONFIG_PREFIX = "vtp7:config:";
+const REQUIRE_ALL_PREFIX = "vtp7:require-all:";
 
 export class StoreError extends Error {
     constructor(message) {
@@ -537,6 +538,30 @@ export function saveConfig(mode, values, storage = null) {
         const target = storage || globalThis.localStorage;
         if (!target) throw new Error("localStorage is unavailable");
         target.setItem(`${CONFIG_PREFIX}${mode}`, JSON.stringify(values));
+    } catch (error) {
+        throw new StoreError(`Could not save settings: ${error.message}`);
+    }
+}
+
+// Every practice direction decides separately whether all English definitions
+// are required.  Latin turns this on unless the user changes it.
+export function loadRequireAll(mode, fallback = false, storage = null) {
+    try {
+        const target = storage || globalThis.localStorage;
+        if (!target) return Boolean(fallback);
+        const raw = target.getItem(`${REQUIRE_ALL_PREFIX}${mode}`);
+        if (raw === null) return Boolean(fallback);
+        return raw === "1" || raw === "true";
+    } catch {
+        return Boolean(fallback);
+    }
+}
+
+export function saveRequireAll(mode, enabled, storage = null) {
+    try {
+        const target = storage || globalThis.localStorage;
+        if (!target) throw new Error("localStorage is unavailable");
+        target.setItem(`${REQUIRE_ALL_PREFIX}${mode}`, enabled ? "1" : "0");
     } catch (error) {
         throw new StoreError(`Could not save settings: ${error.message}`);
     }

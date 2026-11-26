@@ -18,6 +18,7 @@ import {
     encodeSkip,
     encodeTiming,
     saveConfig,
+    saveRequireAll,
 } from "./store.js";
 
 export const FLAG_HIDDEN = 1 << 1;
@@ -97,6 +98,48 @@ export function resolveConfig(mode, config) {
     return config.seed === 0n ? config.withSeed(defaultSeed(mode)) : config;
 }
 
+// Pair every typed box with a different definition.  Order does not matter,
+// and a definition can be used once per box, so a card that repeats a
+// definition can be answered with that word twice.  Only exact (normalized)
+// matches count here; one typo in a five-box card would otherwise make the
+// remaining matches ambiguous.
+export function matchDefinitions(typedList, answers) {
+    const typed = Array.from(typedList || [], String);
+    const definitions = Array.from(answers || [], String);
+    const edges = typed.map((text) => {
+        const matches = [];
+        definitions.forEach((definition, index) => {
+            if (check(text, [definition]).outcome === "right") {
+                matches.push(index);
+            }
+        });
+        return matches;
+    });
+
+    // Kuhn's algorithm: each definition has at most one box.
+    const owner = new Array(definitions.length).fill(-1);
+    const assign = (box, seen) => {
+        for (const definition of edges[box]) {
+            if (seen.has(definition)) continue;
+            seen.add(definition);
+            const holder = owner[definition];
+            if (holder === -1 || assign(holder, seen)) {
+                owner[definition] = box;
+                return true;
+            }
+        }
+        return false;
+    };
+    for (let box = 0; box < typed.length; box += 1) {
+        assign(box, new Set());
+    }
+    const matched = new Set(owner.filter((box) => box !== -1));
+    return typed.map((text, index) => ({
+        text,
+        right: matched.has(index),
+    }));
+}
+
 export class Trainer {
     constructor(words, store, config, clock, options = {}) {
         this.words = Array.from(words);
@@ -107,6 +150,8 @@ export class Trainer {
         this.mode = options.mode || "de_en";
         this.promptKey = options.promptKey || "de";
         this.answerKey = options.answerKey || "en";
+        // All-definitions mode asks for one box per definition on every card.
+        this.multi = Boolean(options.multi);
         this.records = [];
         this.sidecar = emptySidecar();
         this.answerLengths = new Map();
@@ -172,7 +217,21 @@ export class Trainer {
         const lengths = this._answers(wordId)
             .map((answer) => Trainer.cleanedAnswer(answer).length)
             .filter((length) => length > 0);
-        return lengths.length ? Math.min(...lengths) : 1;
+        if (!lengths.length) return 1;
+        // Typing every definition takes longer than typing one answer.
+        return this.multi
+            ? lengths.reduce((sum, length) => sum + length, 0)
+            : Math.min(...lengths);
+    }
+
+    setMulti(enabled) {
+        const next = Boolean(enabled);
+        if (next === this.multi) return;
+        this.multi = next;
+        // The engine keeps this map by reference, so update it in place.
+        for (const wordId of this.byId.keys()) {
+            this.answerLengths.set(wordId, this._answerLength(wordId));
+        }
     }
 
     _promptGroups() {
@@ -215,6 +274,7 @@ export class Trainer {
             id: Number(word.id),
             prompt: String(word[this.promptKey]),
         };
+        if (this.multi) card.box_count = this._answers(wordId).length;
         if (state.state === UNSEEN) {
             card.is_new = true;
         } else if (SchedulerEngine.isFirstTry(state)) {
@@ -309,7 +369,31 @@ export class Trainer {
         const word = this.byId.get(wordId);
         if (!word) return { ok: false, error: "Unknown word id." };
         const answers = this._answers(wordId);
-        const result = check(String(typed), answers);
+        let result;
+        let boxResults = null;
+        if (this.multi) {
+            const boxes = Array.isArray(typed)
+                ? typed.map((value) => String(value))
+                : null;
+            if (
+                !boxes
+                || boxes.length !== answers.length
+                || boxes.some((value) => !value.trim())
+            ) {
+                return {
+                    ok: false,
+                    error: "Every definition needs its own filled box.",
+                };
+            }
+            boxResults = matchDefinitions(boxes, answers);
+            result = {
+                outcome: boxResults.every((box) => box.right)
+                    ? "right"
+                    : "wrong",
+            };
+        } else {
+            result = check(String(typed), answers);
+        }
         let outcome = result.outcome;
 
         // The first typo is not logged and gets one retry.  A second typo on
@@ -325,6 +409,7 @@ export class Trainer {
                 outcome: "typo",
                 correct_answers: null,
                 display_answer: null,
+                box_results: null,
                 card: this._card(wordId),
                 next_card: this._card(wordId),
                 stats,
@@ -386,6 +471,7 @@ export class Trainer {
             outcome,
             correct_answers: answers,
             display_answer: this._displayAnswer(wordId),
+            box_results: boxResults,
             card: this._card(wordId),
             next_card: this._nextCard(),
             stats,
@@ -508,7 +594,11 @@ export class Trainer {
     }
 
     getConfig() {
-        return { ok: true, config: this.config.toDict() };
+        return {
+            ok: true,
+            config: this.config.toDict(),
+            require_all: this.multi,
+        };
     }
 
     setConfig(values) {
@@ -524,9 +614,22 @@ export class Trainer {
         } catch (error) {
             return { ok: false, error: String(error.message || error) };
         }
+        if (values && values.require_all !== undefined) {
+            const requireAll = Boolean(Number(values.require_all));
+            try {
+                saveRequireAll(this.mode, requireAll);
+            } catch (error) {
+                return { ok: false, error: String(error.message || error) };
+            }
+            this.setMulti(requireAll);
+        }
         this.config = config;
         this.engine.setConfig(config);
-        return { ok: true, config: config.toDict() };
+        return {
+            ok: true,
+            config: config.toDict(),
+            require_all: this.multi,
+        };
     }
 }
 
