@@ -39,25 +39,63 @@ npm test
 
 The tests need no dependencies.
 
-## Host it on GitHub Pages
+## Host it on GitHub Pages (first time)
 
-1. Create an empty repository on GitHub.
-2. From this folder:
+This folder is already a git repository with one commit. You need a GitHub
+account and Git for Windows.
 
-   ```bash
-   git remote add origin https://github.com/USER/REPO.git
-   git push -u origin main
-   ```
+1. **Verify your email address** if GitHub asks. New accounts must confirm it
+   before some features work.
+2. **Create the repository.** Sign in at <https://github.com>, click the **+**
+   in the top-right corner and choose **New repository**. Pick a name such as
+   `vtp7`, choose **Public** (free GitHub Pages needs a public repository),
+   leave **Add a README file**, **.gitignore** and **license** unchecked, and
+   click **Create repository**.
+3. **Turn on Pages once.** In the new repository open **Settings → Pages**.
+   Under **Build and deployment**, set **Source** to **GitHub Actions**.
+   (This one-time toggle cannot be done by the workflow's automatic token.)
+4. **Deploy from this folder.** Double-click **`start.bat`**.
+   - It opens <https://github.com/new> if no `origin` remote exists and asks
+     you to paste the repository URL. Use the URL from step 2, for example
+     `https://github.com/YOUR-USERNAME/vtp7.git`.
+   - The first run asks for your name and GitHub email, saves them for this
+     repository, and remembers them afterwards.
+   - It runs the tests (when Node is installed), commits any changes and
+     pushes the current branch.
+   - A browser window opens so you can sign in to GitHub. Approve it. This is
+     Git Credential Manager, which comes with Git for Windows.
+5. **Watch the deploy.** Open the repository's **Actions** tab. The
+   **Deploy vtp7 to GitHub Pages** run should go green in a minute or two.
+   Then open `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
+6. **Later deploys:** double-click `start.bat` again. It commits and pushes;
+   Actions redeploys automatically.
 
-3. In the repository, open **Settings → Pages** and set **Source** to
-   **GitHub Actions**. The included workflow deploys on every push to `main`.
-4. Open the **Actions** tab and wait for the deploy job, then use the Pages URL
-   from the job or from **Settings → Pages**.
-
-After the first push, **`start.bat`** is the deploy helper. It runs the tests
-(when Node is installed), commits any changes and pushes the current branch.
 GitHub Pages itself is always hosted, so there is no local process to stop and
 no `stop.bat`.
+
+### If the first deploy fails
+
+- **"Get Pages site failed" / "Pages is not enabled"** — do step 3, then open
+  **Actions → Deploy vtp7 to GitHub Pages → Re-run all jobs**.
+- **Push rejected because the remote has work** — the new repository was
+  created with a README or license. Either create a new empty repository, or
+  run `git pull --rebase origin main` and then `start.bat` again.
+- **Git asks for a password in the terminal** — GitHub no longer accepts
+  account passwords. Create a personal access token at **GitHub → Settings →
+  Developer settings → Personal access tokens → Tokens (classic)**, tick
+  **repo**, and paste the token as the password. Or use Git Credential Manager
+  and sign in through the browser window.
+
+### Manual alternative
+
+If you prefer a terminal to `start.bat`:
+
+```bash
+git config user.name "Your Name"
+git config user.email "the-email-on-your-github-account"
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
+git push -u origin main
+```
 
 The workflow stages only the site files (`index.html`, `style.css`, `app.js`,
 `js/`, `fonts/`, `data/` and `icon.ico`) before publishing, so tests and
