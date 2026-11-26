@@ -31,7 +31,7 @@ python -m http.server 8000
 Then open <http://localhost:8000>. Any static file server works, for example
 `npx serve`.
 
-Run the JavaScript test suite with Node 20+:
+Run the JavaScript test suite with Node 22 or newer:
 
 ```bash
 npm test

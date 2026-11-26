@@ -739,8 +739,13 @@ export class SchedulerEngine {
 
     _volume() {
         if (!this.answerTs.length) return this.config.lambda0;
-        const first = Math.min(...this.answerTs);
-        const last = Math.max(...this.answerTs);
+        let first = this.answerTs[0];
+        let last = first;
+        for (let index = 1; index < this.answerTs.length; index += 1) {
+            const ts = this.answerTs[index];
+            if (ts < first) first = ts;
+            if (ts > last) last = ts;
+        }
         const days = Math.min(
             28, Math.max(1, Math.floor((last - first) / MINUTES_PER_DAY) + 1)
         );
