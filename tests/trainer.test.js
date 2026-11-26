@@ -12,6 +12,7 @@ import {
     SIDECAR_HEADER_SIZE,
     decodeRecords,
     encodeRecord,
+    encodeSkip,
     encodeTiming,
     loadConfig,
     sidecarHeader,
@@ -235,6 +236,9 @@ test("a sync snapshot carries records, config and require-all", async () => {
     assert.equal(snapshot.mode, "de_en");
     assert.equal(snapshot.records.length, 1);
     assert.equal(snapshot.records[0].wordId, card.id);
+    assert.deepEqual(snapshot.wordIds, WORDS.map((word) => word.id));
+    assert.equal(snapshot.sidecar.timings.length, 1);
+    assert.equal(snapshot.sidecar.timings[0].ordinal, 0);
     assert.equal(snapshot.config.s_new, 7);
     assert.equal(typeof snapshot.config.seed, "string");
     assert.equal(snapshot.require_all, false);
@@ -261,6 +265,32 @@ test("synced progress replaces the log and applies remote settings", async () =>
     assert.equal(trainer.config.s_new, 9);
     assert.equal(trainer.multi, true);
     assert.equal(result.card.box_count, 1);
+});
+
+test("synced progress restores timing and skip data", async () => {
+    const store = new MemoryStore("de_en");
+    const trainer = await makeTrainer(store);
+    const progress = encodeRecord(100, 0, true);
+    const sidecar = new Uint8Array(
+        SIDECAR_HEADER_SIZE + SIDECAR_RECORD_SIZE * 2
+    );
+    sidecar.set(sidecarHeader(100), 0);
+    sidecar.set(
+        encodeTiming(0, { ts: 100, wordId: 0, right: true }, 500, 700),
+        SIDECAR_HEADER_SIZE,
+    );
+    sidecar.set(
+        encodeSkip(1, 1, 101, 200),
+        SIDECAR_HEADER_SIZE + SIDECAR_RECORD_SIZE,
+    );
+
+    const result = await trainer.applySyncedProgress(progress, null, sidecar);
+    assert.equal(result.ok, true);
+    assert.equal(trainer.sidecar.timings.size, 1);
+    assert.equal(trainer.sidecar.timings.get(0).latTotalMs, 700);
+    assert.equal(trainer.sidecar.skips.length, 1);
+    assert.equal(trainer.sidecar.skips[0].wordId, 1);
+    assert.deepEqual(store.sidecar, sidecar);
 });
 
 test("a synced log from another deck is rejected", async () => {
@@ -312,6 +342,32 @@ test("an imported timing sidecar is decoded", async () => {
     assert.equal(result.ok, true);
     assert.equal(trainer.sidecar.timings.size, 1);
     assert.equal(trainer.sidecar.timings.get(0).latTotalMs, 700);
+});
+
+test("an old config.json restores scheduler settings and seed", async () => {
+    const store = new MemoryStore("de_en");
+    const trainer = await makeTrainer(store);
+    const progress = encodeRecord(100, 0, true);
+    const configText = '{"seed": 10520999845909989376, "g_wrong": 8, '
+        + '"g_step1": 35, "k_strong": 3, "l_max": 6, "retention": 850, '
+        + '"s_new": 20}';
+    storage.delete("vtp7:config:de_en");
+    storage.delete("vtp7:require-all:de_en");
+
+    const result = await trainer.importBackup(progress, null, configText);
+    assert.equal(result.ok, true);
+    assert.equal(result.config_imported, true);
+    assert.equal(trainer.config.seed.toString(), "10520999845909989376");
+    assert.equal(trainer.config.g_wrong, 8);
+    assert.equal(trainer.config.k_strong, 3);
+    assert.equal(trainer.config.l_max, 6);
+    const saved = loadConfig("de_en", SchedulerConfig);
+    assert.equal(saved.seed.toString(), "10520999845909989376");
+    assert.equal(saved.k_strong, 3);
+    assert.equal(saved.l_max, 6);
+
+    storage.delete("vtp7:config:de_en");
+    storage.delete("vtp7:require-all:de_en");
 });
 
 test("an import from another deck is rejected without touching progress", async () => {

@@ -4,7 +4,15 @@
  * synthetic email and password, so there is no mailbox and no password field.
  * Only the publishable key lives here; row-level security protects the data.
  */
-import { RECORD_SIZE, decodeRecords, encodeRecord } from "./store.js";
+import {
+    RECORD_SIZE,
+    decodeRecords,
+    decodeSidecar,
+    encodeRecord,
+    encodeSkip,
+    encodeTiming,
+    sidecarHeader,
+} from "./store.js";
 
 const SUPABASE_URL = "https://ydigowofiofjfzazeczf.supabase.co";
 const SUPABASE_KEY = "sb_publishable_6VwO1wzaOOhFfGrXEQdcYw_wj9gbXok";
@@ -270,6 +278,16 @@ async function rest(path, options = {}) {
                 { status: response.status, code }
             );
         }
+        if (
+            code === "42703"
+            || /column .*sidecar.*does not exist/i.test(message)
+        ) {
+            throw new SyncError(
+                "The sync table needs updating. Run the latest supabase.sql "
+                + "in the Supabase SQL editor to add the timing/skip column.",
+                { status: response.status, code }
+            );
+        }
         if (response.status === 401) {
             localRemove(SESSION_KEY);
             throw new SyncError("Your sync session expired. Sign in again.");
@@ -372,6 +390,289 @@ function base64ToBytes(text) {
     return bytes;
 }
 
+function numberOf(value) {
+    const number = Number(value);
+    return Number.isFinite(number) ? number : 0;
+}
+
+function timingValue(value) {
+    return Math.max(0, Math.trunc(numberOf(value)));
+}
+
+function emptySidecarEvents() {
+    return { timings: [], skips: [] };
+}
+
+function deckWordIds(snapshot, records) {
+    if (
+        Array.isArray(snapshot && snapshot.wordIds)
+        && snapshot.wordIds.length
+    ) {
+        return snapshot.wordIds.map((wordId) => Math.trunc(numberOf(wordId)));
+    }
+    return [...new Set(records.map((record) => record.wordId))];
+}
+
+function localSidecar(snapshot) {
+    const source = (snapshot && snapshot.sidecar) || {};
+    return {
+        timings: Array.isArray(source.timings)
+            ? source.timings.map((timing) => ({
+                ordinal: Math.trunc(numberOf(timing.ordinal)),
+                wordId: Math.trunc(numberOf(timing.wordId)),
+                latFirstMs: timingValue(timing.latFirstMs),
+                latTotalMs: timingValue(timing.latTotalMs),
+                flags: Math.trunc(numberOf(timing.flags)),
+            }))
+            : [],
+        skips: Array.isArray(source.skips)
+            ? source.skips.map((skip) => ({
+                ordinal: Math.trunc(numberOf(skip.ordinal)),
+                wordId: Math.trunc(numberOf(skip.wordId)),
+                ts: Math.trunc(numberOf(skip.ts)),
+                latFirstMs: timingValue(skip.latFirstMs),
+                latTotalMs: timingValue(skip.latTotalMs),
+                flags: Math.trunc(numberOf(skip.flags)),
+            }))
+            : [],
+    };
+}
+
+function remoteSidecar(raw, records, wordIds) {
+    if (!raw || !raw.length) return emptySidecarEvents();
+    const decoded = decodeSidecar(raw, records, wordIds);
+    if (decoded.stale) return emptySidecarEvents();
+    return {
+        timings: [...decoded.timings.values()],
+        skips: decoded.skips,
+    };
+}
+
+function timingBuckets(records, timings) {
+    const anchors = new Map();
+    const occurrences = new Map();
+    records.forEach((record, ordinal) => {
+        const key = recordKey(record);
+        const occurrence = occurrences.get(key) || 0;
+        occurrences.set(key, occurrence + 1);
+        anchors.set(ordinal, { key, occurrence });
+    });
+    const buckets = new Map();
+    for (const timing of timings || []) {
+        const ordinal = Math.trunc(numberOf(timing.ordinal));
+        if (ordinal < 0 || ordinal >= records.length) continue;
+        const anchor = anchors.get(ordinal);
+        if (!anchor) continue;
+        if (Math.trunc(numberOf(timing.wordId))
+            !== Number(records[ordinal].wordId)) {
+            continue;
+        }
+        let byOccurrence = buckets.get(anchor.key);
+        if (!byOccurrence) {
+            byOccurrence = new Map();
+            buckets.set(anchor.key, byOccurrence);
+        }
+        if (byOccurrence.has(anchor.occurrence)) continue;
+        byOccurrence.set(anchor.occurrence, {
+            latFirstMs: timingValue(timing.latFirstMs),
+            latTotalMs: timingValue(timing.latTotalMs),
+            flags: Math.trunc(numberOf(timing.flags)),
+        });
+    }
+    return buckets;
+}
+
+// Two devices can have a timing for the same answer.  The larger total is
+// chosen every time, so both devices converge on the same sidecar instead of
+// each preferring its own copy.
+function pickTiming(remoteTiming, localTiming) {
+    if (!remoteTiming) return localTiming;
+    if (!localTiming) return remoteTiming;
+    const remoteRank = [
+        remoteTiming.latTotalMs,
+        remoteTiming.latFirstMs,
+        remoteTiming.flags,
+    ];
+    const localRank = [
+        localTiming.latTotalMs,
+        localTiming.latFirstMs,
+        localTiming.flags,
+    ];
+    for (let index = 0; index < remoteRank.length; index += 1) {
+        if (remoteRank[index] !== localRank[index]) {
+            return remoteRank[index] > localRank[index]
+                ? remoteTiming : localTiming;
+        }
+    }
+    return remoteTiming;
+}
+
+function mergeTimings(
+    mergedRecords, remoteRecords, localRecords, remoteTimings, localTimings,
+) {
+    const remoteBuckets = timingBuckets(remoteRecords, remoteTimings);
+    const localBuckets = timingBuckets(localRecords, localTimings);
+    const merged = [];
+    const occurrences = new Map();
+    mergedRecords.forEach((record, ordinal) => {
+        const key = recordKey(record);
+        const occurrence = occurrences.get(key) || 0;
+        occurrences.set(key, occurrence + 1);
+        const remote = remoteBuckets.get(key);
+        const local = localBuckets.get(key);
+        const timing = pickTiming(
+            remote && remote.get(occurrence),
+            local && local.get(occurrence),
+        );
+        if (timing) {
+            merged.push({
+                ordinal,
+                wordId: record.wordId,
+                latFirstMs: timing.latFirstMs,
+                latTotalMs: timing.latTotalMs,
+                flags: timing.flags,
+            });
+        }
+    });
+    return merged;
+}
+
+function skipKey(skip) {
+    return [
+        Math.trunc(numberOf(skip.ts)),
+        Math.trunc(numberOf(skip.wordId)),
+        timingValue(skip.latFirstMs),
+        timingValue(skip.latTotalMs),
+        Math.trunc(numberOf(skip.flags)),
+    ].join("|");
+}
+
+function countSkips(skips) {
+    const counts = new Map();
+    for (const skip of skips || []) {
+        const key = skipKey(skip);
+        counts.set(key, (counts.get(key) || 0) + 1);
+    }
+    return counts;
+}
+
+// Skips are re-anchored to the merged answer log by timestamp.  The original
+// ordinal cannot survive a merge, but the skip timestamp remains valid.
+function mergeSkips(mergedRecords, remoteSkips, localSkips) {
+    const remoteCounts = countSkips(remoteSkips);
+    const localCounts = countSkips(localSkips);
+    const representatives = new Map();
+    for (const skip of [...(remoteSkips || []), ...(localSkips || [])]) {
+        const key = skipKey(skip);
+        if (!representatives.has(key)) {
+            representatives.set(key, {
+                wordId: Math.trunc(numberOf(skip.wordId)),
+                ts: Math.trunc(numberOf(skip.ts)),
+                latFirstMs: timingValue(skip.latFirstMs),
+                latTotalMs: timingValue(skip.latTotalMs),
+                flags: Math.trunc(numberOf(skip.flags)),
+            });
+        }
+    }
+    const events = [];
+    for (const [key, skip] of representatives) {
+        const count = Math.max(
+            remoteCounts.get(key) || 0,
+            localCounts.get(key) || 0,
+        );
+        const ordinal = mergedRecords.filter(
+            (record) => Number(record.ts) < skip.ts
+        ).length;
+        for (let index = 0; index < count; index += 1) {
+            events.push({ ...skip, ordinal });
+        }
+    }
+    events.sort((left, right) => (
+        left.ts - right.ts
+        || left.wordId - right.wordId
+        || left.latFirstMs - right.latFirstMs
+        || left.latTotalMs - right.latTotalMs
+        || left.flags - right.flags
+    ));
+    return events;
+}
+
+function mergeSidecarEvents(
+    mergedRecords, remoteRecords, localRecords, remoteEvents, localEvents,
+) {
+    return {
+        timings: mergeTimings(
+            mergedRecords,
+            remoteRecords,
+            localRecords,
+            remoteEvents.timings,
+            localEvents.timings,
+        ),
+        skips: mergeSkips(
+            mergedRecords,
+            remoteEvents.skips,
+            localEvents.skips,
+        ),
+    };
+}
+
+function encodeSidecar(records, events) {
+    const timings = [...((events && events.timings) || [])].sort(
+        (left, right) => numberOf(left.ordinal) - numberOf(right.ordinal)
+    );
+    const timingParts = [];
+    for (const timing of timings) {
+        const ordinal = Math.trunc(numberOf(timing.ordinal));
+        if (ordinal < 0 || ordinal >= records.length) continue;
+        const record = records[ordinal];
+        if (Math.trunc(numberOf(timing.wordId))
+            !== Number(record.wordId)) {
+            continue;
+        }
+        timingParts.push(encodeTiming(
+            ordinal,
+            record,
+            timingValue(timing.latFirstMs),
+            timingValue(timing.latTotalMs),
+            Math.trunc(numberOf(timing.flags)),
+        ));
+    }
+    const skipParts = [];
+    for (const skip of (events && events.skips) || []) {
+        const ordinal = Math.max(0, Math.min(
+            records.length,
+            Math.trunc(numberOf(skip.ordinal)),
+        ));
+        skipParts.push(encodeSkip(
+            ordinal,
+            Math.trunc(numberOf(skip.wordId)),
+            Math.trunc(numberOf(skip.ts)),
+            timingValue(skip.latFirstMs),
+            Math.trunc(numberOf(skip.flags)),
+        ));
+    }
+    if (!timingParts.length && !skipParts.length) {
+        return new Uint8Array(0);
+    }
+    const skips = (events && events.skips) || [];
+    const creationMinute = records.length
+        ? Number(records[0].ts)
+        : (skips.length
+            ? Math.min(...skips.map(
+                (skip) => Math.trunc(numberOf(skip.ts))
+            ))
+            : 0);
+    const parts = [sidecarHeader(creationMinute), ...timingParts, ...skipParts];
+    const length = parts.reduce((sum, part) => sum + part.length, 0);
+    const bytes = new Uint8Array(length);
+    let offset = 0;
+    for (const part of parts) {
+        bytes.set(part, offset);
+        offset += part.length;
+    }
+    return bytes;
+}
+
 function compact(value) {
     if (Array.isArray(value)) return value.map(compact);
     if (value && typeof value === "object") {
@@ -407,7 +708,7 @@ function remoteSettings(row) {
 
 async function fetchRemote(mode) {
     const rows = await rest(
-        `/${TABLE}?select=mode,progress,settings,updated_at`
+        `/${TABLE}?select=mode,progress,sidecar,settings,updated_at`
         + `&mode=eq.${encodeURIComponent(mode)}`
     );
     return Array.isArray(rows) && rows.length ? rows[0] : null;
@@ -515,11 +816,21 @@ export async function syncMode(snapshot, options = {}) {
     const settingsMode = options.settings || "remote";
     const mode = snapshot.mode;
     const localRecords = Array.from(snapshot.records || []);
+    const wordIds = deckWordIds(snapshot, localRecords);
     const remote = await fetchRemote(mode);
     const remoteRecords = decodeRecords(
         base64ToBytes(remote && remote.progress)
     );
+    const remoteEvents = remoteSidecar(
+        base64ToBytes(remote && remote.sidecar),
+        remoteRecords,
+        wordIds,
+    );
+    const localEvents = localSidecar(snapshot);
     const localB64 = bytesToBase64(encodeRecords(localRecords));
+    const localSidecarB64 = bytesToBase64(
+        encodeSidecar(localRecords, localEvents)
+    );
     const local = localSettings(snapshot);
     const remoteSaved = remoteSettings(remote);
     const chosenSettings = force || settingsMode === "local" || !remoteSaved
@@ -529,11 +840,26 @@ export async function syncMode(snapshot, options = {}) {
         ? localRecords
         : mergeRecords(remoteRecords, localRecords);
     const mergedB64 = bytesToBase64(encodeRecords(mergedRecords));
+    const sidecarEvents = force
+        ? localEvents
+        : mergeSidecarEvents(
+            mergedRecords,
+            remoteRecords,
+            localRecords,
+            remoteEvents,
+            localEvents,
+        );
+    const mergedSidecarBytes = encodeSidecar(mergedRecords, sidecarEvents);
+    const mergedSidecarB64 = bytesToBase64(mergedSidecarBytes);
     const remoteOnly = hasRemoteOnly(remoteRecords, localRecords);
     const progressChanged = mergedB64 !== ((remote && remote.progress) || "");
+    const sidecarChanged = mergedSidecarB64 !== (
+        (remote && remote.sidecar) || ""
+    );
     const settingsChanged = settingsMode !== "keep"
         && !settingsEqual(chosenSettings, remoteSaved);
     const changed = mergedB64 !== localB64
+        || mergedSidecarB64 !== localSidecarB64
         || !settingsEqual(chosenSettings, local);
 
     if (!apply && remoteOnly) {
@@ -543,6 +869,7 @@ export async function syncMode(snapshot, options = {}) {
             pushed: false,
             changed: true,
             progress: null,
+            sidecar: null,
             settings: null,
         };
     }
@@ -550,9 +877,13 @@ export async function syncMode(snapshot, options = {}) {
     const shouldPush = force
         || !remote
         || progressChanged
+        || sidecarChanged
         || (settingsMode !== "keep" && settingsChanged);
     if (shouldPush) {
-        const row = { progress: mergedB64 };
+        const row = {
+            progress: mergedB64,
+            sidecar: mergedSidecarB64,
+        };
         if (settingsMode !== "keep" || !remote) row.settings = chosenSettings;
         await updateRemote(mode, row);
         markSynced();
@@ -565,6 +896,7 @@ export async function syncMode(snapshot, options = {}) {
             pushed: shouldPush,
             changed,
             progress: null,
+            sidecar: null,
             settings: null,
         };
     }
@@ -575,6 +907,7 @@ export async function syncMode(snapshot, options = {}) {
         pushed: shouldPush,
         changed,
         progress: encodeRecords(mergedRecords),
+        sidecar: mergedSidecarBytes,
         settings: chosenSettings,
         remoteHadData: Boolean(remote),
     };
@@ -586,6 +919,7 @@ export async function syncMode(snapshot, options = {}) {
 export async function pushProgress(snapshot) {
     const mode = snapshot.mode;
     const localRecords = Array.from(snapshot.records || []);
+    const wordIds = deckWordIds(snapshot, localRecords);
     const remote = await fetchRemote(mode);
     const remoteRecords = decodeRecords(
         base64ToBytes(remote && remote.progress)
@@ -593,8 +927,25 @@ export async function pushProgress(snapshot) {
     if (remote && hasRemoteOnly(remoteRecords, localRecords)) {
         return { ok: true, needsPull: true, pushed: false };
     }
+    const remoteEvents = remoteSidecar(
+        base64ToBytes(remote && remote.sidecar),
+        remoteRecords,
+        wordIds,
+    );
+    const localEvents = localSidecar(snapshot);
+    const mergedEvents = remote
+        ? mergeSidecarEvents(
+            localRecords,
+            remoteRecords,
+            localRecords,
+            remoteEvents,
+            localEvents,
+        )
+        : localEvents;
+    const sidecar = encodeSidecar(localRecords, mergedEvents);
     const row = {
         progress: bytesToBase64(encodeRecords(localRecords)),
+        sidecar: bytesToBase64(sidecar),
     };
     if (!remote) row.settings = localSettings(snapshot);
     await updateRemote(mode, row);
@@ -607,7 +958,11 @@ export async function pushSettings(snapshot) {
     const remote = await fetchRemote(snapshot.mode);
     const row = { settings: localSettings(snapshot) };
     if (!remote) {
-        row.progress = bytesToBase64(encodeRecords(snapshot.records || []));
+        const records = Array.from(snapshot.records || []);
+        row.progress = bytesToBase64(encodeRecords(records));
+        row.sidecar = bytesToBase64(
+            encodeSidecar(records, localSidecar(snapshot))
+        );
     }
     await updateRemote(snapshot.mode, row);
     markSynced();
@@ -617,8 +972,11 @@ export async function pushSettings(snapshot) {
 // Reset and import are explicit replacements of the local log, so they also
 // replace the remote copy while signed in.
 export async function forcePush(snapshot) {
+    const records = Array.from(snapshot.records || []);
+    const sidecar = encodeSidecar(records, localSidecar(snapshot));
     await updateRemote(snapshot.mode, {
-        progress: bytesToBase64(encodeRecords(snapshot.records || [])),
+        progress: bytesToBase64(encodeRecords(records)),
+        sidecar: bytesToBase64(sidecar),
         settings: localSettings(snapshot),
     });
     markSynced();

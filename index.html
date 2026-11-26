@@ -153,9 +153,9 @@
                 <button type="button" class="ghost-button" id="import-button">Import backup</button>
                 <button type="button" class="ghost-button danger" id="reset-button">Reset progress</button>
                 <input type="file" id="import-input"
-                       accept=".bin,.tsc,application/octet-stream" multiple hidden>
+                       accept=".bin,.tsc,.json,application/json,application/octet-stream" multiple hidden>
             </div>
-            <p class="panel-note" id="data-hint">Progress and timing for DE → EN are stored in this browser (IndexedDB). Back up downloads a copy, import restores one here, and reset archives the old log in this browser first.</p>
+            <p class="panel-note" id="data-hint">Progress and timing for DE → EN are stored in this browser (IndexedDB). Back up downloads a copy, import restores the .bin log, optional .tsc timing file and old config.json here, and reset archives the old log in this browser first.</p>
         </section>
     </div>
 

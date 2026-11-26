@@ -149,8 +149,10 @@ configuration are not served.
   streak and shows the first and last letter of the primary answer.
 - **Settings** exposes target retention, strong streak, wrong/learning return
   gaps, the learning limit, new-card spacing, the daily-answer prior and the
-  require-all choice. Every direction keeps its own values, saved under
-  `vtp7:config:<mode>`; require-all is saved under `vtp7:require-all:<mode>`.
+  require-all choice. The defaults are a 3-answer strong streak, a 6-card
+  learning limit and an 8-card wrong-answer return gap. Every direction keeps
+  its own values, saved under `vtp7:config:<mode>`; require-all is saved under
+  `vtp7:require-all:<mode>`.
 - **Theme** (the ◐ button next to Settings) switches between Classic (the
   original VTP6 palette), Midnight, Paper and Forest. The palettes are CSS and
   the choice lives in the URL hash; it survives reloads and works with
@@ -158,13 +160,16 @@ configuration are not served.
 - **Settings → Debug: next 100** shows the next 100 cards without changing the
   order. **Back up progress** downloads the active direction's binary log and
   timing sidecar. **Import backup** restores a downloaded `.bin` (with an
-  optional `.tsc`) or an old desktop `progress.bin` / `progress.bin.tsc` pair
-  into the current direction; switch direction first if the backup belongs to
-  another deck. Import validates the word ids, archives the existing log as
-  `progress-import-...`, then rebuilds the order. Scheduler settings and the
-  current seed are not part of the backup. **Reset progress** asks for a second
-  click, archives the old log inside IndexedDB, then starts a fresh order. When
-  signed in, import and reset also replace the remote log for that direction.
+  optional `.tsc`) or an old desktop `progress.bin` / `progress.bin.tsc` /
+  `config.json` set into the current direction; switch direction first if the
+  backup belongs to another deck. For old desktop data, also select its `config.json`; that
+  restores the scheduler settings and seed, which is what puts the imported
+  words back in their original order and preserves the learning state. Import
+  validates the word ids, archives the existing log as
+  `progress-import-...`, then rebuilds the order. **Reset progress** asks for a
+  second click, archives the old log inside IndexedDB, then starts a fresh
+  order. When signed in, import and reset also replace the remote log for that
+  direction.
 - **Sync** in the top bar is optional. Signed in, answers are pushed in the
   background and merged when you open the site, switch direction, or press
   **Sync now**. The sync name is the only credential.
@@ -190,18 +195,23 @@ not used by the site and must never be committed.
 
 ### One-time Supabase setup
 
-1. Open the project's **SQL Editor** and run [`supabase.sql`](supabase.sql).
-   This creates `public.progress_sync` (one row per account and direction),
-   enables row-level security, and grants access to signed-in users.
+1. Open the project's **SQL Editor** and run the latest
+   [`supabase.sql`](supabase.sql). This creates or updates
+   `public.progress_sync` (one row per account and direction, including the
+   `sidecar` timing/skip column), enables row-level security, and grants
+   access to signed-in users. Re-run it after updating the site if you
+   already created the table.
 2. Open **Authentication → Providers → Email** and turn **Confirm email**
    off. Save. There is no mailbox verification in this design and no email is
    sent; the app uses a synthetic address at `sync.example.com`.
 3. Reload the site, click **Sync** in the top bar, and enter a sync name.
 
 If step 1 is skipped, the panel reports that the sync table is missing. If
-step 2 is skipped, a new sync name is refused with a message pointing at the
-setting; no account is created in that case. Existing names can still sign in,
-but the site never sends a confirmation email.
+only the timing/skip column is missing from an older table, it reports that
+the schema needs updating and asks you to re-run `supabase.sql`. If step 2 is
+skipped, a new sync name is refused with a message pointing at the setting; no
+account is created in that case. Existing names can still sign in, but the
+site never sends a confirmation email.
 
 ### How the sync name works
 
@@ -215,9 +225,11 @@ is not kept in localStorage after signing out and is not shown on the Sync
 button; it is visible only inside the Sync panel while signed in.
 
 - Signed out, nothing is uploaded and the app behaves as it did before.
-- Signed in, the answer log and scheduler settings for each direction sync.
-  The first sign-in merges local and remote answers; exact duplicate answers
-  are not duplicated. Remote settings win when signing in.
+- Signed in, the answer log, timing/skip sidecar and scheduler settings for
+  each direction sync. The first sign-in merges local and remote answers;
+  exact duplicate answers are not duplicated. Timing and skip events are
+  merged too, with skips re-anchored to the merged answer order. Remote
+  settings win when signing in.
 - Each answer schedules a background push. If another device has answers this
   device has not seen, the push is skipped and the Sync button gets a `•`;
   the next **Sync now**, reload or direction switch merges both sides instead
@@ -226,8 +238,8 @@ button; it is visible only inside the Sync panel while signed in.
   signed in they force the new local state to the remote row for the current
   direction. **Save** in Settings pushes the new settings without touching
   remote answers.
-- Timing and skip data (`.tsc`) is not synced. Applying a merged log drops the
-  local timing sidecar so stale timings are not attached to a different order.
+- Timing and skip data (`.tsc`) is stored in the same Supabase row, so a
+  device that signs in restores both the answer log and its timings/skips.
 - Signing out does not delete local progress. A different sync name on the same
   browser would merge that local progress into the new account, so use a
   private window or clear site data before handing the browser to someone else.
@@ -235,10 +247,10 @@ button; it is visible only inside the Sync panel while signed in.
 ## Data and privacy
 
 Signed out, nothing is sent anywhere; the site only loads its own static files.
-Signed in, the answer log and scheduler settings for each direction are sent to
-the Supabase project above. The sync name becomes part of a synthetic email
-address, and the access token and last-sync time are kept in this browser.
-Timing and skip data stays local. There is no tracking, advertising or email.
+Signed in, the answer log, timing/skip sidecar and scheduler settings for each
+direction are sent to the Supabase project above. The sync name becomes part of
+a synthetic email address, and the access token and last-sync time are kept in
+this browser. There is no tracking, advertising or email.
 
 `<mode>` is one of `de_en`, `en_de`, `fr_en` or `la_en`.
 
@@ -253,7 +265,7 @@ Timing and skip data stays local. There is no tracking, advertising or email.
 | Last direction used | localStorage | `vtp7:mode` |
 | Sync session (removed on sign-out) | localStorage | `vtp7:sync-session` |
 | Last sync time | localStorage | `vtp7:sync-last` |
-| Synced answer log + settings | Supabase `public.progress_sync` | one row per account and `<mode>` |
+| Synced answer log + timing/skip + settings | Supabase `public.progress_sync` | one row per account and `<mode>` |
 
 - Progress is per browser and per origin when signed out. Clearing site data,
   using private browsing, or changing the Pages URL origin (for example from a
@@ -267,8 +279,9 @@ Timing and skip data stays local. There is no tracking, advertising or email.
 - Backups are ordinary downloads named
   `progress-YYYYMMDD-HHMMSS.bin` and `progress-YYYYMMDD-HHMMSS.bin.tsc`.
   Import accepts those names, the old desktop `progress.bin` /
-  `progress.bin.tsc` names, or any other name ending in `.bin` / `.tsc`; it
-  uses the currently selected direction, not a direction stored in the file.
+  `progress.bin.tsc` / `config.json` set, or any other name ending in `.bin`,
+  `.tsc` or `.json`; it uses the currently selected direction, not a direction
+  stored in the file.
 
 ### Binary formats
 
@@ -316,8 +329,8 @@ and that each entry has a prompt and at least one non-empty answer.
 ## Scheduling summary
 
 The scheduler is a Barrier Slot Queue. Its order contains every id exactly once.
-A wrong answer keeps the card away for at least 10 presentations; the first
-correct answer after a lapse keeps it away for at least 35. Five consecutive
+A wrong answer keeps the card away for at least 8 presentations; the first
+correct answer after a lapse keeps it away for at least 35. Three consecutive
 correct answers make a lapsed card strong. A new word answered correctly on its
 first exposure needs one more correct answer and is kept away for at least 15
 presentations.

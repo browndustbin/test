@@ -965,6 +965,7 @@ import {
                     "apply_synced_progress",
                     result.progress,
                     result.settings,
+                    result.sidecar,
                 );
                 if (!payload || payload.ok === false) {
                     throw new Error(
@@ -1222,6 +1223,7 @@ import {
         try {
             let progressFile = null;
             let sidecarFile = null;
+            let configFile = null;
             for (const file of files) {
                 const name = String(file.name || "").toLowerCase();
                 if (name.endsWith(".tsc")) {
@@ -1234,26 +1236,34 @@ import {
                         throw new Error("Choose only one progress .bin file.");
                     }
                     progressFile = file;
+                } else if (name.endsWith(".json")) {
+                    if (configFile) {
+                        throw new Error("Choose only one old config.json file.");
+                    }
+                    configFile = file;
                 } else {
                     throw new Error(
-                        `Unsupported file: ${file.name}. Choose the .bin log `
-                        + "and the optional .bin.tsc timing file."
+                        `Unsupported file: ${file.name}. Choose the .bin log, `
+                        + "optional .tsc timing file and old config.json."
                     );
                 }
             }
             if (!progressFile) {
                 throw new Error(
-                    "Choose the progress .bin file (the .tsc timing file is optional)."
+                    "Choose the progress .bin file (the .tsc and config.json "
+                    + "files are optional)."
                 );
             }
-            const [progressBuffer, sidecarBuffer] = await Promise.all([
+            const [progressBuffer, sidecarBuffer, configText] = await Promise.all([
                 progressFile.arrayBuffer(),
                 sidecarFile ? sidecarFile.arrayBuffer() : Promise.resolve(null),
+                configFile ? configFile.text() : Promise.resolve(null),
             ]);
             const result = await bridgeCall(
                 "import_backup",
                 new Uint8Array(progressBuffer),
                 sidecarBuffer ? new Uint8Array(sidecarBuffer) : null,
+                configText,
             );
             if (!result || result.ok === false) {
                 throw new Error((result && result.error) || "Import failed.");
@@ -1266,9 +1276,12 @@ import {
             const count = Number(result.imported) || 0;
             const suffix = result.archived
                 ? "; the previous log was archived." : ".";
+            const settingsSuffix = result.config_imported
+                ? " Old scheduler settings and word order were restored." : "";
             els.dataHint.textContent =
                 `Imported ${count} answer${count === 1 ? "" : "s"} from `
-                + `${progressFile.name} into ${modeInfo().label}${suffix}`;
+                + `${progressFile.name} into ${modeInfo().label}${suffix}`
+                + settingsSuffix;
             showToast(
                 `Imported ${count} answer${count === 1 ? "" : "s"} into `
                 + `${modeInfo().label}${suffix}`

@@ -30,13 +30,13 @@ export const FLAG_TOTAL_CAPPED = 1 << 3;
 
 const DEFAULTS = {
     seed: DEFAULT_SEED,
-    g_wrong: 10,
+    g_wrong: 8,
     g_step1: 35,
-    k_strong: 5,
+    k_strong: 3,
     delta: 2,
     od_every: 2,
     s_new: 20,
-    l_max: 8,
+    l_max: 6,
     skip_gap: 50,
     retention: 900,
     lambda0: 80,

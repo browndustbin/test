@@ -8,7 +8,17 @@ import {
     signIn,
     syncMode,
 } from "../js/sync.js";
-import { RECORD_SIZE, decodeRecords, encodeRecord } from "../js/store.js";
+import {
+    RECORD_SIZE,
+    SIDECAR_HEADER_SIZE,
+    SIDECAR_RECORD_SIZE,
+    decodeRecords,
+    decodeSidecar,
+    encodeRecord,
+    encodeSkip,
+    encodeTiming,
+    sidecarHeader,
+} from "../js/store.js";
 
 const SESSION = {
     access_token: "test-access-token",
@@ -40,11 +50,29 @@ function recordBytes(records) {
     return bytes;
 }
 
-function recordBase64(records) {
-    const bytes = recordBytes(records);
+function bytesBase64(bytes) {
     let binary = "";
     for (const byte of bytes) binary += String.fromCharCode(byte);
     return btoa(binary);
+}
+
+function bytesFromBase64(text) {
+    return Uint8Array.from(atob(text || ""), (char) => char.charCodeAt(0));
+}
+
+function recordBase64(records) {
+    return bytesBase64(recordBytes(records));
+}
+
+function sidecarBase64(creationMinute, records) {
+    const bytes = new Uint8Array(
+        SIDECAR_HEADER_SIZE + records.length * SIDECAR_RECORD_SIZE
+    );
+    bytes.set(sidecarHeader(creationMinute), 0);
+    records.forEach((record, index) => {
+        bytes.set(record, SIDECAR_HEADER_SIZE + index * SIDECAR_RECORD_SIZE);
+    });
+    return bytesBase64(bytes);
 }
 
 function mockFetch(remoteRow) {
@@ -154,6 +182,71 @@ test("syncMode merges both logs and sends the merged row", async () => {
     );
 });
 
+test("syncMode merges timing and skip data with the answer log", async () => {
+    useSession();
+    const remoteRecords = [
+        { ts: 10, wordId: 0, right: true },
+        { ts: 11, wordId: 2, right: true },
+    ];
+    const remoteSidecar = sidecarBase64(10, [
+        encodeTiming(0, remoteRecords[0], 400, 600),
+        encodeSkip(1, 1, 11, 200),
+    ]);
+    const calls = mockFetch({
+        ...REMOTE_ROW,
+        progress: recordBase64(remoteRecords),
+        sidecar: remoteSidecar,
+    });
+    const snapshot = {
+        ...LOCAL_SNAPSHOT,
+        wordIds: [0, 1, 2],
+        sidecar: {
+            timings: [{
+                ordinal: 1,
+                wordId: 1,
+                latFirstMs: 500,
+                latTotalMs: 700,
+                flags: 0,
+            }],
+            skips: [{
+                ordinal: 0,
+                wordId: 2,
+                ts: 9,
+                latFirstMs: 150,
+                latTotalMs: 150,
+                flags: 0,
+            }],
+        },
+    };
+    const result = await syncMode(snapshot);
+    assert.equal(result.ok, true);
+    const records = decodeRecords(result.progress);
+    assert.deepEqual(records, [
+        { ts: 10, wordId: 0, right: true },
+        { ts: 11, wordId: 2, right: true },
+        { ts: 12, wordId: 1, right: false },
+    ]);
+    const decoded = decodeSidecar(result.sidecar, records, [0, 1, 2]);
+    assert.equal(decoded.stale, false);
+    assert.equal(decoded.invalid, 0);
+    assert.equal(decoded.timings.size, 2);
+    assert.equal(decoded.timings.get(0).wordId, 0);
+    assert.equal(decoded.timings.get(0).latTotalMs, 600);
+    assert.equal(decoded.timings.get(2).wordId, 1);
+    assert.equal(decoded.timings.get(2).latTotalMs, 700);
+    assert.deepEqual(decoded.skips.map((skip) => skip.wordId), [2, 1]);
+    assert.deepEqual(decoded.skips.map((skip) => skip.ordinal), [0, 1]);
+
+    const post = calls.find((call) => call.options.method === "POST");
+    assert.ok(post);
+    const body = JSON.parse(post.options.body)[0];
+    assert.equal(body.sidecar, bytesBase64(result.sidecar));
+    assert.deepEqual(
+        decodeSidecar(bytesFromBase64(body.sidecar), records, [0, 1, 2]),
+        decoded,
+    );
+});
+
 test("an automatic push refuses to overwrite answers it has not seen", async () => {
     useSession();
     const calls = mockFetch({
@@ -181,6 +274,7 @@ test("forcePush replaces the remote row with the local log and settings", async 
     assert.equal(body.mode, "de_en");
     assert.equal(body.settings.config.s_new, 7);
     assert.equal(body.settings.require_all, false);
+    assert.equal(body.sidecar, "");
     assert.deepEqual(
         decodeRecords(Uint8Array.from(atob(body.progress), (c) => c.charCodeAt(0))),
         [
@@ -188,6 +282,74 @@ test("forcePush replaces the remote row with the local log and settings", async 
             { ts: 12, wordId: 1, right: false },
         ],
     );
+});
+
+test("an automatic push writes the current timing and skip data", async () => {
+    useSession();
+    const calls = mockFetch(null);
+    const snapshot = {
+        ...LOCAL_SNAPSHOT,
+        wordIds: [0, 1, 2],
+        sidecar: {
+            timings: [{
+                ordinal: 1,
+                wordId: 1,
+                latFirstMs: 500,
+                latTotalMs: 700,
+                flags: 0,
+            }],
+            skips: [],
+        },
+    };
+    const result = await pushProgress(snapshot);
+    assert.equal(result.needsPull, false);
+
+    const post = calls.find((call) => call.options.method === "POST");
+    const body = JSON.parse(post.options.body)[0];
+    const decoded = decodeSidecar(
+        bytesFromBase64(body.sidecar),
+        snapshot.records,
+        [0, 1, 2],
+    );
+    assert.equal(decoded.timings.get(1).latTotalMs, 700);
+});
+
+test("forcePush writes timing and skip data", async () => {
+    useSession();
+    const calls = mockFetch(null);
+    const snapshot = {
+        ...LOCAL_SNAPSHOT,
+        wordIds: [0, 1, 2],
+        sidecar: {
+            timings: [{
+                ordinal: 1,
+                wordId: 1,
+                latFirstMs: 500,
+                latTotalMs: 700,
+                flags: 0,
+            }],
+            skips: [{
+                ordinal: 0,
+                wordId: 2,
+                ts: 9,
+                latFirstMs: 150,
+                latTotalMs: 150,
+                flags: 0,
+            }],
+        },
+    };
+    await forcePush(snapshot);
+
+    const post = calls.find((call) => call.options.method === "POST");
+    const body = JSON.parse(post.options.body)[0];
+    assert.notEqual(body.sidecar, "");
+    const decoded = decodeSidecar(
+        bytesFromBase64(body.sidecar),
+        snapshot.records,
+        [0, 1, 2],
+    );
+    assert.equal(decoded.timings.get(1).latTotalMs, 700);
+    assert.deepEqual(decoded.skips.map((skip) => skip.wordId), [2]);
 });
 
 function sessionPayload(name) {

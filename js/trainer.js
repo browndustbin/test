@@ -38,6 +38,51 @@ function asBytes(value) {
     return null;
 }
 
+// Old desktop backups keep the scheduler config in a sibling config.json.
+// The seed can exceed Number.MAX_SAFE_INTEGER, so recover its JSON token as a
+// string before SchedulerConfig turns it into a BigInt.
+function parseImportedConfig(raw) {
+    let text;
+    if (typeof raw === "string") {
+        text = raw;
+    } else {
+        const bytes = asBytes(raw);
+        if (!bytes) throw new Error("The config file is not valid JSON.");
+        text = new TextDecoder().decode(bytes);
+    }
+    text = text.replace(/^\uFEFF/, "");
+    let parsed;
+    try {
+        parsed = JSON.parse(text);
+    } catch {
+        throw new Error("The config file is not valid JSON.");
+    }
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+        throw new Error("The config file must be a JSON object.");
+    }
+    const seedMatch = /"seed"\s*:\s*(?:"(\d+)"|(\d+))/.exec(text);
+    if (seedMatch) parsed.seed = seedMatch[1] || seedMatch[2];
+    let config;
+    try {
+        config = SchedulerConfig.fromMapping(parsed);
+    } catch (error) {
+        throw new Error(
+            `The config file has invalid settings: ${error.message}`
+        );
+    }
+    let requireAll = null;
+    if (
+        Object.prototype.hasOwnProperty.call(parsed, "require_all")
+        || Object.prototype.hasOwnProperty.call(parsed, "multi")
+    ) {
+        const value = parsed.require_all !== undefined
+            ? parsed.require_all : parsed.multi;
+        requireAll = value === true || value === 1
+            || value === "1" || value === "true";
+    }
+    return { config, requireAll };
+}
+
 export function snapToTenMinutes(value) {
     const date = new Date(value.getTime());
     date.setSeconds(0, 0);
@@ -499,6 +544,18 @@ export class Trainer {
                     record.ts,
                 );
                 timingSaved = true;
+                this.sidecar.timings.set(ordinal, {
+                    ordinal,
+                    wordId,
+                    latFirstMs: Math.max(
+                        0, Math.trunc(Number(latFirstMs))
+                    ),
+                    latTotalMs: Math.max(0, Math.trunc(Number(
+                        latTotalMs !== null && latTotalMs !== undefined
+                            ? latTotalMs : latFirstMs
+                    ))),
+                    flags: allFlags,
+                });
             } catch (error) {
                 // The answer is already durable; timing is optional.
                 console.error(error);
@@ -551,6 +608,16 @@ export class Trainer {
         } catch (error) {
             return { ok: false, error: String(error.message || error) };
         }
+        const latency = latMs === null || latMs === undefined
+            ? 0 : Math.max(0, Math.trunc(Number(latMs)));
+        this.sidecar.skips.push({
+            ordinal: this.records.length,
+            wordId,
+            ts,
+            latFirstMs: latency,
+            latTotalMs: latency,
+            flags: Number(flags) || 0,
+        });
         this.engine.apply(Event.skip(wordId, ts, latMs, flags));
         this.typoUsedFor = null;
         return this._payload(this._nextCard());
@@ -621,12 +688,21 @@ export class Trainer {
                 wordId: record.wordId,
                 right: record.right,
             })),
+            wordIds: [...this.byId.keys()],
+            sidecar: {
+                timings: [...this.sidecar.timings.values()].map(
+                    (timing) => ({ ...timing })
+                ),
+                skips: this.sidecar.skips.map((skip) => ({ ...skip })),
+            },
             config: this.config.toDict(),
             require_all: this.multi,
         };
     }
 
-    async applySyncedProgress(progressRaw, settings = null) {
+    async applySyncedProgress(
+        progressRaw, settings = null, sidecarRaw = null,
+    ) {
         const progress = asBytes(progressRaw);
         if (!progress || progress.length % RECORD_SIZE !== 0) {
             return { ok: false, error: "The synced answer log is damaged." };
@@ -641,6 +717,21 @@ export class Trainer {
                 error: "The synced progress belongs to a different deck.",
             };
         }
+        const sidecar = sidecarRaw === null || sidecarRaw === undefined
+            ? null : asBytes(sidecarRaw);
+        let decoded = emptySidecar();
+        if (sidecar && sidecar.length) {
+            if (sidecar.length > MAX_IMPORT_BYTES) {
+                return { ok: false, error: "The synced timing data is too large." };
+            }
+            decoded = decodeSidecar(sidecar, records, [...this.byId.keys()]);
+            if (decoded.stale) {
+                return {
+                    ok: false,
+                    error: "The synced timing data does not match the answer log.",
+                };
+            }
+        }
         if (settings && settings.config) {
             const values = { ...settings.config };
             if (settings.require_all !== undefined) {
@@ -650,21 +741,32 @@ export class Trainer {
             if (!applied.ok) return applied;
         }
         try {
-            await this.store.writeFiles(progress, null);
+            await this.store.writeFiles(
+                progress,
+                sidecar && sidecar.length ? sidecar : null,
+            );
         } catch (error) {
             return { ok: false, error: String(error.message || error) };
         }
         this.records = records;
-        this.sidecar = emptySidecar();
+        this.sidecar = decoded;
         this.engine = this._rebuildEngine();
         this.typoUsedFor = null;
         return this._payload(this._nextCard());
     }
 
-    async importBackup(progressRaw, sidecarRaw = null) {
+    async importBackup(progressRaw, sidecarRaw = null, configRaw = null) {
         const progress = asBytes(progressRaw);
         const sidecar = sidecarRaw === null || sidecarRaw === undefined
             ? null : asBytes(sidecarRaw);
+        let importedConfig = null;
+        if (configRaw !== null && configRaw !== undefined) {
+            try {
+                importedConfig = parseImportedConfig(configRaw);
+            } catch (error) {
+                return { ok: false, error: String(error.message || error) };
+            }
+        }
         if (!progress || !progress.length) {
             return { ok: false, error: "Choose a progress .bin file with answers in it." };
         }
@@ -719,13 +821,30 @@ export class Trainer {
         } catch (error) {
             return { ok: false, error: String(error.message || error) };
         }
+        if (importedConfig) {
+            try {
+                saveConfig(this.mode, importedConfig.config.toDict());
+                if (importedConfig.requireAll !== null) {
+                    saveRequireAll(this.mode, importedConfig.requireAll);
+                }
+            } catch (error) {
+                return { ok: false, error: String(error.message || error) };
+            }
+        }
         this.records = records;
         this.sidecar = decoded;
+        if (importedConfig) {
+            this.config = importedConfig.config;
+            if (importedConfig.requireAll !== null) {
+                this.setMulti(importedConfig.requireAll);
+            }
+        }
         this.engine = this._rebuildEngine();
         this.typoUsedFor = null;
         const payload = this._payload(this._nextCard());
         payload.archived = archived;
         payload.imported = records.length;
+        if (importedConfig) payload.config_imported = true;
         return payload;
     }
 
@@ -908,14 +1027,14 @@ export class Api {
 
     backup() { return this._call("backup"); }
 
-    import_backup(progress, sidecar) {
-        return this._call("importBackup", progress, sidecar);
+    import_backup(progress, sidecar, config) {
+        return this._call("importBackup", progress, sidecar, config);
     }
 
     sync_snapshot() { return this._call("syncSnapshot"); }
 
-    apply_synced_progress(progress, settings) {
-        return this._call("applySyncedProgress", progress, settings);
+    apply_synced_progress(progress, settings, sidecar) {
+        return this._call("applySyncedProgress", progress, settings, sidecar);
     }
 
     reset() { return this._call("reset"); }

@@ -49,11 +49,17 @@ test("sha256 matches the standard abc vector", () => {
     );
 });
 
-test("default configuration matches the desktop build", () => {
+test("default configuration uses the browser defaults", () => {
     const config = new SchedulerConfig();
+    const expected = {
+        ...fixture.default_config,
+        g_wrong: 8,
+        k_strong: 3,
+        l_max: 6,
+    };
     assert.deepEqual(
         config.toDict(),
-        Object.fromEntries(Object.entries(fixture.default_config).map(
+        Object.fromEntries(Object.entries(expected).map(
             ([key, value]) => [key, key === "seed" ? String(value) : value]
         )),
     );
