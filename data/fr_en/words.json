@@ -358,7 +358,7 @@
   "id": 49,
   "fr": "plus (…que/qu'); plus de (+ num)",
   "en": [
-   "adj + -er (…than), more (…than); more (than + num)"
+   "adj + -er (…than), more (…than), more (than + num)"
   ]
  },
  {
@@ -684,7 +684,7 @@
   "id": 95,
   "fr": "avant",
   "en": [
-   "before; before + verb"
+   "before, before + verb"
   ]
  },
  {
@@ -824,7 +824,7 @@
   "id": 115,
   "fr": "ça",
   "en": [
-   "that, it [informal]"
+   "that, it (informal)"
   ]
  },
  {
@@ -957,7 +957,7 @@
   "id": 134,
   "fr": "moins (…que/qu'); moins de (+ num)",
   "en": [
-   "less (…than); less, fewer (than + num)"
+   "less (…than), less, fewer (than + num)"
   ]
  },
  {
@@ -1153,7 +1153,8 @@
   "id": 162,
   "fr": "ne… personne",
   "en": [
-   "not anyone, no one"
+   "not anyone, no one",
+   "nobody"
   ]
  },
  {
@@ -1223,7 +1224,7 @@
   "id": 172,
   "fr": "heure; heure(s) (f)",
   "en": [
-   "hour, time; o'clock"
+   "hour, time, o'clock"
   ]
  },
  {
@@ -4115,7 +4116,7 @@
   "id": 584,
   "fr": "neuf (m)",
   "en": [
-   "nine; (brand) new"
+   "nine, (brand) new"
   ]
  },
  {
@@ -4157,7 +4158,7 @@
   "id": 590,
   "fr": "cher (m)",
   "en": [
-   "expensive; dear"
+   "expensive, dear"
   ]
  },
  {
@@ -4444,7 +4445,7 @@
   "id": 631,
   "fr": "ouvert (m)",
   "en": [
-   "opened; open, unlocked"
+   "opened, open, unlocked"
   ]
  },
  {
@@ -7140,7 +7141,7 @@
   "id": 1016,
   "fr": "coucher; se coucher",
   "en": [
-   "(to) lie down; sleep"
+   "(to) lie down, sleep"
   ]
  },
  {
@@ -7280,7 +7281,7 @@
   "id": 1036,
   "fr": "dîner (m)",
   "en": [
-   "dinner; (to) have dinner"
+   "dinner, (to) have dinner"
   ]
  },
  {
@@ -7469,7 +7470,7 @@
   "id": 1063,
   "fr": "déjeuner (m)",
   "en": [
-   "lunch; (to) have lunch"
+   "lunch, (to) have lunch"
   ]
  },
  {
@@ -7868,7 +7869,7 @@
   "id": 1120,
   "fr": "interdit (m)",
   "en": [
-   "prohibited, banned; prohibited, banned"
+   "prohibited, banned, prohibited, banned"
   ]
  },
  {
@@ -8857,7 +8858,7 @@
   "id": 1261,
   "fr": "cela",
   "en": [
-   "that, it [formal]"
+   "that, it (formal)"
   ]
  },
  {
@@ -11538,7 +11539,8 @@
   "id": 1644,
   "fr": "grandir",
   "en": [
-   "(to) get bigger, get taller, grow"
+   "(to) get bigger, get taller, grow",
+   "(to) grow up"
   ]
  },
  {
@@ -12133,7 +12135,7 @@
   "id": 1729,
   "fr": "toi-même",
   "en": [
-   "yourself [singular]"
+   "yourself (singular)"
   ]
  },
  {

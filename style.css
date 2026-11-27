@@ -639,6 +639,42 @@ body {
 .answer-box::placeholder { color: var(--muted); }
 .answer-box:disabled { opacity: 1; }
 
+/* Hidden by default; touch layouts reveal it over the last definition box. */
+.answer-submit { display: none; }
+
+@media (max-width: 720px), (hover: none) and (pointer: coarse) {
+    .answer-boxes { position: relative; }
+
+    .answer-submit {
+        position: absolute;
+        right: 6px;
+        bottom: 4px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        border: 0;
+        border-radius: 9px;
+        background: var(--teal);
+        color: var(--on-accent);
+        font-family: Arial, sans-serif;
+        font-size: 20px;
+        line-height: 1;
+        cursor: pointer;
+        touch-action: manipulation;
+    }
+
+    .answer-submit:hover { background: var(--teal-bright); }
+    .answer-submit:focus-visible {
+        outline: 2px solid var(--ink);
+        outline-offset: 2px;
+    }
+    .answer-submit:disabled { opacity: 0.45; cursor: default; }
+
+    .answer-box:last-of-type { padding-right: 48px; }
+}
+
 #typo-text {
     min-height: 26px;
     margin: 12px 0 2px;

@@ -151,6 +151,21 @@ test("comma-separated glosses are separate definition boxes", async () => {
     assert.equal(result.display_answer, "favour, support");
 });
 
+test("single-answer mode accepts any comma-separated definition", async () => {
+    const store = new MemoryStore("de_en");
+    const words = [{ id: 0, de: "de/d'", en: ["some, any"] }];
+    const trainer = await makeTrainer(store, words);
+    trainer.setConfig({ require_all: 0 });
+    const card = trainer.start().card;
+    assert.equal(card.box_count, undefined);
+
+    const single = await trainer.submit(card.id, "any");
+    assert.equal(single.outcome, "right");
+
+    const whole = await trainer.submit(card.id, "some, any");
+    assert.equal(whole.outcome, "right");
+});
+
 test("blank or missing boxes are refused without logging", async () => {
     const store = new MemoryStore("de_en");
     const trainer = await makeTrainer(store);

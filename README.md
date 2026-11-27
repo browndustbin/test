@@ -137,9 +137,10 @@ configuration are not served.
 - The accent buttons above the input follow the language being typed: German
   umlauts for DE → EN and EN → DE, French accents for FR → EN, and none for
   Latin.
-- Read the German word and type its English definition. **Enter** submits.
-  In EN → DE mode, read the English prompt and type the German word or phrase;
-  every German translation stored for that prompt is accepted.
+- Read the foreign-language prompt and type its English definition.
+  **Enter** submits. In EN → DE mode, read the English prompt and type the
+  German word or phrase; every German translation stored for that prompt is
+  accepted.
 - **Require all definitions** is a per-direction setting, off by default
   except in **LA → EN**, where it starts on. When it is on, the card shows one
   box per English definition. Commas, slashes and semicolons separate
@@ -147,9 +148,12 @@ configuration are not served.
   the same split VTP6 uses, and it is why most Latin entries have more than one
   box. The boxes can be filled in any order, and a definition cannot be reused
   unless the card lists it twice. **Enter** moves to the next box and only
-  submits from the last one, once every box is filled. A wrong attempt keeps
-  VTP6's italic red `Wrong:` line and lists your entries in box order, green for
-  a box that was accepted and red for one that was not.
+  submits from the last one, once every box is filled. On touch screens the
+  last box also has a small square `↵` submit button. When require-all is off,
+  typing any one comma-, slash- or semicolon-separated definition is accepted,
+  including an entry that packs several glosses into one string. A wrong
+  attempt keeps VTP6's italic red `Wrong:` line and lists your entries in box
+  order, green for a box that was accepted and red for one that was not.
 - **Right** shows green `Correct!` and moves on after a short pause. **Wrong**
   shows red `Wrong:` with the accepted definitions, or with your entries in
   green/red when require-all is on. The red line is clickable; see

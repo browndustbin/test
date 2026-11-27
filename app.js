@@ -362,6 +362,8 @@ import {
         if (hasAnswerBoxes()) {
             els.input.disabled = true;
             for (const box of answerBoxes()) box.disabled = !enabled;
+            const submit = els.boxes.querySelector(".answer-submit");
+            if (submit) submit.disabled = !enabled;
             return;
         }
         els.input.disabled = !enabled;
@@ -400,7 +402,7 @@ import {
         els.input.disabled = true;
         els.input.value = "";
         els.boxes.hidden = false;
-        els.boxes.replaceChildren(...Array.from({ length: count }, (_, index) => {
+        const inputs = Array.from({ length: count }, (_, index) => {
             const box = document.createElement("input");
             box.type = "text";
             box.className = "answer-box";
@@ -416,7 +418,16 @@ import {
                     : `Definition ${index + 1} of ${count}`,
             );
             return box;
-        }));
+        });
+        // Touch layouts get a small submit button over the right edge of the
+        // last definition box; a physical keyboard can keep using Enter.
+        const submit = document.createElement("button");
+        submit.type = "button";
+        submit.className = "answer-submit";
+        submit.textContent = "\u21b5";
+        submit.title = "Submit answers";
+        submit.setAttribute("aria-label", "Submit answers");
+        els.boxes.replaceChildren(...inputs, submit);
     }
 
     function clearInputState() {
@@ -827,7 +838,7 @@ import {
             if (result.outcome === "typo") {
                 busy = false;
                 setAnswerEnabled(true);
-                setFeedback("typo", "Typo? Try again.");
+                setFeedback("typo", "Typo?", "Try again.");
                 els.input.focus();
                 els.input.setSelectionRange(
                     els.input.value.length, els.input.value.length
@@ -1260,6 +1271,9 @@ import {
             }
             closeSettings();
             showToast("Settings saved.");
+            // The next start() may return a different card, so do not leave
+            // the previous card's wrong-answer line clickable for a suggestion.
+            setFeedback(null, "");
             const started = await bridgeCall("start");
             if (started && started.ok !== false) {
                 renderResult(started);
@@ -1455,6 +1469,11 @@ import {
             event.preventDefault();
             event.stopPropagation();
             toggleCurrentSuggestion();
+        });
+        els.boxes.addEventListener("click", (event) => {
+            if (!event.target.closest(".answer-submit")) return;
+            event.preventDefault();
+            submitAnswer();
         });
         els.boxes.addEventListener("keydown", (event) => {
             if (event.key !== "Enter") return;

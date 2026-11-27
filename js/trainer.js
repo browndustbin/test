@@ -463,6 +463,12 @@ export class Trainer {
         const definitions = this.multi
             ? this._definitions(wordId)
             : answers;
+        // French and Latin pack several glosses into one comma-separated
+        // string.  In single-answer mode any one of those glosses counts,
+        // while the original entry is still accepted.
+        const accepted = this.multi
+            ? definitions
+            : [...answers, ...this._definitions(wordId)];
         let result;
         let boxResults = null;
         if (this.multi) {
@@ -486,7 +492,7 @@ export class Trainer {
                     : "wrong",
             };
         } else {
-            result = check(String(typed), answers);
+            result = check(String(typed), accepted);
         }
         let outcome = result.outcome;
 
