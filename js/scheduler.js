@@ -393,28 +393,32 @@ export class SchedulerEngine {
     _selectIndex() {
         if (!this.order.length) return null;
         const last = this.last;
+        // The learning limit pauses new intake: while lapsed learning cards
+        // fill the limit, only cards already in rotation may be shown.
+        const gate = this.learning < this.config.l_max;
 
         let firstUnseen = null;
-        for (let index = 0; index < this.order.length; index += 1) {
-            const wordId = this.order[index];
-            if (
-                this.states.get(wordId).state === UNSEEN
-                && wordId !== last
-                && this.readyAt.get(wordId) <= this.V
-            ) {
-                firstUnseen = index;
-                break;
+        if (gate) {
+            for (let index = 0; index < this.order.length; index += 1) {
+                const wordId = this.order[index];
+                if (
+                    this.states.get(wordId).state === UNSEEN
+                    && wordId !== last
+                    && this.readyAt.get(wordId) <= this.V
+                ) {
+                    firstUnseen = index;
+                    break;
+                }
             }
-        }
-        if (
-            firstUnseen !== null
-            && this.V - this.lastIntake >= this.config.s_new
-        ) {
-            return firstUnseen;
+            if (
+                firstUnseen !== null
+                && this.V - this.lastIntake >= this.config.s_new
+            ) {
+                return firstUnseen;
+            }
         }
 
         const barrier = this._barrier();
-        const gate = this.learning < this.config.l_max;
         let position = null;
         for (let index = barrier; index < this.order.length; index += 1) {
             const wordId = this.order[index];
@@ -446,7 +450,10 @@ export class SchedulerEngine {
 
         const candidates = [];
         for (let index = 0; index < this.order.length; index += 1) {
-            if (this.order[index] !== last) candidates.push(index);
+            const wordId = this.order[index];
+            if (wordId === last) continue;
+            if (!gate && this.states.get(wordId).state === UNSEEN) continue;
+            candidates.push(index);
         }
         if (!candidates.length) return 0;
         const ready = candidates.filter(

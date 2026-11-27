@@ -7,6 +7,7 @@ import {
     Event,
     SchedulerConfig,
     SchedulerEngine,
+    UNSEEN,
     defaultSeed,
     initialOrder,
     intervalMinutes,
@@ -158,6 +159,27 @@ test("rebuilding from the log produces the same order", () => {
     );
     assert.deepEqual(rebuilt.order, trace.final.order);
     assert.deepEqual(stateSnapshot(rebuilt), trace.final.states);
+});
+
+test("the learning limit pauses new cards", () => {
+    const config = SchedulerConfig.fromMapping({ l_max: 3, s_new: 5 });
+    const engine = new SchedulerEngine([...Array(40).keys()], config);
+    let sawFull = false;
+    let newWhileFull = 0;
+    for (let step = 0; step < 400; step += 1) {
+        const wordId = engine.nextId();
+        const isNew = engine.states.get(wordId).state === UNSEEN;
+        if (engine.learning >= config.l_max) {
+            sawFull = true;
+            if (isNew) newWhileFull += 1;
+        }
+        engine.apply(Event.answer(
+            wordId, step % 3 !== 0, step * 5, 2000, 2600, 0
+        ));
+        engine.check();
+    }
+    assert.ok(sawFull, "the trace reaches the learning limit");
+    assert.equal(newWhileFull, 0, "no new card while the limit is reached");
 });
 
 test("legacy settings migrate and invalid settings are rejected", () => {
