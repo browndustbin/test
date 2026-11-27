@@ -2,7 +2,14 @@
  * Scheduling and storage run locally in the browser; this file renders the
  * card and calls the trainer API.
  */
-import { AppClock, Api, ModeTrainer, Trainer, resolveConfig } from "./js/trainer.js";
+import {
+    AppClock,
+    Api,
+    ModeTrainer,
+    Trainer,
+    resolveConfig,
+    timestamp,
+} from "./js/trainer.js";
 import { BrowserStore, loadConfig, loadRequireAll } from "./js/store.js";
 import { SchedulerConfig } from "./js/scheduler.js";
 import {
@@ -23,6 +30,11 @@ import {
 
     const $ = (id) => document.getElementById(id);
 
+    // Bump this when the German decks are replaced.  Each German mode keeps
+    // its own marker, and an older local log is archived and cleared once so
+    // it cannot be merged back into the fresh deck.
+    const GERMAN_DECK_VERSION = "2026-11-27-gcse";
+
     // Every practice direction is its own deck, progress log and settings.
     const MODES = {
         de_en: {
@@ -35,6 +47,7 @@ import {
             promptAria: "Type the definition",
             accents: ["ä", "ö", "ü", "ß"],
             definitions: true,
+            deckVersion: GERMAN_DECK_VERSION,
         },
         en_de: {
             label: "EN → DE",
@@ -46,6 +59,21 @@ import {
             promptAria: "Type the German word",
             accents: ["ä", "ö", "ü", "ß"],
             definitions: false,
+            deckVersion: GERMAN_DECK_VERSION,
+        },
+        de_multi: {
+            label: "DE ⇄ EN",
+            name: "German both ways",
+            deck: "data/de_multi/words.json",
+            promptKey: "prompt",
+            answerKey: "answers",
+            placeholder: "Type the answer here...",
+            promptAria: "Type the answer",
+            accents: ["ä", "ö", "ü", "ß"],
+            // Mixed cards answer in English or German.  One answer per card
+            // avoids asking for every German synonym on the EN → DE half.
+            definitions: false,
+            deckVersion: GERMAN_DECK_VERSION,
         },
         fr_en: {
             label: "FR → EN",
@@ -73,7 +101,7 @@ import {
             requireAll: true,
         },
     };
-    const MODE_ORDER = ["de_en", "en_de", "fr_en", "la_en"];
+    const MODE_ORDER = ["de_en", "en_de", "de_multi", "fr_en", "la_en"];
     const THEMES = ["classic", "midnight", "paper", "forest"];
 
     // The last practice direction is part of the local settings.  Scheduler
@@ -101,6 +129,34 @@ import {
         }
     }
 
+    // A deck replacement cannot clear another browser's IndexedDB from the
+    // server.  Remember which German deck that browser has seen, archive its
+    // old log once, and start the mode from an empty log.  If localStorage is
+    // blocked, leave the data alone rather than clearing it on every load.
+    async function prepareDeckVersion(mode, info, store) {
+        if (!info.deckVersion) return;
+        const key = `vtp7:deck-version:${mode}`;
+        let seen = null;
+        try {
+            seen = globalThis.localStorage
+                ? globalThis.localStorage.getItem(key) : null;
+        } catch {
+            return;
+        }
+        if (seen === info.deckVersion) return;
+        try {
+            await store.archiveAndClear(timestamp());
+        } catch (error) {
+            console.error(error);
+            return;
+        }
+        try {
+            globalThis.localStorage.setItem(key, info.deckVersion);
+        } catch {
+            // The log is already cleared; retrying next load is safe.
+        }
+    }
+
     const els = {
         progressBar: $("progress-bar"),
         progressText: $("progress-bar-text"),
@@ -114,6 +170,7 @@ import {
         hintButton: $("hint-button"),
         input: $("classic-input"),
         boxes: $("answer-boxes"),
+        answerLanguage: $("answer-language"),
         feedback: $("typo-text"),
         skip: $("skip-button"),
         statsNew: $("stat-new"),
@@ -449,6 +506,13 @@ import {
     }
 
     function defaultPlaceholder() {
+        if (
+            mode === "de_multi"
+            && currentCard
+            && currentCard.answer_language
+        ) {
+            return `Type the ${currentCard.answer_language} answer...`;
+        }
         return modeInfo().placeholder;
     }
 
@@ -487,6 +551,20 @@ import {
             button.append(label, name);
             return button;
         }));
+    }
+
+    // Only the mixed German direction needs to say which language is being
+    // tested; the single-direction modes already say it in their menu label.
+    function renderAnswerLanguage(card) {
+        const language = mode === "de_multi" && card
+            ? safeText(card.answer_language) : "";
+        if (!language) {
+            els.answerLanguage.hidden = true;
+            els.answerLanguage.textContent = "";
+            return;
+        }
+        els.answerLanguage.textContent = `Answer in ${language}`;
+        els.answerLanguage.hidden = false;
     }
 
     function setModeMenu(open) {
@@ -536,6 +614,7 @@ import {
             + "(IndexedDB). Back up downloads a copy, import restores one here, "
             + "and reset archives the old log first.";
         document.body.dataset.mode = mode;
+        if (mode !== "de_multi") renderAnswerLanguage(null);
         els.requireAllRow.hidden = !info.definitions;
         renderAccents(info.accents);
         renderModeMenu();
@@ -711,6 +790,7 @@ import {
         cancelCardTiming();
         pendingNext = undefined;
         currentCard = card || null;
+        renderAnswerLanguage(card);
         renderAnswerBoxes(card);
         if (!card) {
             els.question.textContent = "No words available.";
@@ -1616,21 +1696,24 @@ import {
             const clock = new AppClock();
             const pairs = await Promise.all(MODE_ORDER.map(async (id, index) => {
                 const info = MODES[id];
+                const store = new BrowserStore(id);
+                await prepareDeckVersion(id, info, store);
                 const config = resolveConfig(
                     id, loadConfig(id, SchedulerConfig)
                 );
+                const multi = id === "de_multi"
+                    ? false
+                    : loadRequireAll(id, Boolean(info.requireAll));
                 const trainer = await Trainer.create(
                     decks[index],
-                    new BrowserStore(id),
+                    store,
                     config,
                     clock,
                     {
                         mode: id,
                         promptKey: info.promptKey,
                         answerKey: info.answerKey,
-                        multi: loadRequireAll(
-                            id, Boolean(info.requireAll)
-                        ),
+                        multi,
                     },
                 );
                 return [id, trainer];

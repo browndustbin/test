@@ -26,14 +26,98 @@ export function normalize(text) {
     return result.replace(/\s+/g, "");
 }
 
-function variants(answer) {
-    const pieces = String(answer).split(/\s*(?:\/|;|\bor\b)\s*/);
-    const result = [];
-    for (const piece of pieces) {
-        const cleaned = normalize(piece);
-        if (cleaned) result.push(cleaned);
+function isDigit(character) {
+    return /\d/.test(character || "");
+}
+
+function isLetter(character) {
+    return /\p{L}/u.test(character || "");
+}
+
+// A slash between two digits is part of a value such as 1/2/5, not a
+// separator between alternative answers.
+function isNumericSlash(text, index) {
+    return text[index] === "/"
+        && isDigit(text[index - 1])
+        && isDigit(text[index + 1]);
+}
+
+// Split alternatives only outside parentheses.  This keeps a slash such as
+// "computer/phone" inside an explanatory bracket from becoming an answer.
+function splitAlternatives(text) {
+    const pieces = [];
+    let current = "";
+    let depth = 0;
+    for (let index = 0; index < text.length; index += 1) {
+        const character = text[index];
+        if (character === "(") depth += 1;
+        else if (character === ")" && depth > 0) depth -= 1;
+        if (depth === 0) {
+            if (
+                (character === "/" && !isNumericSlash(text, index))
+                || character === ";"
+            ) {
+                pieces.push(current);
+                current = "";
+                continue;
+            }
+            if (
+                (character === "o" || character === "O")
+                && (text[index + 1] === "r" || text[index + 1] === "R")
+                && !isLetter(text[index - 1])
+                && !isLetter(text[index + 2])
+            ) {
+                pieces.push(current);
+                current = "";
+                index += 1;
+                continue;
+            }
+        }
+        current += character;
     }
-    const whole = normalize(answer);
+    pieces.push(current);
+    return pieces;
+}
+
+// Expand each optional parenthetical group both ways, so "(the) day",
+// "toy(s)" and "to print (out)" accept both the short and long forms.
+function parentheticalVariants(text) {
+    const open = text.indexOf("(");
+    if (open === -1) return [text];
+    let depth = 0;
+    let close = -1;
+    for (let index = open; index < text.length; index += 1) {
+        if (text[index] === "(") depth += 1;
+        else if (text[index] === ")") {
+            depth -= 1;
+            if (depth === 0) {
+                close = index;
+                break;
+            }
+        }
+    }
+    if (close === -1) return [text];
+    const before = text.slice(0, open);
+    const inside = text.slice(open + 1, close);
+    const after = text.slice(close + 1);
+    const result = [];
+    for (const tail of parentheticalVariants(after)) {
+        result.push(before + tail);
+        result.push(before + inside + tail);
+    }
+    return result;
+}
+
+function variants(answer) {
+    const text = String(answer);
+    const result = [];
+    for (const piece of splitAlternatives(text)) {
+        for (const expanded of parentheticalVariants(piece)) {
+            const cleaned = normalize(expanded);
+            if (cleaned && !result.includes(cleaned)) result.push(cleaned);
+        }
+    }
+    const whole = normalize(text);
     if (whole && !result.includes(whole)) result.push(whole);
     return result;
 }
@@ -84,15 +168,17 @@ export function splitDefinitions(answers) {
         : Array.from(answers || [], String);
     const result = [];
     for (const answer of list) {
+        const text = String(answer);
         let current = "";
         let depth = 0;
-        for (const character of String(answer)) {
+        for (let textIndex = 0; textIndex < text.length; textIndex += 1) {
+            const character = text[textIndex];
             if (character === "(") depth += 1;
             if (character === ")" && depth > 0) depth -= 1;
             if (
                 depth === 0
                 && (character === ","
-                    || character === "/"
+                    || (character === "/" && !isNumericSlash(text, textIndex))
                     || character === ";")
             ) {
                 if (current.trim()) result.push(current.trim());

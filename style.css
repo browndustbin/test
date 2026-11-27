@@ -675,6 +675,18 @@ body {
     .answer-box:last-of-type { padding-right: 48px; }
 }
 
+#answer-language {
+    min-height: 22px;
+    margin: 16px 0 0;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+}
+
+#answer-language[hidden] { display: none; }
+
 #typo-text {
     min-height: 26px;
     margin: 12px 0 2px;

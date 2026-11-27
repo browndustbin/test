@@ -9,6 +9,7 @@ const MAX_WORD_ID = 0x7fff;
 const DECKS = {
     de_en: { file: "de_en/words.json", prompt: "de", answers: "en" },
     en_de: { file: "en_de/words.json", prompt: "prompt", answers: "answers" },
+    de_multi: { file: "de_multi/words.json", prompt: "prompt", answers: "answers" },
     fr_en: { file: "fr_en/words.json", prompt: "fr", answers: "en" },
     la_en: { file: "la_en/words.json", prompt: "la", answers: "en" },
 };
@@ -43,6 +44,45 @@ for (const [mode, deck] of Object.entries(DECKS)) {
         });
     });
 }
+
+test("multi deck is exactly half in each direction", () => {
+    const german = loadDeck(DECKS.de_en.file);
+    const reverse = loadDeck(DECKS.en_de.file);
+    const words = loadDeck(DECKS.de_multi.file);
+    const germanIds = new Set(german.map((word) => word.id));
+    const reverseIds = new Set(reverse.map((word) => word.id));
+    const counts = { de_en: 0, en_de: 0 };
+    const directIds = new Set();
+
+    assert.equal(words.length, german.length * 2);
+    for (const word of words) {
+        assert.ok(word.direction in counts, `bad direction ${word.direction}`);
+        counts[word.direction] += 1;
+        assert.equal(
+            word.answer_language,
+            word.direction === "de_en" ? "English" : "German"
+        );
+        assert.ok(germanIds.has(word.german_id), `bad german id ${word.german_id}`);
+        if (word.direction === "de_en") {
+            assert.equal(word.source_mode, "de_en");
+            assert.equal(word.source_id, word.german_id);
+            directIds.add(word.german_id);
+        } else {
+            assert.equal(word.source_mode, "en_de");
+            assert.ok(reverseIds.has(word.source_id), `bad reverse id ${word.source_id}`);
+        }
+    }
+
+    assert.equal(counts.de_en, german.length);
+    assert.equal(counts.en_de, german.length);
+    assert.equal(directIds.size, german.length);
+
+    const reverseWords = new Set(
+        words.filter((word) => word.direction === "en_de")
+            .map((word) => word.german_id)
+    );
+    assert.ok(reverseWords.size > 2000, "multi deck lost most reverse coverage");
+});
 
 test("english to german entries point back at german ids", () => {
     const german = new Set(loadDeck(DECKS.de_en.file).map((word) => word.id));

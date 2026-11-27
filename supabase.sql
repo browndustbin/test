@@ -11,7 +11,7 @@ create table if not exists public.progress_sync (
     user_id uuid not null default auth.uid()
         references auth.users (id) on delete cascade,
     mode text not null
-        check (mode in ('de_en', 'en_de', 'fr_en', 'la_en')),
+        check (mode in ('de_en', 'en_de', 'de_multi', 'fr_en', 'la_en')),
     progress text not null default '',
     sidecar text not null default '',
     settings jsonb not null default '{}'::jsonb,
@@ -21,6 +21,13 @@ create table if not exists public.progress_sync (
 
 alter table public.progress_sync
     add column if not exists sidecar text not null default '';
+
+-- Adding a practice direction is a schema change for existing installs.
+alter table public.progress_sync
+    drop constraint if exists progress_sync_mode_check;
+alter table public.progress_sync
+    add constraint progress_sync_mode_check
+    check (mode in ('de_en', 'en_de', 'de_multi', 'fr_en', 'la_en'));
 
 alter table public.progress_sync enable row level security;
 
@@ -44,7 +51,7 @@ create table if not exists public.suggestions (
     user_id uuid not null default auth.uid()
         references auth.users (id) on delete cascade,
     mode text not null
-        check (mode in ('de_en', 'en_de', 'fr_en', 'la_en')),
+        check (mode in ('de_en', 'en_de', 'de_multi', 'fr_en', 'la_en')),
     word_id integer not null check (word_id >= 0),
     prompt text not null,
     typed_answers jsonb not null default '[]'::jsonb,
@@ -53,6 +60,12 @@ create table if not exists public.suggestions (
     created_at timestamptz not null default now(),
     unique (user_id, mode, word_id)
 );
+
+alter table public.suggestions
+    drop constraint if exists suggestions_mode_check;
+alter table public.suggestions
+    add constraint suggestions_mode_check
+    check (mode in ('de_en', 'en_de', 'de_multi', 'fr_en', 'la_en'));
 
 alter table public.suggestions enable row level security;
 

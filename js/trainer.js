@@ -346,6 +346,12 @@ export class Trainer {
             id: Number(word.id),
             prompt: String(word[this.promptKey]),
         };
+        // The mixed German deck stores the answer language on each card, so
+        // the UI can show it without inferring the direction from the prompt.
+        if (word.direction) card.direction = String(word.direction);
+        if (word.answer_language) {
+            card.answer_language = String(word.answer_language);
+        }
         if (this.multi) card.box_count = this._definitions(wordId).length;
         if (state.state === UNSEEN) {
             card.is_new = true;

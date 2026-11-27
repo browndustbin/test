@@ -682,10 +682,13 @@
   "id": 64,
   "prompt": "orange",
   "answers": [
-   "orange"
+   "orange",
+   "Apfelsine",
+   "die Apfelsine"
   ],
   "source_ids": [
-   58
+   58,
+   1890
   ]
  },
  {
@@ -1191,10 +1194,13 @@
   "prompt": "bill",
   "answers": [
    "Geldschein",
-   "der Geldschein"
+   "der Geldschein",
+   "Rechnung",
+   "die Rechnung"
   ],
   "source_ids": [
-   100
+   100,
+   1952
   ]
  },
  {
@@ -2524,11 +2530,13 @@
   "prompt": "cheap",
   "answers": [
    "billig",
-   "günstig"
+   "günstig",
+   "preiswert"
   ],
   "source_ids": [
    223,
-   1603
+   1603,
+   2580
   ]
  },
  {
@@ -2596,10 +2604,13 @@
   "prompt": "rubbish",
   "answers": [
    "Quatsch",
-   "so ein Blödsinn"
+   "so ein Blödsinn",
+   "Abfall",
+   "der Abfall"
   ],
   "source_ids": [
-   1205
+   1205,
+   2225
   ]
  },
  {
@@ -2886,12 +2897,14 @@
   "answers": [
    "mögen",
    "gefallen",
-   "gefallen gefallen"
+   "gefallen gefallen",
+   "gern haben"
   ],
   "source_ids": [
    241,
    814,
-   1136
+   1136,
+   1823
   ]
  },
  {
@@ -3062,10 +3075,12 @@
   "id": 285,
   "prompt": "light",
   "answers": [
-   "leicht"
+   "leicht",
+   "anzünden"
   ],
   "source_ids": [
-   252
+   252,
+   2004
   ]
  },
  {
@@ -3128,10 +3143,13 @@
   "id": 291,
   "prompt": "fun",
   "answers": [
-   "lustig"
+   "lustig",
+   "Vergnügen",
+   "das Vergnügen"
   ],
   "source_ids": [
-   255
+   255,
+   2556
   ]
  },
  {
@@ -3497,10 +3515,12 @@
   "id": 327,
   "prompt": "prefer",
   "answers": [
-   "vorziehen"
+   "vorziehen",
+   "bevorzugen"
   ],
   "source_ids": [
-   281
+   281,
+   1814
   ]
  },
  {
@@ -3567,10 +3587,13 @@
   "id": 334,
   "prompt": "wish",
   "answers": [
-   "sich wünschen"
+   "sich wünschen",
+   "Wunsch",
+   "der Wunsch"
   ],
   "source_ids": [
-   287
+   287,
+   2493
   ]
  },
  {
@@ -3587,10 +3610,12 @@
   "id": 336,
   "prompt": "agree",
   "answers": [
-   "zustimmen"
+   "zustimmen",
+   "vereinbaren"
   ],
   "source_ids": [
-   289
+   289,
+   2676
   ]
  },
  {
@@ -4004,11 +4029,13 @@
    "Geschenk",
    "Gegenwart",
    "das Geschenk",
-   "die Gegenwart"
+   "die Gegenwart",
+   "anwesend"
   ],
   "source_ids": [
    318,
-   621
+   621,
+   2658
   ]
  },
  {
@@ -4491,11 +4518,13 @@
   "prompt": "outside",
   "answers": [
    "außen",
-   "draußen"
+   "draußen",
+   "im Freien"
   ],
   "source_ids": [
    368,
-   634
+   634,
+   2251
   ]
  },
  {
@@ -4816,10 +4845,13 @@
   "id": 451,
   "prompt": "fat",
   "answers": [
-   "dick"
+   "dick",
+   "Fett",
+   "das Fett"
   ],
   "source_ids": [
-   398
+   398,
+   2184
   ]
  },
  {
@@ -4946,12 +4978,14 @@
   "answers": [
    "ledig",
    "einzig",
-   "einzeln"
+   "einzeln",
+   "alleinstehend"
   ],
   "source_ids": [
    406,
    599,
-   1124
+   1124,
+   2495
   ]
  },
  {
@@ -5119,10 +5153,12 @@
   "id": 478,
   "prompt": "empty",
   "answers": [
-   "leer"
+   "leer",
+   "leeren"
   ],
   "source_ids": [
-   418
+   418,
+   2104
   ]
  },
  {
@@ -5636,10 +5672,12 @@
   "id": 526,
   "prompt": "foggy",
   "answers": [
-   "neblig"
+   "neblig",
+   "nebelig"
   ],
   "source_ids": [
-   461
+   461,
+   1798
   ]
  },
  {
@@ -5657,10 +5695,13 @@
   "id": 528,
   "prompt": "rain",
   "answers": [
-   "regnen"
+   "regnen",
+   "Regen",
+   "der Regen"
   ],
   "source_ids": [
-   463
+   463,
+   1799
   ]
  },
  {
@@ -6027,11 +6068,13 @@
   "prompt": "correct",
   "answers": [
    "richtig",
-   "verbessern"
+   "verbessern",
+   "korrigieren"
   ],
   "source_ids": [
    493,
-   495
+   495,
+   2401
   ]
  },
  {
@@ -6220,20 +6263,24 @@
   "id": 580,
   "prompt": "tasty",
   "answers": [
-   "lecker"
+   "lecker",
+   "schmackhaft"
   ],
   "source_ids": [
-   510
+   510,
+   2549
   ]
  },
  {
   "id": 581,
   "prompt": "delicious",
   "answers": [
-   "lecker"
+   "lecker",
+   "köstlich"
   ],
   "source_ids": [
-   510
+   510,
+   1938
   ]
  },
  {
@@ -6463,10 +6510,12 @@
   "id": 603,
   "prompt": "intelligent",
   "answers": [
-   "intelligent"
+   "intelligent",
+   "klug"
   ],
   "source_ids": [
-   533
+   533,
+   2374
   ]
  },
  {
@@ -6635,10 +6684,12 @@
   "id": 620,
   "prompt": "helpful",
   "answers": [
-   "hilfreich"
+   "hilfreich",
+   "hilfsbereit"
   ],
   "source_ids": [
-   549
+   549,
+   1827
   ]
  },
  {
@@ -6696,10 +6747,12 @@
   "id": 626,
   "prompt": "witty",
   "answers": [
-   "witzig"
+   "witzig",
+   "humorvoll"
   ],
   "source_ids": [
-   552
+   552,
+   1830
   ]
  },
  {
@@ -6812,10 +6865,12 @@
   "prompt": "miss",
   "answers": [
    "Fräulein",
-   "das Fräulein"
+   "das Fräulein",
+   "verpassen"
   ],
   "source_ids": [
-   561
+   561,
+   2362
   ]
  },
  {
@@ -7326,10 +7381,12 @@
   "id": 683,
   "prompt": "travel",
   "answers": [
-   "fahren"
+   "fahren",
+   "reisen"
   ],
   "source_ids": [
-   606
+   606,
+   2339
   ]
  },
  {
@@ -7361,10 +7418,13 @@
   "id": 686,
   "prompt": "help",
   "answers": [
-   "helfen"
+   "helfen",
+   "Unterstützung",
+   "die Unterstützung"
   ],
   "source_ids": [
-   607
+   607,
+   2281
   ]
  },
  {
@@ -7611,11 +7671,14 @@
    "Menschen",
    "der Mensch",
    "die Person",
-   "die Menschen"
+   "die Menschen",
+   "Typ",
+   "der Typ"
   ],
   "source_ids": [
    627,
-   1320
+   1320,
+   1851
   ]
  },
  {
@@ -7688,10 +7751,12 @@
   "id": 716,
   "prompt": "together",
   "answers": [
-   "zusammen"
+   "zusammen",
+   "miteinander"
   ],
   "source_ids": [
-   633
+   633,
+   2508
   ]
  },
  {
@@ -7993,11 +8058,13 @@
    "Wohnung",
    "Apartment",
    "die Wohnung",
-   "das Apartment"
+   "das Apartment",
+   "flach"
   ],
   "source_ids": [
    655,
-   1146
+   1146,
+   2069
   ]
  },
  {
@@ -8117,20 +8184,24 @@
   "id": 754,
   "prompt": "care for",
   "answers": [
-   "sich kümmern um"
+   "sich kümmern um",
+   "sorgen für"
   ],
   "source_ids": [
-   666
+   666,
+   1846
   ]
  },
  {
   "id": 755,
   "prompt": "be interested in",
   "answers": [
-   "sich interessieren für"
+   "sich interessieren für",
+   "Interesse haben an"
   ],
   "source_ids": [
-   667
+   667,
+   1930
   ]
  },
  {
@@ -8624,10 +8695,13 @@
   "id": 802,
   "prompt": "shop",
   "answers": [
-   "einkaufen"
+   "einkaufen",
+   "Laden",
+   "der Laden"
   ],
   "source_ids": [
-   719
+   719,
+   2102
   ]
  },
  {
@@ -8720,10 +8794,12 @@
    "Arzt",
    "Ärztin",
    "der Arzt",
-   "die Ärztin"
+   "die Ärztin",
+   "Dr."
   ],
   "source_ids": [
-   732
+   732,
+   1805
   ]
  },
  {
@@ -8963,10 +9039,13 @@
   "prompt": "food",
   "answers": [
    "Essen",
-   "das Essen"
+   "das Essen",
+   "Nahrung",
+   "die Nahrung"
   ],
   "source_ids": [
-   750
+   750,
+   2611
   ]
  },
  {
@@ -8999,10 +9078,12 @@
   "prompt": "fish",
   "answers": [
    "Fisch",
-   "der Fisch"
+   "der Fisch",
+   "angeln"
   ],
   "source_ids": [
-   752
+   752,
+   1889
   ]
  },
  {
@@ -9152,10 +9233,13 @@
   "id": 850,
   "prompt": "cook",
   "answers": [
-   "kochen"
+   "kochen",
+   "Koch",
+   "der Koch"
   ],
   "source_ids": [
-   765
+   765,
+   2477
   ]
  },
  {
@@ -9235,10 +9319,13 @@
   "prompt": "information",
   "answers": [
    "Information",
-   "die Information"
+   "die Information",
+   "Auskunft",
+   "die Auskunft"
   ],
   "source_ids": [
-   772
+   772,
+   2636
   ]
  },
  {
@@ -9446,10 +9533,15 @@
   "prompt": "kiss",
   "answers": [
    "sich küssen",
-   "sich küssen geküsst"
+   "sich küssen geküsst",
+   "Kuss",
+   "der Kuss",
+   "küssen"
   ],
   "source_ids": [
-   791
+   791,
+   1834,
+   2677
   ]
  },
  {
@@ -9619,10 +9711,12 @@
   "prompt": "tidy",
   "answers": [
    "einräumen",
-   "einräumen eingeräumt"
+   "einräumen eingeräumt",
+   "ordentlich"
   ],
   "source_ids": [
-   809
+   809,
+   1838
   ]
  },
  {
@@ -9642,12 +9736,14 @@
   "answers": [
    "ziehen",
    "umziehen",
-   "bewegen bewogen"
+   "bewegen bewogen",
+   "sich bewegen"
   ],
   "source_ids": [
    812,
    1395,
-   1455
+   1455,
+   2683
   ]
  },
  {
@@ -9655,11 +9751,16 @@
   "prompt": "visit",
   "answers": [
    "besuchen",
-   "besuchen besucht"
+   "besuchen besucht",
+   "Besuch",
+   "der Besuch",
+   "besichtigen"
   ],
   "source_ids": [
    813,
-   1617
+   1617,
+   1813,
+   2299
   ]
  },
  {
@@ -9725,10 +9826,12 @@
   "prompt": "grow",
   "answers": [
    "wachsen",
-   "wachsen gewachsen"
+   "wachsen gewachsen",
+   "anbauen"
   ],
   "source_ids": [
-   821
+   821,
+   2231
   ]
  },
  {
@@ -9957,10 +10060,12 @@
   "id": 922,
   "prompt": "in the open air",
   "answers": [
-   "an der frischen Luft"
+   "an der frischen Luft",
+   "im Freien"
   ],
   "source_ids": [
-   843
+   843,
+   2251
   ]
  },
  {
@@ -10310,20 +10415,24 @@
   "id": 955,
   "prompt": "get",
   "answers": [
-   "bekommen"
+   "bekommen",
+   "holen"
   ],
   "source_ids": [
-   875
+   875,
+   1927
   ]
  },
  {
   "id": 956,
   "prompt": "receive",
   "answers": [
-   "bekommen"
+   "bekommen",
+   "empfangen"
   ],
   "source_ids": [
-   875
+   875,
+   1867
   ]
  },
  {
@@ -10598,11 +10707,14 @@
    "Platz",
    "Zimmer",
    "der Platz",
-   "das Zimmer"
+   "das Zimmer",
+   "Raum",
+   "der Raum"
   ],
   "source_ids": [
    903,
-   1717
+   1717,
+   2412
   ]
  },
  {
@@ -10788,10 +10900,12 @@
   "id": 1000,
   "prompt": "stop",
   "answers": [
-   "halten"
+   "halten",
+   "aufhören"
   ],
   "source_ids": [
-   922
+   922,
+   2173
   ]
  },
  {
@@ -11203,10 +11317,13 @@
   "id": 1040,
   "prompt": "economics",
   "answers": [
-   "Wirtschaft"
+   "Wirtschaft",
+   "Wirtschaftslehre",
+   "die Wirtschaftslehre"
   ],
   "source_ids": [
-   959
+   959,
+   2672
   ]
  },
  {
@@ -11464,10 +11581,13 @@
   "prompt": "education",
   "answers": [
    "Bildung",
-   "die Bildung"
+   "die Bildung",
+   "Ausbildung",
+   "die Ausbildung"
   ],
   "source_ids": [
-   975
+   975,
+   2437
   ]
  },
  {
@@ -11666,10 +11786,16 @@
   "id": 1082,
   "prompt": "leave",
   "answers": [
-   "verlassen"
+   "verlassen",
+   "abfahren",
+   "wegfahren",
+   "weggehen"
   ],
   "source_ids": [
-   993
+   993,
+   2292,
+   2365,
+   2366
   ]
  },
  {
@@ -11697,10 +11823,12 @@
   "id": 1085,
   "prompt": "pick up",
   "answers": [
-   "aufnehmen"
+   "aufnehmen",
+   "abholen"
   ],
   "source_ids": [
-   995
+   995,
+   2293
   ]
  },
  {
@@ -11841,10 +11969,13 @@
   "prompt": "corridor",
   "answers": [
    "Gang",
-   "der Gang"
+   "der Gang",
+   "Flur",
+   "der Flur"
   ],
   "source_ids": [
-   1007
+   1007,
+   2071
   ]
  },
  {
@@ -12091,10 +12222,13 @@
   "prompt": "career",
   "answers": [
    "Beruf",
-   "der Beruf"
+   "der Beruf",
+   "Karriere",
+   "die Karriere"
   ],
   "source_ids": [
-   1032
+   1032,
+   2474
   ]
  },
  {
@@ -12173,10 +12307,13 @@
   "prompt": "business",
   "answers": [
    "Geschäft",
-   "das Geschäft"
+   "das Geschäft",
+   "Betrieb",
+   "der Betrieb"
   ],
   "source_ids": [
-   1041
+   1041,
+   2674
   ]
  },
  {
@@ -12317,7 +12454,8 @@
    "die Medien"
   ],
   "source_ids": [
-   1053
+   1053,
+   1872
   ]
  },
  {
@@ -12377,10 +12515,13 @@
   "id": 1146,
   "prompt": "nurse",
   "answers": [
-   "pflegen"
+   "pflegen",
+   "Krankenschwester",
+   "die Krankenschwester"
   ],
   "source_ids": [
-   1056
+   1056,
+   2478
   ]
  },
  {
@@ -12502,10 +12643,13 @@
   "prompt": "meeting",
   "answers": [
    "Termin",
-   "der Termin"
+   "der Termin",
+   "Besprechung",
+   "die Besprechung"
   ],
   "source_ids": [
-   1063
+   1063,
+   2673
   ]
  },
  {
@@ -12755,10 +12899,13 @@
   "prompt": "journey",
   "answers": [
    "Reise",
-   "die Reise"
+   "die Reise",
+   "Fahrt",
+   "die Fahrt"
   ],
   "source_ids": [
-   1086
+   1086,
+   2316
   ]
  },
  {
@@ -13103,10 +13250,13 @@
   "id": 1212,
   "prompt": "need",
   "answers": [
-   "brauchen"
+   "brauchen",
+   "Not",
+   "die Not"
   ],
   "source_ids": [
-   1117
+   1117,
+   2258
   ]
  },
  {
@@ -14013,10 +14163,12 @@
   "id": 1298,
   "prompt": "exciting",
   "answers": [
-   "spannend"
+   "spannend",
+   "aufregend"
   ],
   "source_ids": [
-   1212
+   1212,
+   2523
   ]
  },
  {
@@ -14064,10 +14216,12 @@
   "id": 1303,
   "prompt": "I feel sick",
   "answers": [
-   "mir ist schlecht"
+   "mir ist schlecht",
+   "mir ist übel"
   ],
   "source_ids": [
-   1219
+   1219,
+   2216
   ]
  },
  {
@@ -14152,10 +14306,13 @@
   "prompt": "boat",
   "answers": [
    "Schiff",
-   "das Schiff"
+   "das Schiff",
+   "Boot",
+   "das Boot"
   ],
   "source_ids": [
-   1224
+   1224,
+   2300
   ]
  },
  {
@@ -14182,10 +14339,13 @@
   "id": 1314,
   "prompt": "surprise",
   "answers": [
-   "überraschen"
+   "überraschen",
+   "Überraschung",
+   "die Überraschung"
   ],
   "source_ids": [
-   1227
+   1227,
+   2554
   ]
  },
  {
@@ -14613,10 +14773,13 @@
   "prompt": "inn",
   "answers": [
    "Lokal",
-   "das Lokal"
+   "das Lokal",
+   "Gasthaus",
+   "das Gasthaus"
   ],
   "source_ids": [
-   1261
+   1261,
+   1920
   ]
  },
  {
@@ -14739,10 +14902,13 @@
   "prompt": "politics",
   "answers": [
    "Politik",
-   "die Politik"
+   "die Politik",
+   "Sozialkunde",
+   "die Sozialkunde"
   ],
   "source_ids": [
-   1274
+   1274,
+   2670
   ]
  },
  {
@@ -14988,10 +15154,13 @@
   "prompt": "celebration",
   "answers": [
    "Feier",
-   "die Feier"
+   "die Feier",
+   "Fest",
+   "das Fest"
   ],
   "source_ids": [
-   1294
+   1294,
+   2008
   ]
  },
  {
@@ -15271,10 +15440,12 @@
   "prompt": "Christmas Eve",
   "answers": [
    "Heiligabend",
-   "der Heiligabend"
+   "der Heiligabend",
+   "Heiliger Abend"
   ],
   "source_ids": [
-   1318
+   1318,
+   2012
   ]
  },
  {
@@ -15320,10 +15491,12 @@
    "Mensch",
    "Menschen",
    "der Mensch",
-   "die Menschen"
+   "die Menschen",
+   "menschlich"
   ],
   "source_ids": [
-   1320
+   1320,
+   2204
   ]
  },
  {
@@ -15571,11 +15744,15 @@
   "prompt": "clean",
   "answers": [
    "putzen",
-   "sauber"
+   "sauber",
+   "sauber machen",
+   "reinigen"
   ],
   "source_ids": [
    1346,
-   1718
+   1718,
+   2133,
+   2264
   ]
  },
  {
@@ -15784,10 +15961,13 @@
   "prompt": "dessert",
   "answers": [
    "Nachtisch",
-   "der Nachtisch"
+   "der Nachtisch",
+   "Nachspeise",
+   "die Nachspeise"
   ],
   "source_ids": [
-   1366
+   1366,
+   1942
   ]
  },
  {
@@ -15978,10 +16158,12 @@
   "id": 1481,
   "prompt": "put",
   "answers": [
-   "stellen"
+   "stellen",
+   "legen"
   ],
   "source_ids": [
-   1391
+   1391,
+   2105
   ]
  },
  {
@@ -16125,10 +16307,13 @@
   "prompt": "house",
   "answers": [
    "Haus",
-   "das Haus"
+   "das Haus",
+   "Zuhause",
+   "das Zuhause"
   ],
   "source_ids": [
-   1402
+   1402,
+   2291
   ]
  },
  {
@@ -16241,10 +16426,12 @@
   "id": 1506,
   "prompt": "adventurous",
   "answers": [
-   "abenteuerlustig"
+   "abenteuerlustig",
+   "unternehmungslustig"
   ],
   "source_ids": [
-   1413
+   1413,
+   1852
   ]
  },
  {
@@ -16528,10 +16715,12 @@
   "id": 1533,
   "prompt": "decide",
   "answers": [
-   "sich entscheiden"
+   "sich entscheiden",
+   "beschließen"
   ],
   "source_ids": [
-   1443
+   1443,
+   2462
   ]
  },
  {
@@ -16866,11 +17055,13 @@
   "prompt": "use",
   "answers": [
    "nutzen",
-   "benutzen"
+   "benutzen",
+   "verwenden"
   ],
   "source_ids": [
    1473,
-   1734
+   1734,
+   2630
   ]
  },
  {
@@ -16878,10 +17069,13 @@
   "prompt": "drug",
   "answers": [
    "Droge",
-   "die Droge"
+   "die Droge",
+   "Rauschgift",
+   "das Rauschgift"
   ],
   "source_ids": [
-   1474
+   1474,
+   2615
   ]
  },
  {
@@ -16943,10 +17137,12 @@
   "id": 1572,
   "prompt": "broken",
   "answers": [
-   "kaputt"
+   "kaputt",
+   "gebrochen"
   ],
   "source_ids": [
-   1481
+   1481,
+   2190
   ]
  },
  {
@@ -17298,10 +17494,13 @@
   "prompt": "series",
   "answers": [
    "Staffel",
-   "die Staffel"
+   "die Staffel",
+   "Serie",
+   "die Serie"
   ],
   "source_ids": [
-   1515
+   1515,
+   1969
   ]
  },
  {
@@ -17568,10 +17767,13 @@
   "id": 1632,
   "prompt": "order",
   "answers": [
-   "bestellen"
+   "bestellen",
+   "Ordnung",
+   "die Ordnung"
   ],
   "source_ids": [
-   1539
+   1539,
+   2123
   ]
  },
  {
@@ -17672,10 +17874,13 @@
   "id": 1642,
   "prompt": "well",
   "answers": [
-   "gut"
+   "gut",
+   "Brunnen",
+   "der Brunnen"
   ],
   "source_ids": [
-   1547
+   1547,
+   2565
   ]
  },
  {
@@ -17713,10 +17918,13 @@
   "prompt": "camera",
   "answers": [
    "Kamera",
-   "die Kamera"
+   "die Kamera",
+   "Fotoapparat",
+   "der Fotoapparat"
   ],
   "source_ids": [
-   1551
+   1551,
+   2319
   ]
  },
  {
@@ -17902,10 +18110,12 @@
   "id": 1664,
   "prompt": "recycle",
   "answers": [
-   "recyceln"
+   "recyceln",
+   "wiederverwerten"
   ],
   "source_ids": [
-   1566
+   1566,
+   2631
   ]
  },
  {
@@ -17986,10 +18196,12 @@
   "id": 1672,
   "prompt": "pollute",
   "answers": [
-   "verschmutzen"
+   "verschmutzen",
+   "verpesten"
   ],
   "source_ids": [
-   1576
+   1576,
+   2629
   ]
  },
  {
@@ -18073,10 +18285,13 @@
   "prompt": "view",
   "answers": [
    "Blick",
-   "der Blick"
+   "der Blick",
+   "Aussicht",
+   "die Aussicht"
   ],
   "source_ids": [
-   1581
+   1581,
+   2295
   ]
  },
  {
@@ -18116,10 +18331,12 @@
   "id": 1684,
   "prompt": "spicy",
   "answers": [
-   "scharf"
+   "scharf",
+   "würzig"
   ],
   "source_ids": [
-   1585
+   1585,
+   2558
   ]
  },
  {
@@ -18376,10 +18593,13 @@
   "prompt": "region",
   "answers": [
    "Region",
-   "die Region"
+   "die Region",
+   "Gegend",
+   "die Gegend"
   ],
   "source_ids": [
-   1607
+   1607,
+   2077
   ]
  },
  {
@@ -18631,10 +18851,15 @@
   "id": 1732,
   "prompt": "offer",
   "answers": [
-   "bieten"
+   "bieten",
+   "anbieten",
+   "Angebot",
+   "das Angebot"
   ],
   "source_ids": [
-   1631
+   1631,
+   2033,
+   2034
   ]
  },
  {
@@ -18683,10 +18908,12 @@
   "id": 1737,
   "prompt": "get to know",
   "answers": [
-   "kennenlernen"
+   "kennenlernen",
+   "kennen lernen"
   ],
   "source_ids": [
-   1635
+   1635,
+   1833
   ]
  },
  {
@@ -18767,10 +18994,12 @@
   "id": 1745,
   "prompt": "chat",
   "answers": [
-   "chatten"
+   "chatten",
+   "plaudern"
   ],
   "source_ids": [
-   1643
+   1643,
+   2410
   ]
  },
  {
@@ -18789,10 +19018,13 @@
   "prompt": "risk",
   "answers": [
    "Gefahr",
-   "die Gefahr"
+   "die Gefahr",
+   "Risiko",
+   "das Risiko"
   ],
   "source_ids": [
-   1644
+   1644,
+   1881
   ]
  },
  {
@@ -18843,10 +19075,13 @@
   "prompt": "news",
   "answers": [
    "Nachricht",
-   "die Nachricht"
+   "die Nachricht",
+   "Nachrichten",
+   "die Nachrichten"
   ],
   "source_ids": [
-   1649
+   1649,
+   1875
   ]
  },
  {
@@ -18864,10 +19099,12 @@
   "id": 1754,
   "prompt": "talk",
   "answers": [
-   "reden"
+   "reden",
+   "plaudern"
   ],
   "source_ids": [
-   1650
+   1650,
+   2410
   ]
  },
  {
@@ -19043,10 +19280,13 @@
   "prompt": "network",
   "answers": [
    "Netz",
-   "das Netz"
+   "das Netz",
+   "Netzwerk",
+   "das Netzwerk"
   ],
   "source_ids": [
-   1669
+   1669,
+   1876
   ]
  },
  {
@@ -19330,10 +19570,12 @@
   "id": 1798,
   "prompt": "develop",
   "answers": [
-   "sich entwickeln"
+   "sich entwickeln",
+   "entwickeln"
   ],
   "source_ids": [
-   1698
+   1698,
+   2679
   ]
  },
  {
@@ -19519,10 +19761,13 @@
   "id": 1816,
   "prompt": "waste",
   "answers": [
-   "verschwenden"
+   "verschwenden",
+   "Abfall",
+   "der Abfall"
   ],
   "source_ids": [
-   1747
+   1747,
+   2225
   ]
  },
  {
@@ -19881,10 +20126,19 @@
   "prompt": "floor",
   "answers": [
    "Boden",
-   "der Boden"
+   "der Boden",
+   "Etage",
+   "die Etage",
+   "Fußboden",
+   "der Fußboden",
+   "Stockwerk",
+   "das Stockwerk"
   ],
   "source_ids": [
-   1752
+   1752,
+   2066,
+   2073,
+   2586
   ]
  },
  {
@@ -19914,10 +20168,19 @@
   "prompt": "snack bar",
   "answers": [
    "Imbiss",
-   "der Imbiss"
+   "der Imbiss",
+   "Imbissbude",
+   "die Imbissbude",
+   "Imbissstand",
+   "der Imbissstand",
+   "Schnellimbiss",
+   "der Schnellimbiss"
   ],
   "source_ids": [
-   1753
+   1753,
+   1928,
+   1929,
+   1964
   ]
  },
  {
@@ -20056,10 +20319,16 @@
   "prompt": "home",
   "answers": [
    "Heimat",
-   "die Heimat"
+   "die Heimat",
+   "Heim",
+   "das Heim",
+   "Zuhause",
+   "das Zuhause"
   ],
   "source_ids": [
-   1765
+   1765,
+   2195,
+   2291
   ]
  },
  {
@@ -20088,10 +20357,12 @@
   "id": 1869,
   "prompt": "collect",
   "answers": [
-   "sammeln"
+   "sammeln",
+   "abholen"
   ],
   "source_ids": [
-   1768
+   1768,
+   2293
   ]
  },
  {
@@ -20280,6 +20551,9682 @@
   ],
   "source_ids": [
    1789
+  ]
+ },
+ {
+  "id": 1888,
+  "prompt": "not only … but also",
+  "answers": [
+   "nicht nur … sondern auch"
+  ],
+  "source_ids": [
+   1790
+  ]
+ },
+ {
+  "id": 1889,
+  "prompt": "a 1/2/5 Euro coin",
+  "answers": [
+   "1-Euro-Stück",
+   "2-Euro-Stück",
+   "5-Euro-Stück",
+   "ein 1-Euro-Stück",
+   "ein 2-Euro-Stück",
+   "ein 5-Euro-Stück"
+  ],
+  "source_ids": [
+   1791
+  ]
+ },
+ {
+  "id": 1890,
+  "prompt": "a 10/20/50 Euro note",
+  "answers": [
+   "10-Euro-Schein",
+   "20-Euro-Schein",
+   "50-Euro-Schein",
+   "ein 10-Euro-Schein",
+   "ein 20-Euro-Schein",
+   "ein 50-Euro-Schein"
+  ],
+  "source_ids": [
+   1792
+  ]
+ },
+ {
+  "id": 1891,
+  "prompt": "that’s right",
+  "answers": [
+   "es stimmt",
+   "das stimmt"
+  ],
+  "source_ids": [
+   1793
+  ]
+ },
+ {
+  "id": 1892,
+  "prompt": "that’s correct",
+  "answers": [
+   "es stimmt",
+   "das stimmt"
+  ],
+  "source_ids": [
+   1793
+  ]
+ },
+ {
+  "id": 1893,
+  "prompt": "that’s not right",
+  "answers": [
+   "es stimmt nicht",
+   "das stimmt nicht"
+  ],
+  "source_ids": [
+   1793
+  ]
+ },
+ {
+  "id": 1894,
+  "prompt": "that’s not correct",
+  "answers": [
+   "es stimmt nicht",
+   "das stimmt nicht"
+  ],
+  "source_ids": [
+   1793
+  ]
+ },
+ {
+  "id": 1895,
+  "prompt": "it depends on whether …",
+  "answers": [
+   "es kommt darauf an ob …"
+  ],
+  "source_ids": [
+   1794
+  ]
+ },
+ {
+  "id": 1896,
+  "prompt": "century",
+  "answers": [
+   "Jahrhundert",
+   "das Jahrhundert"
+  ],
+  "source_ids": [
+   1795
+  ]
+ },
+ {
+  "id": 1897,
+  "prompt": "corner",
+  "answers": [
+   "Ecke",
+   "die Ecke"
+  ],
+  "source_ids": [
+   1796
+  ]
+ },
+ {
+  "id": 1898,
+  "prompt": "fog",
+  "answers": [
+   "Nebel",
+   "der Nebel"
+  ],
+  "source_ids": [
+   1797
+  ]
+ },
+ {
+  "id": 1899,
+  "prompt": "shady",
+  "answers": [
+   "schattig"
+  ],
+  "source_ids": [
+   1800
+  ]
+ },
+ {
+  "id": 1900,
+  "prompt": "stormy",
+  "answers": [
+   "stürmisch"
+  ],
+  "source_ids": [
+   1801
+  ]
+ },
+ {
+  "id": 1901,
+  "prompt": "cloud",
+  "answers": [
+   "Wolke",
+   "die Wolke"
+  ],
+  "source_ids": [
+   1802
+  ]
+ },
+ {
+  "id": 1902,
+  "prompt": "work group (extra-curricular, school)",
+  "answers": [
+   "AG"
+  ],
+  "source_ids": [
+   1803
+  ]
+ },
+ {
+  "id": 1903,
+  "prompt": "German Railways",
+  "answers": [
+   "DB"
+  ],
+  "source_ids": [
+   1804
+  ]
+ },
+ {
+  "id": 1904,
+  "prompt": "mixed",
+  "answers": [
+   "gem."
+  ],
+  "source_ids": [
+   1806
+  ]
+ },
+ {
+  "id": 1905,
+  "prompt": "fast long-distance train",
+  "answers": [
+   "ICE"
+  ],
+  "source_ids": [
+   1807
+  ]
+ },
+ {
+  "id": 1906,
+  "prompt": "HGV",
+  "answers": [
+   "LKW"
+  ],
+  "source_ids": [
+   1808
+  ]
+ },
+ {
+  "id": 1907,
+  "prompt": "lorry",
+  "answers": [
+   "LKW"
+  ],
+  "source_ids": [
+   1808
+  ]
+ },
+ {
+  "id": 1908,
+  "prompt": "postcode",
+  "answers": [
+   "PLZ"
+  ],
+  "source_ids": [
+   1809
+  ]
+ },
+ {
+  "id": 1909,
+  "prompt": "age",
+  "answers": [
+   "Alter",
+   "das Alter"
+  ],
+  "source_ids": [
+   1810
+  ]
+ },
+ {
+  "id": 1910,
+  "prompt": "get on one’s nerves",
+  "answers": [
+   "auf die Nerven gehen"
+  ],
+  "source_ids": [
+   1811
+  ]
+ },
+ {
+  "id": 1911,
+  "prompt": "identity card",
+  "answers": [
+   "Ausweis",
+   "der Ausweis"
+  ],
+  "source_ids": [
+   1812
+  ]
+ },
+ {
+  "id": 1912,
+  "prompt": "favour",
+  "answers": [
+   "bevorzugen"
+  ],
+  "source_ids": [
+   1814
+  ]
+ },
+ {
+  "id": 1913,
+  "prompt": "pen-friend",
+  "answers": [
+   "Brieffreund",
+   "der Brieffreund"
+  ],
+  "source_ids": [
+   1815
+  ]
+ },
+ {
+  "id": 1914,
+  "prompt": "grandchild",
+  "answers": [
+   "Enkelkind",
+   "das Enkelkind"
+  ],
+  "source_ids": [
+   1816
+  ]
+ },
+ {
+  "id": 1915,
+  "prompt": "apologise",
+  "answers": [
+   "sich entschuldigen"
+  ],
+  "source_ids": [
+   1817
+  ]
+ },
+ {
+  "id": 1916,
+  "prompt": "member of the family",
+  "answers": [
+   "Familienmitglied",
+   "das Familienmitglied"
+  ],
+  "source_ids": [
+   1818
+  ]
+ },
+ {
+  "id": 1917,
+  "prompt": "feed",
+  "answers": [
+   "füttern"
+  ],
+  "source_ids": [
+   1819
+  ]
+ },
+ {
+  "id": 1918,
+  "prompt": "birth",
+  "answers": [
+   "Geburt",
+   "die Geburt"
+  ],
+  "source_ids": [
+   1820
+  ]
+ },
+ {
+  "id": 1919,
+  "prompt": "date of birth",
+  "answers": [
+   "Geburtsdatum",
+   "das Geburtsdatum"
+  ],
+  "source_ids": [
+   1821
+  ]
+ },
+ {
+  "id": 1920,
+  "prompt": "place of birth",
+  "answers": [
+   "Geburtsort",
+   "der Geburtsort"
+  ],
+  "source_ids": [
+   1822
+  ]
+ },
+ {
+  "id": 1921,
+  "prompt": "sex",
+  "answers": [
+   "Geschlecht",
+   "das Geschlecht"
+  ],
+  "source_ids": [
+   1824
+  ]
+ },
+ {
+  "id": 1922,
+  "prompt": "gender",
+  "answers": [
+   "Geschlecht",
+   "das Geschlecht"
+  ],
+  "source_ids": [
+   1824
+  ]
+ },
+ {
+  "id": 1923,
+  "prompt": "straight",
+  "answers": [
+   "glatt"
+  ],
+  "source_ids": [
+   1825
+  ]
+ },
+ {
+  "id": 1924,
+  "prompt": "smooth",
+  "answers": [
+   "glatt"
+  ],
+  "source_ids": [
+   1825
+  ]
+ },
+ {
+  "id": 1925,
+  "prompt": "ugly",
+  "answers": [
+   "hässlich"
+  ],
+  "source_ids": [
+   1826
+  ]
+ },
+ {
+  "id": 1926,
+  "prompt": "polite",
+  "answers": [
+   "höflich"
+  ],
+  "source_ids": [
+   1828
+  ]
+ },
+ {
+  "id": 1927,
+  "prompt": "humourless",
+  "answers": [
+   "humorlos"
+  ],
+  "source_ids": [
+   1829
+  ]
+ },
+ {
+  "id": 1928,
+  "prompt": "no sense of humour",
+  "answers": [
+   "humorlos"
+  ],
+  "source_ids": [
+   1829
+  ]
+ },
+ {
+  "id": 1929,
+  "prompt": "humorous",
+  "answers": [
+   "humorvoll"
+  ],
+  "source_ids": [
+   1830
+  ]
+ },
+ {
+  "id": 1930,
+  "prompt": "I like … (very much)",
+  "answers": [
+   "ich kann … gut leiden"
+  ],
+  "source_ids": [
+   1831
+  ]
+ },
+ {
+  "id": 1931,
+  "prompt": "I can’t stand …",
+  "answers": [
+   "ich kann … nicht leiden"
+  ],
+  "source_ids": [
+   1832
+  ]
+ },
+ {
+  "id": 1932,
+  "prompt": "I don’t like …",
+  "answers": [
+   "ich kann … nicht leiden"
+  ],
+  "source_ids": [
+   1832
+  ]
+ },
+ {
+  "id": 1933,
+  "prompt": "lively",
+  "answers": [
+   "lebhaft"
+  ],
+  "source_ids": [
+   1835
+  ]
+ },
+ {
+  "id": 1934,
+  "prompt": "people",
+  "answers": [
+   "Leute",
+   "die Leute"
+  ],
+  "source_ids": [
+   1836
+  ]
+ },
+ {
+  "id": 1935,
+  "prompt": "name",
+  "answers": [
+   "nennen"
+  ],
+  "source_ids": [
+   1837
+  ]
+ },
+ {
+  "id": 1936,
+  "prompt": "call",
+  "answers": [
+   "nennen"
+  ],
+  "source_ids": [
+   1837
+  ]
+ },
+ {
+  "id": 1937,
+  "prompt": "neat",
+  "answers": [
+   "ordentlich"
+  ],
+  "source_ids": [
+   1838
+  ]
+ },
+ {
+  "id": 1938,
+  "prompt": "personality",
+  "answers": [
+   "Persönlichkeit",
+   "die Persönlichkeit"
+  ],
+  "source_ids": [
+   1839
+  ]
+ },
+ {
+  "id": 1939,
+  "prompt": "passport",
+  "answers": [
+   "Reisepass",
+   "der Reisepass"
+  ],
+  "source_ids": [
+   1840
+  ]
+ },
+ {
+  "id": 1940,
+  "prompt": "be ashamed",
+  "answers": [
+   "sich schämen"
+  ],
+  "source_ids": [
+   1841
+  ]
+ },
+ {
+  "id": 1941,
+  "prompt": "feel ashamed",
+  "answers": [
+   "sich schämen"
+  ],
+  "source_ids": [
+   1841
+  ]
+ },
+ {
+  "id": 1942,
+  "prompt": "get divorced",
+  "answers": [
+   "sich scheiden lassen"
+  ],
+  "source_ids": [
+   1842
+  ]
+ },
+ {
+  "id": 1943,
+  "prompt": "moustache",
+  "answers": [
+   "Schnurrbart",
+   "der Schnurrbart"
+  ],
+  "source_ids": [
+   1843
+  ]
+ },
+ {
+  "id": 1944,
+  "prompt": "self",
+  "answers": [
+   "selbst"
+  ],
+  "source_ids": [
+   1844
+  ]
+ },
+ {
+  "id": 1945,
+  "prompt": "independent",
+  "answers": [
+   "selbstständig"
+  ],
+  "source_ids": [
+   1845
+  ]
+ },
+ {
+  "id": 1946,
+  "prompt": "look after",
+  "answers": [
+   "sorgen für",
+   "aufpassen",
+   "aufpassen auf"
+  ],
+  "source_ids": [
+   1846,
+   2497
+  ]
+ },
+ {
+  "id": 1947,
+  "prompt": "nick name",
+  "answers": [
+   "Spitzname",
+   "der Spitzname"
+  ],
+  "source_ids": [
+   1847
+  ]
+ },
+ {
+  "id": 1948,
+  "prompt": "strict",
+  "answers": [
+   "streng"
+  ],
+  "source_ids": [
+   1849
+  ]
+ },
+ {
+  "id": 1949,
+  "prompt": "tattoo",
+  "answers": [
+   "Tätowierung",
+   "die Tätowierung"
+  ],
+  "source_ids": [
+   1850
+  ]
+ },
+ {
+  "id": 1950,
+  "prompt": "type",
+  "answers": [
+   "Typ",
+   "der Typ"
+  ],
+  "source_ids": [
+   1851
+  ]
+ },
+ {
+  "id": 1951,
+  "prompt": "bloke",
+  "answers": [
+   "Typ",
+   "der Typ"
+  ],
+  "source_ids": [
+   1851
+  ]
+ },
+ {
+  "id": 1952,
+  "prompt": "like doing lots of things",
+  "answers": [
+   "unternehmungslustig"
+  ],
+  "source_ids": [
+   1852
+  ]
+ },
+ {
+  "id": 1953,
+  "prompt": "support",
+  "answers": [
+   "unterstützen",
+   "Unterstützung",
+   "die Unterstützung"
+  ],
+  "source_ids": [
+   1853,
+   2281
+  ]
+ },
+ {
+  "id": 1954,
+  "prompt": "forgive",
+  "answers": [
+   "vergeben",
+   "verzeihen"
+  ],
+  "source_ids": [
+   1854,
+   2514
+  ]
+ },
+ {
+  "id": 1955,
+  "prompt": "get engaged",
+  "answers": [
+   "sich verloben"
+  ],
+  "source_ids": [
+   1855
+  ]
+ },
+ {
+  "id": 1956,
+  "prompt": "first name",
+  "answers": [
+   "Vorname",
+   "der Vorname"
+  ],
+  "source_ids": [
+   1856
+  ]
+ },
+ {
+  "id": 1957,
+  "prompt": "cry",
+  "answers": [
+   "weinen"
+  ],
+  "source_ids": [
+   1857
+  ]
+ },
+ {
+  "id": 1958,
+  "prompt": "place of living",
+  "answers": [
+   "Wohnort",
+   "der Wohnort"
+  ],
+  "source_ids": [
+   1858
+  ]
+ },
+ {
+  "id": 1959,
+  "prompt": "tooth",
+  "answers": [
+   "Zahn",
+   "der Zahn"
+  ],
+  "source_ids": [
+   1859
+  ]
+ },
+ {
+  "id": 1960,
+  "prompt": "civil partnership",
+  "answers": [
+   "zivile Partnerschaft",
+   "die zivile Partnerschaft"
+  ],
+  "source_ids": [
+   1860
+  ]
+ },
+ {
+  "id": 1961,
+  "prompt": "twins",
+  "answers": [
+   "Zwillinge",
+   "die Zwillinge"
+  ],
+  "source_ids": [
+   1861
+  ]
+ },
+ {
+  "id": 1962,
+  "prompt": "print (out)",
+  "answers": [
+   "drucken",
+   "ausdrucken"
+  ],
+  "source_ids": [
+   1862
+  ]
+ },
+ {
+  "id": 1963,
+  "prompt": "(telephone) answering machine",
+  "answers": [
+   "Anrufbeantworter",
+   "der Anrufbeantworter"
+  ],
+  "source_ids": [
+   1863
+  ]
+ },
+ {
+  "id": 1964,
+  "prompt": "dash",
+  "answers": [
+   "Bindestrich",
+   "der Bindestrich"
+  ],
+  "source_ids": [
+   1864
+  ]
+ },
+ {
+  "id": 1965,
+  "prompt": "hyphen",
+  "answers": [
+   "Bindestrich",
+   "der Bindestrich"
+  ],
+  "source_ids": [
+   1864
+  ]
+ },
+ {
+  "id": 1966,
+  "prompt": "printer",
+  "answers": [
+   "Drucker",
+   "der Drucker"
+  ],
+  "source_ids": [
+   1865
+  ]
+ },
+ {
+  "id": 1967,
+  "prompt": "enter (data into computer/phone)",
+  "answers": [
+   "eingeben"
+  ],
+  "source_ids": [
+   1866
+  ]
+ },
+ {
+  "id": 1968,
+  "prompt": "download",
+  "answers": [
+   "herunterladen"
+  ],
+  "source_ids": [
+   1868
+  ]
+ },
+ {
+  "id": 1969,
+  "prompt": "ringtone",
+  "answers": [
+   "Klingelton",
+   "der Klingelton"
+  ],
+  "source_ids": [
+   1869
+  ]
+ },
+ {
+  "id": 1970,
+  "prompt": "informative",
+  "answers": [
+   "lehrreich"
+  ],
+  "source_ids": [
+   1870
+  ]
+ },
+ {
+  "id": 1971,
+  "prompt": "instructive",
+  "answers": [
+   "lehrreich"
+  ],
+  "source_ids": [
+   1870
+  ]
+ },
+ {
+  "id": 1972,
+  "prompt": "educational",
+  "answers": [
+   "lehrreich"
+  ],
+  "source_ids": [
+   1870
+  ]
+ },
+ {
+  "id": 1973,
+  "prompt": "delete",
+  "answers": [
+   "löschen"
+  ],
+  "source_ids": [
+   1871
+  ]
+ },
+ {
+  "id": 1974,
+  "prompt": "abuse",
+  "answers": [
+   "Missbrauch",
+   "der Missbrauch",
+   "missbrauchen"
+  ],
+  "source_ids": [
+   1873,
+   1874
+  ]
+ },
+ {
+  "id": 1975,
+  "prompt": "messages",
+  "answers": [
+   "Nachrichten",
+   "die Nachrichten"
+  ],
+  "source_ids": [
+   1875
+  ]
+ },
+ {
+  "id": 1976,
+  "prompt": "embarrassing",
+  "answers": [
+   "peinlich"
+  ],
+  "source_ids": [
+   1877
+  ]
+ },
+ {
+  "id": 1977,
+  "prompt": "mail box (email)",
+  "answers": [
+   "Postfach",
+   "das Postfach"
+  ],
+  "source_ids": [
+   1878
+  ]
+ },
+ {
+  "id": 1978,
+  "prompt": "dot",
+  "answers": [
+   "Punkt",
+   "der Punkt"
+  ],
+  "source_ids": [
+   1879
+  ]
+ },
+ {
+  "id": 1979,
+  "prompt": "calculator (phone)",
+  "answers": [
+   "Rechner",
+   "der Rechner"
+  ],
+  "source_ids": [
+   1880
+  ]
+ },
+ {
+  "id": 1980,
+  "prompt": "forward slash",
+  "answers": [
+   "Schrägstrich",
+   "der Schrägstrich"
+  ],
+  "source_ids": [
+   1882
+  ]
+ },
+ {
+  "id": 1981,
+  "prompt": "social media",
+  "answers": [
+   "soziale Medien",
+   "die sozialen Medien"
+  ],
+  "source_ids": [
+   1883
+  ]
+ },
+ {
+  "id": 1982,
+  "prompt": "save (data on computer)",
+  "answers": [
+   "speichern"
+  ],
+  "source_ids": [
+   1884
+  ]
+ },
+ {
+  "id": 1983,
+  "prompt": "homepage (internet)",
+  "answers": [
+   "Startseite",
+   "die Startseite"
+  ],
+  "source_ids": [
+   1885
+  ]
+ },
+ {
+  "id": 1984,
+  "prompt": "underscore",
+  "answers": [
+   "Unterstrich",
+   "der Unterstrich"
+  ],
+  "source_ids": [
+   1886
+  ]
+ },
+ {
+  "id": 1985,
+  "prompt": "adventure film",
+  "answers": [
+   "Abenteuerfilm",
+   "der Abenteuerfilm"
+  ],
+  "source_ids": [
+   1887
+  ]
+ },
+ {
+  "id": 1986,
+  "prompt": "pineapple",
+  "answers": [
+   "Ananas",
+   "die Ananas"
+  ],
+  "source_ids": [
+   1888
+  ]
+ },
+ {
+  "id": 1987,
+  "prompt": "apricot",
+  "answers": [
+   "Aprikose",
+   "die Aprikose"
+  ],
+  "source_ids": [
+   1891
+  ]
+ },
+ {
+  "id": 1988,
+  "prompt": "swim suit",
+  "answers": [
+   "Badeanzug",
+   "der Badeanzug"
+  ],
+  "source_ids": [
+   1892
+  ]
+ },
+ {
+  "id": 1989,
+  "prompt": "swimming trunks",
+  "answers": [
+   "Badehose",
+   "die Badehose"
+  ],
+  "source_ids": [
+   1893
+  ]
+ },
+ {
+  "id": 1990,
+  "prompt": "serve",
+  "answers": [
+   "bedienen"
+  ],
+  "source_ids": [
+   1894
+  ]
+ },
+ {
+  "id": 1991,
+  "prompt": "Service please!",
+  "answers": [
+   "Bedienung bitte"
+  ],
+  "source_ids": [
+   1895
+  ]
+ },
+ {
+  "id": 1992,
+  "prompt": "complain",
+  "answers": [
+   "sich beschweren"
+  ],
+  "source_ids": [
+   1896
+  ]
+ },
+ {
+  "id": 1993,
+  "prompt": "pay",
+  "answers": [
+   "bezahlen",
+   "zahlen"
+  ],
+  "source_ids": [
+   1897,
+   1997
+  ]
+ },
+ {
+  "id": 1994,
+  "prompt": "screen (TV, computer)",
+  "answers": [
+   "Bildschirm",
+   "der Bildschirm"
+  ],
+  "source_ids": [
+   1898
+  ]
+ },
+ {
+  "id": 1995,
+  "prompt": "pear",
+  "answers": [
+   "Birne",
+   "die Birne"
+  ],
+  "source_ids": [
+   1899
+  ]
+ },
+ {
+  "id": 1996,
+  "prompt": "recorder",
+  "answers": [
+   "Blockflöte",
+   "die Blockflöte"
+  ],
+  "source_ids": [
+   1900
+  ]
+ },
+ {
+  "id": 1997,
+  "prompt": "cauliflower",
+  "answers": [
+   "Blumenkohl",
+   "der Blumenkohl"
+  ],
+  "source_ids": [
+   1901
+  ]
+ },
+ {
+  "id": 1998,
+  "prompt": "bean",
+  "answers": [
+   "Bohne",
+   "die Bohne"
+  ],
+  "source_ids": [
+   1902
+  ]
+ },
+ {
+  "id": 1999,
+  "prompt": "roast meat",
+  "answers": [
+   "Braten",
+   "der Braten"
+  ],
+  "source_ids": [
+   1903
+  ]
+ },
+ {
+  "id": 2000,
+  "prompt": "joint",
+  "answers": [
+   "Braten",
+   "der Braten"
+  ],
+  "source_ids": [
+   1903
+  ]
+ },
+ {
+  "id": 2001,
+  "prompt": "fried sausage",
+  "answers": [
+   "Bratwurst",
+   "die Bratwurst"
+  ],
+  "source_ids": [
+   1904
+  ]
+ },
+ {
+  "id": 2002,
+  "prompt": "press",
+  "answers": [
+   "drücken"
+  ],
+  "source_ids": [
+   1905
+  ]
+ },
+ {
+  "id": 2003,
+  "prompt": "thirst",
+  "answers": [
+   "Durst",
+   "der Durst"
+  ],
+  "source_ids": [
+   1906
+  ]
+ },
+ {
+  "id": 2004,
+  "prompt": "thirsty",
+  "answers": [
+   "durstig"
+  ],
+  "source_ids": [
+   1907
+  ]
+ },
+ {
+  "id": 2005,
+  "prompt": "admission fee",
+  "answers": [
+   "Eintrittsgeld",
+   "das Eintrittsgeld"
+  ],
+  "source_ids": [
+   1908
+  ]
+ },
+ {
+  "id": 2006,
+  "prompt": "ice cream parlour",
+  "answers": [
+   "Eisdiele",
+   "die Eisdiele"
+  ],
+  "source_ids": [
+   1909
+  ]
+ },
+ {
+  "id": 2007,
+  "prompt": "ice-skating",
+  "answers": [
+   "Eislaufen",
+   "das Eislaufen"
+  ],
+  "source_ids": [
+   1910
+  ]
+ },
+ {
+  "id": 2008,
+  "prompt": "pea",
+  "answers": [
+   "Erbse",
+   "die Erbse"
+  ],
+  "source_ids": [
+   1911
+  ]
+ },
+ {
+  "id": 2009,
+  "prompt": "strawberry",
+  "answers": [
+   "Erdbeere",
+   "die Erdbeere"
+  ],
+  "source_ids": [
+   1912
+  ]
+ },
+ {
+  "id": 2010,
+  "prompt": "vinegar",
+  "answers": [
+   "Essig",
+   "der Essig"
+  ],
+  "source_ids": [
+   1913
+  ]
+ },
+ {
+  "id": 2011,
+  "prompt": "fence",
+  "answers": [
+   "fechten"
+  ],
+  "source_ids": [
+   1914
+  ]
+ },
+ {
+  "id": 2012,
+  "prompt": "badminton",
+  "answers": [
+   "Federball",
+   "der Federball"
+  ],
+  "source_ids": [
+   1915
+  ]
+ },
+ {
+  "id": 2013,
+  "prompt": "follow",
+  "answers": [
+   "folgen"
+  ],
+  "source_ids": [
+   1916
+  ]
+ },
+ {
+  "id": 2014,
+  "prompt": "outdoor swimming pool",
+  "answers": [
+   "Freibad",
+   "das Freibad"
+  ],
+  "source_ids": [
+   1917
+  ]
+ },
+ {
+  "id": 2015,
+  "prompt": "rissole",
+  "answers": [
+   "Frikadelle",
+   "die Frikadelle"
+  ],
+  "source_ids": [
+   1918
+  ]
+ },
+ {
+  "id": 2016,
+  "prompt": "meat ball",
+  "answers": [
+   "Frikadelle",
+   "die Frikadelle"
+  ],
+  "source_ids": [
+   1918
+  ]
+ },
+ {
+  "id": 2017,
+  "prompt": "fruit juice",
+  "answers": [
+   "Fruchtsaft",
+   "der Fruchtsaft"
+  ],
+  "source_ids": [
+   1919
+  ]
+ },
+ {
+  "id": 2018,
+  "prompt": "pub",
+  "answers": [
+   "Gasthaus",
+   "das Gasthaus"
+  ],
+  "source_ids": [
+   1920
+  ]
+ },
+ {
+  "id": 2019,
+  "prompt": "cucumber",
+  "answers": [
+   "Gurke",
+   "die Gurke"
+  ],
+  "source_ids": [
+   1921
+  ]
+ },
+ {
+  "id": 2020,
+  "prompt": "(porridge) oats",
+  "answers": [
+   "Haferflocken",
+   "die Haferflocken"
+  ],
+  "source_ids": [
+   1922
+  ]
+ },
+ {
+  "id": 2021,
+  "prompt": "indoor swimming pool",
+  "answers": [
+   "Hallenbad",
+   "das Hallenbad"
+  ],
+  "source_ids": [
+   1923
+  ]
+ },
+ {
+  "id": 2022,
+  "prompt": "main course",
+  "answers": [
+   "Hauptgericht",
+   "das Hauptgericht"
+  ],
+  "source_ids": [
+   1924
+  ]
+ },
+ {
+  "id": 2023,
+  "prompt": "Waiter!",
+  "answers": [
+   "Herr Ober!"
+  ],
+  "source_ids": [
+   1925
+  ]
+ },
+ {
+  "id": 2024,
+  "prompt": "raspberry",
+  "answers": [
+   "Himbeere",
+   "die Himbeere"
+  ],
+  "source_ids": [
+   1926
+  ]
+ },
+ {
+  "id": 2025,
+  "prompt": "fetch",
+  "answers": [
+   "holen"
+  ],
+  "source_ids": [
+   1927
+  ]
+ },
+ {
+  "id": 2026,
+  "prompt": "takeaway",
+  "answers": [
+   "Imbissbude",
+   "die Imbissbude",
+   "Imbissstand",
+   "der Imbissstand"
+  ],
+  "source_ids": [
+   1928,
+   1929
+  ]
+ },
+ {
+  "id": 2027,
+  "prompt": "youth club",
+  "answers": [
+   "Jugendklub",
+   "der Jugendklub"
+  ],
+  "source_ids": [
+   1931
+  ]
+ },
+ {
+  "id": 2028,
+  "prompt": "cocoa",
+  "answers": [
+   "Kakao",
+   "der Kakao"
+  ],
+  "source_ids": [
+   1932
+  ]
+ },
+ {
+  "id": 2029,
+  "prompt": "pot (tea, coffee)",
+  "answers": [
+   "Kännchen",
+   "das Kännchen"
+  ],
+  "source_ids": [
+   1933
+  ]
+ },
+ {
+  "id": 2030,
+  "prompt": "bowling (nine pin)",
+  "answers": [
+   "kegeln"
+  ],
+  "source_ids": [
+   1934
+  ]
+ },
+ {
+  "id": 2031,
+  "prompt": "biscuits",
+  "answers": [
+   "Keks",
+   "der Keks"
+  ],
+  "source_ids": [
+   1935
+  ]
+ },
+ {
+  "id": 2032,
+  "prompt": "cherry",
+  "answers": [
+   "Kirsche",
+   "die Kirsche"
+  ],
+  "source_ids": [
+   1936
+  ]
+ },
+ {
+  "id": 2033,
+  "prompt": "netball",
+  "answers": [
+   "Korbball",
+   "der Korbball"
+  ],
+  "source_ids": [
+   1937
+  ]
+ },
+ {
+  "id": 2034,
+  "prompt": "pork chop",
+  "answers": [
+   "Kotelett",
+   "das Kotelett"
+  ],
+  "source_ids": [
+   1939
+  ]
+ },
+ {
+  "id": 2035,
+  "prompt": "(big) screen (in cinema)",
+  "answers": [
+   "Leinwand",
+   "die Leinwand"
+  ],
+  "source_ids": [
+   1940
+  ]
+ },
+ {
+  "id": 2036,
+  "prompt": "feel like doing something",
+  "answers": [
+   "Lust haben etwas zu tun"
+  ],
+  "source_ids": [
+   1941
+  ]
+ },
+ {
+  "id": 2037,
+  "prompt": "noodles",
+  "answers": [
+   "Nudeln",
+   "die Nudeln"
+  ],
+  "source_ids": [
+   1943
+  ]
+ },
+ {
+  "id": 2038,
+  "prompt": "pasta",
+  "answers": [
+   "Nudeln",
+   "die Nudeln"
+  ],
+  "source_ids": [
+   1943
+  ]
+ },
+ {
+  "id": 2039,
+  "prompt": "fruit",
+  "answers": [
+   "Obst",
+   "das Obst"
+  ],
+  "source_ids": [
+   1944
+  ]
+ },
+ {
+  "id": 2040,
+  "prompt": "oil",
+  "answers": [
+   "Öl",
+   "das Öl"
+  ],
+  "source_ids": [
+   1945
+  ]
+ },
+ {
+  "id": 2041,
+  "prompt": "pepper",
+  "answers": [
+   "Pfeffer",
+   "der Pfeffer"
+  ],
+  "source_ids": [
+   1946
+  ]
+ },
+ {
+  "id": 2042,
+  "prompt": "peach",
+  "answers": [
+   "Pfirsich",
+   "der Pfirsich"
+  ],
+  "source_ids": [
+   1947
+  ]
+ },
+ {
+  "id": 2043,
+  "prompt": "plum",
+  "answers": [
+   "Pflaume",
+   "die Pflaume"
+  ],
+  "source_ids": [
+   1948
+  ]
+ },
+ {
+  "id": 2044,
+  "prompt": "mushroom",
+  "answers": [
+   "Pilz",
+   "der Pilz"
+  ],
+  "source_ids": [
+   1949
+  ]
+ },
+ {
+  "id": 2045,
+  "prompt": "chocolate (in a box of chocolates)",
+  "answers": [
+   "Praline",
+   "die Praline"
+  ],
+  "source_ids": [
+   1950
+  ]
+ },
+ {
+  "id": 2046,
+  "prompt": "turkey",
+  "answers": [
+   "Pute",
+   "die Pute",
+   "Truthahn",
+   "der Truthahn"
+  ],
+  "source_ids": [
+   1951,
+   2553
+  ]
+ },
+ {
+  "id": 2047,
+  "prompt": "wrestle",
+  "answers": [
+   "ringen"
+  ],
+  "source_ids": [
+   1953
+  ]
+ },
+ {
+  "id": 2048,
+  "prompt": "go sledging",
+  "answers": [
+   "rodeln"
+  ],
+  "source_ids": [
+   1954
+  ]
+ },
+ {
+  "id": 2049,
+  "prompt": "raw",
+  "answers": [
+   "roh"
+  ],
+  "source_ids": [
+   1955
+  ]
+ },
+ {
+  "id": 2050,
+  "prompt": "go roller skating",
+  "answers": [
+   "Rollschuh laufen"
+  ],
+  "source_ids": [
+   1956
+  ]
+ },
+ {
+  "id": 2051,
+  "prompt": "row",
+  "answers": [
+   "rudern"
+  ],
+  "source_ids": [
+   1957
+  ]
+ },
+ {
+  "id": 2052,
+  "prompt": "juice",
+  "answers": [
+   "Saft",
+   "der Saft"
+  ],
+  "source_ids": [
+   1958
+  ]
+ },
+ {
+  "id": 2053,
+  "prompt": "cream",
+  "answers": [
+   "Sahne",
+   "die Sahne"
+  ],
+  "source_ids": [
+   1959
+  ]
+ },
+ {
+  "id": 2054,
+  "prompt": "be full up",
+  "answers": [
+   "satt sein"
+  ],
+  "source_ids": [
+   1960
+  ]
+ },
+ {
+  "id": 2055,
+  "prompt": "have had enough (to eat)",
+  "answers": [
+   "satt sein"
+  ],
+  "source_ids": [
+   1960
+  ]
+ },
+ {
+  "id": 2056,
+  "prompt": "chess",
+  "answers": [
+   "Schach",
+   "das Schach"
+  ],
+  "source_ids": [
+   1961
+  ]
+ },
+ {
+  "id": 2057,
+  "prompt": "kebab",
+  "answers": [
+   "Schaschlik",
+   "das Schaschlik"
+  ],
+  "source_ids": [
+   1962
+  ]
+ },
+ {
+  "id": 2058,
+  "prompt": "taste",
+  "answers": [
+   "schmecken"
+  ],
+  "source_ids": [
+   1963
+  ]
+ },
+ {
+  "id": 2059,
+  "prompt": "sailing boat",
+  "answers": [
+   "Segelboot",
+   "das Segelboot"
+  ],
+  "source_ids": [
+   1965
+  ]
+ },
+ {
+  "id": 2060,
+  "prompt": "sail",
+  "answers": [
+   "segeln"
+  ],
+  "source_ids": [
+   1966
+  ]
+ },
+ {
+  "id": 2061,
+  "prompt": "self-service",
+  "answers": [
+   "Selbstbedienung",
+   "die Selbstbedienung"
+  ],
+  "source_ids": [
+   1967
+  ]
+ },
+ {
+  "id": 2062,
+  "prompt": "mustard",
+  "answers": [
+   "Senf",
+   "der Senf"
+  ],
+  "source_ids": [
+   1968
+  ]
+ },
+ {
+  "id": 2063,
+  "prompt": "seat",
+  "answers": [
+   "Sitz",
+   "der Sitz",
+   "Sitzplatz",
+   "der Sitzplatz"
+  ],
+  "source_ids": [
+   1970
+  ]
+ },
+ {
+  "id": 2064,
+  "prompt": "toy(s)",
+  "answers": [
+   "Spielzeug",
+   "das Spielzeug"
+  ],
+  "source_ids": [
+   1971
+  ]
+ },
+ {
+  "id": 2065,
+  "prompt": "spinach",
+  "answers": [
+   "Spinat",
+   "der Spinat"
+  ],
+  "source_ids": [
+   1972
+  ]
+ },
+ {
+  "id": 2066,
+  "prompt": "type of sport",
+  "answers": [
+   "Sportart",
+   "die Sportart"
+  ],
+  "source_ids": [
+   1973
+  ]
+ },
+ {
+  "id": 2067,
+  "prompt": "small area with tables in a bakery or supermarket (but no seating)",
+  "answers": [
+   "Stehcafé",
+   "das Stehcafé"
+  ],
+  "source_ids": [
+   1974
+  ]
+ },
+ {
+  "id": 2068,
+  "prompt": "voice",
+  "answers": [
+   "Stimme",
+   "die Stimme"
+  ],
+  "source_ids": [
+   1975
+  ]
+ },
+ {
+  "id": 2069,
+  "prompt": "knit",
+  "answers": [
+   "stricken"
+  ],
+  "source_ids": [
+   1976
+  ]
+ },
+ {
+  "id": 2070,
+  "prompt": "soup",
+  "answers": [
+   "Suppe",
+   "die Suppe"
+  ],
+  "source_ids": [
+   1977
+  ]
+ },
+ {
+  "id": 2071,
+  "prompt": "dish of the day",
+  "answers": [
+   "Tagesgericht",
+   "das Tagesgericht"
+  ],
+  "source_ids": [
+   1978
+  ]
+ },
+ {
+  "id": 2072,
+  "prompt": "menu of the day",
+  "answers": [
+   "Tagesmenü",
+   "das Tagesmenü"
+  ],
+  "source_ids": [
+   1979
+  ]
+ },
+ {
+  "id": 2073,
+  "prompt": "tuna",
+  "answers": [
+   "Thunfisch",
+   "der Thunfisch"
+  ],
+  "source_ids": [
+   1980
+  ]
+ },
+ {
+  "id": 2074,
+  "prompt": "gateau",
+  "answers": [
+   "Torte",
+   "die Torte"
+  ],
+  "source_ids": [
+   1981
+  ]
+ },
+ {
+  "id": 2075,
+  "prompt": "track suit",
+  "answers": [
+   "Trainingsanzug",
+   "der Trainingsanzug"
+  ],
+  "source_ids": [
+   1982
+  ]
+ },
+ {
+  "id": 2076,
+  "prompt": "sport shoe",
+  "answers": [
+   "Trainingsschuh",
+   "der Trainingsschuh"
+  ],
+  "source_ids": [
+   1983
+  ]
+ },
+ {
+  "id": 2077,
+  "prompt": "trainers",
+  "answers": [
+   "Trainingsschuh",
+   "der Trainingsschuh"
+  ],
+  "source_ids": [
+   1983
+  ]
+ },
+ {
+  "id": 2078,
+  "prompt": "meet (someone)",
+  "answers": [
+   "sich treffen"
+  ],
+  "source_ids": [
+   1984
+  ]
+ },
+ {
+  "id": 2079,
+  "prompt": "tip (for waiter/waitress)",
+  "answers": [
+   "Trinkgeld",
+   "das Trinkgeld"
+  ],
+  "source_ids": [
+   1985
+  ]
+ },
+ {
+  "id": 2080,
+  "prompt": "do gymnastics",
+  "answers": [
+   "turnen"
+  ],
+  "source_ids": [
+   1986
+  ]
+ },
+ {
+  "id": 2081,
+  "prompt": "entertainment",
+  "answers": [
+   "Unterhaltung",
+   "die Unterhaltung"
+  ],
+  "source_ids": [
+   1987
+  ]
+ },
+ {
+  "id": 2082,
+  "prompt": "folk music",
+  "answers": [
+   "Volksmusik",
+   "die Volksmusik"
+  ],
+  "source_ids": [
+   1988
+  ]
+ },
+ {
+  "id": 2083,
+  "prompt": "suggest",
+  "answers": [
+   "vorschlagen"
+  ],
+  "source_ids": [
+   1989
+  ]
+ },
+ {
+  "id": 2084,
+  "prompt": "starter (on menu)",
+  "answers": [
+   "Vorspeise",
+   "die Vorspeise"
+  ],
+  "source_ids": [
+   1990
+  ]
+ },
+ {
+  "id": 2085,
+  "prompt": "showing",
+  "answers": [
+   "Vorstellung",
+   "die Vorstellung"
+  ],
+  "source_ids": [
+   1991
+  ]
+ },
+ {
+  "id": 2086,
+  "prompt": "performance",
+  "answers": [
+   "Vorstellung",
+   "die Vorstellung"
+  ],
+  "source_ids": [
+   1991
+  ]
+ },
+ {
+  "id": 2087,
+  "prompt": "soft",
+  "answers": [
+   "weich"
+  ],
+  "source_ids": [
+   1992
+  ]
+ },
+ {
+  "id": 2088,
+  "prompt": "veal cutlet (boneless)",
+  "answers": [
+   "Schnitzel",
+   "das Schnitzel",
+   "Wiener Schnitzel",
+   "das Wiener Schnitzel"
+  ],
+  "source_ids": [
+   1993
+  ]
+ },
+ {
+  "id": 2089,
+  "prompt": "pork cutlet (boneless)",
+  "answers": [
+   "Schnitzel",
+   "das Schnitzel",
+   "Wiener Schnitzel",
+   "das Wiener Schnitzel"
+  ],
+  "source_ids": [
+   1993
+  ]
+ },
+ {
+  "id": 2090,
+  "prompt": "grape",
+  "answers": [
+   "Weintraube",
+   "die Weintraube"
+  ],
+  "source_ids": [
+   1994
+  ]
+ },
+ {
+  "id": 2091,
+  "prompt": "advert(isement)",
+  "answers": [
+   "Werbung",
+   "die Werbung"
+  ],
+  "source_ids": [
+   1995
+  ]
+ },
+ {
+  "id": 2092,
+  "prompt": "throw",
+  "answers": [
+   "werfen"
+  ],
+  "source_ids": [
+   1996
+  ]
+ },
+ {
+  "id": 2093,
+  "prompt": "magazine",
+  "answers": [
+   "Zeitschrift",
+   "die Zeitschrift"
+  ],
+  "source_ids": [
+   1998
+  ]
+ },
+ {
+  "id": 2094,
+  "prompt": "stuff",
+  "answers": [
+   "Zeug",
+   "das Zeug"
+  ],
+  "source_ids": [
+   1999
+  ]
+ },
+ {
+  "id": 2095,
+  "prompt": "things",
+  "answers": [
+   "Zeug",
+   "das Zeug"
+  ],
+  "source_ids": [
+   1999
+  ]
+ },
+ {
+  "id": 2096,
+  "prompt": "gear",
+  "answers": [
+   "Zeug",
+   "das Zeug"
+  ],
+  "source_ids": [
+   1999
+  ]
+ },
+ {
+  "id": 2097,
+  "prompt": "lemon",
+  "answers": [
+   "Zitrone",
+   "die Zitrone"
+  ],
+  "source_ids": [
+   2000
+  ]
+ },
+ {
+  "id": 2098,
+  "prompt": "sugar",
+  "answers": [
+   "Zucker",
+   "der Zucker"
+  ],
+  "source_ids": [
+   2001
+  ]
+ },
+ {
+  "id": 2099,
+  "prompt": "onion",
+  "answers": [
+   "Zwiebel",
+   "die Zwiebel"
+  ],
+  "source_ids": [
+   2002
+  ]
+ },
+ {
+  "id": 2100,
+  "prompt": "advent wreath",
+  "answers": [
+   "Adventskranz",
+   "der Adventskranz"
+  ],
+  "source_ids": [
+   2003
+  ]
+ },
+ {
+  "id": 2101,
+  "prompt": "Ash Wednesday",
+  "answers": [
+   "Aschermittwoch",
+   "der Aschermittwoch"
+  ],
+  "source_ids": [
+   2005
+  ]
+ },
+ {
+  "id": 2102,
+  "prompt": "invitation",
+  "answers": [
+   "Einladung",
+   "die Einladung"
+  ],
+  "source_ids": [
+   2006
+  ]
+ },
+ {
+  "id": 2103,
+  "prompt": "public holiday",
+  "answers": [
+   "Feiertag",
+   "der Feiertag"
+  ],
+  "source_ids": [
+   2007
+  ]
+ },
+ {
+  "id": 2104,
+  "prompt": "festival",
+  "answers": [
+   "Fest",
+   "das Fest"
+  ],
+  "source_ids": [
+   2008
+  ]
+ },
+ {
+  "id": 2105,
+  "prompt": "fireworks",
+  "answers": [
+   "Feuerwerk",
+   "das Feuerwerk"
+  ],
+  "source_ids": [
+   2009
+  ]
+ },
+ {
+  "id": 2106,
+  "prompt": "be pleased about something",
+  "answers": [
+   "sich freuen über"
+  ],
+  "source_ids": [
+   2010
+  ]
+ },
+ {
+  "id": 2107,
+  "prompt": "host",
+  "answers": [
+   "Gastgeber",
+   "der Gastgeber"
+  ],
+  "source_ids": [
+   2011
+  ]
+ },
+ {
+  "id": 2108,
+  "prompt": "Epiphany",
+  "answers": [
+   "Heilige Drei Könige"
+  ],
+  "source_ids": [
+   2013
+  ]
+ },
+ {
+  "id": 2109,
+  "prompt": "Good Friday",
+  "answers": [
+   "Karfreitag",
+   "der Karfreitag"
+  ],
+  "source_ids": [
+   2014
+  ]
+ },
+ {
+  "id": 2110,
+  "prompt": "carnival",
+  "answers": [
+   "Karneval",
+   "der Karneval"
+  ],
+  "source_ids": [
+   2015
+  ]
+ },
+ {
+  "id": 2111,
+  "prompt": "religious",
+  "answers": [
+   "kirchlich"
+  ],
+  "source_ids": [
+   2016
+  ]
+ },
+ {
+  "id": 2112,
+  "prompt": "type of gingerbread",
+  "answers": [
+   "Lebkuchen",
+   "der Lebkuchen"
+  ],
+  "source_ids": [
+   2017
+  ]
+ },
+ {
+  "id": 2113,
+  "prompt": "May Day",
+  "answers": [
+   "Maifeiertag",
+   "der Maifeiertag",
+   "Tag der Arbeit"
+  ],
+  "source_ids": [
+   2018,
+   2561
+  ]
+ },
+ {
+  "id": 2114,
+  "prompt": "Mother’s Day",
+  "answers": [
+   "Muttertag",
+   "der Muttertag"
+  ],
+  "source_ids": [
+   2019
+  ]
+ },
+ {
+  "id": 2115,
+  "prompt": "New Year’s Day",
+  "answers": [
+   "Neujahrstag",
+   "der Neujahrstag"
+  ],
+  "source_ids": [
+   2020
+  ]
+ },
+ {
+  "id": 2116,
+  "prompt": "Easter egg",
+  "answers": [
+   "Osterei",
+   "das Osterei"
+  ],
+  "source_ids": [
+   2021
+  ]
+ },
+ {
+  "id": 2117,
+  "prompt": "Easter bunny",
+  "answers": [
+   "Osterhase",
+   "der Osterhase"
+  ],
+  "source_ids": [
+   2022
+  ]
+ },
+ {
+  "id": 2118,
+  "prompt": "Easter",
+  "answers": [
+   "Ostern"
+  ],
+  "source_ids": [
+   2023
+  ]
+ },
+ {
+  "id": 2119,
+  "prompt": "Whitsuntide",
+  "answers": [
+   "Pfingsten"
+  ],
+  "source_ids": [
+   2024
+  ]
+ },
+ {
+  "id": 2120,
+  "prompt": "St Nicholas' Day",
+  "answers": [
+   "Sankt Nikolaus",
+   "Sankt Nikolaus Tag"
+  ],
+  "source_ids": [
+   2025
+  ]
+ },
+ {
+  "id": 2121,
+  "prompt": "Day of German Unity",
+  "answers": [
+   "Tag der Deutschen Einheit"
+  ],
+  "source_ids": [
+   2026
+  ]
+ },
+ {
+  "id": 2122,
+  "prompt": "hide",
+  "answers": [
+   "verstecken"
+  ],
+  "source_ids": [
+   2027
+  ]
+ },
+ {
+  "id": 2123,
+  "prompt": "Christmas tree",
+  "answers": [
+   "Weihnachtsbaum",
+   "der Weihnachtsbaum"
+  ],
+  "source_ids": [
+   2028
+  ]
+ },
+ {
+  "id": 2124,
+  "prompt": "Christmas carols",
+  "answers": [
+   "Weihnachtslieder",
+   "die Weihnachtslieder"
+  ],
+  "source_ids": [
+   2029
+  ]
+ },
+ {
+  "id": 2125,
+  "prompt": "Christmas Day",
+  "answers": [
+   "1. Weihnachtstag",
+   "erster Weihnachtstag"
+  ],
+  "source_ids": [
+   2030
+  ]
+ },
+ {
+  "id": 2126,
+  "prompt": "Boxing Day",
+  "answers": [
+   "2. Weihnachtstag",
+   "zweiter Weihnachtstag"
+  ],
+  "source_ids": [
+   2031
+  ]
+ },
+ {
+  "id": 2127,
+  "prompt": "traffic light",
+  "answers": [
+   "Ampel",
+   "die Ampel"
+  ],
+  "source_ids": [
+   2032
+  ]
+ },
+ {
+  "id": 2128,
+  "prompt": "turn on",
+  "answers": [
+   "anmachen"
+  ],
+  "source_ids": [
+   2035
+  ]
+ },
+ {
+  "id": 2129,
+  "prompt": "switch on",
+  "answers": [
+   "anmachen",
+   "einschalten"
+  ],
+  "source_ids": [
+   2035,
+   2567
+  ]
+ },
+ {
+  "id": 2130,
+  "prompt": "try on (clothes)",
+  "answers": [
+   "anprobieren"
+  ],
+  "source_ids": [
+   2036
+  ]
+ },
+ {
+  "id": 2131,
+  "prompt": "pharmacy",
+  "answers": [
+   "Apotheke",
+   "die Apotheke"
+  ],
+  "source_ids": [
+   2037
+  ]
+ },
+ {
+  "id": 2132,
+  "prompt": "apparatus",
+  "answers": [
+   "Apparat",
+   "der Apparat"
+  ],
+  "source_ids": [
+   2038
+  ]
+ },
+ {
+  "id": 2133,
+  "prompt": "appliance",
+  "answers": [
+   "Apparat",
+   "der Apparat",
+   "Gerät",
+   "das Gerät"
+  ],
+  "source_ids": [
+   2038,
+   2570
+  ]
+ },
+ {
+  "id": 2134,
+  "prompt": "gadget",
+  "answers": [
+   "Apparat",
+   "der Apparat"
+  ],
+  "source_ids": [
+   2038
+  ]
+ },
+ {
+  "id": 2135,
+  "prompt": "turn off",
+  "answers": [
+   "ausmachen"
+  ],
+  "source_ids": [
+   2039
+  ]
+ },
+ {
+  "id": 2136,
+  "prompt": "switch off",
+  "answers": [
+   "ausmachen",
+   "ausschalten"
+  ],
+  "source_ids": [
+   2039,
+   2563
+  ]
+ },
+ {
+  "id": 2137,
+  "prompt": "sale",
+  "answers": [
+   "Ausverkauf",
+   "der Ausverkauf"
+  ],
+  "source_ids": [
+   2040
+  ]
+ },
+ {
+  "id": 2138,
+  "prompt": "sold out",
+  "answers": [
+   "ausverkauft"
+  ],
+  "source_ids": [
+   2041
+  ]
+ },
+ {
+  "id": 2139,
+  "prompt": "bakery",
+  "answers": [
+   "Bäckerei",
+   "die Bäckerei"
+  ],
+  "source_ids": [
+   2042
+  ]
+ },
+ {
+  "id": 2140,
+  "prompt": "oven",
+  "answers": [
+   "Backofen",
+   "der Backofen"
+  ],
+  "source_ids": [
+   2043
+  ]
+ },
+ {
+  "id": 2141,
+  "prompt": "have a bath",
+  "answers": [
+   "baden"
+  ],
+  "source_ids": [
+   2044
+  ]
+ },
+ {
+  "id": 2142,
+  "prompt": "bathtub",
+  "answers": [
+   "Badewanne",
+   "die Badewanne"
+  ],
+  "source_ids": [
+   2045
+  ]
+ },
+ {
+  "id": 2143,
+  "prompt": "farm house",
+  "answers": [
+   "Bauernhaus",
+   "das Bauernhaus"
+  ],
+  "source_ids": [
+   2046
+  ]
+ },
+ {
+  "id": 2144,
+  "prompt": "farm",
+  "answers": [
+   "Bauernhof",
+   "der Bauernhof"
+  ],
+  "source_ids": [
+   2047
+  ]
+ },
+ {
+  "id": 2145,
+  "prompt": "petrol",
+  "answers": [
+   "Benzin",
+   "das Benzin"
+  ],
+  "source_ids": [
+   2048
+  ]
+ },
+ {
+  "id": 2146,
+  "prompt": "fry",
+  "answers": [
+   "braten"
+  ],
+  "source_ids": [
+   2049
+  ]
+ },
+ {
+  "id": 2147,
+  "prompt": "book shop",
+  "answers": [
+   "Buchhandlung",
+   "die Buchhandlung"
+  ],
+  "source_ids": [
+   2050
+  ]
+ },
+ {
+  "id": 2148,
+  "prompt": "pavement",
+  "answers": [
+   "Bürgersteig",
+   "der Bürgersteig"
+  ],
+  "source_ids": [
+   2051
+  ]
+ },
+ {
+  "id": 2149,
+  "prompt": "roof",
+  "answers": [
+   "Dach",
+   "das Dach"
+  ],
+  "source_ids": [
+   2052
+  ]
+ },
+ {
+  "id": 2150,
+  "prompt": "attic",
+  "answers": [
+   "Dachboden",
+   "der Dachboden"
+  ],
+  "source_ids": [
+   2053
+  ]
+ },
+ {
+  "id": 2151,
+  "prompt": "loft",
+  "answers": [
+   "Dachboden",
+   "der Dachboden"
+  ],
+  "source_ids": [
+   2053
+  ]
+ },
+ {
+  "id": 2152,
+  "prompt": "ceiling",
+  "answers": [
+   "Decke",
+   "die Decke"
+  ],
+  "source_ids": [
+   2054
+  ]
+ },
+ {
+  "id": 2153,
+  "prompt": "blanket",
+  "answers": [
+   "Decke",
+   "die Decke"
+  ],
+  "source_ids": [
+   2054
+  ]
+ },
+ {
+  "id": 2154,
+  "prompt": "monument",
+  "answers": [
+   "Denkmal",
+   "das Denkmal"
+  ],
+  "source_ids": [
+   2055
+  ]
+ },
+ {
+  "id": 2155,
+  "prompt": "hall",
+  "answers": [
+   "Diele",
+   "die Diele",
+   "Flur",
+   "der Flur",
+   "Halle",
+   "die Halle"
+  ],
+  "source_ids": [
+   2056,
+   2071,
+   2394
+  ]
+ },
+ {
+  "id": 2156,
+  "prompt": "cathedral",
+  "answers": [
+   "Dom",
+   "der Dom"
+  ],
+  "source_ids": [
+   2057
+  ]
+ },
+ {
+  "id": 2157,
+  "prompt": "semi-detached house",
+  "answers": [
+   "Doppelhaus",
+   "das Doppelhaus"
+  ],
+  "source_ids": [
+   2058
+  ]
+ },
+ {
+  "id": 2158,
+  "prompt": "chemist’s",
+  "answers": [
+   "Drogerie",
+   "die Drogerie"
+  ],
+  "source_ids": [
+   2059
+  ]
+ },
+ {
+  "id": 2159,
+  "prompt": "detached house",
+  "answers": [
+   "Einfamilienhaus",
+   "das Einfamilienhaus"
+  ],
+  "source_ids": [
+   2060
+  ]
+ },
+ {
+  "id": 2160,
+  "prompt": "shopping basket",
+  "answers": [
+   "Einkaufskorb",
+   "der Einkaufskorb"
+  ],
+  "source_ids": [
+   2061
+  ]
+ },
+ {
+  "id": 2161,
+  "prompt": "shopping bag",
+  "answers": [
+   "Einkaufstasche",
+   "die Einkaufstasche"
+  ],
+  "source_ids": [
+   2062
+  ]
+ },
+ {
+  "id": 2162,
+  "prompt": "shopping trolley",
+  "answers": [
+   "Einkaufswagen",
+   "der Einkaufswagen"
+  ],
+  "source_ids": [
+   2063
+  ]
+ },
+ {
+  "id": 2163,
+  "prompt": "shop for electrical goods",
+  "answers": [
+   "Elektrogeschäft",
+   "das Elektrogeschäft"
+  ],
+  "source_ids": [
+   2064
+  ]
+ },
+ {
+  "id": 2164,
+  "prompt": "ground floor",
+  "answers": [
+   "Erdgeschoss",
+   "das Erdgeschoss"
+  ],
+  "source_ids": [
+   2065
+  ]
+ },
+ {
+  "id": 2165,
+  "prompt": "storey",
+  "answers": [
+   "Etage",
+   "die Etage",
+   "Stockwerk",
+   "das Stockwerk"
+  ],
+  "source_ids": [
+   2066,
+   2586
+  ]
+ },
+ {
+  "id": 2166,
+  "prompt": "bunk bed",
+  "answers": [
+   "Etagenbett",
+   "das Etagenbett"
+  ],
+  "source_ids": [
+   2067
+  ]
+ },
+ {
+  "id": 2167,
+  "prompt": "ticket (eg for bus)",
+  "answers": [
+   "Fahrkarte",
+   "die Fahrkarte"
+  ],
+  "source_ids": [
+   2068
+  ]
+ },
+ {
+  "id": 2168,
+  "prompt": "butcher’s",
+  "answers": [
+   "Fleischerei",
+   "die Fleischerei",
+   "Metzgerei",
+   "die Metzgerei"
+  ],
+  "source_ids": [
+   2070,
+   2110
+  ]
+ },
+ {
+  "id": 2169,
+  "prompt": "hairdresser’s",
+  "answers": [
+   "Friseur",
+   "der Friseur",
+   "Friseursalon",
+   "der Friseursalon"
+  ],
+  "source_ids": [
+   2072
+  ]
+ },
+ {
+  "id": 2170,
+  "prompt": "hairdresser",
+  "answers": [
+   "Friseur",
+   "der Friseur",
+   "Friseursalon",
+   "der Friseursalon"
+  ],
+  "source_ids": [
+   2072
+  ]
+ },
+ {
+  "id": 2171,
+  "prompt": "pedestrian precinct",
+  "answers": [
+   "Fußgängerzone",
+   "die Fußgängerzone"
+  ],
+  "source_ids": [
+   2074
+  ]
+ },
+ {
+  "id": 2172,
+  "prompt": "fork",
+  "answers": [
+   "Gabel",
+   "die Gabel"
+  ],
+  "source_ids": [
+   2075
+  ]
+ },
+ {
+  "id": 2173,
+  "prompt": "gas cooker",
+  "answers": [
+   "Gasherd",
+   "der Gasherd"
+  ],
+  "source_ids": [
+   2076
+  ]
+ },
+ {
+  "id": 2174,
+  "prompt": "area",
+  "answers": [
+   "Gegend",
+   "die Gegend"
+  ],
+  "source_ids": [
+   2077
+  ]
+ },
+ {
+  "id": 2175,
+  "prompt": "harbour",
+  "answers": [
+   "Hafen",
+   "der Hafen"
+  ],
+  "source_ids": [
+   2078
+  ]
+ },
+ {
+  "id": 2176,
+  "prompt": "port",
+  "answers": [
+   "Hafen",
+   "der Hafen"
+  ],
+  "source_ids": [
+   2078
+  ]
+ },
+ {
+  "id": 2177,
+  "prompt": "stop (bus, tram etc)",
+  "answers": [
+   "Haltestelle",
+   "die Haltestelle"
+  ],
+  "source_ids": [
+   2079
+  ]
+ },
+ {
+  "id": 2178,
+  "prompt": "main railway station",
+  "answers": [
+   "Hauptbahnhof",
+   "der Hauptbahnhof"
+  ],
+  "source_ids": [
+   2080
+  ]
+ },
+ {
+  "id": 2179,
+  "prompt": "hedge",
+  "answers": [
+   "Hecke",
+   "die Hecke"
+  ],
+  "source_ids": [
+   2081
+  ]
+ },
+ {
+  "id": 2180,
+  "prompt": "heating",
+  "answers": [
+   "Heizung",
+   "die Heizung"
+  ],
+  "source_ids": [
+   2082
+  ]
+ },
+ {
+  "id": 2181,
+  "prompt": "cooker",
+  "answers": [
+   "Herd",
+   "der Herd"
+  ],
+  "source_ids": [
+   2083
+  ]
+ },
+ {
+  "id": 2182,
+  "prompt": "stove",
+  "answers": [
+   "Herd",
+   "der Herd"
+  ],
+  "source_ids": [
+   2083
+  ]
+ },
+ {
+  "id": 2183,
+  "prompt": "high rise block of flats",
+  "answers": [
+   "Hochhaus",
+   "das Hochhaus"
+  ],
+  "source_ids": [
+   2084
+  ]
+ },
+ {
+  "id": 2184,
+  "prompt": "hill",
+  "answers": [
+   "Hügel",
+   "der Hügel"
+  ],
+  "source_ids": [
+   2085
+  ]
+ },
+ {
+  "id": 2185,
+  "prompt": "jeweller’s",
+  "answers": [
+   "Juweliergeschäft",
+   "das Juweliergeschäft"
+  ],
+  "source_ids": [
+   2086
+  ]
+ },
+ {
+  "id": 2186,
+  "prompt": "till",
+  "answers": [
+   "Kasse",
+   "die Kasse"
+  ],
+  "source_ids": [
+   2087
+  ]
+ },
+ {
+  "id": 2187,
+  "prompt": "cash point",
+  "answers": [
+   "Kasse",
+   "die Kasse"
+  ],
+  "source_ids": [
+   2087
+  ]
+ },
+ {
+  "id": 2188,
+  "prompt": "department store",
+  "answers": [
+   "Kaufhaus",
+   "das Kaufhaus",
+   "Warenhaus",
+   "das Warenhaus"
+  ],
+  "source_ids": [
+   2088,
+   2161
+  ]
+ },
+ {
+  "id": 2189,
+  "prompt": "church tower",
+  "answers": [
+   "Kirchturm",
+   "der Kirchturm"
+  ],
+  "source_ids": [
+   2089
+  ]
+ },
+ {
+  "id": 2190,
+  "prompt": "spire",
+  "answers": [
+   "Kirchturm",
+   "der Kirchturm"
+  ],
+  "source_ids": [
+   2089
+  ]
+ },
+ {
+  "id": 2191,
+  "prompt": "clothes shop",
+  "answers": [
+   "Kleidergeschäft",
+   "das Kleidergeschäft"
+  ],
+  "source_ids": [
+   2090
+  ]
+ },
+ {
+  "id": 2192,
+  "prompt": "ring (bell)",
+  "answers": [
+   "klingeln"
+  ],
+  "source_ids": [
+   2091
+  ]
+ },
+ {
+  "id": 2193,
+  "prompt": "knock (door)",
+  "answers": [
+   "klopfen"
+  ],
+  "source_ids": [
+   2092
+  ]
+ },
+ {
+  "id": 2194,
+  "prompt": "hob",
+  "answers": [
+   "Kochfeld",
+   "das Kochfeld"
+  ],
+  "source_ids": [
+   2093
+  ]
+ },
+ {
+  "id": 2195,
+  "prompt": "chest of drawers",
+  "answers": [
+   "Kommode",
+   "die Kommode"
+  ],
+  "source_ids": [
+   2094
+  ]
+ },
+ {
+  "id": 2196,
+  "prompt": "confectioner’s",
+  "answers": [
+   "Konditorei",
+   "die Konditorei"
+  ],
+  "source_ids": [
+   2095
+  ]
+ },
+ {
+  "id": 2197,
+  "prompt": "pillow",
+  "answers": [
+   "Kopfkissen",
+   "das Kopfkissen"
+  ],
+  "source_ids": [
+   2096
+  ]
+ },
+ {
+  "id": 2198,
+  "prompt": "free of charge",
+  "answers": [
+   "kostenlos",
+   "gratis",
+   "umsonst"
+  ],
+  "source_ids": [
+   2097,
+   2573,
+   2590
+  ]
+ },
+ {
+  "id": 2199,
+  "prompt": "crossroads",
+  "answers": [
+   "Kreuzung",
+   "die Kreuzung"
+  ],
+  "source_ids": [
+   2098
+  ]
+ },
+ {
+  "id": 2200,
+  "prompt": "fridge",
+  "answers": [
+   "Kühlschrank",
+   "der Kühlschrank"
+  ],
+  "source_ids": [
+   2099
+  ]
+ },
+ {
+  "id": 2201,
+  "prompt": "customer",
+  "answers": [
+   "Kunde",
+   "der Kunde"
+  ],
+  "source_ids": [
+   2100
+  ]
+ },
+ {
+  "id": 2202,
+  "prompt": "art gallery",
+  "answers": [
+   "Kunstgalerie",
+   "die Kunstgalerie"
+  ],
+  "source_ids": [
+   2101
+  ]
+ },
+ {
+  "id": 2203,
+  "prompt": "grocer’s",
+  "answers": [
+   "Lebensmittelgeschäft",
+   "das Lebensmittelgeschäft"
+  ],
+  "source_ids": [
+   2103
+  ]
+ },
+ {
+  "id": 2204,
+  "prompt": "lay",
+  "answers": [
+   "legen"
+  ],
+  "source_ids": [
+   2105
+  ]
+ },
+ {
+  "id": 2205,
+  "prompt": "place (down)",
+  "answers": [
+   "legen"
+  ],
+  "source_ids": [
+   2105
+  ]
+ },
+ {
+  "id": 2206,
+  "prompt": "deliver",
+  "answers": [
+   "liefern"
+  ],
+  "source_ids": [
+   2106
+  ]
+ },
+ {
+  "id": 2207,
+  "prompt": "mow",
+  "answers": [
+   "mähen"
+  ],
+  "source_ids": [
+   2107
+  ]
+ },
+ {
+  "id": 2208,
+  "prompt": "wall (outside)",
+  "answers": [
+   "Mauer",
+   "die Mauer"
+  ],
+  "source_ids": [
+   2108
+  ]
+ },
+ {
+  "id": 2209,
+  "prompt": "knife",
+  "answers": [
+   "Messer",
+   "das Messer"
+  ],
+  "source_ids": [
+   2109
+  ]
+ },
+ {
+  "id": 2210,
+  "prompt": "rent",
+  "answers": [
+   "Miete",
+   "die Miete",
+   "mieten"
+  ],
+  "source_ids": [
+   2111,
+   2112
+  ]
+ },
+ {
+  "id": 2211,
+  "prompt": "hire",
+  "answers": [
+   "mieten"
+  ],
+  "source_ids": [
+   2112
+  ]
+ },
+ {
+  "id": 2212,
+  "prompt": "microwave oven",
+  "answers": [
+   "Mikrowelle",
+   "die Mikrowelle"
+  ],
+  "source_ids": [
+   2113
+  ]
+ },
+ {
+  "id": 2213,
+  "prompt": "furniture",
+  "answers": [
+   "Möbel",
+   "die Möbel"
+  ],
+  "source_ids": [
+   2114
+  ]
+ },
+ {
+  "id": 2214,
+  "prompt": "(motorised) bicycle",
+  "answers": [
+   "Mofa",
+   "das Mofa"
+  ],
+  "source_ids": [
+   2115
+  ]
+ },
+ {
+  "id": 2215,
+  "prompt": "motor bike",
+  "answers": [
+   "Motorrad",
+   "das Motorrad"
+  ],
+  "source_ids": [
+   2116
+  ]
+ },
+ {
+  "id": 2216,
+  "prompt": "(going) home",
+  "answers": [
+   "nach Hause"
+  ],
+  "source_ids": [
+   2117
+  ]
+ },
+ {
+  "id": 2217,
+  "prompt": "upstairs",
+  "answers": [
+   "nach oben"
+  ],
+  "source_ids": [
+   2118
+  ]
+ },
+ {
+  "id": 2218,
+  "prompt": "downstairs",
+  "answers": [
+   "nach unten"
+  ],
+  "source_ids": [
+   2119
+  ]
+ },
+ {
+  "id": 2219,
+  "prompt": "bedside cabinet",
+  "answers": [
+   "Nachttisch",
+   "der Nachttisch"
+  ],
+  "source_ids": [
+   2120
+  ]
+ },
+ {
+  "id": 2220,
+  "prompt": "emergency exit",
+  "answers": [
+   "Notausgang",
+   "der Notausgang"
+  ],
+  "source_ids": [
+   2121
+  ]
+ },
+ {
+  "id": 2221,
+  "prompt": "green grocer’s",
+  "answers": [
+   "Obst- und Gemüseladen",
+   "der Obst- und Gemüseladen"
+  ],
+  "source_ids": [
+   2122
+  ]
+ },
+ {
+  "id": 2222,
+  "prompt": "parking place",
+  "answers": [
+   "Parkplatz",
+   "der Parkplatz"
+  ],
+  "source_ids": [
+   2124
+  ]
+ },
+ {
+  "id": 2223,
+  "prompt": "plant",
+  "answers": [
+   "Pflanze",
+   "die Pflanze"
+  ],
+  "source_ids": [
+   2125
+  ]
+ },
+ {
+  "id": 2224,
+  "prompt": "poster",
+  "answers": [
+   "Plakat",
+   "das Plakat"
+  ],
+  "source_ids": [
+   2126
+  ]
+ },
+ {
+  "id": 2225,
+  "prompt": "billboard",
+  "answers": [
+   "Plakat",
+   "das Plakat"
+  ],
+  "source_ids": [
+   2126
+  ]
+ },
+ {
+  "id": 2226,
+  "prompt": "receipt",
+  "answers": [
+   "Quittung",
+   "die Quittung"
+  ],
+  "source_ids": [
+   2127
+  ]
+ },
+ {
+  "id": 2227,
+  "prompt": "lawn",
+  "answers": [
+   "Rasen",
+   "der Rasen"
+  ],
+  "source_ids": [
+   2128
+  ]
+ },
+ {
+  "id": 2228,
+  "prompt": "shelf",
+  "answers": [
+   "Regal",
+   "das Regal"
+  ],
+  "source_ids": [
+   2129
+  ]
+ },
+ {
+  "id": 2229,
+  "prompt": "terraced house",
+  "answers": [
+   "Reihenhaus",
+   "das Reihenhaus"
+  ],
+  "source_ids": [
+   2130
+  ]
+ },
+ {
+  "id": 2230,
+  "prompt": "dry cleaner's",
+  "answers": [
+   "Reinigung",
+   "die Reinigung"
+  ],
+  "source_ids": [
+   2131
+  ]
+ },
+ {
+  "id": 2231,
+  "prompt": "escalator",
+  "answers": [
+   "Rolltreppe",
+   "die Rolltreppe"
+  ],
+  "source_ids": [
+   2132
+  ]
+ },
+ {
+  "id": 2232,
+  "prompt": "suburban (fast) railway",
+  "answers": [
+   "S-Bahn",
+   "die S-Bahn"
+  ],
+  "source_ids": [
+   2134
+  ]
+ },
+ {
+  "id": 2233,
+  "prompt": "shop window",
+  "answers": [
+   "Schaufenster",
+   "das Schaufenster"
+  ],
+  "source_ids": [
+   2135
+  ]
+ },
+ {
+  "id": 2234,
+  "prompt": "queue",
+  "answers": [
+   "Schlange stehen"
+  ],
+  "source_ids": [
+   2136
+  ]
+ },
+ {
+  "id": 2235,
+  "prompt": "cupboard",
+  "answers": [
+   "Schrank",
+   "der Schrank"
+  ],
+  "source_ids": [
+   2137
+  ]
+ },
+ {
+  "id": 2236,
+  "prompt": "stationery shop",
+  "answers": [
+   "Schreibwarengeschäft",
+   "das Schreibwarengeschäft"
+  ],
+  "source_ids": [
+   2138
+  ]
+ },
+ {
+  "id": 2237,
+  "prompt": "drawer",
+  "answers": [
+   "Schublade",
+   "die Schublade"
+  ],
+  "source_ids": [
+   2139
+  ]
+ },
+ {
+  "id": 2238,
+  "prompt": "special offer",
+  "answers": [
+   "Sonderangebot",
+   "das Sonderangebot"
+  ],
+  "source_ids": [
+   2140
+  ]
+ },
+ {
+  "id": 2239,
+  "prompt": "Anything else?",
+  "answers": [
+   "Sonst noch etwas?"
+  ],
+  "source_ids": [
+   2141
+  ]
+ },
+ {
+  "id": 2240,
+  "prompt": "mirror",
+  "answers": [
+   "Spiegel",
+   "der Spiegel"
+  ],
+  "source_ids": [
+   2142
+  ]
+ },
+ {
+  "id": 2241,
+  "prompt": "play ground",
+  "answers": [
+   "Spielplatz",
+   "der Spielplatz"
+  ],
+  "source_ids": [
+   2143
+  ]
+ },
+ {
+  "id": 2242,
+  "prompt": "outskirts of a town",
+  "answers": [
+   "Stadtrand",
+   "der Stadtrand"
+  ],
+  "source_ids": [
+   2144
+  ]
+ },
+ {
+  "id": 2243,
+  "prompt": "put (something into)",
+  "answers": [
+   "stecken"
+  ],
+  "source_ids": [
+   2145
+  ]
+ },
+ {
+  "id": 2244,
+  "prompt": "tram",
+  "answers": [
+   "Straßenbahn",
+   "die Straßenbahn"
+  ],
+  "source_ids": [
+   2146
+  ]
+ },
+ {
+  "id": 2245,
+  "prompt": "fill up with petrol",
+  "answers": [
+   "tanken"
+  ],
+  "source_ids": [
+   2147
+  ]
+ },
+ {
+  "id": 2246,
+  "prompt": "fill up with diesel",
+  "answers": [
+   "tanken"
+  ],
+  "source_ids": [
+   2147
+  ]
+ },
+ {
+  "id": 2247,
+  "prompt": "petrol station",
+  "answers": [
+   "Tankstelle",
+   "die Tankstelle"
+  ],
+  "source_ids": [
+   2148
+  ]
+ },
+ {
+  "id": 2248,
+  "prompt": "teaspoon",
+  "answers": [
+   "Teelöffel",
+   "der Teelöffel"
+  ],
+  "source_ids": [
+   2149
+  ]
+ },
+ {
+  "id": 2249,
+  "prompt": "plate",
+  "answers": [
+   "Teller",
+   "der Teller"
+  ],
+  "source_ids": [
+   2150
+  ]
+ },
+ {
+  "id": 2250,
+  "prompt": "carpet",
+  "answers": [
+   "Teppich",
+   "der Teppich"
+  ],
+  "source_ids": [
+   2151
+  ]
+ },
+ {
+  "id": 2251,
+  "prompt": "freezer",
+  "answers": [
+   "Tiefkühlschrank",
+   "der Tiefkühlschrank"
+  ],
+  "source_ids": [
+   2152
+  ]
+ },
+ {
+  "id": 2252,
+  "prompt": "table cloth",
+  "answers": [
+   "Tischdecke",
+   "die Tischdecke"
+  ],
+  "source_ids": [
+   2153
+  ]
+ },
+ {
+  "id": 2253,
+  "prompt": "pan",
+  "answers": [
+   "Topf",
+   "der Topf"
+  ],
+  "source_ids": [
+   2154
+  ]
+ },
+ {
+  "id": 2254,
+  "prompt": "tower",
+  "answers": [
+   "Turm",
+   "der Turm"
+  ],
+  "source_ids": [
+   2155
+  ]
+ },
+ {
+  "id": 2255,
+  "prompt": "underground train",
+  "answers": [
+   "U-Bahn",
+   "die U-Bahn"
+  ],
+  "source_ids": [
+   2156
+  ]
+ },
+ {
+  "id": 2256,
+  "prompt": "tube",
+  "answers": [
+   "U-Bahn",
+   "die U-Bahn"
+  ],
+  "source_ids": [
+   2156
+  ]
+ },
+ {
+  "id": 2257,
+  "prompt": "surrounded by",
+  "answers": [
+   "umgeben von"
+  ],
+  "source_ids": [
+   2157
+  ]
+ },
+ {
+  "id": 2258,
+  "prompt": "surrounding area",
+  "answers": [
+   "Umgebung",
+   "die Umgebung"
+  ],
+  "source_ids": [
+   2158
+  ]
+ },
+ {
+  "id": 2259,
+  "prompt": "curtain",
+  "answers": [
+   "Vorhang",
+   "der Vorhang"
+  ],
+  "source_ids": [
+   2159
+  ]
+ },
+ {
+  "id": 2260,
+  "prompt": "suburb",
+  "answers": [
+   "Vorort",
+   "der Vorort"
+  ],
+  "source_ids": [
+   2160
+  ]
+ },
+ {
+  "id": 2261,
+  "prompt": "wash basin",
+  "answers": [
+   "Waschbecken",
+   "das Waschbecken"
+  ],
+  "source_ids": [
+   2162
+  ]
+ },
+ {
+  "id": 2262,
+  "prompt": "meadow",
+  "answers": [
+   "Wiese",
+   "die Wiese"
+  ],
+  "source_ids": [
+   2163
+  ]
+ },
+ {
+  "id": 2263,
+  "prompt": "conservatory",
+  "answers": [
+   "Wintergarten",
+   "der Wintergarten"
+  ],
+  "source_ids": [
+   2164
+  ]
+ },
+ {
+  "id": 2264,
+  "prompt": "block of flats",
+  "answers": [
+   "Wohnblock",
+   "der Wohnblock"
+  ],
+  "source_ids": [
+   2165
+  ]
+ },
+ {
+  "id": 2265,
+  "prompt": "zebra crossing",
+  "answers": [
+   "Zebrastreifen",
+   "der Zebrastreifen"
+  ],
+  "source_ids": [
+   2166
+  ]
+ },
+ {
+  "id": 2266,
+  "prompt": "be dependent on",
+  "answers": [
+   "abhängig sein von"
+  ],
+  "source_ids": [
+   2167
+  ]
+ },
+ {
+  "id": 2267,
+  "prompt": "lose weight",
+  "answers": [
+   "abnehmen"
+  ],
+  "source_ids": [
+   2168
+  ]
+ },
+ {
+  "id": 2268,
+  "prompt": "vein",
+  "answers": [
+   "Ader",
+   "die Ader",
+   "Vene",
+   "die Vene"
+  ],
+  "source_ids": [
+   2169,
+   2217
+  ]
+ },
+ {
+  "id": 2269,
+  "prompt": "old people's home",
+  "answers": [
+   "Altenheim",
+   "das Altenheim"
+  ],
+  "source_ids": [
+   2170
+  ]
+ },
+ {
+  "id": 2270,
+  "prompt": "anonymous",
+  "answers": [
+   "anonym"
+  ],
+  "source_ids": [
+   2171
+  ]
+ },
+ {
+  "id": 2271,
+  "prompt": "breathe",
+  "answers": [
+   "atmen"
+  ],
+  "source_ids": [
+   2172
+  ]
+ },
+ {
+  "id": 2272,
+  "prompt": "foreigner",
+  "answers": [
+   "Ausländer",
+   "der Ausländer"
+  ],
+  "source_ids": [
+   2174
+  ]
+ },
+ {
+  "id": 2273,
+  "prompt": "foreign",
+  "answers": [
+   "ausländisch"
+  ],
+  "source_ids": [
+   2175
+  ]
+ },
+ {
+  "id": 2274,
+  "prompt": "unconscious",
+  "answers": [
+   "bewusstlos"
+  ],
+  "source_ids": [
+   2176
+  ]
+ },
+ {
+  "id": 2275,
+  "prompt": "consciousness",
+  "answers": [
+   "Bewusstsein",
+   "das Bewusstsein"
+  ],
+  "source_ids": [
+   2177
+  ]
+ },
+ {
+  "id": 2276,
+  "prompt": "blood",
+  "answers": [
+   "Blut",
+   "das Blut"
+  ],
+  "source_ids": [
+   2179
+  ]
+ },
+ {
+  "id": 2277,
+  "prompt": "drug dealer",
+  "answers": [
+   "Drogenhändler",
+   "der Drogenhändler"
+  ],
+  "source_ids": [
+   2180
+  ]
+ },
+ {
+  "id": 2278,
+  "prompt": "drug addict",
+  "answers": [
+   "Drogensüchtige",
+   "der Drogensüchtige",
+   "die Drogensüchtige"
+  ],
+  "source_ids": [
+   2181
+  ]
+ },
+ {
+  "id": 2279,
+  "prompt": "immigrant",
+  "answers": [
+   "Einwanderer",
+   "der Einwanderer"
+  ],
+  "source_ids": [
+   2182
+  ]
+ },
+ {
+  "id": 2280,
+  "prompt": "First Aid",
+  "answers": [
+   "Erste Hilfe"
+  ],
+  "source_ids": [
+   2183
+  ]
+ },
+ {
+  "id": 2281,
+  "prompt": "fatty",
+  "answers": [
+   "fettig"
+  ],
+  "source_ids": [
+   2185
+  ]
+ },
+ {
+  "id": 2282,
+  "prompt": "obese",
+  "answers": [
+   "fettleibig"
+  ],
+  "source_ids": [
+   2186
+  ]
+ },
+ {
+  "id": 2283,
+  "prompt": "fire brigade",
+  "answers": [
+   "Feuerwehr",
+   "die Feuerwehr"
+  ],
+  "source_ids": [
+   2187
+  ]
+ },
+ {
+  "id": 2284,
+  "prompt": "voluntarily",
+  "answers": [
+   "freiwillig",
+   "ehrenamtlich"
+  ],
+  "source_ids": [
+   2188,
+   2599
+  ]
+ },
+ {
+  "id": 2285,
+  "prompt": "volunteer",
+  "answers": [
+   "Freiwillige",
+   "der Freiwillige",
+   "die Freiwillige"
+  ],
+  "source_ids": [
+   2189
+  ]
+ },
+ {
+  "id": 2286,
+  "prompt": "healthy",
+  "answers": [
+   "gesund"
+  ],
+  "source_ids": [
+   2191
+  ]
+ },
+ {
+  "id": 2287,
+  "prompt": "health",
+  "answers": [
+   "Gesundheit",
+   "die Gesundheit"
+  ],
+  "source_ids": [
+   2192
+  ]
+ },
+ {
+  "id": 2288,
+  "prompt": "equality",
+  "answers": [
+   "Gleichheit",
+   "die Gleichheit"
+  ],
+  "source_ids": [
+   2193
+  ]
+ },
+ {
+  "id": 2289,
+  "prompt": "colour of the skin",
+  "answers": [
+   "Hautfarbe",
+   "die Hautfarbe"
+  ],
+  "source_ids": [
+   2194
+  ]
+ },
+ {
+  "id": 2290,
+  "prompt": "hostel",
+  "answers": [
+   "Heim",
+   "das Heim"
+  ],
+  "source_ids": [
+   2195
+  ]
+ },
+ {
+  "id": 2291,
+  "prompt": "helpless",
+  "answers": [
+   "hilflos"
+  ],
+  "source_ids": [
+   2196
+  ]
+ },
+ {
+  "id": 2292,
+  "prompt": "be in form",
+  "answers": [
+   "in Form sein"
+  ],
+  "source_ids": [
+   2197
+  ]
+ },
+ {
+  "id": 2293,
+  "prompt": "be in (good) shape",
+  "answers": [
+   "in Form sein"
+  ],
+  "source_ids": [
+   2197
+  ]
+ },
+ {
+  "id": 2294,
+  "prompt": "ambulance",
+  "answers": [
+   "Krankenwagen",
+   "der Krankenwagen"
+  ],
+  "source_ids": [
+   2198
+  ]
+ },
+ {
+  "id": 2295,
+  "prompt": "illness",
+  "answers": [
+   "Krankheit",
+   "die Krankheit"
+  ],
+  "source_ids": [
+   2199
+  ]
+ },
+ {
+  "id": 2296,
+  "prompt": "cancer",
+  "answers": [
+   "Krebs",
+   "der Krebs"
+  ],
+  "source_ids": [
+   2200
+  ]
+ },
+ {
+  "id": 2297,
+  "prompt": "liver",
+  "answers": [
+   "Leber",
+   "die Leber"
+  ],
+  "source_ids": [
+   2201
+  ]
+ },
+ {
+  "id": 2298,
+  "prompt": "stomach",
+  "answers": [
+   "Magen",
+   "der Magen"
+  ],
+  "source_ids": [
+   2202
+  ]
+ },
+ {
+  "id": 2299,
+  "prompt": "medicine",
+  "answers": [
+   "Medikament",
+   "das Medikament"
+  ],
+  "source_ids": [
+   2203
+  ]
+ },
+ {
+  "id": 2300,
+  "prompt": "humane",
+  "answers": [
+   "menschlich"
+  ],
+  "source_ids": [
+   2204
+  ]
+ },
+ {
+  "id": 2301,
+  "prompt": "race",
+  "answers": [
+   "Rasse",
+   "die Rasse",
+   "Rennen",
+   "das Rennen"
+  ],
+  "source_ids": [
+   2205,
+   2544
+  ]
+ },
+ {
+  "id": 2302,
+  "prompt": "racist",
+  "answers": [
+   "rassistisch",
+   "Rassist",
+   "der Rassist"
+  ],
+  "source_ids": [
+   2206,
+   2613
+  ]
+ },
+ {
+  "id": 2303,
+  "prompt": "advice",
+  "answers": [
+   "Rat",
+   "der Rat"
+  ],
+  "source_ids": [
+   2207
+  ]
+ },
+ {
+  "id": 2304,
+  "prompt": "Red Cross",
+  "answers": [
+   "Rotes Kreuz",
+   "das Rote Kreuz"
+  ],
+  "source_ids": [
+   2208
+  ]
+ },
+ {
+  "id": 2305,
+  "prompt": "damaging",
+  "answers": [
+   "schädlich"
+  ],
+  "source_ids": [
+   2209
+  ]
+ },
+ {
+  "id": 2306,
+  "prompt": "harmful",
+  "answers": [
+   "schädlich"
+  ],
+  "source_ids": [
+   2209
+  ]
+ },
+ {
+  "id": 2307,
+  "prompt": "pain",
+  "answers": [
+   "Schmerz",
+   "der Schmerz"
+  ],
+  "source_ids": [
+   2210
+  ]
+ },
+ {
+  "id": 2308,
+  "prompt": "ache",
+  "answers": [
+   "Schmerz",
+   "der Schmerz"
+  ],
+  "source_ids": [
+   2210
+  ]
+ },
+ {
+  "id": 2309,
+  "prompt": "have …ache",
+  "answers": [
+   "…schmerzen haben"
+  ],
+  "source_ids": [
+   2211
+  ]
+ },
+ {
+  "id": 2310,
+  "prompt": "syringe",
+  "answers": [
+   "Spritze",
+   "die Spritze"
+  ],
+  "source_ids": [
+   2212
+  ]
+ },
+ {
+  "id": 2311,
+  "prompt": "injection",
+  "answers": [
+   "Spritze",
+   "die Spritze"
+  ],
+  "source_ids": [
+   2212
+  ]
+ },
+ {
+  "id": 2312,
+  "prompt": "inject",
+  "answers": [
+   "spritzen"
+  ],
+  "source_ids": [
+   2213
+  ]
+ },
+ {
+  "id": 2313,
+  "prompt": "addiction",
+  "answers": [
+   "Sucht",
+   "die Sucht"
+  ],
+  "source_ids": [
+   2214
+  ]
+ },
+ {
+  "id": 2314,
+  "prompt": "dead",
+  "answers": [
+   "tot"
+  ],
+  "source_ids": [
+   2215
+  ]
+ },
+ {
+  "id": 2315,
+  "prompt": "I feel ill",
+  "answers": [
+   "mir ist übel"
+  ],
+  "source_ids": [
+   2216
+  ]
+ },
+ {
+  "id": 2316,
+  "prompt": "traffic accident",
+  "answers": [
+   "Verkehrsunfall",
+   "der Verkehrsunfall"
+  ],
+  "source_ids": [
+   2218
+  ]
+ },
+ {
+  "id": 2317,
+  "prompt": "injury",
+  "answers": [
+   "Verletzung",
+   "die Verletzung"
+  ],
+  "source_ids": [
+   2219
+  ]
+ },
+ {
+  "id": 2318,
+  "prompt": "hurt",
+  "answers": [
+   "weh tun"
+  ],
+  "source_ids": [
+   2220
+  ]
+ },
+ {
+  "id": 2319,
+  "prompt": "charity",
+  "answers": [
+   "Wohltätigkeit",
+   "die Wohltätigkeit"
+  ],
+  "source_ids": [
+   2221
+  ]
+ },
+ {
+  "id": 2320,
+  "prompt": "charity concert",
+  "answers": [
+   "Wohltätigkeitskonzert",
+   "das Wohltätigkeitskonzert"
+  ],
+  "source_ids": [
+   2222
+  ]
+ },
+ {
+  "id": 2321,
+  "prompt": "charity event",
+  "answers": [
+   "Wohltätigkeitsveranstaltung",
+   "die Wohltätigkeitsveranstaltung"
+  ],
+  "source_ids": [
+   2223
+  ]
+ },
+ {
+  "id": 2322,
+  "prompt": "put on weight",
+  "answers": [
+   "zunehmen"
+  ],
+  "source_ids": [
+   2224
+  ]
+ },
+ {
+  "id": 2323,
+  "prompt": "rubbish bin",
+  "answers": [
+   "Abfalleimer",
+   "der Abfalleimer"
+  ],
+  "source_ids": [
+   2226
+  ]
+ },
+ {
+  "id": 2324,
+  "prompt": "litter bin",
+  "answers": [
+   "Abfalleimer",
+   "der Abfalleimer"
+  ],
+  "source_ids": [
+   2226
+  ]
+ },
+ {
+  "id": 2325,
+  "prompt": "exhaust fumes",
+  "answers": [
+   "Abgase",
+   "die Abgase",
+   "Auspuffgase",
+   "die Auspuffgase"
+  ],
+  "source_ids": [
+   2227,
+   2621
+  ]
+ },
+ {
+  "id": 2326,
+  "prompt": "respect",
+  "answers": [
+   "Achtung",
+   "die Achtung"
+  ],
+  "source_ids": [
+   2228
+  ]
+ },
+ {
+  "id": 2327,
+  "prompt": "esteem",
+  "answers": [
+   "Achtung",
+   "die Achtung"
+  ],
+  "source_ids": [
+   2228
+  ]
+ },
+ {
+  "id": 2328,
+  "prompt": "alternative source of energy",
+  "answers": [
+   "alternative Energiequelle",
+   "die alternative Energiequelle"
+  ],
+  "source_ids": [
+   2229
+  ]
+ },
+ {
+  "id": 2329,
+  "prompt": "waste paper",
+  "answers": [
+   "Altpapier",
+   "das Altpapier"
+  ],
+  "source_ids": [
+   2230
+  ]
+ },
+ {
+  "id": 2330,
+  "prompt": "unemployed",
+  "answers": [
+   "arbeitslos"
+  ],
+  "source_ids": [
+   2232
+  ]
+ },
+ {
+  "id": 2331,
+  "prompt": "die out",
+  "answers": [
+   "aussterben"
+  ],
+  "source_ids": [
+   2233
+  ]
+ },
+ {
+  "id": 2332,
+  "prompt": "threaten",
+  "answers": [
+   "bedrohen"
+  ],
+  "source_ids": [
+   2234
+  ]
+ },
+ {
+  "id": 2333,
+  "prompt": "beggar",
+  "answers": [
+   "Bettler",
+   "der Bettler"
+  ],
+  "source_ids": [
+   2235
+  ]
+ },
+ {
+  "id": 2334,
+  "prompt": "biological",
+  "answers": [
+   "biologisch"
+  ],
+  "source_ids": [
+   2236
+  ]
+ },
+ {
+  "id": 2335,
+  "prompt": "organic",
+  "answers": [
+   "biologisch"
+  ],
+  "source_ids": [
+   2236
+  ]
+ },
+ {
+  "id": 2336,
+  "prompt": "organic waste",
+  "answers": [
+   "Biomüll",
+   "der Biomüll"
+  ],
+  "source_ids": [
+   2237
+  ]
+ },
+ {
+  "id": 2337,
+  "prompt": "lead free",
+  "answers": [
+   "bleifrei"
+  ],
+  "source_ids": [
+   2238
+  ]
+ },
+ {
+  "id": 2338,
+  "prompt": "fuel",
+  "answers": [
+   "Brennstoff",
+   "der Brennstoff"
+  ],
+  "source_ids": [
+   2239
+  ]
+ },
+ {
+  "id": 2339,
+  "prompt": "chemical(ly)",
+  "answers": [
+   "chemisch"
+  ],
+  "source_ids": [
+   2240
+  ]
+ },
+ {
+  "id": 2340,
+  "prompt": "thief",
+  "answers": [
+   "Dieb",
+   "der Dieb"
+  ],
+  "source_ids": [
+   2241
+  ]
+ },
+ {
+  "id": 2341,
+  "prompt": "discrimination",
+  "answers": [
+   "Diskriminierung",
+   "die Diskriminierung"
+  ],
+  "source_ids": [
+   2242
+  ]
+ },
+ {
+  "id": 2342,
+  "prompt": "dispose of (waste, refuse, sewage)",
+  "answers": [
+   "entsorgen"
+  ],
+  "source_ids": [
+   2243
+  ]
+ },
+ {
+  "id": 2343,
+  "prompt": "freeze to death",
+  "answers": [
+   "erfrieren"
+  ],
+  "source_ids": [
+   2244
+  ]
+ },
+ {
+  "id": 2344,
+  "prompt": "bicycle track",
+  "answers": [
+   "Fahrradweg",
+   "der Fahrradweg"
+  ],
+  "source_ids": [
+   2245
+  ]
+ },
+ {
+  "id": 2345,
+  "prompt": "bicycle lane",
+  "answers": [
+   "Fahrradweg",
+   "der Fahrradweg"
+  ],
+  "source_ids": [
+   2245
+  ]
+ },
+ {
+  "id": 2346,
+  "prompt": "CFCs",
+  "answers": [
+   "FCKWs"
+  ],
+  "source_ids": [
+   2246
+  ]
+ },
+ {
+  "id": 2347,
+  "prompt": "flee",
+  "answers": [
+   "fliehen"
+  ],
+  "source_ids": [
+   2247
+  ]
+ },
+ {
+  "id": 2348,
+  "prompt": "usage",
+  "answers": [
+   "Gebrauch",
+   "der Gebrauch"
+  ],
+  "source_ids": [
+   2248
+  ]
+ },
+ {
+  "id": 2349,
+  "prompt": "violent",
+  "answers": [
+   "gewalttätig"
+  ],
+  "source_ids": [
+   2249
+  ]
+ },
+ {
+  "id": 2350,
+  "prompt": "heat",
+  "answers": [
+   "heizen"
+  ],
+  "source_ids": [
+   2250
+  ]
+ },
+ {
+  "id": 2351,
+  "prompt": "have no fixed abode",
+  "answers": [
+   "keinen festen Wohnsitz haben"
+  ],
+  "source_ids": [
+   2252
+  ]
+ },
+ {
+  "id": 2352,
+  "prompt": "coal",
+  "answers": [
+   "Kohle",
+   "die Kohle"
+  ],
+  "source_ids": [
+   2253
+  ]
+ },
+ {
+  "id": 2353,
+  "prompt": "power station",
+  "answers": [
+   "Kraftwerk",
+   "das Kraftwerk"
+  ],
+  "source_ids": [
+   2254
+  ]
+ },
+ {
+  "id": 2354,
+  "prompt": "man-made material",
+  "answers": [
+   "Kunststoff",
+   "der Kunststoff"
+  ],
+  "source_ids": [
+   2255
+  ]
+ },
+ {
+  "id": 2355,
+  "prompt": "synthetic material",
+  "answers": [
+   "Kunststoff",
+   "der Kunststoff"
+  ],
+  "source_ids": [
+   2255
+  ]
+ },
+ {
+  "id": 2356,
+  "prompt": "air pollution",
+  "answers": [
+   "Luftverschmutzung",
+   "die Luftverschmutzung"
+  ],
+  "source_ids": [
+   2256
+  ]
+ },
+ {
+  "id": 2357,
+  "prompt": "dustbin",
+  "answers": [
+   "Mülltonne",
+   "die Mülltonne"
+  ],
+  "source_ids": [
+   2257
+  ]
+ },
+ {
+  "id": 2358,
+  "prompt": "homeless",
+  "answers": [
+   "obdachlos"
+  ],
+  "source_ids": [
+   2259
+  ]
+ },
+ {
+  "id": 2359,
+  "prompt": "victim",
+  "answers": [
+   "Opfer",
+   "das Opfer"
+  ],
+  "source_ids": [
+   2260
+  ]
+ },
+ {
+  "id": 2360,
+  "prompt": "hole in the ozone layer",
+  "answers": [
+   "Ozonloch",
+   "das Ozonloch"
+  ],
+  "source_ids": [
+   2261
+  ]
+ },
+ {
+  "id": 2361,
+  "prompt": "ozone layer",
+  "answers": [
+   "Ozonschicht",
+   "die Ozonschicht"
+  ],
+  "source_ids": [
+   2262
+  ]
+ },
+ {
+  "id": 2362,
+  "prompt": "deposit",
+  "answers": [
+   "Pfand",
+   "das Pfand"
+  ],
+  "source_ids": [
+   2263
+  ]
+ },
+ {
+  "id": 2363,
+  "prompt": "acid rain",
+  "answers": [
+   "saurer Regen",
+   "der saure Regen"
+  ],
+  "source_ids": [
+   2265
+  ]
+ },
+ {
+  "id": 2364,
+  "prompt": "damage",
+  "answers": [
+   "schaden",
+   "der Schaden"
+  ],
+  "source_ids": [
+   2266,
+   2267
+  ]
+ },
+ {
+  "id": 2365,
+  "prompt": "harm",
+  "answers": [
+   "schaden"
+  ],
+  "source_ids": [
+   2266
+  ]
+ },
+ {
+  "id": 2366,
+  "prompt": "skin (fruit)",
+  "answers": [
+   "Schale",
+   "die Schale"
+  ],
+  "source_ids": [
+   2268
+  ]
+ },
+ {
+  "id": 2367,
+  "prompt": "peel (potato)",
+  "answers": [
+   "Schale",
+   "die Schale"
+  ],
+  "source_ids": [
+   2268
+  ]
+ },
+ {
+  "id": 2368,
+  "prompt": "shell (egg)",
+  "answers": [
+   "Schale",
+   "die Schale"
+  ],
+  "source_ids": [
+   2268
+  ]
+ },
+ {
+  "id": 2369,
+  "prompt": "weak",
+  "answers": [
+   "schwach"
+  ],
+  "source_ids": [
+   2269
+  ]
+ },
+ {
+  "id": 2370,
+  "prompt": "solar cell",
+  "answers": [
+   "Solarzelle",
+   "die Solarzelle"
+  ],
+  "source_ids": [
+   2270
+  ]
+ },
+ {
+  "id": 2371,
+  "prompt": "income support",
+  "answers": [
+   "Sozialhilfe",
+   "die Sozialhilfe"
+  ],
+  "source_ids": [
+   2271
+  ]
+ },
+ {
+  "id": 2372,
+  "prompt": "council flat",
+  "answers": [
+   "Sozialwohnung",
+   "die Sozialwohnung"
+  ],
+  "source_ids": [
+   2272
+  ]
+ },
+ {
+  "id": 2373,
+  "prompt": "aerosol",
+  "answers": [
+   "Spraydose",
+   "die Spraydose"
+  ],
+  "source_ids": [
+   2273
+  ]
+ },
+ {
+  "id": 2374,
+  "prompt": "soup kitchen",
+  "answers": [
+   "Suppenküche",
+   "die Suppenküche"
+  ],
+  "source_ids": [
+   2274
+  ]
+ },
+ {
+  "id": 2375,
+  "prompt": "greenhouse effect",
+  "answers": [
+   "Treibhauseffekt",
+   "der Treibhauseffekt"
+  ],
+  "source_ids": [
+   2275
+  ]
+ },
+ {
+  "id": 2376,
+  "prompt": "over-populated",
+  "answers": [
+   "überbevölkert"
+  ],
+  "source_ids": [
+   2276
+  ]
+ },
+ {
+  "id": 2377,
+  "prompt": "ultra-violet rays",
+  "answers": [
+   "ultraviolette Strahlen",
+   "die ultravioletten Strahlen"
+  ],
+  "source_ids": [
+   2277
+  ]
+ },
+ {
+  "id": 2378,
+  "prompt": "survey",
+  "answers": [
+   "Umfrage",
+   "die Umfrage"
+  ],
+  "source_ids": [
+   2278
+  ]
+ },
+ {
+  "id": 2379,
+  "prompt": "opinion poll",
+  "answers": [
+   "Umfrage",
+   "die Umfrage"
+  ],
+  "source_ids": [
+   2278
+  ]
+ },
+ {
+  "id": 2380,
+  "prompt": "environmentally hostile",
+  "answers": [
+   "umweltfeindlich"
+  ],
+  "source_ids": [
+   2279
+  ]
+ },
+ {
+  "id": 2381,
+  "prompt": "environmentally friendly",
+  "answers": [
+   "umweltfreundlich"
+  ],
+  "source_ids": [
+   2280
+  ]
+ },
+ {
+  "id": 2382,
+  "prompt": "consumption",
+  "answers": [
+   "Verbrauch",
+   "der Verbrauch"
+  ],
+  "source_ids": [
+   2282
+  ]
+ },
+ {
+  "id": 2383,
+  "prompt": "crime",
+  "answers": [
+   "Verbrechen",
+   "das Verbrechen"
+  ],
+  "source_ids": [
+   2283
+  ]
+ },
+ {
+  "id": 2384,
+  "prompt": "criminal",
+  "answers": [
+   "Verbrecher",
+   "der Verbrecher"
+  ],
+  "source_ids": [
+   2284
+  ]
+ },
+ {
+  "id": 2385,
+  "prompt": "means of transport",
+  "answers": [
+   "Verkehrsmittel",
+   "das Verkehrsmittel"
+  ],
+  "source_ids": [
+   2285
+  ]
+ },
+ {
+  "id": 2386,
+  "prompt": "packaging",
+  "answers": [
+   "Verpackung",
+   "die Verpackung"
+  ],
+  "source_ids": [
+   2286
+  ]
+ },
+ {
+  "id": 2387,
+  "prompt": "drive out",
+  "answers": [
+   "vertreiben"
+  ],
+  "source_ids": [
+   2287
+  ]
+ },
+ {
+  "id": 2388,
+  "prompt": "expel",
+  "answers": [
+   "vertreiben"
+  ],
+  "source_ids": [
+   2287
+  ]
+ },
+ {
+  "id": 2389,
+  "prompt": "hydroelectric power",
+  "answers": [
+   "Wasserkraft",
+   "die Wasserkraft"
+  ],
+  "source_ids": [
+   2288
+  ]
+ },
+ {
+  "id": 2390,
+  "prompt": "water pollution",
+  "answers": [
+   "Wasserverschmutzung",
+   "die Wasserverschmutzung"
+  ],
+  "source_ids": [
+   2289
+  ]
+ },
+ {
+  "id": 2391,
+  "prompt": "worldwide",
+  "answers": [
+   "weltweit"
+  ],
+  "source_ids": [
+   2290
+  ]
+ },
+ {
+  "id": 2392,
+  "prompt": "depart",
+  "answers": [
+   "abfahren"
+  ],
+  "source_ids": [
+   2292
+  ]
+ },
+ {
+  "id": 2393,
+  "prompt": "fill in",
+  "answers": [
+   "ausfüllen"
+  ],
+  "source_ids": [
+   2294
+  ]
+ },
+ {
+  "id": 2394,
+  "prompt": "alight",
+  "answers": [
+   "aussteigen"
+  ],
+  "source_ids": [
+   2296
+  ]
+ },
+ {
+  "id": 2395,
+  "prompt": "get off (bus)",
+  "answers": [
+   "aussteigen"
+  ],
+  "source_ids": [
+   2296
+  ]
+ },
+ {
+  "id": 2396,
+  "prompt": "platform",
+  "answers": [
+   "Bahnsteig",
+   "der Bahnsteig",
+   "Gleis",
+   "das Gleis"
+  ],
+  "source_ids": [
+   2297,
+   2322
+  ]
+ },
+ {
+  "id": 2397,
+  "prompt": "Belgium",
+  "answers": [
+   "Belgien"
+  ],
+  "source_ids": [
+   2298
+  ]
+ },
+ {
+  "id": 2398,
+  "prompt": "sightsee",
+  "answers": [
+   "besichtigen"
+  ],
+  "source_ids": [
+   2299
+  ]
+ },
+ {
+  "id": 2399,
+  "prompt": "have a look",
+  "answers": [
+   "besichtigen"
+  ],
+  "source_ids": [
+   2299
+  ]
+ },
+ {
+  "id": 2400,
+  "prompt": "letter box",
+  "answers": [
+   "Briefkasten",
+   "der Briefkasten"
+  ],
+  "source_ids": [
+   2301
+  ]
+ },
+ {
+  "id": 2401,
+  "prompt": "postage stamp",
+  "answers": [
+   "Briefmarke",
+   "die Briefmarke"
+  ],
+  "source_ids": [
+   2302
+  ]
+ },
+ {
+  "id": 2402,
+  "prompt": "(fortified) castle",
+  "answers": [
+   "Burg",
+   "die Burg"
+  ],
+  "source_ids": [
+   2303
+  ]
+ },
+ {
+  "id": 2403,
+  "prompt": "Danube",
+  "answers": [
+   "Donau",
+   "die Donau"
+  ],
+  "source_ids": [
+   2304
+  ]
+ },
+ {
+  "id": 2404,
+  "prompt": "double room",
+  "answers": [
+   "Doppelzimmer",
+   "das Doppelzimmer"
+  ],
+  "source_ids": [
+   2305
+  ]
+ },
+ {
+  "id": 2405,
+  "prompt": "get in",
+  "answers": [
+   "einsteigen"
+  ],
+  "source_ids": [
+   2306
+  ]
+ },
+ {
+  "id": 2406,
+  "prompt": "get on",
+  "answers": [
+   "einsteigen"
+  ],
+  "source_ids": [
+   2306
+  ]
+ },
+ {
+  "id": 2407,
+  "prompt": "single room",
+  "answers": [
+   "Einzelzimmer",
+   "das Einzelzimmer"
+  ],
+  "source_ids": [
+   2307
+  ]
+ },
+ {
+  "id": 2408,
+  "prompt": "stamp a ticket",
+  "answers": [
+   "entwerten"
+  ],
+  "source_ids": [
+   2308
+  ]
+ },
+ {
+  "id": 2409,
+  "prompt": "validate a ticket",
+  "answers": [
+   "entwerten"
+  ],
+  "source_ids": [
+   2308
+  ]
+ },
+ {
+  "id": 2410,
+  "prompt": "memory",
+  "answers": [
+   "Erinnerung",
+   "die Erinnerung"
+  ],
+  "source_ids": [
+   2309
+  ]
+ },
+ {
+  "id": 2411,
+  "prompt": "reduction",
+  "answers": [
+   "Ermäßigung",
+   "die Ermäßigung"
+  ],
+  "source_ids": [
+   2310
+  ]
+ },
+ {
+  "id": 2412,
+  "prompt": "ferry",
+  "answers": [
+   "Fähre",
+   "die Fähre"
+  ],
+  "source_ids": [
+   2311
+  ]
+ },
+ {
+  "id": 2413,
+  "prompt": "ticket machine",
+  "answers": [
+   "Fahrkartenautomat",
+   "der Fahrkartenautomat"
+  ],
+  "source_ids": [
+   2312
+  ]
+ },
+ {
+  "id": 2414,
+  "prompt": "ticket office",
+  "answers": [
+   "Fahrkartenschalter",
+   "der Fahrkartenschalter"
+  ],
+  "source_ids": [
+   2313
+  ]
+ },
+ {
+  "id": 2415,
+  "prompt": "fare",
+  "answers": [
+   "Fahrpreis",
+   "der Fahrpreis"
+  ],
+  "source_ids": [
+   2314
+  ]
+ },
+ {
+  "id": 2416,
+  "prompt": "bicycle hire",
+  "answers": [
+   "Fahrradvermietung",
+   "die Fahrradvermietung",
+   "Fahrradverleih",
+   "der Fahrradverleih"
+  ],
+  "source_ids": [
+   2315,
+   2644
+  ]
+ },
+ {
+  "id": 2417,
+  "prompt": "plane",
+  "answers": [
+   "Flugzeug",
+   "das Flugzeug"
+  ],
+  "source_ids": [
+   2317
+  ]
+ },
+ {
+  "id": 2418,
+  "prompt": "form",
+  "answers": [
+   "Formular",
+   "das Formular"
+  ],
+  "source_ids": [
+   2318
+  ]
+ },
+ {
+  "id": 2419,
+  "prompt": "guided tour",
+  "answers": [
+   "Führung",
+   "die Führung"
+  ],
+  "source_ids": [
+   2320
+  ]
+ },
+ {
+  "id": 2420,
+  "prompt": "luggage",
+  "answers": [
+   "Gepäck",
+   "das Gepäck"
+  ],
+  "source_ids": [
+   2321
+  ]
+ },
+ {
+  "id": 2421,
+  "prompt": "track",
+  "answers": [
+   "Gleis",
+   "das Gleis"
+  ],
+  "source_ids": [
+   2322
+  ]
+ },
+ {
+  "id": 2422,
+  "prompt": "Greece",
+  "answers": [
+   "Griechenland"
+  ],
+  "source_ids": [
+   2323
+  ]
+ },
+ {
+  "id": 2423,
+  "prompt": "half board",
+  "answers": [
+   "Halbpension",
+   "die Halbpension"
+  ],
+  "source_ids": [
+   2324
+  ]
+ },
+ {
+  "id": 2424,
+  "prompt": "travel around",
+  "answers": [
+   "herumfahren"
+  ],
+  "source_ids": [
+   2325
+  ]
+ },
+ {
+  "id": 2425,
+  "prompt": "youth hostel",
+  "answers": [
+   "Jugendherberge",
+   "die Jugendherberge"
+  ],
+  "source_ids": [
+   2326
+  ]
+ },
+ {
+  "id": 2426,
+  "prompt": "suitcase",
+  "answers": [
+   "Koffer",
+   "der Koffer"
+  ],
+  "source_ids": [
+   2327
+  ]
+ },
+ {
+  "id": 2427,
+  "prompt": "Cologne",
+  "answers": [
+   "Köln"
+  ],
+  "source_ids": [
+   2328
+  ]
+ },
+ {
+  "id": 2428,
+  "prompt": "Mediterranean",
+  "answers": [
+   "Mittelmeer",
+   "das Mittelmeer"
+  ],
+  "source_ids": [
+   2329
+  ]
+ },
+ {
+  "id": 2429,
+  "prompt": "Moselle",
+  "answers": [
+   "Mosel",
+   "die Mosel"
+  ],
+  "source_ids": [
+   2330
+  ]
+ },
+ {
+  "id": 2430,
+  "prompt": "Munich",
+  "answers": [
+   "München"
+  ],
+  "source_ids": [
+   2331
+  ]
+ },
+ {
+  "id": 2431,
+  "prompt": "opening times",
+  "answers": [
+   "Öffnungszeiten",
+   "die Öffnungszeiten"
+  ],
+  "source_ids": [
+   2332
+  ]
+ },
+ {
+  "id": 2432,
+  "prompt": "local",
+  "answers": [
+   "örtlich"
+  ],
+  "source_ids": [
+   2333
+  ]
+ },
+ {
+  "id": 2433,
+  "prompt": "Baltic Sea",
+  "answers": [
+   "Ostsee",
+   "die Ostsee"
+  ],
+  "source_ids": [
+   2334
+  ]
+ },
+ {
+  "id": 2434,
+  "prompt": "breakdown",
+  "answers": [
+   "Panne",
+   "die Panne"
+  ],
+  "source_ids": [
+   2335
+  ]
+ },
+ {
+  "id": 2435,
+  "prompt": "puncture",
+  "answers": [
+   "Panne",
+   "die Panne"
+  ],
+  "source_ids": [
+   2335
+  ]
+ },
+ {
+  "id": 2436,
+  "prompt": "flat tyre",
+  "answers": [
+   "Panne",
+   "die Panne"
+  ],
+  "source_ids": [
+   2335
+  ]
+ },
+ {
+  "id": 2437,
+  "prompt": "passenger",
+  "answers": [
+   "Passagier",
+   "der Passagier"
+  ],
+  "source_ids": [
+   2336
+  ]
+ },
+ {
+  "id": 2438,
+  "prompt": "Poland",
+  "answers": [
+   "Polen"
+  ],
+  "source_ids": [
+   2337
+  ]
+ },
+ {
+  "id": 2439,
+  "prompt": "coach",
+  "answers": [
+   "Reisebus",
+   "der Reisebus"
+  ],
+  "source_ids": [
+   2338
+  ]
+ },
+ {
+  "id": 2440,
+  "prompt": "traveller",
+  "answers": [
+   "Reisende",
+   "der Reisende",
+   "die Reisende"
+  ],
+  "source_ids": [
+   2340
+  ]
+ },
+ {
+  "id": 2441,
+  "prompt": "traveller’s cheque",
+  "answers": [
+   "Reisescheck",
+   "der Reisescheck"
+  ],
+  "source_ids": [
+   2341
+  ]
+ },
+ {
+  "id": 2442,
+  "prompt": "travel bag",
+  "answers": [
+   "Reisetasche",
+   "die Reisetasche"
+  ],
+  "source_ids": [
+   2342
+  ]
+ },
+ {
+  "id": 2443,
+  "prompt": "destination",
+  "answers": [
+   "Reiseziel",
+   "das Reiseziel"
+  ],
+  "source_ids": [
+   2343
+  ]
+ },
+ {
+  "id": 2444,
+  "prompt": "Rhine",
+  "answers": [
+   "Rhein",
+   "der Rhein"
+  ],
+  "source_ids": [
+   2344
+  ]
+ },
+ {
+  "id": 2445,
+  "prompt": "round trip",
+  "answers": [
+   "Rundfahrt",
+   "die Rundfahrt"
+  ],
+  "source_ids": [
+   2345
+  ]
+ },
+ {
+  "id": 2446,
+  "prompt": "tour",
+  "answers": [
+   "Rundfahrt",
+   "die Rundfahrt"
+  ],
+  "source_ids": [
+   2345
+  ]
+ },
+ {
+  "id": 2447,
+  "prompt": "Russia",
+  "answers": [
+   "Russland"
+  ],
+  "source_ids": [
+   2346
+  ]
+ },
+ {
+  "id": 2448,
+  "prompt": "locker",
+  "answers": [
+   "Schließfach",
+   "das Schließfach"
+  ],
+  "source_ids": [
+   2347
+  ]
+ },
+ {
+  "id": 2449,
+  "prompt": "sea sick",
+  "answers": [
+   "seekrank"
+  ],
+  "source_ids": [
+   2348
+  ]
+ },
+ {
+  "id": 2450,
+  "prompt": "worth seeing",
+  "answers": [
+   "sehenswert"
+  ],
+  "source_ids": [
+   2349
+  ]
+ },
+ {
+  "id": 2451,
+  "prompt": "safety belt",
+  "answers": [
+   "Sicherheitsgurt",
+   "der Sicherheitsgurt"
+  ],
+  "source_ids": [
+   2350
+  ]
+ },
+ {
+  "id": 2452,
+  "prompt": "seat belt",
+  "answers": [
+   "Sicherheitsgurt",
+   "der Sicherheitsgurt"
+  ],
+  "source_ids": [
+   2350
+  ]
+ },
+ {
+  "id": 2453,
+  "prompt": "sunbathe",
+  "answers": [
+   "sich sonnen"
+  ],
+  "source_ids": [
+   2351
+  ]
+ },
+ {
+  "id": 2454,
+  "prompt": "sunburn",
+  "answers": [
+   "Sonnenbrand",
+   "der Sonnenbrand"
+  ],
+  "source_ids": [
+   2352
+  ]
+ },
+ {
+  "id": 2455,
+  "prompt": "suntan lotion",
+  "answers": [
+   "Sonnencreme",
+   "die Sonnencreme"
+  ],
+  "source_ids": [
+   2353
+  ]
+ },
+ {
+  "id": 2456,
+  "prompt": "dining car",
+  "answers": [
+   "Speisewagen",
+   "der Speisewagen"
+  ],
+  "source_ids": [
+   2354
+  ]
+ },
+ {
+  "id": 2457,
+  "prompt": "restaurant car (train)",
+  "answers": [
+   "Speisewagen",
+   "der Speisewagen"
+  ],
+  "source_ids": [
+   2354
+  ]
+ },
+ {
+  "id": 2458,
+  "prompt": "stroll through town",
+  "answers": [
+   "Stadtbummel",
+   "der Stadtbummel"
+  ],
+  "source_ids": [
+   2355
+  ]
+ },
+ {
+  "id": 2459,
+  "prompt": "sightseeing tour of a town",
+  "answers": [
+   "Stadtrundfahrt",
+   "die Stadtrundfahrt"
+  ],
+  "source_ids": [
+   2356
+  ]
+ },
+ {
+  "id": 2460,
+  "prompt": "sightseeing tour of a city",
+  "answers": [
+   "Stadtrundfahrt",
+   "die Stadtrundfahrt"
+  ],
+  "source_ids": [
+   2356
+  ]
+ },
+ {
+  "id": 2461,
+  "prompt": "road map",
+  "answers": [
+   "Straßenkarte",
+   "die Straßenkarte"
+  ],
+  "source_ids": [
+   2357
+  ]
+ },
+ {
+  "id": 2462,
+  "prompt": "crossing (sea)",
+  "answers": [
+   "Überfahrt",
+   "die Überfahrt"
+  ],
+  "source_ids": [
+   2358
+  ]
+ },
+ {
+  "id": 2463,
+  "prompt": "overnight stay",
+  "answers": [
+   "Übernachtung",
+   "die Übernachtung"
+  ],
+  "source_ids": [
+   2359
+  ]
+ },
+ {
+  "id": 2464,
+  "prompt": "B&B",
+  "answers": [
+   "Übernachtung mit Frühstück"
+  ],
+  "source_ids": [
+   2360
+  ]
+ },
+ {
+  "id": 2465,
+  "prompt": "cross (road, sea)",
+  "answers": [
+   "überqueren"
+  ],
+  "source_ids": [
+   2361
+  ]
+ },
+ {
+  "id": 2466,
+  "prompt": "full board",
+  "answers": [
+   "Vollpension",
+   "die Vollpension"
+  ],
+  "source_ids": [
+   2363
+  ]
+ },
+ {
+  "id": 2467,
+  "prompt": "waiting room (eg station)",
+  "answers": [
+   "Wartesaal",
+   "der Wartesaal"
+  ],
+  "source_ids": [
+   2364
+  ]
+ },
+ {
+  "id": 2468,
+  "prompt": "travel away",
+  "answers": [
+   "wegfahren"
+  ],
+  "source_ids": [
+   2365
+  ]
+ },
+ {
+  "id": 2469,
+  "prompt": "go away",
+  "answers": [
+   "weggehen"
+  ],
+  "source_ids": [
+   2366
+  ]
+ },
+ {
+  "id": 2470,
+  "prompt": "travel on",
+  "answers": [
+   "weiterfahren"
+  ],
+  "source_ids": [
+   2367
+  ]
+ },
+ {
+  "id": 2471,
+  "prompt": "Vienna",
+  "answers": [
+   "Wien"
+  ],
+  "source_ids": [
+   2368
+  ]
+ },
+ {
+  "id": 2472,
+  "prompt": "caravan",
+  "answers": [
+   "Wohnwagen",
+   "der Wohnwagen"
+  ],
+  "source_ids": [
+   2369
+  ]
+ },
+ {
+  "id": 2473,
+  "prompt": "tent",
+  "answers": [
+   "Zelt",
+   "das Zelt"
+  ],
+  "source_ids": [
+   2370
+  ]
+ },
+ {
+  "id": 2474,
+  "prompt": "camp",
+  "answers": [
+   "zelten"
+  ],
+  "source_ids": [
+   2371
+  ]
+ },
+ {
+  "id": 2475,
+  "prompt": "twin bed room",
+  "answers": [
+   "Zweibettzimmer",
+   "das Zweibettzimmer"
+  ],
+  "source_ids": [
+   2372
+  ]
+ },
+ {
+  "id": 2476,
+  "prompt": "headteacher",
+  "answers": [
+   "Direktor",
+   "der Direktor",
+   "Schulleiter",
+   "der Schulleiter"
+  ],
+  "source_ids": [
+   2373,
+   2376
+  ]
+ },
+ {
+  "id": 2477,
+  "prompt": "principal",
+  "answers": [
+   "Direktor",
+   "der Direktor",
+   "Schulleiter",
+   "der Schulleiter"
+  ],
+  "source_ids": [
+   2373,
+   2376
+  ]
+ },
+ {
+  "id": 2478,
+  "prompt": "clever",
+  "answers": [
+   "klug"
+  ],
+  "source_ids": [
+   2374
+  ]
+ },
+ {
+  "id": 2479,
+  "prompt": "school subject",
+  "answers": [
+   "Schulfach",
+   "das Schulfach"
+  ],
+  "source_ids": [
+   2375
+  ]
+ },
+ {
+  "id": 2480,
+  "prompt": "unfair",
+  "answers": [
+   "ungerecht"
+  ],
+  "source_ids": [
+   2377
+  ]
+ },
+ {
+  "id": 2481,
+  "prompt": "very good",
+  "answers": [
+   "1"
+  ],
+  "source_ids": [
+   2378
+  ]
+ },
+ {
+  "id": 2482,
+  "prompt": "extremely poor",
+  "answers": [
+   "6"
+  ],
+  "source_ids": [
+   2379
+  ]
+ },
+ {
+  "id": 2483,
+  "prompt": "inadequate",
+  "answers": [
+   "6"
+  ],
+  "source_ids": [
+   2379
+  ]
+ },
+ {
+  "id": 2484,
+  "prompt": "school leaving certificate",
+  "answers": [
+   "Abschlusszeugnis",
+   "das Abschlusszeugnis"
+  ],
+  "source_ids": [
+   2380
+  ]
+ },
+ {
+  "id": 2485,
+  "prompt": "pencil sharpener",
+  "answers": [
+   "Anspitzer",
+   "der Anspitzer"
+  ],
+  "source_ids": [
+   2381
+  ]
+ },
+ {
+  "id": 2486,
+  "prompt": "answer",
+  "answers": [
+   "Antwort",
+   "die Antwort",
+   "antworten",
+   "beantworten"
+  ],
+  "source_ids": [
+   2382,
+   2383,
+   2660
+  ]
+ },
+ {
+  "id": 2487,
+  "prompt": "get dressed",
+  "answers": [
+   "sich anziehen"
+  ],
+  "source_ids": [
+   2384
+  ]
+ },
+ {
+  "id": 2488,
+  "prompt": "suit",
+  "answers": [
+   "Anzug",
+   "der Anzug"
+  ],
+  "source_ids": [
+   2385
+  ]
+ },
+ {
+  "id": 2489,
+  "prompt": "exchange",
+  "answers": [
+   "Austausch",
+   "der Austausch"
+  ],
+  "source_ids": [
+   2386
+  ]
+ },
+ {
+  "id": 2490,
+  "prompt": "choice",
+  "answers": [
+   "Auswahl",
+   "die Auswahl"
+  ],
+  "source_ids": [
+   2387
+  ]
+ },
+ {
+  "id": 2491,
+  "prompt": "get undressed",
+  "answers": [
+   "sich ausziehen"
+  ],
+  "source_ids": [
+   2388
+  ]
+ },
+ {
+  "id": 2492,
+  "prompt": "pass (exam/test)",
+  "answers": [
+   "bestehen"
+  ],
+  "source_ids": [
+   2389
+  ]
+ },
+ {
+  "id": 2493,
+  "prompt": "blouse",
+  "answers": [
+   "Bluse",
+   "die Bluse"
+  ],
+  "source_ids": [
+   2390
+  ]
+ },
+ {
+  "id": 2494,
+  "prompt": "be missing",
+  "answers": [
+   "fehlen"
+  ],
+  "source_ids": [
+   2391
+  ]
+ },
+ {
+  "id": 2495,
+  "prompt": "be absent",
+  "answers": [
+   "fehlen"
+  ],
+  "source_ids": [
+   2391
+  ]
+ },
+ {
+  "id": 2496,
+  "prompt": "ask",
+  "answers": [
+   "fragen"
+  ],
+  "source_ids": [
+   2392
+  ]
+ },
+ {
+  "id": 2497,
+  "prompt": "school that lasts all day",
+  "answers": [
+   "Ganztagsschule",
+   "die Ganztagsschule"
+  ],
+  "source_ids": [
+   2393
+  ]
+ },
+ {
+  "id": 2498,
+  "prompt": "caretaker",
+  "answers": [
+   "Hausmeister",
+   "der Hausmeister"
+  ],
+  "source_ids": [
+   2395
+  ]
+ },
+ {
+  "id": 2499,
+  "prompt": "shirt",
+  "answers": [
+   "Hemd",
+   "das Hemd"
+  ],
+  "source_ids": [
+   2396
+  ]
+ },
+ {
+  "id": 2500,
+  "prompt": "trousers",
+  "answers": [
+   "Hose",
+   "die Hose"
+  ],
+  "source_ids": [
+   2397
+  ]
+ },
+ {
+  "id": 2501,
+  "prompt": "boarding school",
+  "answers": [
+   "Internat",
+   "das Internat"
+  ],
+  "source_ids": [
+   2398
+  ]
+ },
+ {
+  "id": 2502,
+  "prompt": "school trip",
+  "answers": [
+   "Klassenfahrt",
+   "die Klassenfahrt"
+  ],
+  "source_ids": [
+   2399
+  ]
+ },
+ {
+  "id": 2503,
+  "prompt": "dress",
+  "answers": [
+   "Kleid",
+   "das Kleid"
+  ],
+  "source_ids": [
+   2400
+  ]
+ },
+ {
+  "id": 2504,
+  "prompt": "tie",
+  "answers": [
+   "Krawatte",
+   "die Krawatte"
+  ],
+  "source_ids": [
+   2402
+  ]
+ },
+ {
+  "id": 2505,
+  "prompt": "chalk",
+  "answers": [
+   "Kreide",
+   "die Kreide"
+  ],
+  "source_ids": [
+   2403
+  ]
+ },
+ {
+  "id": 2506,
+  "prompt": "ruler",
+  "answers": [
+   "Lineal",
+   "das Lineal"
+  ],
+  "source_ids": [
+   2404
+  ]
+ },
+ {
+  "id": 2507,
+  "prompt": "paint",
+  "answers": [
+   "malen"
+  ],
+  "source_ids": [
+   2405
+  ]
+ },
+ {
+  "id": 2508,
+  "prompt": "lunch break",
+  "answers": [
+   "Mittagspause",
+   "die Mittagspause"
+  ],
+  "source_ids": [
+   2406
+  ]
+ },
+ {
+  "id": 2509,
+  "prompt": "orally",
+  "answers": [
+   "mündlich"
+  ],
+  "source_ids": [
+   2407
+  ]
+ },
+ {
+  "id": 2510,
+  "prompt": "have a detention",
+  "answers": [
+   "nachsitzen"
+  ],
+  "source_ids": [
+   2408
+  ]
+ },
+ {
+  "id": 2511,
+  "prompt": "pressure to achieve good marks",
+  "answers": [
+   "Notendruck",
+   "der Notendruck"
+  ],
+  "source_ids": [
+   2409
+  ]
+ },
+ {
+  "id": 2512,
+  "prompt": "pressure to achieve good grades",
+  "answers": [
+   "Notendruck",
+   "der Notendruck"
+  ],
+  "source_ids": [
+   2409
+  ]
+ },
+ {
+  "id": 2513,
+  "prompt": "shave",
+  "answers": [
+   "sich rasieren"
+  ],
+  "source_ids": [
+   2411
+  ]
+ },
+ {
+  "id": 2514,
+  "prompt": "secondary school",
+  "answers": [
+   "Realschule",
+   "die Realschule"
+  ],
+  "source_ids": [
+   2413
+  ]
+ },
+ {
+  "id": 2515,
+  "prompt": "calculate",
+  "answers": [
+   "rechnen"
+  ],
+  "source_ids": [
+   2414
+  ]
+ },
+ {
+  "id": 2516,
+  "prompt": "do sums",
+  "answers": [
+   "rechnen"
+  ],
+  "source_ids": [
+   2414
+  ]
+ },
+ {
+  "id": 2517,
+  "prompt": "scarf",
+  "answers": [
+   "Schal",
+   "der Schal"
+  ],
+  "source_ids": [
+   2415
+  ]
+ },
+ {
+  "id": 2518,
+  "prompt": "put on make-up",
+  "answers": [
+   "sich schminken"
+  ],
+  "source_ids": [
+   2416
+  ]
+ },
+ {
+  "id": 2519,
+  "prompt": "written",
+  "answers": [
+   "schriftlich"
+  ],
+  "source_ids": [
+   2417
+  ]
+ },
+ {
+  "id": 2520,
+  "prompt": "student",
+  "answers": [
+   "Schüler",
+   "der Schüler"
+  ],
+  "source_ids": [
+   2418
+  ]
+ },
+ {
+  "id": 2521,
+  "prompt": "chatter",
+  "answers": [
+   "schwatzen",
+   "schwätzen"
+  ],
+  "source_ids": [
+   2419
+  ]
+ },
+ {
+  "id": 2522,
+  "prompt": "sit down",
+  "answers": [
+   "sich setzen"
+  ],
+  "source_ids": [
+   2420
+  ]
+ },
+ {
+  "id": 2523,
+  "prompt": "language lab",
+  "answers": [
+   "Sprachlabor",
+   "das Sprachlabor"
+  ],
+  "source_ids": [
+   2421
+  ]
+ },
+ {
+  "id": 2524,
+  "prompt": "timetable",
+  "answers": [
+   "Stundenplan",
+   "der Stundenplan"
+  ],
+  "source_ids": [
+   2422
+  ]
+ },
+ {
+  "id": 2525,
+  "prompt": "blackboard",
+  "answers": [
+   "Tafel",
+   "die Tafel"
+  ],
+  "source_ids": [
+   2423
+  ]
+ },
+ {
+  "id": 2526,
+  "prompt": "whiteboard",
+  "answers": [
+   "Tafel",
+   "die Tafel"
+  ],
+  "source_ids": [
+   2423
+  ]
+ },
+ {
+  "id": 2527,
+  "prompt": "exercise",
+  "answers": [
+   "Übung",
+   "die Übung"
+  ],
+  "source_ids": [
+   2424
+  ]
+ },
+ {
+  "id": 2528,
+  "prompt": "changing room",
+  "answers": [
+   "Umkleideraum",
+   "der Umkleideraum"
+  ],
+  "source_ids": [
+   2425
+  ]
+ },
+ {
+  "id": 2529,
+  "prompt": "assembly",
+  "answers": [
+   "Versammlung",
+   "die Versammlung"
+  ],
+  "source_ids": [
+   2426
+  ]
+ },
+ {
+  "id": 2530,
+  "prompt": "choose",
+  "answers": [
+   "wählen"
+  ],
+  "source_ids": [
+   2427
+  ]
+ },
+ {
+  "id": 2531,
+  "prompt": "repeat",
+  "answers": [
+   "wiederholen"
+  ],
+  "source_ids": [
+   2428
+  ]
+ },
+ {
+  "id": 2532,
+  "prompt": "dictionary",
+  "answers": [
+   "Wörterbuch",
+   "das Wörterbuch"
+  ],
+  "source_ids": [
+   2429
+  ]
+ },
+ {
+  "id": 2533,
+  "prompt": "toothbrush",
+  "answers": [
+   "Zahnbürste",
+   "die Zahnbürste"
+  ],
+  "source_ids": [
+   2430
+  ]
+ },
+ {
+  "id": 2534,
+  "prompt": "toothpaste",
+  "answers": [
+   "Zahnpasta",
+   "die Zahnpasta"
+  ],
+  "source_ids": [
+   2431
+  ]
+ },
+ {
+  "id": 2535,
+  "prompt": "draw",
+  "answers": [
+   "zeichnen"
+  ],
+  "source_ids": [
+   2432
+  ]
+ },
+ {
+  "id": 2536,
+  "prompt": "listen",
+  "answers": [
+   "zuhören"
+  ],
+  "source_ids": [
+   2433
+  ]
+ },
+ {
+  "id": 2537,
+  "prompt": "apprentice",
+  "answers": [
+   "Azubi"
+  ],
+  "source_ids": [
+   2434
+  ]
+ },
+ {
+  "id": 2538,
+  "prompt": "trainee",
+  "answers": [
+   "Azubi"
+  ],
+  "source_ids": [
+   2434
+  ]
+ },
+ {
+  "id": 2539,
+  "prompt": "person doing the Abitur",
+  "answers": [
+   "Abiturient",
+   "der Abiturient"
+  ],
+  "source_ids": [
+   2435
+  ]
+ },
+ {
+  "id": 2540,
+  "prompt": "work experience",
+  "answers": [
+   "Arbeitspraktikum",
+   "das Arbeitspraktikum"
+  ],
+  "source_ids": [
+   2436
+  ]
+ },
+ {
+  "id": 2541,
+  "prompt": "(job) training",
+  "answers": [
+   "Ausbildung",
+   "die Ausbildung"
+  ],
+  "source_ids": [
+   2437
+  ]
+ },
+ {
+  "id": 2542,
+  "prompt": "vacancy for a trainee",
+  "answers": [
+   "Ausbildungsplatz",
+   "der Ausbildungsplatz"
+  ],
+  "source_ids": [
+   2438
+  ]
+ },
+ {
+  "id": 2543,
+  "prompt": "place for a trainee",
+  "answers": [
+   "Ausbildungsplatz",
+   "der Ausbildungsplatz"
+  ],
+  "source_ids": [
+   2438
+  ]
+ },
+ {
+  "id": 2544,
+  "prompt": "careers adviser",
+  "answers": [
+   "Berufsberater",
+   "der Berufsberater"
+  ],
+  "source_ids": [
+   2439
+  ]
+ },
+ {
+  "id": 2545,
+  "prompt": "vocational training school",
+  "answers": [
+   "Berufsschule",
+   "die Berufsschule"
+  ],
+  "source_ids": [
+   2440
+  ]
+ },
+ {
+  "id": 2546,
+  "prompt": "apply for",
+  "answers": [
+   "sich bewerben um"
+  ],
+  "source_ids": [
+   2441
+  ]
+ },
+ {
+  "id": 2547,
+  "prompt": "application",
+  "answers": [
+   "Bewerbung",
+   "die Bewerbung"
+  ],
+  "source_ids": [
+   2442
+  ]
+ },
+ {
+  "id": 2548,
+  "prompt": "boss",
+  "answers": [
+   "Chef",
+   "der Chef"
+  ],
+  "source_ids": [
+   2443
+  ]
+ },
+ {
+  "id": 2549,
+  "prompt": "driving licence",
+  "answers": [
+   "Führerschein",
+   "der Führerschein"
+  ],
+  "source_ids": [
+   2444
+  ]
+ },
+ {
+  "id": 2550,
+  "prompt": "curriculum vitae (CV)",
+  "answers": [
+   "Lebenslauf",
+   "der Lebenslauf"
+  ],
+  "source_ids": [
+   2445
+  ]
+ },
+ {
+  "id": 2551,
+  "prompt": "apprenticeship",
+  "answers": [
+   "Lehre",
+   "die Lehre"
+  ],
+  "source_ids": [
+   2446
+  ]
+ },
+ {
+  "id": 2552,
+  "prompt": "wage",
+  "answers": [
+   "Lohn",
+   "der Lohn"
+  ],
+  "source_ids": [
+   2447
+  ]
+ },
+ {
+  "id": 2553,
+  "prompt": "minimum wage",
+  "answers": [
+   "Mindestlohn",
+   "der Mindestlohn"
+  ],
+  "source_ids": [
+   2448
+  ]
+ },
+ {
+  "id": 2554,
+  "prompt": "equivalent to sixth-form",
+  "answers": [
+   "Oberstufe",
+   "die Oberstufe"
+  ],
+  "source_ids": [
+   2449
+  ]
+ },
+ {
+  "id": 2555,
+  "prompt": "term",
+  "answers": [
+   "Semester",
+   "das Semester"
+  ],
+  "source_ids": [
+   2450
+  ]
+ },
+ {
+  "id": 2556,
+  "prompt": "university place",
+  "answers": [
+   "Studienplatz",
+   "der Studienplatz"
+  ],
+  "source_ids": [
+   2451
+  ]
+ },
+ {
+  "id": 2557,
+  "prompt": "studies",
+  "answers": [
+   "Studium",
+   "das Studium"
+  ],
+  "source_ids": [
+   2452
+  ]
+ },
+ {
+  "id": 2558,
+  "prompt": "theoretical",
+  "answers": [
+   "theoretisch"
+  ],
+  "source_ids": [
+   2453
+  ]
+ },
+ {
+  "id": 2559,
+  "prompt": "employee",
+  "answers": [
+   "Angestellte",
+   "der Angestellte",
+   "die Angestellte"
+  ],
+  "source_ids": [
+   2454
+  ]
+ },
+ {
+  "id": 2560,
+  "prompt": "pharmacist",
+  "answers": [
+   "Apotheker",
+   "der Apotheker"
+  ],
+  "source_ids": [
+   2455
+  ]
+ },
+ {
+  "id": 2561,
+  "prompt": "work hours",
+  "answers": [
+   "Arbeitszeit",
+   "die Arbeitszeit"
+  ],
+  "source_ids": [
+   2456
+  ]
+ },
+ {
+  "id": 2562,
+  "prompt": "baker",
+  "answers": [
+   "Bäcker",
+   "der Bäcker"
+  ],
+  "source_ids": [
+   2457
+  ]
+ },
+ {
+  "id": 2563,
+  "prompt": "building worker",
+  "answers": [
+   "Bauarbeiter",
+   "der Bauarbeiter"
+  ],
+  "source_ids": [
+   2458
+  ]
+ },
+ {
+  "id": 2564,
+  "prompt": "construction worker",
+  "answers": [
+   "Bauarbeiter",
+   "der Bauarbeiter"
+  ],
+  "source_ids": [
+   2458
+  ]
+ },
+ {
+  "id": 2565,
+  "prompt": "civil servant",
+  "answers": [
+   "Beamte",
+   "der Beamte",
+   "die Beamte"
+  ],
+  "source_ids": [
+   2459
+  ]
+ },
+ {
+  "id": 2566,
+  "prompt": "in work",
+  "answers": [
+   "berufstätig",
+   "berufstätig sein"
+  ],
+  "source_ids": [
+   2460
+  ]
+ },
+ {
+  "id": 2567,
+  "prompt": "busy",
+  "answers": [
+   "beschäftigt",
+   "beschäftigt sein"
+  ],
+  "source_ids": [
+   2461
+  ]
+ },
+ {
+  "id": 2568,
+  "prompt": "employed",
+  "answers": [
+   "beschäftigt",
+   "beschäftigt sein"
+  ],
+  "source_ids": [
+   2461
+  ]
+ },
+ {
+  "id": 2569,
+  "prompt": "owner",
+  "answers": [
+   "Besitzer",
+   "der Besitzer"
+  ],
+  "source_ids": [
+   2463
+  ]
+ },
+ {
+  "id": 2570,
+  "prompt": "payment",
+  "answers": [
+   "Bezahlung",
+   "die Bezahlung"
+  ],
+  "source_ids": [
+   2464
+  ]
+ },
+ {
+  "id": 2571,
+  "prompt": "postman",
+  "answers": [
+   "Briefträger",
+   "der Briefträger",
+   "Postbote",
+   "der Postbote"
+  ],
+  "source_ids": [
+   2465,
+   2484
+  ]
+ },
+ {
+  "id": 2572,
+  "prompt": "fulfil",
+  "answers": [
+   "erfüllen"
+  ],
+  "source_ids": [
+   2466
+  ]
+ },
+ {
+  "id": 2573,
+  "prompt": "fire fighter",
+  "answers": [
+   "Feuerwehrmann",
+   "der Feuerwehrmann"
+  ],
+  "source_ids": [
+   2467
+  ]
+ },
+ {
+  "id": 2574,
+  "prompt": "butcher",
+  "answers": [
+   "Fleischer",
+   "der Fleischer",
+   "Metzger",
+   "der Metzger"
+  ],
+  "source_ids": [
+   2468,
+   2481
+  ]
+ },
+ {
+  "id": 2575,
+  "prompt": "all day",
+  "answers": [
+   "ganztags"
+  ],
+  "source_ids": [
+   2469
+  ]
+ },
+ {
+  "id": 2576,
+  "prompt": "gardener",
+  "answers": [
+   "Gärtner",
+   "der Gärtner"
+  ],
+  "source_ids": [
+   2470
+  ]
+ },
+ {
+  "id": 2577,
+  "prompt": "salary",
+  "answers": [
+   "Gehalt",
+   "das Gehalt"
+  ],
+  "source_ids": [
+   2471
+  ]
+ },
+ {
+  "id": 2578,
+  "prompt": "part time employment",
+  "answers": [
+   "Halbtagsarbeit",
+   "die Halbtagsarbeit"
+  ],
+  "source_ids": [
+   2472
+  ]
+ },
+ {
+  "id": 2579,
+  "prompt": "house wife",
+  "answers": [
+   "Hausfrau",
+   "die Hausfrau"
+  ],
+  "source_ids": [
+   2473
+  ]
+ },
+ {
+  "id": 2580,
+  "prompt": "cashier",
+  "answers": [
+   "Kassierer",
+   "der Kassierer"
+  ],
+  "source_ids": [
+   2475
+  ]
+ },
+ {
+  "id": 2581,
+  "prompt": "bank clerk",
+  "answers": [
+   "Kassierer",
+   "der Kassierer"
+  ],
+  "source_ids": [
+   2475
+  ]
+ },
+ {
+  "id": 2582,
+  "prompt": "plumber",
+  "answers": [
+   "Klempner",
+   "der Klempner"
+  ],
+  "source_ids": [
+   2476
+  ]
+ },
+ {
+  "id": 2583,
+  "prompt": "chef",
+  "answers": [
+   "Koch",
+   "der Koch"
+  ],
+  "source_ids": [
+   2477
+  ]
+ },
+ {
+  "id": 2584,
+  "prompt": "lorry driver",
+  "answers": [
+   "LKW-Fahrer",
+   "der LKW-Fahrer"
+  ],
+  "source_ids": [
+   2479
+  ]
+ },
+ {
+  "id": 2585,
+  "prompt": "painter",
+  "answers": [
+   "Maler",
+   "der Maler"
+  ],
+  "source_ids": [
+   2480
+  ]
+ },
+ {
+  "id": 2586,
+  "prompt": "decorator",
+  "answers": [
+   "Maler",
+   "der Maler"
+  ],
+  "source_ids": [
+   2480
+  ]
+ },
+ {
+  "id": 2587,
+  "prompt": "police",
+  "answers": [
+   "Polizei",
+   "die Polizei"
+  ],
+  "source_ids": [
+   2482
+  ]
+ },
+ {
+  "id": 2588,
+  "prompt": "policeman",
+  "answers": [
+   "Polizist",
+   "der Polizist"
+  ],
+  "source_ids": [
+   2483
+  ]
+ },
+ {
+  "id": 2589,
+  "prompt": "pensioner",
+  "answers": [
+   "Rentner",
+   "der Rentner"
+  ],
+  "source_ids": [
+   2485
+  ]
+ },
+ {
+  "id": 2590,
+  "prompt": "actor",
+  "answers": [
+   "Schauspieler",
+   "der Schauspieler"
+  ],
+  "source_ids": [
+   2486
+  ]
+ },
+ {
+  "id": 2591,
+  "prompt": "shift work",
+  "answers": [
+   "Schichtarbeit",
+   "die Schichtarbeit"
+  ],
+  "source_ids": [
+   2487
+  ]
+ },
+ {
+  "id": 2592,
+  "prompt": "part time job",
+  "answers": [
+   "Teilzeitjob",
+   "der Teilzeitjob"
+  ],
+  "source_ids": [
+   2488
+  ]
+ },
+ {
+  "id": 2593,
+  "prompt": "carpenter",
+  "answers": [
+   "Tischler",
+   "der Tischler"
+  ],
+  "source_ids": [
+   2489
+  ]
+ },
+ {
+  "id": 2594,
+  "prompt": "shop assistant",
+  "answers": [
+   "Verkäufer",
+   "der Verkäufer"
+  ],
+  "source_ids": [
+   2490
+  ]
+ },
+ {
+  "id": 2595,
+  "prompt": "full time work",
+  "answers": [
+   "Vollzeitarbeit",
+   "die Vollzeitarbeit"
+  ],
+  "source_ids": [
+   2491
+  ]
+ },
+ {
+  "id": 2596,
+  "prompt": "garage",
+  "answers": [
+   "Werkstatt",
+   "die Werkstatt"
+  ],
+  "source_ids": [
+   2492
+  ]
+ },
+ {
+  "id": 2597,
+  "prompt": "single parent",
+  "answers": [
+   "Alleinerziehende",
+   "der Alleinerziehende",
+   "die Alleinerziehende"
+  ],
+  "source_ids": [
+   2494
+  ]
+ },
+ {
+  "id": 2598,
+  "prompt": "show off",
+  "answers": [
+   "Angeber",
+   "der Angeber"
+  ],
+  "source_ids": [
+   2496
+  ]
+ },
+ {
+  "id": 2599,
+  "prompt": "poser",
+  "answers": [
+   "Angeber",
+   "der Angeber"
+  ],
+  "source_ids": [
+   2496
+  ]
+ },
+ {
+  "id": 2600,
+  "prompt": "balanced",
+  "answers": [
+   "ausgeglichen"
+  ],
+  "source_ids": [
+   2498
+  ]
+ },
+ {
+  "id": 2601,
+  "prompt": "acquaintance",
+  "answers": [
+   "Bekannte",
+   "der Bekannte",
+   "die Bekannte"
+  ],
+  "source_ids": [
+   2499
+  ]
+ },
+ {
+  "id": 2602,
+  "prompt": "friend",
+  "answers": [
+   "Bekannte",
+   "der Bekannte",
+   "die Bekannte"
+  ],
+  "source_ids": [
+   2499
+  ]
+ },
+ {
+  "id": 2603,
+  "prompt": "bride",
+  "answers": [
+   "Braut",
+   "die Braut"
+  ],
+  "source_ids": [
+   2500
+  ]
+ },
+ {
+  "id": 2604,
+  "prompt": "groom",
+  "answers": [
+   "Bräutigam",
+   "der Bräutigam"
+  ],
+  "source_ids": [
+   2501
+  ]
+ },
+ {
+  "id": 2605,
+  "prompt": "have a (good) sense of humour",
+  "answers": [
+   "einen Sinn für Humor haben",
+   "einen guten Sinn für Humor haben"
+  ],
+  "source_ids": [
+   2502
+  ]
+ },
+ {
+  "id": 2606,
+  "prompt": "conceited",
+  "answers": [
+   "eingebildet"
+  ],
+  "source_ids": [
+   2503
+  ]
+ },
+ {
+  "id": 2607,
+  "prompt": "grandson",
+  "answers": [
+   "Enkel",
+   "der Enkel"
+  ],
+  "source_ids": [
+   2504
+  ]
+ },
+ {
+  "id": 2608,
+  "prompt": "granddaughter",
+  "answers": [
+   "Enkelin",
+   "die Enkelin"
+  ],
+  "source_ids": [
+   2505
+  ]
+ },
+ {
+  "id": 2609,
+  "prompt": "bachelor",
+  "answers": [
+   "Junggeselle",
+   "der Junggeselle"
+  ],
+  "source_ids": [
+   2506
+  ]
+ },
+ {
+  "id": 2610,
+  "prompt": "minor",
+  "answers": [
+   "minderjährig"
+  ],
+  "source_ids": [
+   2507
+  ]
+ },
+ {
+  "id": 2611,
+  "prompt": "under legal age",
+  "answers": [
+   "minderjährig"
+  ],
+  "source_ids": [
+   2507
+  ]
+ },
+ {
+  "id": 2612,
+  "prompt": "with one another",
+  "answers": [
+   "miteinander"
+  ],
+  "source_ids": [
+   2508
+  ]
+ },
+ {
+  "id": 2613,
+  "prompt": "shoulder",
+  "answers": [
+   "Schulter",
+   "die Schulter"
+  ],
+  "source_ids": [
+   2509
+  ]
+ },
+ {
+  "id": 2614,
+  "prompt": "self-confident",
+  "answers": [
+   "selbstbewusst"
+  ],
+  "source_ids": [
+   2511
+  ]
+ },
+ {
+  "id": 2615,
+  "prompt": "self-assured",
+  "answers": [
+   "selbstbewusst"
+  ],
+  "source_ids": [
+   2511
+  ]
+ },
+ {
+  "id": 2616,
+  "prompt": "wedding (ceremony)",
+  "answers": [
+   "Trauung",
+   "die Trauung"
+  ],
+  "source_ids": [
+   2512
+  ]
+ },
+ {
+  "id": 2617,
+  "prompt": "relations (pl)",
+  "answers": [
+   "Verwandtschaft",
+   "die Verwandtschaft"
+  ],
+  "source_ids": [
+   2513
+  ]
+ },
+ {
+  "id": 2618,
+  "prompt": "relatives (pl)",
+  "answers": [
+   "Verwandtschaft",
+   "die Verwandtschaft"
+  ],
+  "source_ids": [
+   2513
+  ]
+ },
+ {
+  "id": 2619,
+  "prompt": "of age",
+  "answers": [
+   "volljährig"
+  ],
+  "source_ids": [
+   2515
+  ]
+ },
+ {
+  "id": 2620,
+  "prompt": "long distance code (telephone)",
+  "answers": [
+   "Vorwahl",
+   "die Vorwahl",
+   "Vorwahlnummer",
+   "die Vorwahlnummer"
+  ],
+  "source_ids": [
+   2516
+  ]
+ },
+ {
+  "id": 2621,
+  "prompt": "cope with",
+  "answers": [
+   "zurechtkommen mit"
+  ],
+  "source_ids": [
+   2517
+  ]
+ },
+ {
+  "id": 2622,
+  "prompt": "doubt",
+  "answers": [
+   "zweifeln"
+  ],
+  "source_ids": [
+   2518
+  ]
+ },
+ {
+  "id": 2623,
+  "prompt": "applications",
+  "answers": [
+   "Anwendungen",
+   "die Anwendungen"
+  ],
+  "source_ids": [
+   2519
+  ]
+ },
+ {
+  "id": 2624,
+  "prompt": "operating system",
+  "answers": [
+   "Betriebssystem",
+   "das Betriebssystem"
+  ],
+  "source_ids": [
+   2520
+  ]
+ },
+ {
+  "id": 2625,
+  "prompt": "settings",
+  "answers": [
+   "Einstellungen",
+   "die Einstellungen"
+  ],
+  "source_ids": [
+   2521
+  ]
+ },
+ {
+  "id": 2626,
+  "prompt": "powerful (battery, processor)",
+  "answers": [
+   "leistungsstark"
+  ],
+  "source_ids": [
+   2522
+  ]
+ },
+ {
+  "id": 2627,
+  "prompt": "mountain climbing",
+  "answers": [
+   "Bergsteigen",
+   "das Bergsteigen"
+  ],
+  "source_ids": [
+   2524
+  ]
+ },
+ {
+  "id": 2628,
+  "prompt": "conductor",
+  "answers": [
+   "Dirigent",
+   "der Dirigent"
+  ],
+  "source_ids": [
+   2525
+  ]
+ },
+ {
+  "id": 2629,
+  "prompt": "duck",
+  "answers": [
+   "Ente",
+   "die Ente"
+  ],
+  "source_ids": [
+   2526
+  ]
+ },
+ {
+  "id": 2630,
+  "prompt": "result",
+  "answers": [
+   "Ergebnis",
+   "das Ergebnis"
+  ],
+  "source_ids": [
+   2527
+  ]
+ },
+ {
+  "id": 2631,
+  "prompt": "outcome",
+  "answers": [
+   "Ergebnis",
+   "das Ergebnis"
+  ],
+  "source_ids": [
+   2527
+  ]
+ },
+ {
+  "id": 2632,
+  "prompt": "tiring",
+  "answers": [
+   "ermüdend"
+  ],
+  "source_ids": [
+   2528
+  ]
+ },
+ {
+  "id": 2633,
+  "prompt": "flat screen TV",
+  "answers": [
+   "Flachbildschirm",
+   "der Flachbildschirm"
+  ],
+  "source_ids": [
+   2529
+  ]
+ },
+ {
+  "id": 2634,
+  "prompt": "TV",
+  "answers": [
+   "Flimmerkiste",
+   "die Flimmerkiste"
+  ],
+  "source_ids": [
+   2530
+  ]
+ },
+ {
+  "id": 2635,
+  "prompt": "telly",
+  "answers": [
+   "Flimmerkiste",
+   "die Flimmerkiste"
+  ],
+  "source_ids": [
+   2530
+  ]
+ },
+ {
+  "id": 2636,
+  "prompt": "trout",
+  "answers": [
+   "Forelle",
+   "die Forelle"
+  ],
+  "source_ids": [
+   2531
+  ]
+ },
+ {
+  "id": 2637,
+  "prompt": "violin",
+  "answers": [
+   "Geige",
+   "die Geige"
+  ],
+  "source_ids": [
+   2532
+  ]
+ },
+ {
+  "id": 2638,
+  "prompt": "smoked",
+  "answers": [
+   "geräuchert"
+  ],
+  "source_ids": [
+   2533
+  ]
+ },
+ {
+  "id": 2639,
+  "prompt": "semi-skimmed milk",
+  "answers": [
+   "Halbfettmilch",
+   "die Halbfettmilch"
+  ],
+  "source_ids": [
+   2534
+  ]
+ },
+ {
+  "id": 2640,
+  "prompt": "home made",
+  "answers": [
+   "hausgemacht"
+  ],
+  "source_ids": [
+   2535
+  ]
+ },
+ {
+  "id": 2641,
+  "prompt": "veal",
+  "answers": [
+   "Kalbfleisch",
+   "das Kalbfleisch"
+  ],
+  "source_ids": [
+   2536
+  ]
+ },
+ {
+  "id": 2642,
+  "prompt": "garlic",
+  "answers": [
+   "Knoblauch",
+   "der Knoblauch"
+  ],
+  "source_ids": [
+   2537
+  ]
+ },
+ {
+  "id": 2643,
+  "prompt": "salmon",
+  "answers": [
+   "Lachs",
+   "der Lachs"
+  ],
+  "source_ids": [
+   2538
+  ]
+ },
+ {
+  "id": 2644,
+  "prompt": "lamb",
+  "answers": [
+   "Lamm",
+   "das Lamm",
+   "Lammfleisch",
+   "das Lammfleisch"
+  ],
+  "source_ids": [
+   2539
+  ]
+ },
+ {
+  "id": 2645,
+  "prompt": "athletics",
+  "answers": [
+   "Leichtathletik",
+   "die Leichtathletik"
+  ],
+  "source_ids": [
+   2540
+  ]
+ },
+ {
+  "id": 2646,
+  "prompt": "skimmed milk",
+  "answers": [
+   "Magermilch",
+   "die Magermilch"
+  ],
+  "source_ids": [
+   2541
+  ]
+ },
+ {
+  "id": 2647,
+  "prompt": "flour",
+  "answers": [
+   "Mehl",
+   "das Mehl"
+  ],
+  "source_ids": [
+   2542
+  ]
+ },
+ {
+  "id": 2648,
+  "prompt": "flute",
+  "answers": [
+   "Querflöte",
+   "die Querflöte"
+  ],
+  "source_ids": [
+   2543
+  ]
+ },
+ {
+  "id": 2649,
+  "prompt": "beef",
+  "answers": [
+   "Rindfleisch",
+   "das Rindfleisch"
+  ],
+  "source_ids": [
+   2545
+  ]
+ },
+ {
+  "id": 2650,
+  "prompt": "scrambled egg(s)",
+  "answers": [
+   "Rührei",
+   "das Rührei"
+  ],
+  "source_ids": [
+   2546
+  ]
+ },
+ {
+  "id": 2651,
+  "prompt": "percussion",
+  "answers": [
+   "Schlagzeug",
+   "das Schlagzeug"
+  ],
+  "source_ids": [
+   2547
+  ]
+ },
+ {
+  "id": 2652,
+  "prompt": "drums",
+  "answers": [
+   "Schlagzeug",
+   "das Schlagzeug"
+  ],
+  "source_ids": [
+   2547
+  ]
+ },
+ {
+  "id": 2653,
+  "prompt": "ice skating",
+  "answers": [
+   "Schlittschuh laufen"
+  ],
+  "source_ids": [
+   2548
+  ]
+ },
+ {
+  "id": 2654,
+  "prompt": "pork",
+  "answers": [
+   "Schweinefleisch",
+   "das Schweinefleisch"
+  ],
+  "source_ids": [
+   2550
+  ]
+ },
+ {
+  "id": 2655,
+  "prompt": "fried egg",
+  "answers": [
+   "Spiegelei",
+   "das Spiegelei"
+  ],
+  "source_ids": [
+   2551
+  ]
+ },
+ {
+  "id": 2656,
+  "prompt": "fizzy mineral water",
+  "answers": [
+   "Sprudel",
+   "Sprudelwasser",
+   "der Sprudel",
+   "das Sprudelwasser"
+  ],
+  "source_ids": [
+   2552
+  ]
+ },
+ {
+  "id": 2657,
+  "prompt": "subtitle",
+  "answers": [
+   "Untertitel",
+   "der Untertitel"
+  ],
+  "source_ids": [
+   2555
+  ]
+ },
+ {
+  "id": 2658,
+  "prompt": "enjoyment",
+  "answers": [
+   "Vergnügen",
+   "das Vergnügen"
+  ],
+  "source_ids": [
+   2556
+  ]
+ },
+ {
+  "id": 2659,
+  "prompt": "full fat milk",
+  "answers": [
+   "Vollmilch",
+   "die Vollmilch"
+  ],
+  "source_ids": [
+   2557
+  ]
+ },
+ {
+  "id": 2660,
+  "prompt": "April fool’s trick",
+  "answers": [
+   "Aprilscherz",
+   "der Aprilscherz"
+  ],
+  "source_ids": [
+   2559
+  ]
+ },
+ {
+  "id": 2661,
+  "prompt": "hospitality",
+  "answers": [
+   "Gastfreundschaft",
+   "die Gastfreundschaft"
+  ],
+  "source_ids": [
+   2560
+  ]
+ },
+ {
+  "id": 2662,
+  "prompt": "storeroom",
+  "answers": [
+   "Abstellraum",
+   "der Abstellraum"
+  ],
+  "source_ids": [
+   2562
+  ]
+ },
+ {
+  "id": 2663,
+  "prompt": "cutlery",
+  "answers": [
+   "Besteck",
+   "das Besteck"
+  ],
+  "source_ids": [
+   2564
+  ]
+ },
+ {
+  "id": 2664,
+  "prompt": "one way street",
+  "answers": [
+   "Einbahnstraße",
+   "die Einbahnstraße"
+  ],
+  "source_ids": [
+   2566
+  ]
+ },
+ {
+  "id": 2665,
+  "prompt": "eating area (eg in the kitchen)",
+  "answers": [
+   "Essecke",
+   "die Essecke"
+  ],
+  "source_ids": [
+   2568
+  ]
+ },
+ {
+  "id": 2666,
+  "prompt": "ticket (public transport)",
+  "answers": [
+   "Fahrschein",
+   "der Fahrschein"
+  ],
+  "source_ids": [
+   2569
+  ]
+ },
+ {
+  "id": 2667,
+  "prompt": "roomy",
+  "answers": [
+   "geräumig"
+  ],
+  "source_ids": [
+   2571
+  ]
+ },
+ {
+  "id": 2668,
+  "prompt": "spacious",
+  "answers": [
+   "geräumig"
+  ],
+  "source_ids": [
+   2571
+  ]
+ },
+ {
+  "id": 2669,
+  "prompt": "crockery",
+  "answers": [
+   "Geschirr",
+   "das Geschirr"
+  ],
+  "source_ids": [
+   2572
+  ]
+ },
+ {
+  "id": 2670,
+  "prompt": "green area",
+  "answers": [
+   "Grünanlage",
+   "die Grünanlage"
+  ],
+  "source_ids": [
+   2574
+  ]
+ },
+ {
+  "id": 2671,
+  "prompt": "park",
+  "answers": [
+   "Grünanlage",
+   "die Grünanlage"
+  ],
+  "source_ids": [
+   2574
+  ]
+ },
+ {
+  "id": 2672,
+  "prompt": "house for several families (three to six storeys)",
+  "answers": [
+   "Mehrfamilienhaus",
+   "das Mehrfamilienhaus"
+  ],
+  "source_ids": [
+   2575
+  ]
+ },
+ {
+  "id": 2673,
+  "prompt": "piece of furniture",
+  "answers": [
+   "Möbelstück",
+   "das Möbelstück"
+  ],
+  "source_ids": [
+   2576
+  ]
+ },
+ {
+  "id": 2674,
+  "prompt": "public transport",
+  "answers": [
+   "öffentliche Verkehrsmittel",
+   "die öffentlichen Verkehrsmittel"
+  ],
+  "source_ids": [
+   2578
+  ]
+ },
+ {
+  "id": 2675,
+  "prompt": "be skint",
+  "answers": [
+   "pleite",
+   "pleite sein"
+  ],
+  "source_ids": [
+   2579
+  ]
+ },
+ {
+  "id": 2676,
+  "prompt": "good value for money",
+  "answers": [
+   "preiswert"
+  ],
+  "source_ids": [
+   2580
+  ]
+ },
+ {
+  "id": 2677,
+  "prompt": "discount",
+  "answers": [
+   "Rabatt",
+   "der Rabatt"
+  ],
+  "source_ids": [
+   2581
+  ]
+ },
+ {
+  "id": 2678,
+  "prompt": "cul-de-sac",
+  "answers": [
+   "Sackgasse",
+   "die Sackgasse"
+  ],
+  "source_ids": [
+   2582
+  ]
+ },
+ {
+  "id": 2679,
+  "prompt": "(savings) bank",
+  "answers": [
+   "Sparkasse",
+   "die Sparkasse"
+  ],
+  "source_ids": [
+   2583
+  ]
+ },
+ {
+  "id": 2680,
+  "prompt": "part of the town",
+  "answers": [
+   "Stadtteil",
+   "der Stadtteil",
+   "Stadtviertel",
+   "das Stadtviertel"
+  ],
+  "source_ids": [
+   2584,
+   2585
+  ]
+ },
+ {
+  "id": 2681,
+  "prompt": "district",
+  "answers": [
+   "Stadtviertel",
+   "das Stadtviertel"
+  ],
+  "source_ids": [
+   2585
+  ]
+ },
+ {
+  "id": 2682,
+  "prompt": "electricity",
+  "answers": [
+   "Strom",
+   "der Strom"
+  ],
+  "source_ids": [
+   2587
+  ]
+ },
+ {
+  "id": 2683,
+  "prompt": "chest freezer",
+  "answers": [
+   "Tiefkühltruhe",
+   "die Tiefkühltruhe"
+  ],
+  "source_ids": [
+   2588
+  ]
+ },
+ {
+  "id": 2684,
+  "prompt": "staircase",
+  "answers": [
+   "Treppenhaus",
+   "das Treppenhaus"
+  ],
+  "source_ids": [
+   2589
+  ]
+ },
+ {
+  "id": 2685,
+  "prompt": "in vain",
+  "answers": [
+   "umsonst"
+  ],
+  "source_ids": [
+   2590
+  ]
+ },
+ {
+  "id": 2686,
+  "prompt": "sky-scraper",
+  "answers": [
+   "Wolkenkratzer",
+   "der Wolkenkratzer"
+  ],
+  "source_ids": [
+   2591
+  ]
+ },
+ {
+  "id": 2687,
+  "prompt": "teetotal",
+  "answers": [
+   "abstinent"
+  ],
+  "source_ids": [
+   2592
+  ]
+ },
+ {
+  "id": 2688,
+  "prompt": "breath",
+  "answers": [
+   "Atem",
+   "der Atem"
+  ],
+  "source_ids": [
+   2593
+  ]
+ },
+ {
+  "id": 2689,
+  "prompt": "breathing difficulties",
+  "answers": [
+   "Atembeschwerden",
+   "die Atembeschwerden"
+  ],
+  "source_ids": [
+   2594
+  ]
+ },
+ {
+  "id": 2690,
+  "prompt": "somebody in need",
+  "answers": [
+   "Bedürftige",
+   "der Bedürftige",
+   "die Bedürftige"
+  ],
+  "source_ids": [
+   2595
+  ]
+ },
+ {
+  "id": 2691,
+  "prompt": "commit",
+  "answers": [
+   "begehen"
+  ],
+  "source_ids": [
+   2596
+  ]
+ },
+ {
+  "id": 2692,
+  "prompt": "perpetrate",
+  "answers": [
+   "begehen"
+  ],
+  "source_ids": [
+   2596
+  ]
+ },
+ {
+  "id": 2693,
+  "prompt": "disadvantage someone",
+  "answers": [
+   "benachteiligen"
+  ],
+  "source_ids": [
+   2597
+  ]
+ },
+ {
+  "id": 2694,
+  "prompt": "advice centre for drug addicts",
+  "answers": [
+   "Drogenberatungsstelle",
+   "die Drogenberatungsstelle"
+  ],
+  "source_ids": [
+   2598
+  ]
+ },
+ {
+  "id": 2695,
+  "prompt": "honorary",
+  "answers": [
+   "ehrenamtlich"
+  ],
+  "source_ids": [
+   2599
+  ]
+ },
+ {
+  "id": 2696,
+  "prompt": "a medicine for …",
+  "answers": [
+   "ein Mittel gegen …"
+  ],
+  "source_ids": [
+   2600
+  ]
+ },
+ {
+  "id": 2697,
+  "prompt": "breathe in",
+  "answers": [
+   "einatmen"
+  ],
+  "source_ids": [
+   2601
+  ]
+ },
+ {
+  "id": 2698,
+  "prompt": "integration",
+  "answers": [
+   "Eingliederung",
+   "die Eingliederung"
+  ],
+  "source_ids": [
+   2602
+  ]
+ },
+ {
+  "id": 2699,
+  "prompt": "take (in)",
+  "answers": [
+   "einnehmen"
+  ],
+  "source_ids": [
+   2603
+  ]
+ },
+ {
+  "id": 2700,
+  "prompt": "rehab for drug addiction",
+  "answers": [
+   "Entziehungskur",
+   "die Entziehungskur"
+  ],
+  "source_ids": [
+   2604
+  ]
+ },
+ {
+  "id": 2701,
+  "prompt": "rehab for alcoholism",
+  "answers": [
+   "Entziehungskur",
+   "die Entziehungskur"
+  ],
+  "source_ids": [
+   2604
+  ]
+ },
+ {
+  "id": 2702,
+  "prompt": "be sick",
+  "answers": [
+   "sich erbrechen"
+  ],
+  "source_ids": [
+   2605
+  ]
+ },
+ {
+  "id": 2703,
+  "prompt": "low in fat",
+  "answers": [
+   "fettarm"
+  ],
+  "source_ids": [
+   2606
+  ]
+ },
+ {
+  "id": 2704,
+  "prompt": "brain",
+  "answers": [
+   "Gehirn",
+   "das Gehirn"
+  ],
+  "source_ids": [
+   2607
+  ]
+ },
+ {
+  "id": 2705,
+  "prompt": "alive",
+  "answers": [
+   "lebendig"
+  ],
+  "source_ids": [
+   2608
+  ]
+ },
+ {
+  "id": 2706,
+  "prompt": "anorexic",
+  "answers": [
+   "magersüchtig"
+  ],
+  "source_ids": [
+   2609
+  ]
+ },
+ {
+  "id": 2707,
+  "prompt": "best before date",
+  "answers": [
+   "Mindesthaltbarkeitsdatum",
+   "das Mindesthaltbarkeitsdatum"
+  ],
+  "source_ids": [
+   2610
+  ]
+ },
+ {
+  "id": 2708,
+  "prompt": "nourishment",
+  "answers": [
+   "Nahrung",
+   "die Nahrung"
+  ],
+  "source_ids": [
+   2611
+  ]
+ },
+ {
+  "id": 2709,
+  "prompt": "racial prejudice",
+  "answers": [
+   "Rassenvorurteile",
+   "die Rassenvorurteile"
+  ],
+  "source_ids": [
+   2612
+  ]
+ },
+ {
+  "id": 2710,
+  "prompt": "smoker’s cough",
+  "answers": [
+   "Raucherhusten",
+   "der Raucherhusten"
+  ],
+  "source_ids": [
+   2614
+  ]
+ },
+ {
+  "id": 2711,
+  "prompt": "narcotic",
+  "answers": [
+   "Rauschgift",
+   "das Rauschgift"
+  ],
+  "source_ids": [
+   2615
+  ]
+ },
+ {
+  "id": 2712,
+  "prompt": "criminal offence",
+  "answers": [
+   "Straftat",
+   "die Straftat"
+  ],
+  "source_ids": [
+   2616
+  ]
+ },
+ {
+  "id": 2713,
+  "prompt": "criminal act",
+  "answers": [
+   "Straftat",
+   "die Straftat"
+  ],
+  "source_ids": [
+   2616
+  ]
+ },
+ {
+  "id": 2714,
+  "prompt": "sweets",
+  "answers": [
+   "Süßigkeiten",
+   "die Süßigkeiten"
+  ],
+  "source_ids": [
+   2617
+  ]
+ },
+ {
+  "id": 2715,
+  "prompt": "overdose",
+  "answers": [
+   "Überdosis",
+   "die Überdosis"
+  ],
+  "source_ids": [
+   2618
+  ]
+ },
+ {
+  "id": 2716,
+  "prompt": "overweight",
+  "answers": [
+   "übergewichtig"
+  ],
+  "source_ids": [
+   2619
+  ]
+ },
+ {
+  "id": 2717,
+  "prompt": "deforestation",
+  "answers": [
+   "Abholzung",
+   "die Abholzung"
+  ],
+  "source_ids": [
+   2620
+  ]
+ },
+ {
+  "id": 2718,
+  "prompt": "needy",
+  "answers": [
+   "bedürftig"
+  ],
+  "source_ids": [
+   2622
+  ]
+ },
+ {
+  "id": 2719,
+  "prompt": "fertiliser",
+  "answers": [
+   "Düngemittel",
+   "das Düngemittel"
+  ],
+  "source_ids": [
+   2623
+  ]
+ },
+ {
+  "id": 2720,
+  "prompt": "non-recyclable bottle",
+  "answers": [
+   "Einwegflasche",
+   "die Einwegflasche"
+  ],
+  "source_ids": [
+   2624
+  ]
+ },
+ {
+  "id": 2721,
+  "prompt": "rush hour",
+  "answers": [
+   "Hauptverkehrszeit",
+   "die Hauptverkehrszeit"
+  ],
+  "source_ids": [
+   2625
+  ]
+ },
+ {
+  "id": 2722,
+  "prompt": "waste disposal",
+  "answers": [
+   "Müllentsorgung",
+   "die Müllentsorgung"
+  ],
+  "source_ids": [
+   2626
+  ]
+ },
+ {
+  "id": 2723,
+  "prompt": "hostel for homeless people",
+  "answers": [
+   "Obdachlosenheim",
+   "das Obdachlosenheim"
+  ],
+  "source_ids": [
+   2627
+  ]
+ },
+ {
+  "id": 2724,
+  "prompt": "exceed",
+  "answers": [
+   "überschreiten"
+  ],
+  "source_ids": [
+   2628
+  ]
+ },
+ {
+  "id": 2725,
+  "prompt": "recycling",
+  "answers": [
+   "Wiederverwertung",
+   "die Wiederverwertung"
+  ],
+  "source_ids": [
+   2632
+  ]
+ },
+ {
+  "id": 2726,
+  "prompt": "souvenir",
+  "answers": [
+   "Andenken",
+   "das Andenken"
+  ],
+  "source_ids": [
+   2633
+  ]
+ },
+ {
+  "id": 2727,
+  "prompt": "memento",
+  "answers": [
+   "Andenken",
+   "das Andenken"
+  ],
+  "source_ids": [
+   2633
+  ]
+ },
+ {
+  "id": 2728,
+  "prompt": "have a look at something",
+  "answers": [
+   "sich ansehen etwas"
+  ],
+  "source_ids": [
+   2634
+  ]
+ },
+ {
+  "id": 2729,
+  "prompt": "(English) Channel",
+  "answers": [
+   "Ärmelkanal",
+   "der Ärmelkanal"
+  ],
+  "source_ids": [
+   2635
+  ]
+ },
+ {
+  "id": 2730,
+  "prompt": "car rental (firm)",
+  "answers": [
+   "Autovermietung",
+   "die Autovermietung"
+  ],
+  "source_ids": [
+   2637
+  ]
+ },
+ {
+  "id": 2731,
+  "prompt": "hurry",
+  "answers": [
+   "sich beeilen"
+  ],
+  "source_ids": [
+   2638
+  ]
+ },
+ {
+  "id": 2732,
+  "prompt": "accompany",
+  "answers": [
+   "begleiten"
+  ],
+  "source_ids": [
+   2639
+  ]
+ },
+ {
+  "id": 2733,
+  "prompt": "confirm",
+  "answers": [
+   "bestätigen"
+  ],
+  "source_ids": [
+   2640
+  ]
+ },
+ {
+  "id": 2734,
+  "prompt": "Lake Constance",
+  "answers": [
+   "Bodensee",
+   "der Bodensee"
+  ],
+  "source_ids": [
+   2641
+  ]
+ },
+ {
+  "id": 2735,
+  "prompt": "steam boat",
+  "answers": [
+   "Dampfer",
+   "der Dampfer"
+  ],
+  "source_ids": [
+   2642
+  ]
+ },
+ {
+  "id": 2736,
+  "prompt": "welcoming",
+  "answers": [
+   "Empfang",
+   "der Empfang"
+  ],
+  "source_ids": [
+   2643
+  ]
+ },
+ {
+  "id": 2737,
+  "prompt": "reception (hotel)",
+  "answers": [
+   "Empfang",
+   "der Empfang"
+  ],
+  "source_ids": [
+   2643
+  ]
+ },
+ {
+  "id": 2738,
+  "prompt": "Geneva",
+  "answers": [
+   "Genf"
+  ],
+  "source_ids": [
+   2645
+  ]
+ },
+ {
+  "id": 2739,
+  "prompt": "place where one can leave luggage for payment (station, airport)",
+  "answers": [
+   "Gepäckaufbewahrung",
+   "die Gepäckaufbewahrung"
+  ],
+  "source_ids": [
+   2646
+  ]
+ },
+ {
+  "id": 2740,
+  "prompt": "air conditioning",
+  "answers": [
+   "Klimaanlage",
+   "die Klimaanlage"
+  ],
+  "source_ids": [
+   2647
+  ]
+ },
+ {
+  "id": 2741,
+  "prompt": "brochure",
+  "answers": [
+   "Prospekt",
+   "der Prospekt"
+  ],
+  "source_ids": [
+   2648
+  ]
+ },
+ {
+  "id": 2742,
+  "prompt": "leaflet",
+  "answers": [
+   "Prospekt",
+   "der Prospekt"
+  ],
+  "source_ids": [
+   2648
+  ]
+ },
+ {
+  "id": 2743,
+  "prompt": "wicker beach chair",
+  "answers": [
+   "Strandkorb",
+   "der Strandkorb"
+  ],
+  "source_ids": [
+   2649
+  ]
+ },
+ {
+  "id": 2744,
+  "prompt": "connection",
+  "answers": [
+   "Verbindung",
+   "die Verbindung"
+  ],
+  "source_ids": [
+   2650
+  ]
+ },
+ {
+  "id": 2745,
+  "prompt": "tourist information office",
+  "answers": [
+   "Verkehrsamt",
+   "das Verkehrsamt"
+  ],
+  "source_ids": [
+   2651
+  ]
+ },
+ {
+  "id": 2746,
+  "prompt": "(firm/shop/attraction) closed because of holiday",
+  "answers": [
+   "wegen Betriebsferien geschlossen"
+  ],
+  "source_ids": [
+   2652
+  ]
+ },
+ {
+  "id": 2747,
+  "prompt": "customs",
+  "answers": [
+   "Zoll",
+   "der Zoll"
+  ],
+  "source_ids": [
+   2653
+  ]
+ },
+ {
+  "id": 2748,
+  "prompt": "extra charge",
+  "answers": [
+   "Zuschlag",
+   "der Zuschlag"
+  ],
+  "source_ids": [
+   2654
+  ]
+ },
+ {
+  "id": 2749,
+  "prompt": "surcharge",
+  "answers": [
+   "Zuschlag",
+   "der Zuschlag"
+  ],
+  "source_ids": [
+   2654
+  ]
+ },
+ {
+  "id": 2750,
+  "prompt": "language assistant",
+  "answers": [
+   "Fremdsprachenassistent",
+   "der Fremdsprachenassistent"
+  ],
+  "source_ids": [
+   2655
+  ]
+ },
+ {
+  "id": 2751,
+  "prompt": "copy",
+  "answers": [
+   "abschreiben"
+  ],
+  "source_ids": [
+   2656
+  ]
+ },
+ {
+  "id": 2752,
+  "prompt": "absent",
+  "answers": [
+   "abwesend"
+  ],
+  "source_ids": [
+   2657
+  ]
+ },
+ {
+  "id": 2753,
+  "prompt": "pronunciation",
+  "answers": [
+   "Aussprache",
+   "die Aussprache"
+  ],
+  "source_ids": [
+   2659
+  ]
+ },
+ {
+  "id": 2754,
+  "prompt": "ask a question",
+  "answers": [
+   "eine Frage stellen"
+  ],
+  "source_ids": [
+   2661
+  ]
+ },
+ {
+  "id": 2755,
+  "prompt": "pressure to achieve",
+  "answers": [
+   "Leistungsdruck",
+   "der Leistungsdruck"
+  ],
+  "source_ids": [
+   2662
+  ]
+ },
+ {
+  "id": 2756,
+  "prompt": "cartridge",
+  "answers": [
+   "Patrone",
+   "die Patrone"
+  ],
+  "source_ids": [
+   2663
+  ]
+ },
+ {
+  "id": 2757,
+  "prompt": "scissors",
+  "answers": [
+   "Schere",
+   "die Schere"
+  ],
+  "source_ids": [
+   2664
+  ]
+ },
+ {
+  "id": 2758,
+  "prompt": "punishment",
+  "answers": [
+   "Strafarbeit",
+   "die Strafarbeit"
+  ],
+  "source_ids": [
+   2665
+  ]
+ },
+ {
+  "id": 2759,
+  "prompt": "lines",
+  "answers": [
+   "Strafarbeit",
+   "die Strafarbeit"
+  ],
+  "source_ids": [
+   2665
+  ]
+ },
+ {
+  "id": 2760,
+  "prompt": "employ",
+  "answers": [
+   "einstellen"
+  ],
+  "source_ids": [
+   2666
+  ]
+ },
+ {
+  "id": 2761,
+  "prompt": "technical college",
+  "answers": [
+   "Fachschule",
+   "die Fachschule"
+  ],
+  "source_ids": [
+   2667
+  ]
+ },
+ {
+  "id": 2762,
+  "prompt": "home economics",
+  "answers": [
+   "Hauswirtschaftslehre",
+   "die Hauswirtschaftslehre"
+  ],
+  "source_ids": [
+   2668
+  ]
+ },
+ {
+  "id": 2763,
+  "prompt": "compulsory subject",
+  "answers": [
+   "Pflichtfach",
+   "das Pflichtfach"
+  ],
+  "source_ids": [
+   2669
+  ]
+ },
+ {
+  "id": 2764,
+  "prompt": "social studies",
+  "answers": [
+   "Sozialkunde",
+   "die Sozialkunde"
+  ],
+  "source_ids": [
+   2670
+  ]
+ },
+ {
+  "id": 2765,
+  "prompt": "optional subject",
+  "answers": [
+   "Wahlfach",
+   "das Wahlfach"
+  ],
+  "source_ids": [
+   2671
+  ]
+ },
+ {
+  "id": 2766,
+  "prompt": "business studies",
+  "answers": [
+   "Wirtschaftslehre",
+   "die Wirtschaftslehre"
+  ],
+  "source_ids": [
+   2672
+  ]
+ },
+ {
+  "id": 2767,
+  "prompt": "discussion",
+  "answers": [
+   "Besprechung",
+   "die Besprechung"
+  ],
+  "source_ids": [
+   2673
+  ]
+ },
+ {
+  "id": 2768,
+  "prompt": "concern",
+  "answers": [
+   "Betrieb",
+   "der Betrieb"
+  ],
+  "source_ids": [
+   2674
+  ]
+ },
+ {
+  "id": 2769,
+  "prompt": "works",
+  "answers": [
+   "Betrieb",
+   "der Betrieb"
+  ],
+  "source_ids": [
+   2674
+  ]
+ },
+ {
+  "id": 2770,
+  "prompt": "hand in one's notice",
+  "answers": [
+   "kündigen"
+  ],
+  "source_ids": [
+   2675
+  ]
+ },
+ {
+  "id": 2771,
+  "prompt": "sack someone",
+  "answers": [
+   "kündigen"
+  ],
+  "source_ids": [
+   2675
+  ]
+ },
+ {
+  "id": 2772,
+  "prompt": "arrange",
+  "answers": [
+   "vereinbaren"
+  ],
+  "source_ids": [
+   2676
+  ]
+ },
+ {
+  "id": 2773,
+  "prompt": "describe (oneself)",
+  "answers": [
+   "sich beschreiben"
+  ],
+  "source_ids": [
+   2678
+  ]
+ },
+ {
+  "id": 2774,
+  "prompt": "have a chat",
+  "answers": [
+   "sich unterhalten"
+  ],
+  "source_ids": [
+   2680
+  ]
+ },
+ {
+  "id": 2775,
+  "prompt": "be injured",
+  "answers": [
+   "sich verletzen"
+  ],
+  "source_ids": [
+   2681
+  ]
+ },
+ {
+  "id": 2776,
+  "prompt": "get injured",
+  "answers": [
+   "sich verletzen"
+  ],
+  "source_ids": [
+   2681
+  ]
+ },
+ {
+  "id": 2777,
+  "prompt": "get changed",
+  "answers": [
+   "sich umziehen"
+  ],
+  "source_ids": [
+   2682
+  ]
+ },
+ {
+  "id": 2778,
+  "prompt": "change clothes",
+  "answers": [
+   "sich umziehen"
+  ],
+  "source_ids": [
+   2682
+  ]
+ },
+ {
+  "id": 2779,
+  "prompt": "get some exercise",
+  "answers": [
+   "sich bewegen"
+  ],
+  "source_ids": [
+   2683
+  ]
+ },
+ {
+  "id": 2780,
+  "prompt": "take some exercise",
+  "answers": [
+   "sich bewegen"
+  ],
+  "source_ids": [
+   2683
   ]
  }
 ]

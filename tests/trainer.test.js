@@ -110,6 +110,27 @@ function answerFor(card, words = WORDS) {
     return words.find((word) => word.id === card.id).en[0];
 }
 
+test("multi cards carry the language their answer uses", async () => {
+    const store = new MemoryStore("de_multi");
+    const words = [{
+        id: 0,
+        prompt: "Haus",
+        answers: ["house"],
+        direction: "de_en",
+        answer_language: "English",
+    }];
+    const clock = new AppClock(new Date(2026, 0, 1, 9, 0, 0));
+    const config = SchedulerConfig.fromMapping({ seed: "12345" });
+    const trainer = await Trainer.create(words, store, config, clock, {
+        mode: "de_multi",
+        promptKey: "prompt",
+        answerKey: "answers",
+    });
+    const card = trainer.start().card;
+    assert.equal(card.direction, "de_en");
+    assert.equal(card.answer_language, "English");
+});
+
 test("the top-bar summary counts every wrong answer in the log", () => {
     const progress = Trainer.progress(
         { today_right: 0, today_total: 0 },

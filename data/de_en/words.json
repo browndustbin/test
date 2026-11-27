@@ -13033,5 +13033,6273 @@
   "en": [
    "available"
   ]
+ },
+ {
+  "id": 1790,
+  "de": "nicht nur … sondern auch",
+  "en": [
+   "not only … but also"
+  ]
+ },
+ {
+  "id": 1791,
+  "de": "ein 1/2/5 – Euro-Stück",
+  "en": [
+   "a 1/2/5 Euro coin"
+  ]
+ },
+ {
+  "id": 1792,
+  "de": "ein 10/20/50 – Euro-Schein",
+  "en": [
+   "a 10/20/50 Euro note"
+  ]
+ },
+ {
+  "id": 1793,
+  "de": "es/das stimmt (nicht)",
+  "en": [
+   "that’s right, that’s correct",
+   "that’s not right, that’s not correct"
+  ]
+ },
+ {
+  "id": 1794,
+  "de": "es kommt darauf an, ob …",
+  "en": [
+   "it depends on whether …"
+  ]
+ },
+ {
+  "id": 1795,
+  "de": "(das) Jahrhundert",
+  "en": [
+   "century"
+  ]
+ },
+ {
+  "id": 1796,
+  "de": "(die) Ecke",
+  "en": [
+   "corner"
+  ]
+ },
+ {
+  "id": 1797,
+  "de": "(der) Nebel",
+  "en": [
+   "fog"
+  ]
+ },
+ {
+  "id": 1798,
+  "de": "nebelig",
+  "en": [
+   "foggy"
+  ]
+ },
+ {
+  "id": 1799,
+  "de": "(der) Regen",
+  "en": [
+   "rain"
+  ]
+ },
+ {
+  "id": 1800,
+  "de": "schattig",
+  "en": [
+   "shady"
+  ]
+ },
+ {
+  "id": 1801,
+  "de": "stürmisch",
+  "en": [
+   "stormy"
+  ]
+ },
+ {
+  "id": 1802,
+  "de": "(die) Wolke",
+  "en": [
+   "cloud"
+  ]
+ },
+ {
+  "id": 1803,
+  "de": "AG (Arbeitsgruppe, Arbeitsgemeinschaft)",
+  "en": [
+   "work group (extra-curricular, school)"
+  ]
+ },
+ {
+  "id": 1804,
+  "de": "DB (Deutsche Bahn)",
+  "en": [
+   "German Railways"
+  ]
+ },
+ {
+  "id": 1805,
+  "de": "Dr. (Doktor)",
+  "en": [
+   "doctor"
+  ]
+ },
+ {
+  "id": 1806,
+  "de": "gem. (gemischt)",
+  "en": [
+   "mixed"
+  ]
+ },
+ {
+  "id": 1807,
+  "de": "ICE (Inter-City-Express)",
+  "en": [
+   "fast long-distance train"
+  ]
+ },
+ {
+  "id": 1808,
+  "de": "LKW (Lastkraftwagen)",
+  "en": [
+   "HGV, lorry"
+  ]
+ },
+ {
+  "id": 1809,
+  "de": "PLZ (Postleitzahl)",
+  "en": [
+   "postcode"
+  ]
+ },
+ {
+  "id": 1810,
+  "de": "(das) Alter",
+  "en": [
+   "age"
+  ]
+ },
+ {
+  "id": 1811,
+  "de": "auf die Nerven gehen",
+  "en": [
+   "to get on one’s nerves"
+  ]
+ },
+ {
+  "id": 1812,
+  "de": "(der) Ausweis",
+  "en": [
+   "identity card"
+  ]
+ },
+ {
+  "id": 1813,
+  "de": "(der) Besuch",
+  "en": [
+   "visit"
+  ]
+ },
+ {
+  "id": 1814,
+  "de": "bevorzugen",
+  "en": [
+   "to favour, to prefer"
+  ]
+ },
+ {
+  "id": 1815,
+  "de": "(der) Brieffreund",
+  "en": [
+   "pen-friend"
+  ]
+ },
+ {
+  "id": 1816,
+  "de": "(das) Enkelkind",
+  "en": [
+   "grandchild"
+  ]
+ },
+ {
+  "id": 1817,
+  "de": "sich entschuldigen",
+  "en": [
+   "to apologise"
+  ]
+ },
+ {
+  "id": 1818,
+  "de": "(das) Familienmitglied",
+  "en": [
+   "member of the family"
+  ]
+ },
+ {
+  "id": 1819,
+  "de": "füttern",
+  "en": [
+   "to feed"
+  ]
+ },
+ {
+  "id": 1820,
+  "de": "(die) Geburt",
+  "en": [
+   "birth"
+  ]
+ },
+ {
+  "id": 1821,
+  "de": "(das) Geburtsdatum",
+  "en": [
+   "date of birth"
+  ]
+ },
+ {
+  "id": 1822,
+  "de": "(der) Geburtsort",
+  "en": [
+   "place of birth"
+  ]
+ },
+ {
+  "id": 1823,
+  "de": "gern haben",
+  "en": [
+   "to like"
+  ]
+ },
+ {
+  "id": 1824,
+  "de": "(das) Geschlecht",
+  "en": [
+   "sex, gender"
+  ]
+ },
+ {
+  "id": 1825,
+  "de": "glatt",
+  "en": [
+   "straight, smooth"
+  ]
+ },
+ {
+  "id": 1826,
+  "de": "hässlich",
+  "en": [
+   "ugly"
+  ]
+ },
+ {
+  "id": 1827,
+  "de": "hilfsbereit",
+  "en": [
+   "helpful"
+  ]
+ },
+ {
+  "id": 1828,
+  "de": "höflich",
+  "en": [
+   "polite"
+  ]
+ },
+ {
+  "id": 1829,
+  "de": "humorlos",
+  "en": [
+   "humourless, no sense of humour"
+  ]
+ },
+ {
+  "id": 1830,
+  "de": "humorvoll",
+  "en": [
+   "humorous, witty"
+  ]
+ },
+ {
+  "id": 1831,
+  "de": "ich kann … gut leiden",
+  "en": [
+   "I like … (very much)"
+  ]
+ },
+ {
+  "id": 1832,
+  "de": "ich kann … nicht leiden",
+  "en": [
+   "I can’t stand …, I don’t like …"
+  ]
+ },
+ {
+  "id": 1833,
+  "de": "kennen lernen",
+  "en": [
+   "to get to know"
+  ]
+ },
+ {
+  "id": 1834,
+  "de": "(der) Kuss",
+  "en": [
+   "kiss"
+  ]
+ },
+ {
+  "id": 1835,
+  "de": "lebhaft",
+  "en": [
+   "lively"
+  ]
+ },
+ {
+  "id": 1836,
+  "de": "(die) Leute",
+  "en": [
+   "people"
+  ]
+ },
+ {
+  "id": 1837,
+  "de": "nennen",
+  "en": [
+   "to name, to call"
+  ]
+ },
+ {
+  "id": 1838,
+  "de": "ordentlich",
+  "en": [
+   "tidy, neat"
+  ]
+ },
+ {
+  "id": 1839,
+  "de": "(die) Persönlichkeit",
+  "en": [
+   "personality"
+  ]
+ },
+ {
+  "id": 1840,
+  "de": "(der) Reisepass",
+  "en": [
+   "passport"
+  ]
+ },
+ {
+  "id": 1841,
+  "de": "sich schämen",
+  "en": [
+   "to be ashamed, to feel ashamed"
+  ]
+ },
+ {
+  "id": 1842,
+  "de": "sich scheiden lassen",
+  "en": [
+   "to get divorced"
+  ]
+ },
+ {
+  "id": 1843,
+  "de": "(der) Schnurrbart",
+  "en": [
+   "moustache"
+  ]
+ },
+ {
+  "id": 1844,
+  "de": "selbst",
+  "en": [
+   "self"
+  ]
+ },
+ {
+  "id": 1845,
+  "de": "selbstständig",
+  "en": [
+   "independent"
+  ]
+ },
+ {
+  "id": 1846,
+  "de": "sorgen (für)",
+  "en": [
+   "to care for, to look after"
+  ]
+ },
+ {
+  "id": 1847,
+  "de": "(der) Spitzname",
+  "en": [
+   "nick name"
+  ]
+ },
+ {
+  "id": 1848,
+  "de": "Stief-",
+  "en": [
+   "step-"
+  ]
+ },
+ {
+  "id": 1849,
+  "de": "streng",
+  "en": [
+   "strict"
+  ]
+ },
+ {
+  "id": 1850,
+  "de": "(die) Tätowierung",
+  "en": [
+   "tattoo"
+  ]
+ },
+ {
+  "id": 1851,
+  "de": "(der) Typ",
+  "en": [
+   "type, person, bloke"
+  ]
+ },
+ {
+  "id": 1852,
+  "de": "unternehmungslustig",
+  "en": [
+   "adventurous, like doing lots of things"
+  ]
+ },
+ {
+  "id": 1853,
+  "de": "unterstützen",
+  "en": [
+   "to support"
+  ]
+ },
+ {
+  "id": 1854,
+  "de": "vergeben",
+  "en": [
+   "to forgive"
+  ]
+ },
+ {
+  "id": 1855,
+  "de": "sich verloben",
+  "en": [
+   "to get engaged"
+  ]
+ },
+ {
+  "id": 1856,
+  "de": "(der) Vorname",
+  "en": [
+   "first name"
+  ]
+ },
+ {
+  "id": 1857,
+  "de": "weinen",
+  "en": [
+   "to cry"
+  ]
+ },
+ {
+  "id": 1858,
+  "de": "(der) Wohnort",
+  "en": [
+   "place of living"
+  ]
+ },
+ {
+  "id": 1859,
+  "de": "(der) Zahn",
+  "en": [
+   "tooth"
+  ]
+ },
+ {
+  "id": 1860,
+  "de": "(die) zivile Partnerschaft",
+  "en": [
+   "civil partnership"
+  ]
+ },
+ {
+  "id": 1861,
+  "de": "(die) Zwillinge",
+  "en": [
+   "twins"
+  ]
+ },
+ {
+  "id": 1862,
+  "de": "(aus) drucken",
+  "en": [
+   "to print (out)"
+  ]
+ },
+ {
+  "id": 1863,
+  "de": "(der) Anrufbeantworter",
+  "en": [
+   "(telephone) answering machine"
+  ]
+ },
+ {
+  "id": 1864,
+  "de": "(der) Bindestrich",
+  "en": [
+   "dash, hyphen"
+  ]
+ },
+ {
+  "id": 1865,
+  "de": "(der) Drucker",
+  "en": [
+   "printer"
+  ]
+ },
+ {
+  "id": 1866,
+  "de": "eingeben",
+  "en": [
+   "to enter (data into computer/phone)"
+  ]
+ },
+ {
+  "id": 1867,
+  "de": "empfangen",
+  "en": [
+   "to receive"
+  ]
+ },
+ {
+  "id": 1868,
+  "de": "herunterladen",
+  "en": [
+   "download"
+  ]
+ },
+ {
+  "id": 1869,
+  "de": "(der) Klingelton",
+  "en": [
+   "ringtone"
+  ]
+ },
+ {
+  "id": 1870,
+  "de": "lehrreich",
+  "en": [
+   "informative, instructive, educational"
+  ]
+ },
+ {
+  "id": 1871,
+  "de": "löschen",
+  "en": [
+   "to delete"
+  ]
+ },
+ {
+  "id": 1872,
+  "de": "(die) Medien",
+  "en": [
+   "media"
+  ]
+ },
+ {
+  "id": 1873,
+  "de": "(der) Missbrauch",
+  "en": [
+   "abuse"
+  ]
+ },
+ {
+  "id": 1874,
+  "de": "missbrauchen",
+  "en": [
+   "to abuse"
+  ]
+ },
+ {
+  "id": 1875,
+  "de": "(die) Nachrichten",
+  "en": [
+   "messages",
+   "news"
+  ]
+ },
+ {
+  "id": 1876,
+  "de": "(das) Netzwerk",
+  "en": [
+   "network"
+  ]
+ },
+ {
+  "id": 1877,
+  "de": "peinlich",
+  "en": [
+   "embarrassing"
+  ]
+ },
+ {
+  "id": 1878,
+  "de": "(das) Postfach",
+  "en": [
+   "mail box (email)"
+  ]
+ },
+ {
+  "id": 1879,
+  "de": "(der) Punkt",
+  "en": [
+   "dot"
+  ]
+ },
+ {
+  "id": 1880,
+  "de": "(der) Rechner",
+  "en": [
+   "calculator (phone)"
+  ]
+ },
+ {
+  "id": 1881,
+  "de": "(das) Risiko",
+  "en": [
+   "risk"
+  ]
+ },
+ {
+  "id": 1882,
+  "de": "(der) Schrägstrich",
+  "en": [
+   "forward slash"
+  ]
+ },
+ {
+  "id": 1883,
+  "de": "(die) sozialen Medien",
+  "en": [
+   "social media"
+  ]
+ },
+ {
+  "id": 1884,
+  "de": "speichern",
+  "en": [
+   "to save (data on computer)"
+  ]
+ },
+ {
+  "id": 1885,
+  "de": "(die) Startseite",
+  "en": [
+   "homepage (internet)"
+  ]
+ },
+ {
+  "id": 1886,
+  "de": "(der) Unterstrich",
+  "en": [
+   "underscore"
+  ]
+ },
+ {
+  "id": 1887,
+  "de": "(der) Abenteuerfilm",
+  "en": [
+   "adventure film"
+  ]
+ },
+ {
+  "id": 1888,
+  "de": "(die) Ananas",
+  "en": [
+   "pineapple"
+  ]
+ },
+ {
+  "id": 1889,
+  "de": "angeln",
+  "en": [
+   "to fish"
+  ]
+ },
+ {
+  "id": 1890,
+  "de": "(die) Apfelsine",
+  "en": [
+   "orange"
+  ]
+ },
+ {
+  "id": 1891,
+  "de": "(die) Aprikose",
+  "en": [
+   "apricot"
+  ]
+ },
+ {
+  "id": 1892,
+  "de": "(der) Badeanzug",
+  "en": [
+   "swim suit"
+  ]
+ },
+ {
+  "id": 1893,
+  "de": "(die) Badehose",
+  "en": [
+   "swimming trunks"
+  ]
+ },
+ {
+  "id": 1894,
+  "de": "bedienen",
+  "en": [
+   "to serve"
+  ]
+ },
+ {
+  "id": 1895,
+  "de": "Bedienung, bitte!",
+  "en": [
+   "Service please!"
+  ]
+ },
+ {
+  "id": 1896,
+  "de": "sich beschweren",
+  "en": [
+   "to complain"
+  ]
+ },
+ {
+  "id": 1897,
+  "de": "bezahlen",
+  "en": [
+   "to pay"
+  ]
+ },
+ {
+  "id": 1898,
+  "de": "(der) Bildschirm",
+  "en": [
+   "screen (TV, computer)"
+  ]
+ },
+ {
+  "id": 1899,
+  "de": "(die) Birne",
+  "en": [
+   "pear"
+  ]
+ },
+ {
+  "id": 1900,
+  "de": "(die) Blockflöte",
+  "en": [
+   "recorder"
+  ]
+ },
+ {
+  "id": 1901,
+  "de": "(der) Blumenkohl",
+  "en": [
+   "cauliflower"
+  ]
+ },
+ {
+  "id": 1902,
+  "de": "(die) Bohne",
+  "en": [
+   "bean"
+  ]
+ },
+ {
+  "id": 1903,
+  "de": "(der) Braten",
+  "en": [
+   "roast meat, joint"
+  ]
+ },
+ {
+  "id": 1904,
+  "de": "(die) Bratwurst",
+  "en": [
+   "fried sausage"
+  ]
+ },
+ {
+  "id": 1905,
+  "de": "drücken",
+  "en": [
+   "press"
+  ]
+ },
+ {
+  "id": 1906,
+  "de": "(der) Durst",
+  "en": [
+   "thirst"
+  ]
+ },
+ {
+  "id": 1907,
+  "de": "durstig",
+  "en": [
+   "thirsty"
+  ]
+ },
+ {
+  "id": 1908,
+  "de": "(das) Eintrittsgeld",
+  "en": [
+   "admission fee"
+  ]
+ },
+ {
+  "id": 1909,
+  "de": "(die) Eisdiele",
+  "en": [
+   "ice cream parlour"
+  ]
+ },
+ {
+  "id": 1910,
+  "de": "(das) Eislaufen",
+  "en": [
+   "ice-skating"
+  ]
+ },
+ {
+  "id": 1911,
+  "de": "(die) Erbse",
+  "en": [
+   "pea"
+  ]
+ },
+ {
+  "id": 1912,
+  "de": "(die) Erdbeere",
+  "en": [
+   "strawberry"
+  ]
+ },
+ {
+  "id": 1913,
+  "de": "(der) Essig",
+  "en": [
+   "vinegar"
+  ]
+ },
+ {
+  "id": 1914,
+  "de": "fechten",
+  "en": [
+   "to fence"
+  ]
+ },
+ {
+  "id": 1915,
+  "de": "(der) Federball",
+  "en": [
+   "badminton"
+  ]
+ },
+ {
+  "id": 1916,
+  "de": "folgen",
+  "en": [
+   "to follow"
+  ]
+ },
+ {
+  "id": 1917,
+  "de": "(das) Freibad",
+  "en": [
+   "outdoor swimming pool"
+  ]
+ },
+ {
+  "id": 1918,
+  "de": "(die) Frikadelle",
+  "en": [
+   "rissole, meat ball"
+  ]
+ },
+ {
+  "id": 1919,
+  "de": "(der) Fruchtsaft",
+  "en": [
+   "fruit juice"
+  ]
+ },
+ {
+  "id": 1920,
+  "de": "(das) Gasthaus",
+  "en": [
+   "inn, pub"
+  ]
+ },
+ {
+  "id": 1921,
+  "de": "(die) Gurke",
+  "en": [
+   "cucumber"
+  ]
+ },
+ {
+  "id": 1922,
+  "de": "(die) Haferflocken",
+  "en": [
+   "(porridge) oats"
+  ]
+ },
+ {
+  "id": 1923,
+  "de": "(das) Hallenbad",
+  "en": [
+   "indoor swimming pool"
+  ]
+ },
+ {
+  "id": 1924,
+  "de": "(das) Hauptgericht",
+  "en": [
+   "main course"
+  ]
+ },
+ {
+  "id": 1925,
+  "de": "Herr Ober!",
+  "en": [
+   "Waiter!"
+  ]
+ },
+ {
+  "id": 1926,
+  "de": "(die) Himbeere",
+  "en": [
+   "raspberry"
+  ]
+ },
+ {
+  "id": 1927,
+  "de": "holen",
+  "en": [
+   "to fetch, to get"
+  ]
+ },
+ {
+  "id": 1928,
+  "de": "(die) Imbissbude",
+  "en": [
+   "snack bar, takeaway"
+  ]
+ },
+ {
+  "id": 1929,
+  "de": "(der) Imbissstand",
+  "en": [
+   "snack bar, takeaway"
+  ]
+ },
+ {
+  "id": 1930,
+  "de": "Interesse haben an",
+  "en": [
+   "to be interested in"
+  ]
+ },
+ {
+  "id": 1931,
+  "de": "(der) Jugendklub",
+  "en": [
+   "youth club"
+  ]
+ },
+ {
+  "id": 1932,
+  "de": "(der) Kakao",
+  "en": [
+   "cocoa"
+  ]
+ },
+ {
+  "id": 1933,
+  "de": "(das) Kännchen",
+  "en": [
+   "pot (tea, coffee)"
+  ]
+ },
+ {
+  "id": 1934,
+  "de": "kegeln",
+  "en": [
+   "bowling (nine pin)"
+  ]
+ },
+ {
+  "id": 1935,
+  "de": "(der) Keks",
+  "en": [
+   "biscuits"
+  ]
+ },
+ {
+  "id": 1936,
+  "de": "(die) Kirsche",
+  "en": [
+   "cherry"
+  ]
+ },
+ {
+  "id": 1937,
+  "de": "(der) Korbball",
+  "en": [
+   "netball"
+  ]
+ },
+ {
+  "id": 1938,
+  "de": "köstlich",
+  "en": [
+   "delicious"
+  ]
+ },
+ {
+  "id": 1939,
+  "de": "(das) Kotelett",
+  "en": [
+   "pork chop"
+  ]
+ },
+ {
+  "id": 1940,
+  "de": "(die) Leinwand",
+  "en": [
+   "(big) screen (in cinema)"
+  ]
+ },
+ {
+  "id": 1941,
+  "de": "Lust haben etwas zu tun",
+  "en": [
+   "to feel like doing something"
+  ]
+ },
+ {
+  "id": 1942,
+  "de": "(die) Nachspeise",
+  "en": [
+   "dessert"
+  ]
+ },
+ {
+  "id": 1943,
+  "de": "(die) Nudeln",
+  "en": [
+   "noodles, pasta"
+  ]
+ },
+ {
+  "id": 1944,
+  "de": "(das) Obst",
+  "en": [
+   "fruit"
+  ]
+ },
+ {
+  "id": 1945,
+  "de": "(das) Öl",
+  "en": [
+   "oil"
+  ]
+ },
+ {
+  "id": 1946,
+  "de": "(der) Pfeffer",
+  "en": [
+   "pepper"
+  ]
+ },
+ {
+  "id": 1947,
+  "de": "(der) Pfirsich",
+  "en": [
+   "peach"
+  ]
+ },
+ {
+  "id": 1948,
+  "de": "(die) Pflaume",
+  "en": [
+   "plum"
+  ]
+ },
+ {
+  "id": 1949,
+  "de": "(der) Pilz",
+  "en": [
+   "mushroom"
+  ]
+ },
+ {
+  "id": 1950,
+  "de": "(die) Praline",
+  "en": [
+   "chocolate (in a box of chocolates)"
+  ]
+ },
+ {
+  "id": 1951,
+  "de": "(die) Pute",
+  "en": [
+   "turkey"
+  ]
+ },
+ {
+  "id": 1952,
+  "de": "(die) Rechnung",
+  "en": [
+   "bill"
+  ]
+ },
+ {
+  "id": 1953,
+  "de": "ringen",
+  "en": [
+   "to wrestle"
+  ]
+ },
+ {
+  "id": 1954,
+  "de": "rodeln",
+  "en": [
+   "to go sledging"
+  ]
+ },
+ {
+  "id": 1955,
+  "de": "roh",
+  "en": [
+   "raw"
+  ]
+ },
+ {
+  "id": 1956,
+  "de": "Rollschuh laufen",
+  "en": [
+   "to go roller skating"
+  ]
+ },
+ {
+  "id": 1957,
+  "de": "rudern",
+  "en": [
+   "to row"
+  ]
+ },
+ {
+  "id": 1958,
+  "de": "(der) Saft",
+  "en": [
+   "juice"
+  ]
+ },
+ {
+  "id": 1959,
+  "de": "(die) Sahne",
+  "en": [
+   "cream"
+  ]
+ },
+ {
+  "id": 1960,
+  "de": "satt sein",
+  "en": [
+   "to be full up, have had enough (to eat)"
+  ]
+ },
+ {
+  "id": 1961,
+  "de": "(das) Schach",
+  "en": [
+   "chess"
+  ]
+ },
+ {
+  "id": 1962,
+  "de": "(das) Schaschlik",
+  "en": [
+   "kebab"
+  ]
+ },
+ {
+  "id": 1963,
+  "de": "schmecken",
+  "en": [
+   "to taste"
+  ]
+ },
+ {
+  "id": 1964,
+  "de": "(der) Schnellimbiss",
+  "en": [
+   "snack bar"
+  ]
+ },
+ {
+  "id": 1965,
+  "de": "(das) Segelboot",
+  "en": [
+   "sailing boat"
+  ]
+ },
+ {
+  "id": 1966,
+  "de": "segeln",
+  "en": [
+   "to sail"
+  ]
+ },
+ {
+  "id": 1967,
+  "de": "(die) Selbstbedienung",
+  "en": [
+   "self-service"
+  ]
+ },
+ {
+  "id": 1968,
+  "de": "(der) Senf",
+  "en": [
+   "mustard"
+  ]
+ },
+ {
+  "id": 1969,
+  "de": "(die) Serie",
+  "en": [
+   "series"
+  ]
+ },
+ {
+  "id": 1970,
+  "de": "(der) Sitz(platz)",
+  "en": [
+   "seat"
+  ]
+ },
+ {
+  "id": 1971,
+  "de": "(das) Spielzeug",
+  "en": [
+   "toy(s)"
+  ]
+ },
+ {
+  "id": 1972,
+  "de": "(der) Spinat",
+  "en": [
+   "spinach"
+  ]
+ },
+ {
+  "id": 1973,
+  "de": "(die) Sportart",
+  "en": [
+   "type of sport"
+  ]
+ },
+ {
+  "id": 1974,
+  "de": "(das) Stehcafé",
+  "en": [
+   "small area with tables in a bakery or supermarket (but no seating)"
+  ]
+ },
+ {
+  "id": 1975,
+  "de": "(die) Stimme",
+  "en": [
+   "voice"
+  ]
+ },
+ {
+  "id": 1976,
+  "de": "stricken",
+  "en": [
+   "to knit"
+  ]
+ },
+ {
+  "id": 1977,
+  "de": "(die) Suppe",
+  "en": [
+   "soup"
+  ]
+ },
+ {
+  "id": 1978,
+  "de": "(das) Tagesgericht",
+  "en": [
+   "dish of the day"
+  ]
+ },
+ {
+  "id": 1979,
+  "de": "(das) Tagesmenü",
+  "en": [
+   "menu of the day"
+  ]
+ },
+ {
+  "id": 1980,
+  "de": "(der) Thunfisch",
+  "en": [
+   "tuna"
+  ]
+ },
+ {
+  "id": 1981,
+  "de": "(die) Torte",
+  "en": [
+   "gateau"
+  ]
+ },
+ {
+  "id": 1982,
+  "de": "(der) Trainingsanzug",
+  "en": [
+   "track suit"
+  ]
+ },
+ {
+  "id": 1983,
+  "de": "(der) Trainingsschuh",
+  "en": [
+   "sport shoe, trainers"
+  ]
+ },
+ {
+  "id": 1984,
+  "de": "sich treffen",
+  "en": [
+   "to meet (someone)"
+  ]
+ },
+ {
+  "id": 1985,
+  "de": "(das) Trinkgeld",
+  "en": [
+   "tip (for waiter/waitress)"
+  ]
+ },
+ {
+  "id": 1986,
+  "de": "turnen",
+  "en": [
+   "to do gymnastics"
+  ]
+ },
+ {
+  "id": 1987,
+  "de": "(die) Unterhaltung",
+  "en": [
+   "entertainment"
+  ]
+ },
+ {
+  "id": 1988,
+  "de": "(die) Volksmusik",
+  "en": [
+   "folk music"
+  ]
+ },
+ {
+  "id": 1989,
+  "de": "vorschlagen",
+  "en": [
+   "to suggest"
+  ]
+ },
+ {
+  "id": 1990,
+  "de": "(die) Vorspeise",
+  "en": [
+   "starter (on menu)"
+  ]
+ },
+ {
+  "id": 1991,
+  "de": "(die) Vorstellung",
+  "en": [
+   "showing, performance"
+  ]
+ },
+ {
+  "id": 1992,
+  "de": "weich",
+  "en": [
+   "soft"
+  ]
+ },
+ {
+  "id": 1993,
+  "de": "(das) (Wiener) Schnitzel",
+  "en": [
+   "veal cutlet (boneless), pork cutlet (boneless)"
+  ]
+ },
+ {
+  "id": 1994,
+  "de": "(die) Weintraube",
+  "en": [
+   "grape"
+  ]
+ },
+ {
+  "id": 1995,
+  "de": "(die) Werbung",
+  "en": [
+   "advert(isement)"
+  ]
+ },
+ {
+  "id": 1996,
+  "de": "werfen",
+  "en": [
+   "to throw"
+  ]
+ },
+ {
+  "id": 1997,
+  "de": "zahlen",
+  "en": [
+   "to pay"
+  ]
+ },
+ {
+  "id": 1998,
+  "de": "(die) Zeitschrift",
+  "en": [
+   "magazine"
+  ]
+ },
+ {
+  "id": 1999,
+  "de": "(das) Zeug",
+  "en": [
+   "stuff, things, gear"
+  ]
+ },
+ {
+  "id": 2000,
+  "de": "(die) Zitrone",
+  "en": [
+   "lemon"
+  ]
+ },
+ {
+  "id": 2001,
+  "de": "(der) Zucker",
+  "en": [
+   "sugar"
+  ]
+ },
+ {
+  "id": 2002,
+  "de": "(die) Zwiebel",
+  "en": [
+   "onion"
+  ]
+ },
+ {
+  "id": 2003,
+  "de": "(der) Adventskranz",
+  "en": [
+   "advent wreath"
+  ]
+ },
+ {
+  "id": 2004,
+  "de": "anzünden",
+  "en": [
+   "to light"
+  ]
+ },
+ {
+  "id": 2005,
+  "de": "(der) Aschermittwoch",
+  "en": [
+   "Ash Wednesday"
+  ]
+ },
+ {
+  "id": 2006,
+  "de": "(die) Einladung",
+  "en": [
+   "invitation"
+  ]
+ },
+ {
+  "id": 2007,
+  "de": "(der) Feiertag",
+  "en": [
+   "public holiday"
+  ]
+ },
+ {
+  "id": 2008,
+  "de": "(das) Fest",
+  "en": [
+   "festival, celebration"
+  ]
+ },
+ {
+  "id": 2009,
+  "de": "(das) Feuerwerk",
+  "en": [
+   "fireworks"
+  ]
+ },
+ {
+  "id": 2010,
+  "de": "sich freuen über",
+  "en": [
+   "to be pleased about something"
+  ]
+ },
+ {
+  "id": 2011,
+  "de": "(der) Gastgeber",
+  "en": [
+   "host"
+  ]
+ },
+ {
+  "id": 2012,
+  "de": "Heiliger Abend (24 Dez)",
+  "en": [
+   "Christmas Eve"
+  ]
+ },
+ {
+  "id": 2013,
+  "de": "Heilige Drei Könige (6 Jan)",
+  "en": [
+   "Epiphany"
+  ]
+ },
+ {
+  "id": 2014,
+  "de": "(der) Karfreitag",
+  "en": [
+   "Good Friday"
+  ]
+ },
+ {
+  "id": 2015,
+  "de": "(der) Karneval",
+  "en": [
+   "carnival"
+  ]
+ },
+ {
+  "id": 2016,
+  "de": "kirchlich",
+  "en": [
+   "religious"
+  ]
+ },
+ {
+  "id": 2017,
+  "de": "(der) Lebkuchen",
+  "en": [
+   "type of gingerbread"
+  ]
+ },
+ {
+  "id": 2018,
+  "de": "(der) Maifeiertag",
+  "en": [
+   "May Day"
+  ]
+ },
+ {
+  "id": 2019,
+  "de": "(der) Muttertag",
+  "en": [
+   "Mother’s Day"
+  ]
+ },
+ {
+  "id": 2020,
+  "de": "(der) Neujahrstag (1 Jan)",
+  "en": [
+   "New Year’s Day"
+  ]
+ },
+ {
+  "id": 2021,
+  "de": "(das) Osterei",
+  "en": [
+   "Easter egg"
+  ]
+ },
+ {
+  "id": 2022,
+  "de": "(der) Osterhase",
+  "en": [
+   "Easter bunny"
+  ]
+ },
+ {
+  "id": 2023,
+  "de": "Ostern",
+  "en": [
+   "Easter"
+  ]
+ },
+ {
+  "id": 2024,
+  "de": "Pfingsten",
+  "en": [
+   "Whitsuntide"
+  ]
+ },
+ {
+  "id": 2025,
+  "de": "Sankt Nikolaus (Tag) (6 Dez)",
+  "en": [
+   "St Nicholas' Day"
+  ]
+ },
+ {
+  "id": 2026,
+  "de": "Tag der Deutschen Einheit (3 Okt)",
+  "en": [
+   "Day of German Unity"
+  ]
+ },
+ {
+  "id": 2027,
+  "de": "verstecken",
+  "en": [
+   "to hide"
+  ]
+ },
+ {
+  "id": 2028,
+  "de": "(der) Weihnachtsbaum",
+  "en": [
+   "Christmas tree"
+  ]
+ },
+ {
+  "id": 2029,
+  "de": "(die) Weihnachtslieder",
+  "en": [
+   "Christmas carols"
+  ]
+ },
+ {
+  "id": 2030,
+  "de": "(der) 1. (erste) Weihnachtstag",
+  "en": [
+   "Christmas Day"
+  ]
+ },
+ {
+  "id": 2031,
+  "de": "(der) 2. (zweite) Weihnachtstag",
+  "en": [
+   "Boxing Day"
+  ]
+ },
+ {
+  "id": 2032,
+  "de": "(die) Ampel",
+  "en": [
+   "traffic light"
+  ]
+ },
+ {
+  "id": 2033,
+  "de": "anbieten",
+  "en": [
+   "to offer"
+  ]
+ },
+ {
+  "id": 2034,
+  "de": "(das) Angebot",
+  "en": [
+   "offer"
+  ]
+ },
+ {
+  "id": 2035,
+  "de": "anmachen",
+  "en": [
+   "to turn on, to switch on"
+  ]
+ },
+ {
+  "id": 2036,
+  "de": "anprobieren",
+  "en": [
+   "to try on (clothes)"
+  ]
+ },
+ {
+  "id": 2037,
+  "de": "(die) Apotheke",
+  "en": [
+   "pharmacy"
+  ]
+ },
+ {
+  "id": 2038,
+  "de": "(der) Apparat",
+  "en": [
+   "apparatus, appliance, gadget"
+  ]
+ },
+ {
+  "id": 2039,
+  "de": "ausmachen",
+  "en": [
+   "to turn off, to switch off"
+  ]
+ },
+ {
+  "id": 2040,
+  "de": "(der) Ausverkauf",
+  "en": [
+   "sale"
+  ]
+ },
+ {
+  "id": 2041,
+  "de": "ausverkauft",
+  "en": [
+   "sold out"
+  ]
+ },
+ {
+  "id": 2042,
+  "de": "(die) Bäckerei",
+  "en": [
+   "bakery"
+  ]
+ },
+ {
+  "id": 2043,
+  "de": "(der) Backofen",
+  "en": [
+   "oven"
+  ]
+ },
+ {
+  "id": 2044,
+  "de": "baden",
+  "en": [
+   "to have a bath"
+  ]
+ },
+ {
+  "id": 2045,
+  "de": "(die) Badewanne",
+  "en": [
+   "bathtub"
+  ]
+ },
+ {
+  "id": 2046,
+  "de": "(das) Bauernhaus",
+  "en": [
+   "farm house"
+  ]
+ },
+ {
+  "id": 2047,
+  "de": "(der) Bauernhof",
+  "en": [
+   "farm"
+  ]
+ },
+ {
+  "id": 2048,
+  "de": "(das) Benzin",
+  "en": [
+   "petrol"
+  ]
+ },
+ {
+  "id": 2049,
+  "de": "braten",
+  "en": [
+   "to fry"
+  ]
+ },
+ {
+  "id": 2050,
+  "de": "(die) Buchhandlung",
+  "en": [
+   "book shop"
+  ]
+ },
+ {
+  "id": 2051,
+  "de": "(der) Bürgersteig",
+  "en": [
+   "pavement"
+  ]
+ },
+ {
+  "id": 2052,
+  "de": "(das) Dach",
+  "en": [
+   "roof"
+  ]
+ },
+ {
+  "id": 2053,
+  "de": "(der) Dachboden",
+  "en": [
+   "attic, loft"
+  ]
+ },
+ {
+  "id": 2054,
+  "de": "(die) Decke",
+  "en": [
+   "ceiling",
+   "blanket"
+  ]
+ },
+ {
+  "id": 2055,
+  "de": "(das) Denkmal",
+  "en": [
+   "monument"
+  ]
+ },
+ {
+  "id": 2056,
+  "de": "(die) Diele",
+  "en": [
+   "hall"
+  ]
+ },
+ {
+  "id": 2057,
+  "de": "(der) Dom",
+  "en": [
+   "cathedral"
+  ]
+ },
+ {
+  "id": 2058,
+  "de": "(das) Doppelhaus",
+  "en": [
+   "semi-detached house"
+  ]
+ },
+ {
+  "id": 2059,
+  "de": "(die) Drogerie",
+  "en": [
+   "chemist’s"
+  ]
+ },
+ {
+  "id": 2060,
+  "de": "(das) Einfamilienhaus",
+  "en": [
+   "detached house"
+  ]
+ },
+ {
+  "id": 2061,
+  "de": "(der) Einkaufskorb",
+  "en": [
+   "shopping basket"
+  ]
+ },
+ {
+  "id": 2062,
+  "de": "(die) Einkaufstasche",
+  "en": [
+   "shopping bag"
+  ]
+ },
+ {
+  "id": 2063,
+  "de": "(der) Einkaufswagen",
+  "en": [
+   "shopping trolley"
+  ]
+ },
+ {
+  "id": 2064,
+  "de": "(das) Elektrogeschäft",
+  "en": [
+   "shop for electrical goods"
+  ]
+ },
+ {
+  "id": 2065,
+  "de": "(das) Erdgeschoss",
+  "en": [
+   "ground floor"
+  ]
+ },
+ {
+  "id": 2066,
+  "de": "(die) Etage",
+  "en": [
+   "floor, storey"
+  ]
+ },
+ {
+  "id": 2067,
+  "de": "(das) Etagenbett",
+  "en": [
+   "bunk bed"
+  ]
+ },
+ {
+  "id": 2068,
+  "de": "(die) Fahrkarte",
+  "en": [
+   "ticket (eg for bus)"
+  ]
+ },
+ {
+  "id": 2069,
+  "de": "flach",
+  "en": [
+   "flat"
+  ]
+ },
+ {
+  "id": 2070,
+  "de": "(die) Fleischerei",
+  "en": [
+   "butcher’s"
+  ]
+ },
+ {
+  "id": 2071,
+  "de": "(der) Flur",
+  "en": [
+   "hall, corridor"
+  ]
+ },
+ {
+  "id": 2072,
+  "de": "(der) Friseur (salon)",
+  "en": [
+   "hairdresser’s",
+   "hairdresser"
+  ]
+ },
+ {
+  "id": 2073,
+  "de": "(der) Fußboden",
+  "en": [
+   "floor"
+  ]
+ },
+ {
+  "id": 2074,
+  "de": "(die) Fußgängerzone",
+  "en": [
+   "pedestrian precinct"
+  ]
+ },
+ {
+  "id": 2075,
+  "de": "(die) Gabel",
+  "en": [
+   "fork"
+  ]
+ },
+ {
+  "id": 2076,
+  "de": "(der) Gasherd",
+  "en": [
+   "gas cooker"
+  ]
+ },
+ {
+  "id": 2077,
+  "de": "(die) Gegend",
+  "en": [
+   "region, area"
+  ]
+ },
+ {
+  "id": 2078,
+  "de": "(der) Hafen",
+  "en": [
+   "harbour, port"
+  ]
+ },
+ {
+  "id": 2079,
+  "de": "(die) Haltestelle",
+  "en": [
+   "stop (bus, tram etc)"
+  ]
+ },
+ {
+  "id": 2080,
+  "de": "(der) Hauptbahnhof",
+  "en": [
+   "main railway station"
+  ]
+ },
+ {
+  "id": 2081,
+  "de": "(die) Hecke",
+  "en": [
+   "hedge"
+  ]
+ },
+ {
+  "id": 2082,
+  "de": "(die) Heizung",
+  "en": [
+   "heating"
+  ]
+ },
+ {
+  "id": 2083,
+  "de": "(der) Herd",
+  "en": [
+   "cooker, stove"
+  ]
+ },
+ {
+  "id": 2084,
+  "de": "(das) Hochhaus",
+  "en": [
+   "high rise block of flats"
+  ]
+ },
+ {
+  "id": 2085,
+  "de": "(der) Hügel",
+  "en": [
+   "hill"
+  ]
+ },
+ {
+  "id": 2086,
+  "de": "(das) Juweliergeschäft",
+  "en": [
+   "jeweller’s"
+  ]
+ },
+ {
+  "id": 2087,
+  "de": "(die) Kasse",
+  "en": [
+   "till, cash point"
+  ]
+ },
+ {
+  "id": 2088,
+  "de": "(das) Kaufhaus",
+  "en": [
+   "department store"
+  ]
+ },
+ {
+  "id": 2089,
+  "de": "(der) Kirchturm",
+  "en": [
+   "church tower, spire"
+  ]
+ },
+ {
+  "id": 2090,
+  "de": "(das) Kleidergeschäft",
+  "en": [
+   "clothes shop"
+  ]
+ },
+ {
+  "id": 2091,
+  "de": "klingeln",
+  "en": [
+   "to ring (bell)"
+  ]
+ },
+ {
+  "id": 2092,
+  "de": "klopfen",
+  "en": [
+   "to knock (door)"
+  ]
+ },
+ {
+  "id": 2093,
+  "de": "(das) Kochfeld",
+  "en": [
+   "hob"
+  ]
+ },
+ {
+  "id": 2094,
+  "de": "(die) Kommode",
+  "en": [
+   "chest of drawers"
+  ]
+ },
+ {
+  "id": 2095,
+  "de": "(die) Konditorei",
+  "en": [
+   "confectioner’s"
+  ]
+ },
+ {
+  "id": 2096,
+  "de": "(das) Kopfkissen",
+  "en": [
+   "pillow"
+  ]
+ },
+ {
+  "id": 2097,
+  "de": "kostenlos",
+  "en": [
+   "free of charge"
+  ]
+ },
+ {
+  "id": 2098,
+  "de": "(die) Kreuzung",
+  "en": [
+   "crossroads"
+  ]
+ },
+ {
+  "id": 2099,
+  "de": "(der) Kühlschrank",
+  "en": [
+   "fridge"
+  ]
+ },
+ {
+  "id": 2100,
+  "de": "(der) Kunde",
+  "en": [
+   "customer"
+  ]
+ },
+ {
+  "id": 2101,
+  "de": "(die) Kunstgalerie",
+  "en": [
+   "art gallery"
+  ]
+ },
+ {
+  "id": 2102,
+  "de": "(der) Laden",
+  "en": [
+   "shop"
+  ]
+ },
+ {
+  "id": 2103,
+  "de": "(das) Lebensmittelgeschäft",
+  "en": [
+   "grocer’s"
+  ]
+ },
+ {
+  "id": 2104,
+  "de": "leeren",
+  "en": [
+   "to empty"
+  ]
+ },
+ {
+  "id": 2105,
+  "de": "legen",
+  "en": [
+   "to lay, to put, to place (down)"
+  ]
+ },
+ {
+  "id": 2106,
+  "de": "liefern",
+  "en": [
+   "to deliver"
+  ]
+ },
+ {
+  "id": 2107,
+  "de": "mähen",
+  "en": [
+   "to mow"
+  ]
+ },
+ {
+  "id": 2108,
+  "de": "(die) Mauer",
+  "en": [
+   "wall (outside)"
+  ]
+ },
+ {
+  "id": 2109,
+  "de": "(das) Messer",
+  "en": [
+   "knife"
+  ]
+ },
+ {
+  "id": 2110,
+  "de": "(die) Metzgerei",
+  "en": [
+   "butcher’s"
+  ]
+ },
+ {
+  "id": 2111,
+  "de": "(die) Miete",
+  "en": [
+   "rent"
+  ]
+ },
+ {
+  "id": 2112,
+  "de": "mieten",
+  "en": [
+   "to rent, to hire"
+  ]
+ },
+ {
+  "id": 2113,
+  "de": "(die) Mikrowelle",
+  "en": [
+   "microwave oven"
+  ]
+ },
+ {
+  "id": 2114,
+  "de": "(die) Möbel",
+  "en": [
+   "furniture"
+  ]
+ },
+ {
+  "id": 2115,
+  "de": "(das) Mofa",
+  "en": [
+   "(motorised) bicycle"
+  ]
+ },
+ {
+  "id": 2116,
+  "de": "(das) Motorrad",
+  "en": [
+   "motor bike"
+  ]
+ },
+ {
+  "id": 2117,
+  "de": "nach Hause",
+  "en": [
+   "(going) home"
+  ]
+ },
+ {
+  "id": 2118,
+  "de": "nach oben",
+  "en": [
+   "upstairs"
+  ]
+ },
+ {
+  "id": 2119,
+  "de": "nach unten",
+  "en": [
+   "downstairs"
+  ]
+ },
+ {
+  "id": 2120,
+  "de": "(der) Nachttisch",
+  "en": [
+   "bedside cabinet"
+  ]
+ },
+ {
+  "id": 2121,
+  "de": "(der) Notausgang",
+  "en": [
+   "emergency exit"
+  ]
+ },
+ {
+  "id": 2122,
+  "de": "(der) Obst- und Gemüseladen",
+  "en": [
+   "green grocer’s"
+  ]
+ },
+ {
+  "id": 2123,
+  "de": "(die) Ordnung",
+  "en": [
+   "order"
+  ]
+ },
+ {
+  "id": 2124,
+  "de": "(der) Parkplatz",
+  "en": [
+   "parking place"
+  ]
+ },
+ {
+  "id": 2125,
+  "de": "(die) Pflanze",
+  "en": [
+   "plant"
+  ]
+ },
+ {
+  "id": 2126,
+  "de": "(das) Plakat",
+  "en": [
+   "poster, billboard"
+  ]
+ },
+ {
+  "id": 2127,
+  "de": "(die) Quittung",
+  "en": [
+   "receipt"
+  ]
+ },
+ {
+  "id": 2128,
+  "de": "(der) Rasen",
+  "en": [
+   "lawn"
+  ]
+ },
+ {
+  "id": 2129,
+  "de": "(das) Regal",
+  "en": [
+   "shelf"
+  ]
+ },
+ {
+  "id": 2130,
+  "de": "(das) Reihenhaus",
+  "en": [
+   "terraced house"
+  ]
+ },
+ {
+  "id": 2131,
+  "de": "(die) Reinigung",
+  "en": [
+   "dry cleaner's"
+  ]
+ },
+ {
+  "id": 2132,
+  "de": "(die) Rolltreppe",
+  "en": [
+   "escalator"
+  ]
+ },
+ {
+  "id": 2133,
+  "de": "sauber machen",
+  "en": [
+   "to clean"
+  ]
+ },
+ {
+  "id": 2134,
+  "de": "(die) S-Bahn",
+  "en": [
+   "suburban (fast) railway"
+  ]
+ },
+ {
+  "id": 2135,
+  "de": "(das) Schaufenster",
+  "en": [
+   "shop window"
+  ]
+ },
+ {
+  "id": 2136,
+  "de": "Schlange stehen",
+  "en": [
+   "to queue"
+  ]
+ },
+ {
+  "id": 2137,
+  "de": "(der) Schrank",
+  "en": [
+   "cupboard"
+  ]
+ },
+ {
+  "id": 2138,
+  "de": "(das) Schreibwarengeschäft",
+  "en": [
+   "stationery shop"
+  ]
+ },
+ {
+  "id": 2139,
+  "de": "(die) Schublade",
+  "en": [
+   "drawer"
+  ]
+ },
+ {
+  "id": 2140,
+  "de": "(das) Sonderangebot",
+  "en": [
+   "special offer"
+  ]
+ },
+ {
+  "id": 2141,
+  "de": "Sonst noch etwas?",
+  "en": [
+   "Anything else?"
+  ]
+ },
+ {
+  "id": 2142,
+  "de": "(der) Spiegel",
+  "en": [
+   "mirror"
+  ]
+ },
+ {
+  "id": 2143,
+  "de": "(der) Spielplatz",
+  "en": [
+   "play ground"
+  ]
+ },
+ {
+  "id": 2144,
+  "de": "(der) Stadtrand",
+  "en": [
+   "outskirts of a town"
+  ]
+ },
+ {
+  "id": 2145,
+  "de": "stecken",
+  "en": [
+   "to put (something into)"
+  ]
+ },
+ {
+  "id": 2146,
+  "de": "(die) Straßenbahn",
+  "en": [
+   "tram"
+  ]
+ },
+ {
+  "id": 2147,
+  "de": "tanken",
+  "en": [
+   "to fill up with petrol, to fill up with diesel"
+  ]
+ },
+ {
+  "id": 2148,
+  "de": "(die) Tankstelle",
+  "en": [
+   "petrol station"
+  ]
+ },
+ {
+  "id": 2149,
+  "de": "(der) Teelöffel",
+  "en": [
+   "teaspoon"
+  ]
+ },
+ {
+  "id": 2150,
+  "de": "(der) Teller",
+  "en": [
+   "plate"
+  ]
+ },
+ {
+  "id": 2151,
+  "de": "(der) Teppich",
+  "en": [
+   "carpet"
+  ]
+ },
+ {
+  "id": 2152,
+  "de": "(der) Tiefkühlschrank",
+  "en": [
+   "freezer"
+  ]
+ },
+ {
+  "id": 2153,
+  "de": "(die) Tischdecke",
+  "en": [
+   "table cloth"
+  ]
+ },
+ {
+  "id": 2154,
+  "de": "(der) Topf",
+  "en": [
+   "pan"
+  ]
+ },
+ {
+  "id": 2155,
+  "de": "(der) Turm",
+  "en": [
+   "tower"
+  ]
+ },
+ {
+  "id": 2156,
+  "de": "(die) U-Bahn",
+  "en": [
+   "underground train, tube"
+  ]
+ },
+ {
+  "id": 2157,
+  "de": "umgeben von",
+  "en": [
+   "surrounded by"
+  ]
+ },
+ {
+  "id": 2158,
+  "de": "(die) Umgebung",
+  "en": [
+   "surrounding area"
+  ]
+ },
+ {
+  "id": 2159,
+  "de": "(der) Vorhang",
+  "en": [
+   "curtain"
+  ]
+ },
+ {
+  "id": 2160,
+  "de": "(der) Vorort",
+  "en": [
+   "suburb"
+  ]
+ },
+ {
+  "id": 2161,
+  "de": "(das) Warenhaus",
+  "en": [
+   "department store"
+  ]
+ },
+ {
+  "id": 2162,
+  "de": "(das) Waschbecken",
+  "en": [
+   "wash basin"
+  ]
+ },
+ {
+  "id": 2163,
+  "de": "(die) Wiese",
+  "en": [
+   "meadow"
+  ]
+ },
+ {
+  "id": 2164,
+  "de": "(der) Wintergarten",
+  "en": [
+   "conservatory"
+  ]
+ },
+ {
+  "id": 2165,
+  "de": "(der) Wohnblock",
+  "en": [
+   "block of flats"
+  ]
+ },
+ {
+  "id": 2166,
+  "de": "(der) Zebrastreifen",
+  "en": [
+   "zebra crossing"
+  ]
+ },
+ {
+  "id": 2167,
+  "de": "abhängig sein von",
+  "en": [
+   "to be dependent on"
+  ]
+ },
+ {
+  "id": 2168,
+  "de": "abnehmen",
+  "en": [
+   "to lose weight"
+  ]
+ },
+ {
+  "id": 2169,
+  "de": "(die) Ader",
+  "en": [
+   "vein"
+  ]
+ },
+ {
+  "id": 2170,
+  "de": "(das) Altenheim",
+  "en": [
+   "old people's home"
+  ]
+ },
+ {
+  "id": 2171,
+  "de": "anonym",
+  "en": [
+   "anonymous"
+  ]
+ },
+ {
+  "id": 2172,
+  "de": "atmen",
+  "en": [
+   "to breathe"
+  ]
+ },
+ {
+  "id": 2173,
+  "de": "aufhören",
+  "en": [
+   "to stop"
+  ]
+ },
+ {
+  "id": 2174,
+  "de": "(der) Ausländer",
+  "en": [
+   "foreigner"
+  ]
+ },
+ {
+  "id": 2175,
+  "de": "ausländisch",
+  "en": [
+   "foreign"
+  ]
+ },
+ {
+  "id": 2176,
+  "de": "bewusstlos",
+  "en": [
+   "unconscious"
+  ]
+ },
+ {
+  "id": 2177,
+  "de": "(das) Bewusstsein",
+  "en": [
+   "consciousness"
+  ]
+ },
+ {
+  "id": 2178,
+  "de": "Bio-",
+  "en": [
+   "organic",
+   "biological"
+  ]
+ },
+ {
+  "id": 2179,
+  "de": "(das) Blut",
+  "en": [
+   "blood"
+  ]
+ },
+ {
+  "id": 2180,
+  "de": "(der) Drogenhändler",
+  "en": [
+   "drug dealer"
+  ]
+ },
+ {
+  "id": 2181,
+  "de": "(der/die) Drogensüchtige",
+  "en": [
+   "drug addict"
+  ]
+ },
+ {
+  "id": 2182,
+  "de": "(der) Einwanderer",
+  "en": [
+   "immigrant"
+  ]
+ },
+ {
+  "id": 2183,
+  "de": "Erste Hilfe",
+  "en": [
+   "First Aid"
+  ]
+ },
+ {
+  "id": 2184,
+  "de": "(das) Fett",
+  "en": [
+   "fat"
+  ]
+ },
+ {
+  "id": 2185,
+  "de": "fettig",
+  "en": [
+   "fatty"
+  ]
+ },
+ {
+  "id": 2186,
+  "de": "fettleibig",
+  "en": [
+   "obese"
+  ]
+ },
+ {
+  "id": 2187,
+  "de": "(die) Feuerwehr",
+  "en": [
+   "fire brigade"
+  ]
+ },
+ {
+  "id": 2188,
+  "de": "freiwillig",
+  "en": [
+   "voluntarily"
+  ]
+ },
+ {
+  "id": 2189,
+  "de": "(der/die) Freiwillige",
+  "en": [
+   "volunteer"
+  ]
+ },
+ {
+  "id": 2190,
+  "de": "gebrochen",
+  "en": [
+   "broken"
+  ]
+ },
+ {
+  "id": 2191,
+  "de": "gesund",
+  "en": [
+   "healthy"
+  ]
+ },
+ {
+  "id": 2192,
+  "de": "(die) Gesundheit",
+  "en": [
+   "health"
+  ]
+ },
+ {
+  "id": 2193,
+  "de": "(die) Gleichheit",
+  "en": [
+   "equality"
+  ]
+ },
+ {
+  "id": 2194,
+  "de": "(die) Hautfarbe",
+  "en": [
+   "colour of the skin"
+  ]
+ },
+ {
+  "id": 2195,
+  "de": "(das) Heim",
+  "en": [
+   "home, hostel"
+  ]
+ },
+ {
+  "id": 2196,
+  "de": "hilflos",
+  "en": [
+   "helpless"
+  ]
+ },
+ {
+  "id": 2197,
+  "de": "in Form sein",
+  "en": [
+   "to be in form, to be in (good) shape"
+  ]
+ },
+ {
+  "id": 2198,
+  "de": "(der) Krankenwagen",
+  "en": [
+   "ambulance"
+  ]
+ },
+ {
+  "id": 2199,
+  "de": "(die) Krankheit",
+  "en": [
+   "illness"
+  ]
+ },
+ {
+  "id": 2200,
+  "de": "(der) Krebs",
+  "en": [
+   "cancer"
+  ]
+ },
+ {
+  "id": 2201,
+  "de": "(die) Leber",
+  "en": [
+   "liver"
+  ]
+ },
+ {
+  "id": 2202,
+  "de": "(der) Magen",
+  "en": [
+   "stomach"
+  ]
+ },
+ {
+  "id": 2203,
+  "de": "(das) Medikament",
+  "en": [
+   "medicine"
+  ]
+ },
+ {
+  "id": 2204,
+  "de": "menschlich",
+  "en": [
+   "human, humane"
+  ]
+ },
+ {
+  "id": 2205,
+  "de": "(die) Rasse",
+  "en": [
+   "race"
+  ]
+ },
+ {
+  "id": 2206,
+  "de": "rassistisch",
+  "en": [
+   "racist"
+  ]
+ },
+ {
+  "id": 2207,
+  "de": "(der) Rat",
+  "en": [
+   "advice"
+  ]
+ },
+ {
+  "id": 2208,
+  "de": "(das) Rote Kreuz",
+  "en": [
+   "Red Cross"
+  ]
+ },
+ {
+  "id": 2209,
+  "de": "schädlich",
+  "en": [
+   "damaging, harmful"
+  ]
+ },
+ {
+  "id": 2210,
+  "de": "(der) Schmerz",
+  "en": [
+   "pain, ache"
+  ]
+ },
+ {
+  "id": 2211,
+  "de": "…schmerzen haben",
+  "en": [
+   "to have …ache"
+  ]
+ },
+ {
+  "id": 2212,
+  "de": "(die) Spritze",
+  "en": [
+   "syringe, injection"
+  ]
+ },
+ {
+  "id": 2213,
+  "de": "spritzen",
+  "en": [
+   "to inject"
+  ]
+ },
+ {
+  "id": 2214,
+  "de": "(die) Sucht",
+  "en": [
+   "addiction"
+  ]
+ },
+ {
+  "id": 2215,
+  "de": "tot",
+  "en": [
+   "dead"
+  ]
+ },
+ {
+  "id": 2216,
+  "de": "mir ist übel",
+  "en": [
+   "I feel ill, I feel sick"
+  ]
+ },
+ {
+  "id": 2217,
+  "de": "(die) Vene",
+  "en": [
+   "vein"
+  ]
+ },
+ {
+  "id": 2218,
+  "de": "(der) Verkehrsunfall",
+  "en": [
+   "traffic accident"
+  ]
+ },
+ {
+  "id": 2219,
+  "de": "(die) Verletzung",
+  "en": [
+   "injury"
+  ]
+ },
+ {
+  "id": 2220,
+  "de": "weh tun",
+  "en": [
+   "to hurt"
+  ]
+ },
+ {
+  "id": 2221,
+  "de": "(die) Wohltätigkeit",
+  "en": [
+   "charity"
+  ]
+ },
+ {
+  "id": 2222,
+  "de": "(das) Wohltätigkeitskonzert",
+  "en": [
+   "charity concert"
+  ]
+ },
+ {
+  "id": 2223,
+  "de": "(die) Wohltätigkeitsveranstaltung",
+  "en": [
+   "charity event"
+  ]
+ },
+ {
+  "id": 2224,
+  "de": "zunehmen",
+  "en": [
+   "to put on weight"
+  ]
+ },
+ {
+  "id": 2225,
+  "de": "(der) Abfall",
+  "en": [
+   "rubbish, waste"
+  ]
+ },
+ {
+  "id": 2226,
+  "de": "(der) Abfalleimer",
+  "en": [
+   "rubbish bin, litter bin"
+  ]
+ },
+ {
+  "id": 2227,
+  "de": "(die) Abgase",
+  "en": [
+   "exhaust fumes"
+  ]
+ },
+ {
+  "id": 2228,
+  "de": "(die) Achtung",
+  "en": [
+   "respect, esteem"
+  ]
+ },
+ {
+  "id": 2229,
+  "de": "(die) alternative Energiequelle",
+  "en": [
+   "alternative source of energy"
+  ]
+ },
+ {
+  "id": 2230,
+  "de": "(das) Altpapier",
+  "en": [
+   "waste paper"
+  ]
+ },
+ {
+  "id": 2231,
+  "de": "anbauen",
+  "en": [
+   "to grow"
+  ]
+ },
+ {
+  "id": 2232,
+  "de": "arbeitslos",
+  "en": [
+   "unemployed"
+  ]
+ },
+ {
+  "id": 2233,
+  "de": "aussterben",
+  "en": [
+   "to die out"
+  ]
+ },
+ {
+  "id": 2234,
+  "de": "bedrohen",
+  "en": [
+   "to threaten"
+  ]
+ },
+ {
+  "id": 2235,
+  "de": "(der) Bettler",
+  "en": [
+   "beggar"
+  ]
+ },
+ {
+  "id": 2236,
+  "de": "biologisch",
+  "en": [
+   "biological, organic"
+  ]
+ },
+ {
+  "id": 2237,
+  "de": "(der) Biomüll",
+  "en": [
+   "organic waste"
+  ]
+ },
+ {
+  "id": 2238,
+  "de": "bleifrei",
+  "en": [
+   "lead free"
+  ]
+ },
+ {
+  "id": 2239,
+  "de": "(der) Brennstoff",
+  "en": [
+   "fuel"
+  ]
+ },
+ {
+  "id": 2240,
+  "de": "chemisch",
+  "en": [
+   "chemical(ly)"
+  ]
+ },
+ {
+  "id": 2241,
+  "de": "(der) Dieb",
+  "en": [
+   "thief"
+  ]
+ },
+ {
+  "id": 2242,
+  "de": "(die) Diskriminierung",
+  "en": [
+   "discrimination"
+  ]
+ },
+ {
+  "id": 2243,
+  "de": "entsorgen",
+  "en": [
+   "to dispose of (waste, refuse, sewage)"
+  ]
+ },
+ {
+  "id": 2244,
+  "de": "erfrieren",
+  "en": [
+   "to freeze to death"
+  ]
+ },
+ {
+  "id": 2245,
+  "de": "(der) Fahrradweg",
+  "en": [
+   "bicycle track, bicycle lane"
+  ]
+ },
+ {
+  "id": 2246,
+  "de": "FCKWs",
+  "en": [
+   "CFCs"
+  ]
+ },
+ {
+  "id": 2247,
+  "de": "fliehen",
+  "en": [
+   "to flee"
+  ]
+ },
+ {
+  "id": 2248,
+  "de": "(der) Gebrauch",
+  "en": [
+   "usage"
+  ]
+ },
+ {
+  "id": 2249,
+  "de": "gewalttätig",
+  "en": [
+   "violent"
+  ]
+ },
+ {
+  "id": 2250,
+  "de": "heizen",
+  "en": [
+   "to heat"
+  ]
+ },
+ {
+  "id": 2251,
+  "de": "im Freien",
+  "en": [
+   "outside, in the open air"
+  ]
+ },
+ {
+  "id": 2252,
+  "de": "keinen festen Wohnsitz haben",
+  "en": [
+   "to have no fixed abode"
+  ]
+ },
+ {
+  "id": 2253,
+  "de": "(die) Kohle",
+  "en": [
+   "coal"
+  ]
+ },
+ {
+  "id": 2254,
+  "de": "(das) Kraftwerk",
+  "en": [
+   "power station"
+  ]
+ },
+ {
+  "id": 2255,
+  "de": "(der) Kunststoff",
+  "en": [
+   "man-made material, synthetic material"
+  ]
+ },
+ {
+  "id": 2256,
+  "de": "(die) Luftverschmutzung",
+  "en": [
+   "air pollution"
+  ]
+ },
+ {
+  "id": 2257,
+  "de": "(die) Mülltonne",
+  "en": [
+   "dustbin"
+  ]
+ },
+ {
+  "id": 2258,
+  "de": "(die) Not",
+  "en": [
+   "need"
+  ]
+ },
+ {
+  "id": 2259,
+  "de": "obdachlos",
+  "en": [
+   "homeless"
+  ]
+ },
+ {
+  "id": 2260,
+  "de": "(das) Opfer",
+  "en": [
+   "victim"
+  ]
+ },
+ {
+  "id": 2261,
+  "de": "(das) Ozonloch",
+  "en": [
+   "hole in the ozone layer"
+  ]
+ },
+ {
+  "id": 2262,
+  "de": "(die) Ozonschicht",
+  "en": [
+   "ozone layer"
+  ]
+ },
+ {
+  "id": 2263,
+  "de": "(das) Pfand",
+  "en": [
+   "deposit"
+  ]
+ },
+ {
+  "id": 2264,
+  "de": "reinigen",
+  "en": [
+   "to clean"
+  ]
+ },
+ {
+  "id": 2265,
+  "de": "(der) saure Regen",
+  "en": [
+   "acid rain"
+  ]
+ },
+ {
+  "id": 2266,
+  "de": "schaden",
+  "en": [
+   "to damage, to harm"
+  ]
+ },
+ {
+  "id": 2267,
+  "de": "(der) Schaden",
+  "en": [
+   "damage"
+  ]
+ },
+ {
+  "id": 2268,
+  "de": "(die) Schale",
+  "en": [
+   "skin (fruit), peel (potato), shell (egg)"
+  ]
+ },
+ {
+  "id": 2269,
+  "de": "schwach",
+  "en": [
+   "weak"
+  ]
+ },
+ {
+  "id": 2270,
+  "de": "(die) Solarzelle",
+  "en": [
+   "solar cell"
+  ]
+ },
+ {
+  "id": 2271,
+  "de": "(die) Sozialhilfe",
+  "en": [
+   "income support"
+  ]
+ },
+ {
+  "id": 2272,
+  "de": "(die) Sozialwohnung",
+  "en": [
+   "council flat"
+  ]
+ },
+ {
+  "id": 2273,
+  "de": "(die) Spraydose",
+  "en": [
+   "aerosol"
+  ]
+ },
+ {
+  "id": 2274,
+  "de": "(die) Suppenküche",
+  "en": [
+   "soup kitchen"
+  ]
+ },
+ {
+  "id": 2275,
+  "de": "(der) Treibhauseffekt",
+  "en": [
+   "greenhouse effect"
+  ]
+ },
+ {
+  "id": 2276,
+  "de": "überbevölkert",
+  "en": [
+   "over-populated"
+  ]
+ },
+ {
+  "id": 2277,
+  "de": "(die) ultravioletten Strahlen",
+  "en": [
+   "ultra-violet rays"
+  ]
+ },
+ {
+  "id": 2278,
+  "de": "(die) Umfrage",
+  "en": [
+   "survey, opinion poll"
+  ]
+ },
+ {
+  "id": 2279,
+  "de": "umweltfeindlich",
+  "en": [
+   "environmentally hostile"
+  ]
+ },
+ {
+  "id": 2280,
+  "de": "umweltfreundlich",
+  "en": [
+   "environmentally friendly"
+  ]
+ },
+ {
+  "id": 2281,
+  "de": "(die) Unterstützung",
+  "en": [
+   "support, help"
+  ]
+ },
+ {
+  "id": 2282,
+  "de": "(der) Verbrauch",
+  "en": [
+   "consumption"
+  ]
+ },
+ {
+  "id": 2283,
+  "de": "(das) Verbrechen",
+  "en": [
+   "crime"
+  ]
+ },
+ {
+  "id": 2284,
+  "de": "(der) Verbrecher",
+  "en": [
+   "criminal"
+  ]
+ },
+ {
+  "id": 2285,
+  "de": "(das) Verkehrsmittel",
+  "en": [
+   "means of transport"
+  ]
+ },
+ {
+  "id": 2286,
+  "de": "(die) Verpackung",
+  "en": [
+   "packaging"
+  ]
+ },
+ {
+  "id": 2287,
+  "de": "vertreiben",
+  "en": [
+   "to drive out, to expel"
+  ]
+ },
+ {
+  "id": 2288,
+  "de": "(die) Wasserkraft",
+  "en": [
+   "hydroelectric power"
+  ]
+ },
+ {
+  "id": 2289,
+  "de": "(die) Wasserverschmutzung",
+  "en": [
+   "water pollution"
+  ]
+ },
+ {
+  "id": 2290,
+  "de": "weltweit",
+  "en": [
+   "worldwide"
+  ]
+ },
+ {
+  "id": 2291,
+  "de": "(das) Zuhause",
+  "en": [
+   "home, house"
+  ]
+ },
+ {
+  "id": 2292,
+  "de": "abfahren",
+  "en": [
+   "to leave, to depart"
+  ]
+ },
+ {
+  "id": 2293,
+  "de": "abholen",
+  "en": [
+   "to collect, to pick up"
+  ]
+ },
+ {
+  "id": 2294,
+  "de": "ausfüllen",
+  "en": [
+   "to fill in"
+  ]
+ },
+ {
+  "id": 2295,
+  "de": "(die) Aussicht",
+  "en": [
+   "view"
+  ]
+ },
+ {
+  "id": 2296,
+  "de": "aussteigen",
+  "en": [
+   "to alight, to get off (bus)"
+  ]
+ },
+ {
+  "id": 2297,
+  "de": "(der) Bahnsteig",
+  "en": [
+   "platform"
+  ]
+ },
+ {
+  "id": 2298,
+  "de": "Belgien",
+  "en": [
+   "Belgium"
+  ]
+ },
+ {
+  "id": 2299,
+  "de": "besichtigen",
+  "en": [
+   "to sightsee, to visit, to have a look"
+  ]
+ },
+ {
+  "id": 2300,
+  "de": "(das) Boot",
+  "en": [
+   "boat"
+  ]
+ },
+ {
+  "id": 2301,
+  "de": "(der) Briefkasten",
+  "en": [
+   "letter box"
+  ]
+ },
+ {
+  "id": 2302,
+  "de": "(die) Briefmarke",
+  "en": [
+   "postage stamp"
+  ]
+ },
+ {
+  "id": 2303,
+  "de": "(die) Burg",
+  "en": [
+   "(fortified) castle"
+  ]
+ },
+ {
+  "id": 2304,
+  "de": "(die) Donau",
+  "en": [
+   "Danube"
+  ]
+ },
+ {
+  "id": 2305,
+  "de": "(das) Doppelzimmer",
+  "en": [
+   "double room"
+  ]
+ },
+ {
+  "id": 2306,
+  "de": "einsteigen",
+  "en": [
+   "to get in, to get on"
+  ]
+ },
+ {
+  "id": 2307,
+  "de": "(das) Einzelzimmer",
+  "en": [
+   "single room"
+  ]
+ },
+ {
+  "id": 2308,
+  "de": "entwerten",
+  "en": [
+   "to stamp a ticket, to validate a ticket"
+  ]
+ },
+ {
+  "id": 2309,
+  "de": "(die) Erinnerung",
+  "en": [
+   "memory"
+  ]
+ },
+ {
+  "id": 2310,
+  "de": "(die) Ermäßigung",
+  "en": [
+   "reduction"
+  ]
+ },
+ {
+  "id": 2311,
+  "de": "(die) Fähre",
+  "en": [
+   "ferry"
+  ]
+ },
+ {
+  "id": 2312,
+  "de": "(der) Fahrkartenautomat",
+  "en": [
+   "ticket machine"
+  ]
+ },
+ {
+  "id": 2313,
+  "de": "(der) Fahrkartenschalter",
+  "en": [
+   "ticket office"
+  ]
+ },
+ {
+  "id": 2314,
+  "de": "(der) Fahrpreis",
+  "en": [
+   "fare"
+  ]
+ },
+ {
+  "id": 2315,
+  "de": "(die) Fahrradvermietung",
+  "en": [
+   "bicycle hire"
+  ]
+ },
+ {
+  "id": 2316,
+  "de": "(die) Fahrt",
+  "en": [
+   "journey"
+  ]
+ },
+ {
+  "id": 2317,
+  "de": "(das) Flugzeug",
+  "en": [
+   "plane"
+  ]
+ },
+ {
+  "id": 2318,
+  "de": "(das) Formular",
+  "en": [
+   "form"
+  ]
+ },
+ {
+  "id": 2319,
+  "de": "(der) Fotoapparat",
+  "en": [
+   "camera"
+  ]
+ },
+ {
+  "id": 2320,
+  "de": "(die) Führung",
+  "en": [
+   "guided tour"
+  ]
+ },
+ {
+  "id": 2321,
+  "de": "(das) Gepäck",
+  "en": [
+   "luggage"
+  ]
+ },
+ {
+  "id": 2322,
+  "de": "(das) Gleis",
+  "en": [
+   "track, platform"
+  ]
+ },
+ {
+  "id": 2323,
+  "de": "Griechenland",
+  "en": [
+   "Greece"
+  ]
+ },
+ {
+  "id": 2324,
+  "de": "(die) Halbpension",
+  "en": [
+   "half board"
+  ]
+ },
+ {
+  "id": 2325,
+  "de": "herumfahren",
+  "en": [
+   "to travel around"
+  ]
+ },
+ {
+  "id": 2326,
+  "de": "(die) Jugendherberge",
+  "en": [
+   "youth hostel"
+  ]
+ },
+ {
+  "id": 2327,
+  "de": "(der) Koffer",
+  "en": [
+   "suitcase"
+  ]
+ },
+ {
+  "id": 2328,
+  "de": "Köln",
+  "en": [
+   "Cologne"
+  ]
+ },
+ {
+  "id": 2329,
+  "de": "(das) Mittelmeer",
+  "en": [
+   "Mediterranean"
+  ]
+ },
+ {
+  "id": 2330,
+  "de": "(die) Mosel",
+  "en": [
+   "Moselle"
+  ]
+ },
+ {
+  "id": 2331,
+  "de": "München",
+  "en": [
+   "Munich"
+  ]
+ },
+ {
+  "id": 2332,
+  "de": "(die) Öffnungszeiten",
+  "en": [
+   "opening times"
+  ]
+ },
+ {
+  "id": 2333,
+  "de": "örtlich",
+  "en": [
+   "local"
+  ]
+ },
+ {
+  "id": 2334,
+  "de": "(die) Ostsee",
+  "en": [
+   "Baltic Sea"
+  ]
+ },
+ {
+  "id": 2335,
+  "de": "(die) Panne",
+  "en": [
+   "breakdown, puncture, flat tyre"
+  ]
+ },
+ {
+  "id": 2336,
+  "de": "(der) Passagier",
+  "en": [
+   "passenger"
+  ]
+ },
+ {
+  "id": 2337,
+  "de": "Polen",
+  "en": [
+   "Poland"
+  ]
+ },
+ {
+  "id": 2338,
+  "de": "(der) Reisebus",
+  "en": [
+   "coach"
+  ]
+ },
+ {
+  "id": 2339,
+  "de": "reisen",
+  "en": [
+   "to travel"
+  ]
+ },
+ {
+  "id": 2340,
+  "de": "(der/die) Reisende",
+  "en": [
+   "traveller"
+  ]
+ },
+ {
+  "id": 2341,
+  "de": "(der) Reisescheck",
+  "en": [
+   "traveller’s cheque"
+  ]
+ },
+ {
+  "id": 2342,
+  "de": "(die) Reisetasche",
+  "en": [
+   "travel bag"
+  ]
+ },
+ {
+  "id": 2343,
+  "de": "(das) Reiseziel",
+  "en": [
+   "destination"
+  ]
+ },
+ {
+  "id": 2344,
+  "de": "(der) Rhein",
+  "en": [
+   "Rhine"
+  ]
+ },
+ {
+  "id": 2345,
+  "de": "(die) Rundfahrt",
+  "en": [
+   "round trip, tour"
+  ]
+ },
+ {
+  "id": 2346,
+  "de": "Russland",
+  "en": [
+   "Russia"
+  ]
+ },
+ {
+  "id": 2347,
+  "de": "(das) Schließfach",
+  "en": [
+   "locker"
+  ]
+ },
+ {
+  "id": 2348,
+  "de": "seekrank",
+  "en": [
+   "sea sick"
+  ]
+ },
+ {
+  "id": 2349,
+  "de": "sehenswert",
+  "en": [
+   "worth seeing"
+  ]
+ },
+ {
+  "id": 2350,
+  "de": "(der) Sicherheitsgurt",
+  "en": [
+   "safety belt, seat belt"
+  ]
+ },
+ {
+  "id": 2351,
+  "de": "sich sonnen",
+  "en": [
+   "to sunbathe"
+  ]
+ },
+ {
+  "id": 2352,
+  "de": "(der) Sonnenbrand",
+  "en": [
+   "sunburn"
+  ]
+ },
+ {
+  "id": 2353,
+  "de": "(die) Sonnencreme",
+  "en": [
+   "suntan lotion"
+  ]
+ },
+ {
+  "id": 2354,
+  "de": "(der) Speisewagen",
+  "en": [
+   "dining car, restaurant car (train)"
+  ]
+ },
+ {
+  "id": 2355,
+  "de": "(der) Stadtbummel",
+  "en": [
+   "stroll through town"
+  ]
+ },
+ {
+  "id": 2356,
+  "de": "(die) Stadtrundfahrt",
+  "en": [
+   "sightseeing tour of a town, sightseeing tour of a city"
+  ]
+ },
+ {
+  "id": 2357,
+  "de": "(die) Straßenkarte",
+  "en": [
+   "road map"
+  ]
+ },
+ {
+  "id": 2358,
+  "de": "(die) Überfahrt",
+  "en": [
+   "crossing (sea)"
+  ]
+ },
+ {
+  "id": 2359,
+  "de": "(die) Übernachtung",
+  "en": [
+   "overnight stay"
+  ]
+ },
+ {
+  "id": 2360,
+  "de": "Übernachtung mit Frühstück",
+  "en": [
+   "B&B"
+  ]
+ },
+ {
+  "id": 2361,
+  "de": "überqueren",
+  "en": [
+   "to cross (road, sea)"
+  ]
+ },
+ {
+  "id": 2362,
+  "de": "verpassen",
+  "en": [
+   "to miss"
+  ]
+ },
+ {
+  "id": 2363,
+  "de": "(die) Vollpension",
+  "en": [
+   "full board"
+  ]
+ },
+ {
+  "id": 2364,
+  "de": "(der) Wartesaal",
+  "en": [
+   "waiting room (eg station)"
+  ]
+ },
+ {
+  "id": 2365,
+  "de": "wegfahren",
+  "en": [
+   "to leave, to travel away"
+  ]
+ },
+ {
+  "id": 2366,
+  "de": "weggehen",
+  "en": [
+   "to leave, to go away"
+  ]
+ },
+ {
+  "id": 2367,
+  "de": "weiterfahren",
+  "en": [
+   "to travel on"
+  ]
+ },
+ {
+  "id": 2368,
+  "de": "Wien",
+  "en": [
+   "Vienna"
+  ]
+ },
+ {
+  "id": 2369,
+  "de": "(der) Wohnwagen",
+  "en": [
+   "caravan"
+  ]
+ },
+ {
+  "id": 2370,
+  "de": "(das) Zelt",
+  "en": [
+   "tent"
+  ]
+ },
+ {
+  "id": 2371,
+  "de": "zelten",
+  "en": [
+   "to camp"
+  ]
+ },
+ {
+  "id": 2372,
+  "de": "(das) Zweibettzimmer",
+  "en": [
+   "twin bed room"
+  ]
+ },
+ {
+  "id": 2373,
+  "de": "(der) Direktor",
+  "en": [
+   "headteacher, principal"
+  ]
+ },
+ {
+  "id": 2374,
+  "de": "klug",
+  "en": [
+   "clever, intelligent"
+  ]
+ },
+ {
+  "id": 2375,
+  "de": "(das) Schulfach",
+  "en": [
+   "school subject"
+  ]
+ },
+ {
+  "id": 2376,
+  "de": "(der) Schulleiter",
+  "en": [
+   "headteacher, principal"
+  ]
+ },
+ {
+  "id": 2377,
+  "de": "ungerecht",
+  "en": [
+   "unfair"
+  ]
+ },
+ {
+  "id": 2378,
+  "de": "1 (sehr gut)",
+  "en": [
+   "very good"
+  ]
+ },
+ {
+  "id": 2379,
+  "de": "6 (ungenügend)",
+  "en": [
+   "extremely poor, inadequate"
+  ]
+ },
+ {
+  "id": 2380,
+  "de": "(das) Abschlusszeugnis",
+  "en": [
+   "school leaving certificate"
+  ]
+ },
+ {
+  "id": 2381,
+  "de": "(der) Anspitzer",
+  "en": [
+   "pencil sharpener"
+  ]
+ },
+ {
+  "id": 2382,
+  "de": "(die) Antwort",
+  "en": [
+   "answer"
+  ]
+ },
+ {
+  "id": 2383,
+  "de": "antworten",
+  "en": [
+   "to answer"
+  ]
+ },
+ {
+  "id": 2384,
+  "de": "sich anziehen",
+  "en": [
+   "to get dressed"
+  ]
+ },
+ {
+  "id": 2385,
+  "de": "(der) Anzug",
+  "en": [
+   "suit"
+  ]
+ },
+ {
+  "id": 2386,
+  "de": "(der) Austausch",
+  "en": [
+   "exchange"
+  ]
+ },
+ {
+  "id": 2387,
+  "de": "(die) Auswahl",
+  "en": [
+   "choice"
+  ]
+ },
+ {
+  "id": 2388,
+  "de": "sich ausziehen",
+  "en": [
+   "to get undressed"
+  ]
+ },
+ {
+  "id": 2389,
+  "de": "bestehen",
+  "en": [
+   "to pass (exam/test)"
+  ]
+ },
+ {
+  "id": 2390,
+  "de": "(die) Bluse",
+  "en": [
+   "blouse"
+  ]
+ },
+ {
+  "id": 2391,
+  "de": "fehlen",
+  "en": [
+   "to be missing, to be absent"
+  ]
+ },
+ {
+  "id": 2392,
+  "de": "fragen",
+  "en": [
+   "to ask"
+  ]
+ },
+ {
+  "id": 2393,
+  "de": "(die) Ganztagsschule",
+  "en": [
+   "school that lasts all day"
+  ]
+ },
+ {
+  "id": 2394,
+  "de": "(die) Halle",
+  "en": [
+   "hall"
+  ]
+ },
+ {
+  "id": 2395,
+  "de": "(der) Hausmeister",
+  "en": [
+   "caretaker"
+  ]
+ },
+ {
+  "id": 2396,
+  "de": "(das) Hemd",
+  "en": [
+   "shirt"
+  ]
+ },
+ {
+  "id": 2397,
+  "de": "(die) Hose",
+  "en": [
+   "trousers"
+  ]
+ },
+ {
+  "id": 2398,
+  "de": "(das) Internat",
+  "en": [
+   "boarding school"
+  ]
+ },
+ {
+  "id": 2399,
+  "de": "(die) Klassenfahrt",
+  "en": [
+   "school trip"
+  ]
+ },
+ {
+  "id": 2400,
+  "de": "(das) Kleid",
+  "en": [
+   "dress"
+  ]
+ },
+ {
+  "id": 2401,
+  "de": "korrigieren",
+  "en": [
+   "to correct"
+  ]
+ },
+ {
+  "id": 2402,
+  "de": "(die) Krawatte",
+  "en": [
+   "tie"
+  ]
+ },
+ {
+  "id": 2403,
+  "de": "(die) Kreide",
+  "en": [
+   "chalk"
+  ]
+ },
+ {
+  "id": 2404,
+  "de": "(das) Lineal",
+  "en": [
+   "ruler"
+  ]
+ },
+ {
+  "id": 2405,
+  "de": "malen",
+  "en": [
+   "to paint"
+  ]
+ },
+ {
+  "id": 2406,
+  "de": "(die) Mittagspause",
+  "en": [
+   "lunch break"
+  ]
+ },
+ {
+  "id": 2407,
+  "de": "mündlich",
+  "en": [
+   "orally"
+  ]
+ },
+ {
+  "id": 2408,
+  "de": "nachsitzen",
+  "en": [
+   "to have a detention"
+  ]
+ },
+ {
+  "id": 2409,
+  "de": "(der) Notendruck",
+  "en": [
+   "pressure to achieve good marks, pressure to achieve good grades"
+  ]
+ },
+ {
+  "id": 2410,
+  "de": "plaudern",
+  "en": [
+   "to chat, to talk"
+  ]
+ },
+ {
+  "id": 2411,
+  "de": "sich rasieren",
+  "en": [
+   "to shave"
+  ]
+ },
+ {
+  "id": 2412,
+  "de": "(der) Raum",
+  "en": [
+   "room"
+  ]
+ },
+ {
+  "id": 2413,
+  "de": "(die) Realschule",
+  "en": [
+   "secondary school"
+  ]
+ },
+ {
+  "id": 2414,
+  "de": "rechnen",
+  "en": [
+   "to calculate, to do sums"
+  ]
+ },
+ {
+  "id": 2415,
+  "de": "(der) Schal",
+  "en": [
+   "scarf"
+  ]
+ },
+ {
+  "id": 2416,
+  "de": "sich schminken",
+  "en": [
+   "to put on make-up"
+  ]
+ },
+ {
+  "id": 2417,
+  "de": "schriftlich",
+  "en": [
+   "written"
+  ]
+ },
+ {
+  "id": 2418,
+  "de": "(der) Schüler",
+  "en": [
+   "student"
+  ]
+ },
+ {
+  "id": 2419,
+  "de": "schwatzen/schwätzen",
+  "en": [
+   "to chatter"
+  ]
+ },
+ {
+  "id": 2420,
+  "de": "sich setzen",
+  "en": [
+   "to sit down"
+  ]
+ },
+ {
+  "id": 2421,
+  "de": "(das) Sprachlabor",
+  "en": [
+   "language lab"
+  ]
+ },
+ {
+  "id": 2422,
+  "de": "(der) Stundenplan",
+  "en": [
+   "timetable"
+  ]
+ },
+ {
+  "id": 2423,
+  "de": "(die) Tafel",
+  "en": [
+   "blackboard, whiteboard"
+  ]
+ },
+ {
+  "id": 2424,
+  "de": "(die) Übung",
+  "en": [
+   "exercise"
+  ]
+ },
+ {
+  "id": 2425,
+  "de": "(der) Umkleideraum",
+  "en": [
+   "changing room"
+  ]
+ },
+ {
+  "id": 2426,
+  "de": "(die) Versammlung",
+  "en": [
+   "assembly"
+  ]
+ },
+ {
+  "id": 2427,
+  "de": "wählen",
+  "en": [
+   "to choose"
+  ]
+ },
+ {
+  "id": 2428,
+  "de": "wiederholen",
+  "en": [
+   "to repeat"
+  ]
+ },
+ {
+  "id": 2429,
+  "de": "(das) Wörterbuch",
+  "en": [
+   "dictionary"
+  ]
+ },
+ {
+  "id": 2430,
+  "de": "(die) Zahnbürste",
+  "en": [
+   "toothbrush"
+  ]
+ },
+ {
+  "id": 2431,
+  "de": "(die) Zahnpasta",
+  "en": [
+   "toothpaste"
+  ]
+ },
+ {
+  "id": 2432,
+  "de": "zeichnen",
+  "en": [
+   "to draw"
+  ]
+ },
+ {
+  "id": 2433,
+  "de": "zuhören",
+  "en": [
+   "to listen"
+  ]
+ },
+ {
+  "id": 2434,
+  "de": "Azubi (Auszubildende)",
+  "en": [
+   "apprentice, trainee"
+  ]
+ },
+ {
+  "id": 2435,
+  "de": "(der) Abiturient",
+  "en": [
+   "person doing the Abitur"
+  ]
+ },
+ {
+  "id": 2436,
+  "de": "(das) Arbeitspraktikum",
+  "en": [
+   "work experience"
+  ]
+ },
+ {
+  "id": 2437,
+  "de": "(die) Ausbildung",
+  "en": [
+   "(job) training, education"
+  ]
+ },
+ {
+  "id": 2438,
+  "de": "(der) Ausbildungsplatz",
+  "en": [
+   "vacancy for a trainee, place for a trainee"
+  ]
+ },
+ {
+  "id": 2439,
+  "de": "(der) Berufsberater",
+  "en": [
+   "careers adviser"
+  ]
+ },
+ {
+  "id": 2440,
+  "de": "(die) Berufsschule",
+  "en": [
+   "vocational training school"
+  ]
+ },
+ {
+  "id": 2441,
+  "de": "sich bewerben um",
+  "en": [
+   "to apply for"
+  ]
+ },
+ {
+  "id": 2442,
+  "de": "(die) Bewerbung",
+  "en": [
+   "application"
+  ]
+ },
+ {
+  "id": 2443,
+  "de": "(der) Chef",
+  "en": [
+   "boss"
+  ]
+ },
+ {
+  "id": 2444,
+  "de": "(der) Führerschein",
+  "en": [
+   "driving licence"
+  ]
+ },
+ {
+  "id": 2445,
+  "de": "(der) Lebenslauf",
+  "en": [
+   "curriculum vitae (CV)"
+  ]
+ },
+ {
+  "id": 2446,
+  "de": "(die) Lehre",
+  "en": [
+   "apprenticeship"
+  ]
+ },
+ {
+  "id": 2447,
+  "de": "(der) Lohn",
+  "en": [
+   "wage"
+  ]
+ },
+ {
+  "id": 2448,
+  "de": "(der) Mindestlohn",
+  "en": [
+   "minimum wage"
+  ]
+ },
+ {
+  "id": 2449,
+  "de": "(die) Oberstufe",
+  "en": [
+   "equivalent to sixth-form"
+  ]
+ },
+ {
+  "id": 2450,
+  "de": "(das) Semester",
+  "en": [
+   "term"
+  ]
+ },
+ {
+  "id": 2451,
+  "de": "(der) Studienplatz",
+  "en": [
+   "university place"
+  ]
+ },
+ {
+  "id": 2452,
+  "de": "(das) Studium",
+  "en": [
+   "studies"
+  ]
+ },
+ {
+  "id": 2453,
+  "de": "theoretisch",
+  "en": [
+   "theoretical"
+  ]
+ },
+ {
+  "id": 2454,
+  "de": "(der/die) Angestellte",
+  "en": [
+   "employee"
+  ]
+ },
+ {
+  "id": 2455,
+  "de": "(der) Apotheker",
+  "en": [
+   "pharmacist"
+  ]
+ },
+ {
+  "id": 2456,
+  "de": "(die) Arbeitszeit",
+  "en": [
+   "work hours"
+  ]
+ },
+ {
+  "id": 2457,
+  "de": "(der) Bäcker",
+  "en": [
+   "baker"
+  ]
+ },
+ {
+  "id": 2458,
+  "de": "(der) Bauarbeiter",
+  "en": [
+   "building worker, construction worker"
+  ]
+ },
+ {
+  "id": 2459,
+  "de": "(der/die) Beamte",
+  "en": [
+   "civil servant"
+  ]
+ },
+ {
+  "id": 2460,
+  "de": "berufstätig (sein)",
+  "en": [
+   "(to be) in work"
+  ]
+ },
+ {
+  "id": 2461,
+  "de": "beschäftigt (sein)",
+  "en": [
+   "(to be) busy, (to be) employed"
+  ]
+ },
+ {
+  "id": 2462,
+  "de": "beschließen",
+  "en": [
+   "to decide"
+  ]
+ },
+ {
+  "id": 2463,
+  "de": "(der) Besitzer",
+  "en": [
+   "owner"
+  ]
+ },
+ {
+  "id": 2464,
+  "de": "(die) Bezahlung",
+  "en": [
+   "payment"
+  ]
+ },
+ {
+  "id": 2465,
+  "de": "(der) Briefträger",
+  "en": [
+   "postman"
+  ]
+ },
+ {
+  "id": 2466,
+  "de": "erfüllen",
+  "en": [
+   "to fulfil"
+  ]
+ },
+ {
+  "id": 2467,
+  "de": "(der) Feuerwehrmann",
+  "en": [
+   "fire fighter"
+  ]
+ },
+ {
+  "id": 2468,
+  "de": "(der) Fleischer",
+  "en": [
+   "butcher"
+  ]
+ },
+ {
+  "id": 2469,
+  "de": "ganztags",
+  "en": [
+   "all day"
+  ]
+ },
+ {
+  "id": 2470,
+  "de": "(der) Gärtner",
+  "en": [
+   "gardener"
+  ]
+ },
+ {
+  "id": 2471,
+  "de": "(das) Gehalt",
+  "en": [
+   "salary"
+  ]
+ },
+ {
+  "id": 2472,
+  "de": "(die) Halbtagsarbeit",
+  "en": [
+   "part time employment"
+  ]
+ },
+ {
+  "id": 2473,
+  "de": "(die) Hausfrau",
+  "en": [
+   "house wife"
+  ]
+ },
+ {
+  "id": 2474,
+  "de": "(die) Karriere",
+  "en": [
+   "career"
+  ]
+ },
+ {
+  "id": 2475,
+  "de": "(der) Kassierer",
+  "en": [
+   "cashier, bank clerk"
+  ]
+ },
+ {
+  "id": 2476,
+  "de": "(der) Klempner",
+  "en": [
+   "plumber"
+  ]
+ },
+ {
+  "id": 2477,
+  "de": "(der) Koch",
+  "en": [
+   "chef, cook"
+  ]
+ },
+ {
+  "id": 2478,
+  "de": "(die) Krankenschwester",
+  "en": [
+   "nurse"
+  ]
+ },
+ {
+  "id": 2479,
+  "de": "(der) LKW-Fahrer",
+  "en": [
+   "lorry driver"
+  ]
+ },
+ {
+  "id": 2480,
+  "de": "(der) Maler",
+  "en": [
+   "painter, decorator"
+  ]
+ },
+ {
+  "id": 2481,
+  "de": "(der) Metzger",
+  "en": [
+   "butcher"
+  ]
+ },
+ {
+  "id": 2482,
+  "de": "(die) Polizei",
+  "en": [
+   "police"
+  ]
+ },
+ {
+  "id": 2483,
+  "de": "(der) Polizist",
+  "en": [
+   "policeman"
+  ]
+ },
+ {
+  "id": 2484,
+  "de": "(der) Postbote",
+  "en": [
+   "postman"
+  ]
+ },
+ {
+  "id": 2485,
+  "de": "(der) Rentner",
+  "en": [
+   "pensioner"
+  ]
+ },
+ {
+  "id": 2486,
+  "de": "(der) Schauspieler",
+  "en": [
+   "actor"
+  ]
+ },
+ {
+  "id": 2487,
+  "de": "(die) Schichtarbeit",
+  "en": [
+   "shift work"
+  ]
+ },
+ {
+  "id": 2488,
+  "de": "(der) Teilzeitjob",
+  "en": [
+   "part time job"
+  ]
+ },
+ {
+  "id": 2489,
+  "de": "(der) Tischler",
+  "en": [
+   "carpenter"
+  ]
+ },
+ {
+  "id": 2490,
+  "de": "(der) Verkäufer",
+  "en": [
+   "shop assistant"
+  ]
+ },
+ {
+  "id": 2491,
+  "de": "(die) Vollzeitarbeit",
+  "en": [
+   "full time work"
+  ]
+ },
+ {
+  "id": 2492,
+  "de": "(die) Werkstatt",
+  "en": [
+   "garage"
+  ]
+ },
+ {
+  "id": 2493,
+  "de": "(der) Wunsch",
+  "en": [
+   "wish"
+  ]
+ },
+ {
+  "id": 2494,
+  "de": "(der/die) Alleinerziehende",
+  "en": [
+   "single parent"
+  ]
+ },
+ {
+  "id": 2495,
+  "de": "alleinstehend",
+  "en": [
+   "single"
+  ]
+ },
+ {
+  "id": 2496,
+  "de": "(der) Angeber",
+  "en": [
+   "show off, poser"
+  ]
+ },
+ {
+  "id": 2497,
+  "de": "aufpassen (auf)",
+  "en": [
+   "to look after"
+  ]
+ },
+ {
+  "id": 2498,
+  "de": "ausgeglichen",
+  "en": [
+   "balanced"
+  ]
+ },
+ {
+  "id": 2499,
+  "de": "(der/die) Bekannte",
+  "en": [
+   "acquaintance, friend"
+  ]
+ },
+ {
+  "id": 2500,
+  "de": "(die) Braut",
+  "en": [
+   "bride"
+  ]
+ },
+ {
+  "id": 2501,
+  "de": "(der) Bräutigam",
+  "en": [
+   "groom"
+  ]
+ },
+ {
+  "id": 2502,
+  "de": "einen (guten) Sinn für Humor haben",
+  "en": [
+   "to have a (good) sense of humour"
+  ]
+ },
+ {
+  "id": 2503,
+  "de": "eingebildet",
+  "en": [
+   "conceited"
+  ]
+ },
+ {
+  "id": 2504,
+  "de": "(der) Enkel",
+  "en": [
+   "grandson"
+  ]
+ },
+ {
+  "id": 2505,
+  "de": "(die) Enkelin",
+  "en": [
+   "granddaughter"
+  ]
+ },
+ {
+  "id": 2506,
+  "de": "(der) Junggeselle",
+  "en": [
+   "bachelor"
+  ]
+ },
+ {
+  "id": 2507,
+  "de": "minderjährig",
+  "en": [
+   "(to be a) minor, (to be) under legal age"
+  ]
+ },
+ {
+  "id": 2508,
+  "de": "miteinander",
+  "en": [
+   "with one another, together"
+  ]
+ },
+ {
+  "id": 2509,
+  "de": "(die) Schulter",
+  "en": [
+   "shoulder"
+  ]
+ },
+ {
+  "id": 2510,
+  "de": "Schwieger-",
+  "en": [
+   "in-law"
+  ]
+ },
+ {
+  "id": 2511,
+  "de": "selbstbewusst",
+  "en": [
+   "self-confident, self-assured"
+  ]
+ },
+ {
+  "id": 2512,
+  "de": "(die) Trauung",
+  "en": [
+   "wedding (ceremony)"
+  ]
+ },
+ {
+  "id": 2513,
+  "de": "(die) Verwandtschaft",
+  "en": [
+   "relations (pl)",
+   "relatives (pl)"
+  ]
+ },
+ {
+  "id": 2514,
+  "de": "verzeihen",
+  "en": [
+   "to forgive"
+  ]
+ },
+ {
+  "id": 2515,
+  "de": "volljährig",
+  "en": [
+   "(to be) of age"
+  ]
+ },
+ {
+  "id": 2516,
+  "de": "(die) Vorwahl(nummer)",
+  "en": [
+   "long distance code (telephone)"
+  ]
+ },
+ {
+  "id": 2517,
+  "de": "zurechtkommen mit",
+  "en": [
+   "to cope with"
+  ]
+ },
+ {
+  "id": 2518,
+  "de": "zweifeln",
+  "en": [
+   "to doubt"
+  ]
+ },
+ {
+  "id": 2519,
+  "de": "(die) Anwendungen",
+  "en": [
+   "applications"
+  ]
+ },
+ {
+  "id": 2520,
+  "de": "(das) Betriebssystem",
+  "en": [
+   "operating system"
+  ]
+ },
+ {
+  "id": 2521,
+  "de": "(die) Einstellungen",
+  "en": [
+   "settings"
+  ]
+ },
+ {
+  "id": 2522,
+  "de": "leistungsstark",
+  "en": [
+   "powerful (battery, processor)"
+  ]
+ },
+ {
+  "id": 2523,
+  "de": "aufregend",
+  "en": [
+   "exciting"
+  ]
+ },
+ {
+  "id": 2524,
+  "de": "(das) Bergsteigen",
+  "en": [
+   "mountain climbing"
+  ]
+ },
+ {
+  "id": 2525,
+  "de": "(der) Dirigent",
+  "en": [
+   "conductor"
+  ]
+ },
+ {
+  "id": 2526,
+  "de": "(die) Ente",
+  "en": [
+   "duck"
+  ]
+ },
+ {
+  "id": 2527,
+  "de": "(das) Ergebnis",
+  "en": [
+   "result, outcome"
+  ]
+ },
+ {
+  "id": 2528,
+  "de": "ermüdend",
+  "en": [
+   "tiring"
+  ]
+ },
+ {
+  "id": 2529,
+  "de": "(der) Flachbildschirm",
+  "en": [
+   "flat screen TV"
+  ]
+ },
+ {
+  "id": 2530,
+  "de": "(die) Flimmerkiste",
+  "en": [
+   "TV, telly"
+  ]
+ },
+ {
+  "id": 2531,
+  "de": "(die) Forelle",
+  "en": [
+   "trout"
+  ]
+ },
+ {
+  "id": 2532,
+  "de": "(die) Geige",
+  "en": [
+   "violin"
+  ]
+ },
+ {
+  "id": 2533,
+  "de": "geräuchert",
+  "en": [
+   "smoked"
+  ]
+ },
+ {
+  "id": 2534,
+  "de": "(die) Halbfettmilch",
+  "en": [
+   "semi-skimmed milk"
+  ]
+ },
+ {
+  "id": 2535,
+  "de": "hausgemacht",
+  "en": [
+   "home made"
+  ]
+ },
+ {
+  "id": 2536,
+  "de": "(das) Kalbfleisch",
+  "en": [
+   "veal"
+  ]
+ },
+ {
+  "id": 2537,
+  "de": "(der) Knoblauch",
+  "en": [
+   "garlic"
+  ]
+ },
+ {
+  "id": 2538,
+  "de": "(der) Lachs",
+  "en": [
+   "salmon"
+  ]
+ },
+ {
+  "id": 2539,
+  "de": "(das) Lamm(fleisch)",
+  "en": [
+   "lamb"
+  ]
+ },
+ {
+  "id": 2540,
+  "de": "(die) Leichtathletik",
+  "en": [
+   "athletics"
+  ]
+ },
+ {
+  "id": 2541,
+  "de": "(die) Magermilch",
+  "en": [
+   "skimmed milk"
+  ]
+ },
+ {
+  "id": 2542,
+  "de": "(das) Mehl",
+  "en": [
+   "flour"
+  ]
+ },
+ {
+  "id": 2543,
+  "de": "(die) Querflöte",
+  "en": [
+   "flute"
+  ]
+ },
+ {
+  "id": 2544,
+  "de": "(das) Rennen",
+  "en": [
+   "race"
+  ]
+ },
+ {
+  "id": 2545,
+  "de": "(das) Rindfleisch",
+  "en": [
+   "beef"
+  ]
+ },
+ {
+  "id": 2546,
+  "de": "(das) Rührei",
+  "en": [
+   "scrambled egg(s)"
+  ]
+ },
+ {
+  "id": 2547,
+  "de": "(das) Schlagzeug",
+  "en": [
+   "percussion, drums"
+  ]
+ },
+ {
+  "id": 2548,
+  "de": "Schlittschuh laufen",
+  "en": [
+   "ice skating"
+  ]
+ },
+ {
+  "id": 2549,
+  "de": "schmackhaft",
+  "en": [
+   "tasty"
+  ]
+ },
+ {
+  "id": 2550,
+  "de": "(das) Schweinefleisch",
+  "en": [
+   "pork"
+  ]
+ },
+ {
+  "id": 2551,
+  "de": "(das) Spiegelei",
+  "en": [
+   "fried egg"
+  ]
+ },
+ {
+  "id": 2552,
+  "de": "(der/das) Sprudel(wasser)",
+  "en": [
+   "fizzy mineral water"
+  ]
+ },
+ {
+  "id": 2553,
+  "de": "(der) Truthahn",
+  "en": [
+   "turkey"
+  ]
+ },
+ {
+  "id": 2554,
+  "de": "(die) Überraschung",
+  "en": [
+   "surprise"
+  ]
+ },
+ {
+  "id": 2555,
+  "de": "(der) Untertitel",
+  "en": [
+   "subtitle"
+  ]
+ },
+ {
+  "id": 2556,
+  "de": "(das) Vergnügen",
+  "en": [
+   "fun, enjoyment"
+  ]
+ },
+ {
+  "id": 2557,
+  "de": "(die) Vollmilch",
+  "en": [
+   "full fat milk"
+  ]
+ },
+ {
+  "id": 2558,
+  "de": "würzig",
+  "en": [
+   "spicy"
+  ]
+ },
+ {
+  "id": 2559,
+  "de": "(der) Aprilscherz",
+  "en": [
+   "April fool’s trick"
+  ]
+ },
+ {
+  "id": 2560,
+  "de": "(die) Gastfreundschaft",
+  "en": [
+   "hospitality"
+  ]
+ },
+ {
+  "id": 2561,
+  "de": "Tag der Arbeit (1 Mai)",
+  "en": [
+   "May Day"
+  ]
+ },
+ {
+  "id": 2562,
+  "de": "(der) Abstellraum",
+  "en": [
+   "storeroom"
+  ]
+ },
+ {
+  "id": 2563,
+  "de": "ausschalten",
+  "en": [
+   "to switch off"
+  ]
+ },
+ {
+  "id": 2564,
+  "de": "(das) Besteck",
+  "en": [
+   "cutlery"
+  ]
+ },
+ {
+  "id": 2565,
+  "de": "(der) Brunnen",
+  "en": [
+   "well"
+  ]
+ },
+ {
+  "id": 2566,
+  "de": "(die) Einbahnstraße",
+  "en": [
+   "one way street"
+  ]
+ },
+ {
+  "id": 2567,
+  "de": "einschalten",
+  "en": [
+   "to switch on"
+  ]
+ },
+ {
+  "id": 2568,
+  "de": "(die) Essecke",
+  "en": [
+   "eating area (eg in the kitchen)"
+  ]
+ },
+ {
+  "id": 2569,
+  "de": "(der) Fahrschein",
+  "en": [
+   "ticket (public transport)"
+  ]
+ },
+ {
+  "id": 2570,
+  "de": "(das) Gerät",
+  "en": [
+   "appliance"
+  ]
+ },
+ {
+  "id": 2571,
+  "de": "geräumig",
+  "en": [
+   "roomy, spacious"
+  ]
+ },
+ {
+  "id": 2572,
+  "de": "(das) Geschirr",
+  "en": [
+   "crockery"
+  ]
+ },
+ {
+  "id": 2573,
+  "de": "gratis",
+  "en": [
+   "free of charge"
+  ]
+ },
+ {
+  "id": 2574,
+  "de": "(die) Grünanlage",
+  "en": [
+   "green area, park"
+  ]
+ },
+ {
+  "id": 2575,
+  "de": "(das) Mehrfamilienhaus",
+  "en": [
+   "house for several families (three to six storeys)"
+  ]
+ },
+ {
+  "id": 2576,
+  "de": "(das) Möbelstück",
+  "en": [
+   "piece of furniture"
+  ]
+ },
+ {
+  "id": 2577,
+  "de": "-möglichkeiten",
+  "en": [
+   "possibilities"
+  ]
+ },
+ {
+  "id": 2578,
+  "de": "(die) öffentlichen Verkehrsmittel",
+  "en": [
+   "public transport"
+  ]
+ },
+ {
+  "id": 2579,
+  "de": "pleite (sein)",
+  "en": [
+   "to be skint"
+  ]
+ },
+ {
+  "id": 2580,
+  "de": "preiswert",
+  "en": [
+   "good value for money, cheap"
+  ]
+ },
+ {
+  "id": 2581,
+  "de": "(der) Rabatt",
+  "en": [
+   "discount"
+  ]
+ },
+ {
+  "id": 2582,
+  "de": "(die) Sackgasse",
+  "en": [
+   "cul-de-sac"
+  ]
+ },
+ {
+  "id": 2583,
+  "de": "(die) Sparkasse",
+  "en": [
+   "(savings) bank"
+  ]
+ },
+ {
+  "id": 2584,
+  "de": "(der) Stadtteil",
+  "en": [
+   "part of the town"
+  ]
+ },
+ {
+  "id": 2585,
+  "de": "(das) Stadtviertel",
+  "en": [
+   "district, part of the town"
+  ]
+ },
+ {
+  "id": 2586,
+  "de": "(das) Stockwerk",
+  "en": [
+   "floor, storey"
+  ]
+ },
+ {
+  "id": 2587,
+  "de": "(der) Strom",
+  "en": [
+   "electricity"
+  ]
+ },
+ {
+  "id": 2588,
+  "de": "(die) Tiefkühltruhe",
+  "en": [
+   "chest freezer"
+  ]
+ },
+ {
+  "id": 2589,
+  "de": "(das) Treppenhaus",
+  "en": [
+   "staircase"
+  ]
+ },
+ {
+  "id": 2590,
+  "de": "umsonst",
+  "en": [
+   "free of charge",
+   "in vain"
+  ]
+ },
+ {
+  "id": 2591,
+  "de": "(der) Wolkenkratzer",
+  "en": [
+   "sky-scraper"
+  ]
+ },
+ {
+  "id": 2592,
+  "de": "abstinent",
+  "en": [
+   "teetotal"
+  ]
+ },
+ {
+  "id": 2593,
+  "de": "(der) Atem",
+  "en": [
+   "breath"
+  ]
+ },
+ {
+  "id": 2594,
+  "de": "(die) Atembeschwerden",
+  "en": [
+   "breathing difficulties"
+  ]
+ },
+ {
+  "id": 2595,
+  "de": "(der/die) Bedürftige",
+  "en": [
+   "somebody in need"
+  ]
+ },
+ {
+  "id": 2596,
+  "de": "begehen",
+  "en": [
+   "to commit, to perpetrate"
+  ]
+ },
+ {
+  "id": 2597,
+  "de": "benachteiligen",
+  "en": [
+   "to disadvantage someone"
+  ]
+ },
+ {
+  "id": 2598,
+  "de": "(die) Drogenberatungsstelle",
+  "en": [
+   "advice centre for drug addicts"
+  ]
+ },
+ {
+  "id": 2599,
+  "de": "ehrenamtlich",
+  "en": [
+   "honorary, voluntarily"
+  ]
+ },
+ {
+  "id": 2600,
+  "de": "ein Mittel gegen …",
+  "en": [
+   "a medicine for …"
+  ]
+ },
+ {
+  "id": 2601,
+  "de": "einatmen",
+  "en": [
+   "to breathe in"
+  ]
+ },
+ {
+  "id": 2602,
+  "de": "(die) Eingliederung",
+  "en": [
+   "integration"
+  ]
+ },
+ {
+  "id": 2603,
+  "de": "einnehmen",
+  "en": [
+   "to take (in)"
+  ]
+ },
+ {
+  "id": 2604,
+  "de": "(die) Entziehungskur",
+  "en": [
+   "rehab for drug addiction, rehab for alcoholism"
+  ]
+ },
+ {
+  "id": 2605,
+  "de": "sich erbrechen",
+  "en": [
+   "to be sick"
+  ]
+ },
+ {
+  "id": 2606,
+  "de": "fettarm",
+  "en": [
+   "low in fat"
+  ]
+ },
+ {
+  "id": 2607,
+  "de": "(das) Gehirn",
+  "en": [
+   "brain"
+  ]
+ },
+ {
+  "id": 2608,
+  "de": "lebendig",
+  "en": [
+   "alive"
+  ]
+ },
+ {
+  "id": 2609,
+  "de": "magersüchtig",
+  "en": [
+   "anorexic"
+  ]
+ },
+ {
+  "id": 2610,
+  "de": "(das) Mindesthaltbarkeitsdatum",
+  "en": [
+   "best before date"
+  ]
+ },
+ {
+  "id": 2611,
+  "de": "(die) Nahrung",
+  "en": [
+   "food, nourishment"
+  ]
+ },
+ {
+  "id": 2612,
+  "de": "(die) Rassenvorurteile",
+  "en": [
+   "racial prejudice"
+  ]
+ },
+ {
+  "id": 2613,
+  "de": "(der) Rassist",
+  "en": [
+   "racist"
+  ]
+ },
+ {
+  "id": 2614,
+  "de": "(der) Raucherhusten",
+  "en": [
+   "smoker’s cough"
+  ]
+ },
+ {
+  "id": 2615,
+  "de": "(das) Rauschgift",
+  "en": [
+   "drug, narcotic"
+  ]
+ },
+ {
+  "id": 2616,
+  "de": "(die) Straftat",
+  "en": [
+   "criminal offence, criminal act"
+  ]
+ },
+ {
+  "id": 2617,
+  "de": "(die) Süßigkeiten",
+  "en": [
+   "sweets"
+  ]
+ },
+ {
+  "id": 2618,
+  "de": "(die) Überdosis",
+  "en": [
+   "overdose"
+  ]
+ },
+ {
+  "id": 2619,
+  "de": "übergewichtig",
+  "en": [
+   "overweight"
+  ]
+ },
+ {
+  "id": 2620,
+  "de": "(die) Abholzung",
+  "en": [
+   "deforestation"
+  ]
+ },
+ {
+  "id": 2621,
+  "de": "(die) Auspuffgase",
+  "en": [
+   "exhaust fumes"
+  ]
+ },
+ {
+  "id": 2622,
+  "de": "bedürftig",
+  "en": [
+   "needy"
+  ]
+ },
+ {
+  "id": 2623,
+  "de": "(das) Düngemittel",
+  "en": [
+   "fertiliser"
+  ]
+ },
+ {
+  "id": 2624,
+  "de": "(die) Einwegflasche",
+  "en": [
+   "non-recyclable bottle"
+  ]
+ },
+ {
+  "id": 2625,
+  "de": "(die) Hauptverkehrszeit",
+  "en": [
+   "rush hour"
+  ]
+ },
+ {
+  "id": 2626,
+  "de": "(die) Müllentsorgung",
+  "en": [
+   "waste disposal"
+  ]
+ },
+ {
+  "id": 2627,
+  "de": "(das) Obdachlosenheim",
+  "en": [
+   "hostel for homeless people"
+  ]
+ },
+ {
+  "id": 2628,
+  "de": "überschreiten",
+  "en": [
+   "to exceed"
+  ]
+ },
+ {
+  "id": 2629,
+  "de": "verpesten",
+  "en": [
+   "to pollute"
+  ]
+ },
+ {
+  "id": 2630,
+  "de": "verwenden",
+  "en": [
+   "to use"
+  ]
+ },
+ {
+  "id": 2631,
+  "de": "wiederverwerten",
+  "en": [
+   "to recycle"
+  ]
+ },
+ {
+  "id": 2632,
+  "de": "(die) Wiederverwertung",
+  "en": [
+   "recycling"
+  ]
+ },
+ {
+  "id": 2633,
+  "de": "(das) Andenken",
+  "en": [
+   "souvenir, memento"
+  ]
+ },
+ {
+  "id": 2634,
+  "de": "sich ansehen etwas",
+  "en": [
+   "to have a look at something"
+  ]
+ },
+ {
+  "id": 2635,
+  "de": "(der) Ärmelkanal",
+  "en": [
+   "(English) Channel"
+  ]
+ },
+ {
+  "id": 2636,
+  "de": "(die) Auskunft",
+  "en": [
+   "information"
+  ]
+ },
+ {
+  "id": 2637,
+  "de": "(die) Autovermietung",
+  "en": [
+   "car rental (firm)"
+  ]
+ },
+ {
+  "id": 2638,
+  "de": "sich beeilen",
+  "en": [
+   "to hurry"
+  ]
+ },
+ {
+  "id": 2639,
+  "de": "begleiten",
+  "en": [
+   "to accompany"
+  ]
+ },
+ {
+  "id": 2640,
+  "de": "bestätigen",
+  "en": [
+   "to confirm"
+  ]
+ },
+ {
+  "id": 2641,
+  "de": "(der) Bodensee",
+  "en": [
+   "Lake Constance"
+  ]
+ },
+ {
+  "id": 2642,
+  "de": "(der) Dampfer",
+  "en": [
+   "steam boat"
+  ]
+ },
+ {
+  "id": 2643,
+  "de": "(der) Empfang",
+  "en": [
+   "welcoming, reception (hotel)"
+  ]
+ },
+ {
+  "id": 2644,
+  "de": "(der) Fahrradverleih",
+  "en": [
+   "bicycle hire"
+  ]
+ },
+ {
+  "id": 2645,
+  "de": "Genf",
+  "en": [
+   "Geneva"
+  ]
+ },
+ {
+  "id": 2646,
+  "de": "(die) Gepäckaufbewahrung",
+  "en": [
+   "place where one can leave luggage for payment (station, airport)"
+  ]
+ },
+ {
+  "id": 2647,
+  "de": "(die) Klimaanlage",
+  "en": [
+   "air conditioning"
+  ]
+ },
+ {
+  "id": 2648,
+  "de": "(der) Prospekt",
+  "en": [
+   "brochure, leaflet"
+  ]
+ },
+ {
+  "id": 2649,
+  "de": "(der) Strandkorb",
+  "en": [
+   "wicker beach chair"
+  ]
+ },
+ {
+  "id": 2650,
+  "de": "(die) Verbindung",
+  "en": [
+   "connection"
+  ]
+ },
+ {
+  "id": 2651,
+  "de": "(das) Verkehrsamt",
+  "en": [
+   "tourist information office"
+  ]
+ },
+ {
+  "id": 2652,
+  "de": "wegen Betriebsferien (pl) geschlossen",
+  "en": [
+   "(firm/shop/attraction) closed because of holiday"
+  ]
+ },
+ {
+  "id": 2653,
+  "de": "(der) Zoll",
+  "en": [
+   "customs"
+  ]
+ },
+ {
+  "id": 2654,
+  "de": "(der) Zuschlag",
+  "en": [
+   "extra charge, surcharge"
+  ]
+ },
+ {
+  "id": 2655,
+  "de": "(der) Fremdsprachenassistent",
+  "en": [
+   "language assistant"
+  ]
+ },
+ {
+  "id": 2656,
+  "de": "abschreiben",
+  "en": [
+   "to copy"
+  ]
+ },
+ {
+  "id": 2657,
+  "de": "abwesend",
+  "en": [
+   "absent"
+  ]
+ },
+ {
+  "id": 2658,
+  "de": "anwesend",
+  "en": [
+   "present"
+  ]
+ },
+ {
+  "id": 2659,
+  "de": "(die) Aussprache",
+  "en": [
+   "pronunciation"
+  ]
+ },
+ {
+  "id": 2660,
+  "de": "beantworten",
+  "en": [
+   "to answer"
+  ]
+ },
+ {
+  "id": 2661,
+  "de": "eine Frage stellen",
+  "en": [
+   "to ask a question"
+  ]
+ },
+ {
+  "id": 2662,
+  "de": "(der) Leistungsdruck",
+  "en": [
+   "pressure to achieve"
+  ]
+ },
+ {
+  "id": 2663,
+  "de": "(die) Patrone",
+  "en": [
+   "cartridge"
+  ]
+ },
+ {
+  "id": 2664,
+  "de": "(die) Schere",
+  "en": [
+   "scissors"
+  ]
+ },
+ {
+  "id": 2665,
+  "de": "(die) Strafarbeit",
+  "en": [
+   "punishment, lines"
+  ]
+ },
+ {
+  "id": 2666,
+  "de": "einstellen",
+  "en": [
+   "to employ"
+  ]
+ },
+ {
+  "id": 2667,
+  "de": "(die) Fachschule",
+  "en": [
+   "technical college"
+  ]
+ },
+ {
+  "id": 2668,
+  "de": "(die) Hauswirtschaftslehre",
+  "en": [
+   "home economics"
+  ]
+ },
+ {
+  "id": 2669,
+  "de": "(das) Pflichtfach",
+  "en": [
+   "compulsory subject"
+  ]
+ },
+ {
+  "id": 2670,
+  "de": "(die) Sozialkunde",
+  "en": [
+   "social studies, politics"
+  ]
+ },
+ {
+  "id": 2671,
+  "de": "(das) Wahlfach",
+  "en": [
+   "optional subject"
+  ]
+ },
+ {
+  "id": 2672,
+  "de": "(die) Wirtschaftslehre",
+  "en": [
+   "business studies, economics"
+  ]
+ },
+ {
+  "id": 2673,
+  "de": "(die) Besprechung",
+  "en": [
+   "meeting, discussion"
+  ]
+ },
+ {
+  "id": 2674,
+  "de": "(der) Betrieb",
+  "en": [
+   "business, concern, works"
+  ]
+ },
+ {
+  "id": 2675,
+  "de": "kündigen",
+  "en": [
+   "to hand in one's notice",
+   "to sack someone"
+  ]
+ },
+ {
+  "id": 2676,
+  "de": "vereinbaren",
+  "en": [
+   "to agree, to arrange"
+  ]
+ },
+ {
+  "id": 2677,
+  "de": "küssen, küsste, geküsst",
+  "en": [
+   "to kiss"
+  ]
+ },
+ {
+  "id": 2678,
+  "de": "sich beschreiben, beschrieb, beschrieben",
+  "en": [
+   "to describe (oneself)"
+  ]
+ },
+ {
+  "id": 2679,
+  "de": "entwickeln, entwickelte, entwickelt",
+  "en": [
+   "to develop"
+  ]
+ },
+ {
+  "id": 2680,
+  "de": "sich unterhalten, unterhielt, unterhalten",
+  "en": [
+   "to have a chat"
+  ]
+ },
+ {
+  "id": 2681,
+  "de": "sich verletzen, verletzte, verletzt",
+  "en": [
+   "to be injured, to get injured"
+  ]
+ },
+ {
+  "id": 2682,
+  "de": "sich umziehen, zog um, umgezogen",
+  "en": [
+   "to get changed, to change clothes"
+  ]
+ },
+ {
+  "id": 2683,
+  "de": "sich bewegen, bewegte, bewegt",
+  "en": [
+   "to move",
+   "to get some exercise",
+   "to take some exercise"
+  ]
  }
 ]

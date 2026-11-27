@@ -1,8 +1,9 @@
 # vtp7
 
 An offline-first vocabulary trainer built to run as a static site on GitHub
-Pages. It carries the original VTP6 German GCSE list plus French and Latin
-decks. There is no server-side application, no Python and sync is optional.
+Pages. It carries the original VTP6 German GCSE list, a mixed German both-ways
+deck, and French and Latin decks. There is no server-side application, no
+Python and sync is optional.
 The word decks are loaded from this repository; review progress is kept as
 binary `progress.bin` data in the browser's IndexedDB, and can optionally be
 synced with a sync name.
@@ -15,7 +16,8 @@ is intended to be visible in client code; it is not a service-role key.
 ## How it works
 
 - `index.html`, `app.js` and `js/` are plain ES modules. No build step.
-- `data/de_en/words.json`, `data/en_de/words.json`, `data/fr_en/words.json` and
+- `data/de_en/words.json`, `data/en_de/words.json`,
+  `data/de_multi/words.json`, `data/fr_en/words.json` and
   `data/la_en/words.json` are fetched when the page opens. They are the only
   data files the page fetches; the HTML, modules, styles and fonts are static
   assets.
@@ -131,20 +133,28 @@ configuration are not served.
 ## Using the trainer
 
 - Use the direction button at the bottom right to open the menu and pick a
-  practice direction: **DE → EN**, **EN → DE**, **FR → EN** or **LA → EN**.
-  The last direction you picked is remembered the next time you open the site.
-  Each direction has its own word deck, progress log and settings.
+  practice direction: **DE → EN**, **EN → DE**, **DE ⇄ EN**, **FR → EN** or
+  **LA → EN**. The last direction you picked is remembered the next time you
+  open the site. Each direction has its own word deck, progress log and
+  settings.
+- **DE ⇄ EN** mixes both German directions in one deck: exactly half the cards
+  are DE → EN and half are EN → DE. It has its own progress log and learning
+  settings. The line above the feedback says **Answer in English** or
+  **Answer in German** so you know which way the current card runs.
 - The accent buttons above the input follow the language being typed: German
-  umlauts for DE → EN and EN → DE, French accents for FR → EN, and none for
-  Latin.
+  umlauts for DE → EN, EN → DE and DE ⇄ EN, French accents for FR → EN, and
+  none for Latin.
 - Read the foreign-language prompt and type its English definition.
   **Enter** submits. In EN → DE mode, read the English prompt and type the
   German word or phrase; every German translation stored for that prompt is
-  accepted.
+  accepted. In DE ⇄ EN mode, follow the **Answer in ...** line above the
+  feedback; the card may ask for either an English definition or a German word.
 - **Require all definitions** is a per-direction setting, off by default
-  except in **LA → EN**, where it starts on. When it is on, the card shows one
-  box per English definition. Commas, slashes and semicolons separate
-  definitions, while text inside parentheses stays with its definition; this is
+  except in **LA → EN**, where it starts on. It is hidden in **DE ⇄ EN**,
+  because a mixed card can ask for a single German word as well as an English
+  definition. When it is on, the card shows one box per English definition.
+  Commas, slashes and semicolons separate definitions, while text inside
+  parentheses stays with its definition; this is
   the same split VTP6 uses, and it is why most Latin entries have more than one
   box. The boxes can be filled in any order, and a definition cannot be reused
   unless the card lists it twice. **Enter** moves to the next box and only
@@ -309,7 +319,7 @@ answers, accepted answers and box results, as a suggestion row. The sync name
 becomes part of a synthetic email address, and the access token and last-sync
 time are kept in this browser. There is no tracking, advertising or email.
 
-`<mode>` is one of `de_en`, `en_de`, `fr_en` or `la_en`.
+`<mode>` is one of `de_en`, `en_de`, `de_multi`, `fr_en` or `la_en`.
 
 | What | Where | Key |
 | --- | --- | --- |
@@ -319,6 +329,7 @@ time are kept in this browser. There is no tracking, advertising or email.
 | Import archives | IndexedDB `vtp7` → `backups` | `<mode>/progress-import-...` |
 | Settings | localStorage | `vtp7:config:<mode>` |
 | Require all definitions | localStorage | `vtp7:require-all:<mode>` |
+| German deck version marker | localStorage | `vtp7:deck-version:<mode>` |
 | Last direction used | localStorage | `vtp7:mode` |
 | Sync session (removed on sign-out) | localStorage | `vtp7:sync-session` |
 | Last sync time | localStorage | `vtp7:sync-last` |
@@ -369,6 +380,21 @@ never corrupts the answer log.
 [{ "id": 0, "prompt": "house", "answers": ["Haus"], "source_ids": [0] }]
 ```
 
+`data/de_multi/words.json` is the mixed German deck. It has exactly half
+DE → EN and half EN → DE cards, with uniform `prompt` and `answers` fields so
+one trainer can serve both directions:
+
+```json
+[
+ { "id": 0, "direction": "de_en", "answer_language": "English",
+   "prompt": "Haus", "answers": ["house"], "source_mode": "de_en",
+   "source_id": 0, "german_id": 0 },
+ { "id": 1, "direction": "en_de", "answer_language": "German",
+   "prompt": "house", "answers": ["Haus"], "source_mode": "en_de",
+   "source_id": 0, "german_id": 0 }
+]
+```
+
 `data/fr_en/words.json` and `data/la_en/words.json` follow the German → English
 shape, with `fr` or `la` in place of `de`:
 
@@ -380,10 +406,20 @@ The decks are static, canonical data in this repository. The Python converters
 from the desktop version were removed with that application, so edit the JSON
 directly if you add or correct entries. Keep `id` values unique, sequential
 from `0`, and below 32768; each direction keeps its own ordering. Files are
-UTF-8 with CRLF line endings and one-space indentation.
+UTF-8 with CRLF line endings and one-space indentation. The multi deck is built
+from `data/de_en/words.json` and `data/en_de/words.json`; rebuild it when either
+of those decks changes.
 
 `npm test` checks that every deck parses, that ids run from `0` without gaps,
-and that each entry has a prompt and at least one non-empty answer.
+that each entry has a prompt and at least one non-empty answer, and that the
+multi deck is exactly half in each direction.
+
+When the German decks are replaced, bump `GERMAN_DECK_VERSION` in `app.js`.
+The app then archives each browser's old German log (including the mixed deck)
+and starts that mode from an empty one, so an old local log is not merged back.
+To clear old server-side German rows as well, delete them from
+`public.progress_sync` and `public.suggestions` in the Supabase SQL editor
+before users reload. French and Latin data are untouched.
 
 ## Scheduling summary
 
@@ -421,6 +457,7 @@ js/trainer.js              trainer, direction router and UI API
 supabase.sql               sync and suggestion schemas, RLS policies and grants
 data/de_en/words.json      German → English deck
 data/en_de/words.json      English → German deck
+data/de_multi/words.json   German both-ways deck
 data/fr_en/words.json      French → English deck
 data/la_en/words.json      Latin → English deck
 fonts/                     bundled Manrope and Metropolis font files
