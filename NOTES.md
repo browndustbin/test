@@ -101,7 +101,14 @@ tooling and deploy path).
   the live delete was blocked at the time; the grant was applied later and
   the rows were cleared (see the entry above).
 
-## 2026-11-28 - Definition arrays, optional to/articles, list display
+## 2026-11-28 - Suggestion review: genial
+
+- Card 511 `genial` now accepts **brilliant**, **ingenious**, **inspired** and
+  **great** in `de_en` and the DE -> EN mirror (mixed id 1022). "Great" is the
+  colloquial sense; the other two make the core meaning explicit.
+- The one-row review was cleared; a follow-up export reports 0 suggestions.
+
+## 2026-11-28 - Definition arrays, optional to/articles, comma display
 
 - Migrated every deck to the one-definition-per-array-element format. Packed
   comma glosses are split into separate strings (129 `de_en`, 129 `de_multi`,
