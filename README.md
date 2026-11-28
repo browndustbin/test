@@ -262,8 +262,9 @@ row to its deck card, and writes `review/suggestions.md` plus the raw
 `review/suggestions.json`.
 
 When a review is requested, the valid corrections are written to the deck
-first, then `node tools/review-suggestions.mjs --clear` exports again and
-deletes every suggestion row present at that moment. The JSON file is the local
+first, including correct near-synonyms and related definitions suggested by
+the attempt, then `node tools/review-suggestions.mjs --clear` exports again
+and deletes every suggestion row present at that moment. The JSON file is the local
 backup for the review. A service-role or secret key bypasses row-level
 security, so keep it in `.env` only: never commit it, paste it into chat, or put
 it in client code. Delete the key and the `review/` files when finished, and

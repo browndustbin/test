@@ -811,9 +811,11 @@ parity (guards off) intact. Add a focused regression for any new rule.
 - `review/` is gitignored; keep the JSON until the clear succeeds.
 
 Standing review workflow: export → verify each suggestion against the deck →
-apply valid alternatives to all mirrors (`de_en` + direct `de_multi` cards;
-`en_de` + reverse `de_multi` cards) → clear the table → report applied vs
-learner errors. Invalid suggestions are still cleared after review.
+add the valid answer family (correct near-synonyms and related definitions,
+not just the exact typed form) to all mirrors (`de_en` + direct `de_multi`
+cards; `en_de` + reverse `de_multi` cards) → clear the table → report applied
+changes, added definitions and learner errors. Invalid suggestions are still
+cleared after review.
 
 ### `start.bat`
 
@@ -947,9 +949,10 @@ no screenshot harness.
   immediately; audio toggle remains per mode.
 - **Suggestions:** accepted `simple`, `to get along with`, `to marry`,
   `to shop`, `begin`, reverse `leicht`, and `driver's licence` for
-  Führerschein; rejected learner errors. After the service-role delete grant
-  was applied, all 10 pending rows were exported and cleared; a follow-up
-  export reported 0 suggestions.
+  Führerschein; rejected learner errors. Reviews now also add valid related
+  definitions: ICE also accepts `high-speed train`, `intercity express` and
+  `express train`. After the service-role delete grant was applied, pending
+  rows were exported and cleared.
 - **Wrong-return spacing:** the fallback used to serve the earliest cooling
   card when the queue was starved, collapsing the 8-card wrong gap and the
   35–40 learning step. It now fills the wait with unseen cards (even past

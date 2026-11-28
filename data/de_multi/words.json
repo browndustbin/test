@@ -45256,7 +45256,10 @@
   "answer_language": "English",
   "prompt": "ICE (Inter-City-Express)",
   "answers": [
-   "fast long-distance train"
+   "fast long-distance train",
+   "high-speed train",
+   "intercity express",
+   "express train"
   ],
   "source_mode": "de_en",
   "source_id": 1807,

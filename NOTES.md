@@ -100,6 +100,18 @@ tooling and deploy path).
   the live delete was blocked at the time; the grant was applied later and
   the rows were cleared (see the entry above).
 
+## 2026-11-28 - Suggestion reviews add similar definitions
+
+- New standing rule: reviewing a suggestion means checking the whole family of
+  valid answers, not only the exact typed form. Add correct near-synonyms and
+  related definitions even when the typed answer itself is a learner error.
+- Applied to card 1807 `ICE (Inter-City-Express)`: it now also accepts
+  **high-speed train**, **intercity express** and **express train**, in
+  `data/de_en` and the DE -> EN mirror id 3614 in `data/de_multi`. The reported
+  "underground tube" remains a learner error (*U-Bahn*, not ICE).
+- The one-row review that produced this suggestion was cleared; a follow-up
+  export reports 0 suggestions.
+
 ## Suggestion review workflow (standing instruction)
 
 When the user says **review suggestions**, do not ask for confirmation. Apply
@@ -107,7 +119,10 @@ the review directly:
 
 1. Export the table with `node tools/review-suggestions.mjs`.
 2. Read `review/suggestions.md` and verify each proposed answer.
-3. Write every valid correction into the deck JSON. Update all mirrors:
+3. For every row, consider the valid answer family, not only the exact typed
+   form. Add any correct near-synonym or related definition the card should
+   accept, even when the typed answer itself is a learner error. Write every
+   valid addition into the deck JSON. Update all mirrors:
    - `data/de_en/words.json` and the direct DE -> EN cards in
      `data/de_multi/words.json`;
    - `data/en_de/words.json` and the EN -> DE cards in
@@ -115,8 +130,9 @@ the review directly:
 4. Clear the database with `node tools/review-suggestions.mjs --clear`. This
    exports and deletes every suggestion row present at that moment. Keep
    `review/suggestions.json` as the local backup until the run succeeds.
-5. Report which inputs were applied as deck changes and which were judged to be
-   learner errors. Invalid suggestions are still cleared after review.
+5. Report which inputs were applied as deck changes, which similar definitions
+   were added, and which were judged to be learner errors. Invalid suggestions
+   are still cleared after review.
 
 The service role needs `select` and `delete` grants on
 `public.suggestions`; the latest `supabase.sql` includes both. If deletion
