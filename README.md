@@ -176,7 +176,8 @@ configuration are not served.
 - **Hint** appears for lapsed learning cards at the start of their strong
   streak and shows the first and last letter of the primary answer.
 - **Settings** exposes target retention, strong streak, wrong/learning return
-  gaps, the learning limit, new-card spacing, the daily-answer prior, the
+  gaps (the learning-step gap is randomized by up to 5 cards), the learning
+  limit, new-card spacing, the daily-answer prior, the
   require-all choice and, when recordings are available, card audio. The
   defaults are a 3-answer strong streak, a 6-card learning limit and an 8-card
   wrong-answer return gap. Every direction keeps its own values, saved under

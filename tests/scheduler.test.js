@@ -57,6 +57,7 @@ test("default configuration uses the browser defaults", () => {
         g_wrong: 8,
         k_strong: 3,
         l_max: 6,
+        g_step1_jitter: 5,
     };
     assert.deepEqual(
         config.toDict(),
@@ -94,7 +95,7 @@ test("interval arithmetic is unchanged", () => {
     }
 });
 
-test("the engine trace matches the Python scheduler step for step", () => {
+test("the engine trace matches the Python scheduler step for step (jitter off)", () => {
     const trace = fixture.engine_trace;
     const config = SchedulerConfig.fromMapping(trace.config);
     const lengths = Object.fromEntries(
@@ -180,6 +181,26 @@ test("the learning limit pauses new cards", () => {
     }
     assert.ok(sawFull, "the trace reaches the learning limit");
     assert.equal(newWhileFull, 0, "no new card while the limit is reached");
+});
+
+test("learning step returns after a seeded jittered gap", () => {
+    const config = SchedulerConfig.fromMapping({
+        seed: "12345",
+        g_wrong: 2,
+        g_step1: 35,
+        g_step1_jitter: 5,
+        s_new: 5,
+        l_max: 50,
+    });
+    const engine = new SchedulerEngine([0, 1], config);
+    const first = engine.nextId();
+    engine.apply(Event.answer(first, false, 0, 1000, 1100, 0));
+    const other = engine.nextId();
+    engine.apply(Event.answer(other, true, 10, 2000, 2100, 0));
+    assert.equal(engine.nextId(), first);
+    engine.apply(Event.answer(first, true, 20, 2000, 2100, 0));
+    const target = engine.readyAt.get(first) - (engine.V - 1);
+    assert.ok(target >= 35 && target <= 40, `target ${target}`);
 });
 
 test("legacy settings migrate and invalid settings are rejected", () => {

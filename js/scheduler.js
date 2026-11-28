@@ -32,6 +32,7 @@ const DEFAULTS = {
     seed: DEFAULT_SEED,
     g_wrong: 8,
     g_step1: 35,
+    g_step1_jitter: 5,
     k_strong: 3,
     delta: 2,
     od_every: 2,
@@ -129,6 +130,7 @@ export class SchedulerConfig {
         }
         inRange("g_wrong", this.g_wrong, 2, 50);
         inRange("g_step1", this.g_step1, this.g_wrong + 1, 200);
+        inRange("g_step1_jitter", this.g_step1_jitter, 0, 50);
         inRange("k_strong", this.k_strong, 2, 10);
         inRange("delta", this.delta, 2, 4);
         inRange("od_every", this.od_every, 2, 4);
@@ -711,7 +713,14 @@ export class SchedulerEngine {
             );
             state.step = 1;
             state.streak += 1;
-            target = this.config.g_step1;
+            // A small seeded jitter avoids giving every recovered card the
+            // exact same return slot, while keeping replays reproducible.
+            target = uniformInt(
+                this.config.g_step1,
+                this.config.g_step1 + this.config.g_step1_jitter,
+                this.config.seed,
+                [wordId, this.V, state.reps],
+            );
             reason = `learning step → back after ${target - 1} cards`;
         } else {
             state.stability = this._grow(

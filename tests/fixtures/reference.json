@@ -316,6 +316,7 @@
       "delta": 2,
       "fast": 650,
       "g_step1": 35,
+      "g_step1_jitter": 0,
       "g_wrong": 10,
       "growth_easy": 2600,
       "growth_good": 1500,

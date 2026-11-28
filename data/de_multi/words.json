@@ -47780,7 +47780,8 @@
   "answer_language": "English",
   "prompt": "(das) Eintrittsgeld",
   "answers": [
-   "admission fee"
+   "admission fee",
+   "entrance fee"
   ],
   "source_mode": "de_en",
   "source_id": 1908,
