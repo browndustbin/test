@@ -756,7 +756,10 @@ body {
 
 #typo-text.feedback-correct { color: var(--good); }
 #typo-text.feedback-wrong { color: var(--danger); }
-#typo-text .feedback-answer { color: var(--ink); }
+#typo-text .feedback-answer {
+    color: var(--ink);
+    white-space: pre-line;
+}
 #typo-text .feedback-note { color: var(--muted); }
 
 #typo-text .feedback-boxes {

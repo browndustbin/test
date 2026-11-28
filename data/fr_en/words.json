@@ -4,7 +4,8 @@
   "fr": "le/l' (m)",
   "en": [
    "the",
-   "him, it (obj)"
+   "him",
+   "it (obj)"
   ]
  },
  {
@@ -12,7 +13,8 @@
   "fr": "la/l' (f)",
   "en": [
    "the",
-   "her, it (obj)"
+   "her",
+   "it (obj)"
   ]
  },
  {
@@ -27,7 +29,8 @@
   "id": 3,
   "fr": "de/d'",
   "en": [
-   "some, any"
+   "some",
+   "any"
   ]
  },
  {
@@ -35,7 +38,8 @@
   "fr": "du/de l' (m)",
   "en": [
    "some (of the)",
-   "of the, from (the)"
+   "of the",
+   "from (the)"
   ]
  },
  {
@@ -43,15 +47,18 @@
   "fr": "de la/de l' (f)",
   "en": [
    "some (of the)",
-   "of the, from (the)"
+   "of the",
+   "from (the)"
   ]
  },
  {
   "id": 6,
   "fr": "des (pl)",
   "en": [
-   "plural indefinite article, some (of the)",
-   "of the, from (the)"
+   "plural indefinite article",
+   "some (of the)",
+   "of the",
+   "from (the)"
   ]
  },
  {
@@ -73,28 +80,40 @@
   "id": 9,
   "fr": "à",
   "en": [
-   "at, to, in, on"
+   "at",
+   "to",
+   "in",
+   "on"
   ]
  },
  {
   "id": 10,
   "fr": "au/à l' (m)",
   "en": [
-   "at the, to the, in the, on the"
+   "at the",
+   "(to) the",
+   "in the",
+   "on the"
   ]
  },
  {
   "id": 11,
   "fr": "à la/à l' (f)",
   "en": [
-   "at the, to the, in the, on the"
+   "at the",
+   "(to) the",
+   "in the",
+   "on the"
   ]
  },
  {
   "id": 12,
   "fr": "aux (pl)",
   "en": [
-   "at the, to the, in the, on the"
+   "at the",
+   "(to) the",
+   "in the",
+   "on the"
   ]
  },
  {
@@ -181,8 +200,11 @@
   "id": 24,
   "fr": "en (m, f)",
   "en": [
-   "in, by, to",
-   "of it, about it"
+   "in",
+   "by",
+   "to",
+   "of it",
+   "about it"
   ]
  },
  {
@@ -267,14 +289,15 @@
   "fr": "que/qu'",
   "en": [
    "that",
-   "what, that"
+   "what"
   ]
  },
  {
   "id": 37,
   "fr": "pour",
   "en": [
-   "for, in order to"
+   "for",
+   "in order to"
   ]
  },
  {
@@ -288,28 +311,33 @@
   "id": 39,
   "fr": "ce/cet/c' (m)",
   "en": [
-   "this, that, it"
+   "this",
+   "that",
+   "it"
   ]
  },
  {
   "id": 40,
   "fr": "cette (f)",
   "en": [
-   "this, that"
+   "this",
+   "that"
   ]
  },
  {
   "id": 41,
   "fr": "ces",
   "en": [
-   "these, those"
+   "these",
+   "those"
   ]
  },
  {
   "id": 42,
   "fr": "il (m)",
   "en": [
-   "he, it (subj)"
+   "he",
+   "it (subj)"
   ]
  },
  {
@@ -323,7 +351,8 @@
   "id": 44,
   "fr": "qui",
   "en": [
-   "who, that"
+   "who",
+   "that"
   ]
  },
  {
@@ -337,7 +366,10 @@
   "id": 46,
   "fr": "se/s'",
   "en": [
-   "himself, herself, itself, oneself (reflex)"
+   "himself",
+   "herself",
+   "itself",
+   "oneself (reflex)"
   ]
  },
  {
@@ -351,63 +383,73 @@
   "id": 48,
   "fr": "plus (…que/qu')",
   "en": [
-   "adv + -er (...than), more (...than)"
+   "adv + -er (...than)",
+   "more (...than)"
   ]
  },
  {
   "id": 49,
   "fr": "plus (…que/qu'); plus de (+ num)",
   "en": [
-   "adj + -er (…than), more (…than), more (than + num)"
+   "adj + -er (…than)",
+   "more (…than)",
+   "more (than + num)"
   ]
  },
  {
   "id": 50,
   "fr": "pouvoir",
   "en": [
-   "(to) be able to, can"
+   "(to) be able to",
+   "can"
   ]
  },
  {
   "id": 51,
   "fr": "peux",
   "en": [
-   "am able to, can"
+   "am able to",
+   "can"
   ]
  },
  {
   "id": 52,
   "fr": "peut",
   "en": [
-   "is able to, can"
+   "is able to",
+   "can"
   ]
  },
  {
   "id": 53,
   "fr": "pouvons",
   "en": [
-   "are able to, can"
+   "are able to",
+   "can"
   ]
  },
  {
   "id": 54,
   "fr": "pouvez",
   "en": [
-   "are able to, can"
+   "are able to",
+   "can"
   ]
  },
  {
   "id": 55,
   "fr": "peuvent",
   "en": [
-   "are able to, can"
+   "are able to",
+   "can"
   ]
  },
  {
   "id": 56,
   "fr": "par",
   "en": [
-   "by, per"
+   "by",
+   "per"
   ]
  },
  {
@@ -428,43 +470,51 @@
   "id": 59,
   "fr": "tout(e)(s) (m)",
   "en": [
-   "all, the whole"
+   "all",
+   "the whole"
   ]
  },
  {
   "id": 60,
   "fr": "tous (mpl, mixed gender pl)",
   "en": [
-   "all, the whole",
-   "everyone, all of them"
+   "all",
+   "the whole",
+   "everyone",
+   "all of them"
   ]
  },
  {
   "id": 61,
   "fr": "tout",
   "en": [
-   "everything, all"
+   "everything",
+   "all"
   ]
  },
  {
   "id": 62,
   "fr": "faire",
   "en": [
-   "(to) do, make"
+   "(to) do",
+   "make"
   ]
  },
  {
   "id": 63,
   "fr": "fais",
   "en": [
-   "do, make"
+   "do",
+   "make"
   ]
  },
  {
   "id": 64,
   "fr": "fait (m)",
   "en": [
-   "does, makes, goes on/for + noun",
+   "does",
+   "makes",
+   "goes on/for + noun",
    "fact"
   ]
  },
@@ -472,42 +522,51 @@
   "id": 65,
   "fr": "faisons",
   "en": [
-   "do, make"
+   "do",
+   "make"
   ]
  },
  {
   "id": 66,
   "fr": "faites",
   "en": [
-   "do, make"
+   "do",
+   "make"
   ]
  },
  {
   "id": 67,
   "fr": "font",
   "en": [
-   "do, make"
+   "do",
+   "make"
   ]
  },
  {
   "id": 68,
   "fr": "faisais",
   "en": [
-   "used to do, used to make, used to"
+   "used to do",
+   "used to make",
+   "used to"
   ]
  },
  {
   "id": 69,
   "fr": "faisait",
   "en": [
-   "used to do, used to make, used to"
+   "used to do",
+   "used to make",
+   "used to"
   ]
  },
  {
   "id": 70,
   "fr": "son (m, f before a vowel or h)",
   "en": [
-   "his, her, its",
+   "his",
+   "her",
+   "its",
    "sound"
   ]
  },
@@ -515,14 +574,20 @@
   "id": 71,
   "fr": "sa (f)",
   "en": [
-   "his, her, its"
+   "his",
+   "her",
+   "its"
   ]
  },
  {
   "id": 72,
   "fr": "ses (pl)",
   "en": [
-   "his, her, its, everyone's, one's"
+   "his",
+   "her",
+   "its",
+   "everyone's",
+   "one's"
   ]
  },
  {
@@ -550,7 +615,9 @@
   "id": 76,
   "fr": "on",
   "en": [
-   "everyone, you, one"
+   "everyone",
+   "you",
+   "one"
   ]
  },
  {
@@ -571,7 +638,8 @@
   "id": 79,
   "fr": "comme",
   "en": [
-   "like, as"
+   "like",
+   "as"
   ]
  },
  {
@@ -585,7 +653,8 @@
   "id": 81,
   "fr": "si",
   "en": [
-   "if, whether"
+   "if",
+   "whether"
   ]
  },
  {
@@ -607,21 +676,24 @@
   "id": 84,
   "fr": "dire",
   "en": [
-   "(to) say, tell"
+   "(to) say",
+   "tell"
   ]
  },
  {
   "id": 85,
   "fr": "dit",
   "en": [
-   "says, tells"
+   "says",
+   "tells"
   ]
  },
  {
   "id": 86,
   "fr": "elle (f)",
   "en": [
-   "she, it (subj)"
+   "she",
+   "it (subj)"
   ]
  },
  {
@@ -635,42 +707,48 @@
   "id": 88,
   "fr": "devoir",
   "en": [
-   "(to) have to, must"
+   "(to) have to",
+   "must"
   ]
  },
  {
   "id": 89,
   "fr": "dois",
   "en": [
-   "have to, must"
+   "have to",
+   "must"
   ]
  },
  {
   "id": 90,
   "fr": "doit",
   "en": [
-   "has to, must"
+   "has to",
+   "must"
   ]
  },
  {
   "id": 91,
   "fr": "devons",
   "en": [
-   "have to, must"
+   "have to",
+   "must"
   ]
  },
  {
   "id": 92,
   "fr": "devez",
   "en": [
-   "have to, must"
+   "have to",
+   "must"
   ]
  },
  {
   "id": 93,
   "fr": "doivent",
   "en": [
-   "have to, must"
+   "have to",
+   "must"
   ]
  },
  {
@@ -684,7 +762,8 @@
   "id": 95,
   "fr": "avant",
   "en": [
-   "before, before + verb"
+   "before",
+   "before + verb"
   ]
  },
  {
@@ -719,7 +798,9 @@
   "id": 100,
   "fr": "aussi",
   "en": [
-   "also, too, as well"
+   "also",
+   "too",
+   "as well"
   ]
  },
  {
@@ -761,7 +842,8 @@
   "id": 106,
   "fr": "encore",
   "en": [
-   "yet, again"
+   "yet",
+   "again"
   ]
  },
  {
@@ -824,7 +906,8 @@
   "id": 115,
   "fr": "ça",
   "en": [
-   "that, it (informal)"
+   "that",
+   "it (informal)"
   ]
  },
  {
@@ -908,14 +991,17 @@
   "id": 127,
   "fr": "déjà",
   "en": [
-   "already, yet"
+   "already",
+   "yet"
   ]
  },
  {
   "id": 128,
   "fr": "grand (m)",
   "en": [
-   "tall, big, large"
+   "tall",
+   "big",
+   "large"
   ]
  },
  {
@@ -957,21 +1043,26 @@
   "id": 134,
   "fr": "moins (…que/qu'); moins de (+ num)",
   "en": [
-   "less (…than), less, fewer (than + num)"
+   "less (…than)",
+   "less",
+   "fewer (than + num)"
   ]
  },
  {
   "id": 135,
   "fr": "lui (m, f)",
   "en": [
-   "(to) him, (to) her, (to) it (indirect obj)"
+   "(to) him",
+   "(to) her",
+   "(to) it (indirect obj)"
   ]
  },
  {
   "id": 136,
   "fr": "temps (m)",
   "en": [
-   "time, weather"
+   "time",
+   "weather"
   ]
  },
  {
@@ -985,42 +1076,48 @@
   "id": 138,
   "fr": "savoir",
   "en": [
-   "(to) know (how to), can"
+   "(to) know (how to)",
+   "can"
   ]
  },
  {
   "id": 139,
   "fr": "sais",
   "en": [
-   "know (how to), can"
+   "know (how to)",
+   "can"
   ]
  },
  {
   "id": 140,
   "fr": "sait",
   "en": [
-   "knows (how to), can"
+   "knows (how to)",
+   "can"
   ]
  },
  {
   "id": 141,
   "fr": "savons",
   "en": [
-   "know (how to), can"
+   "know (how to)",
+   "can"
   ]
  },
  {
   "id": 142,
   "fr": "savez",
   "en": [
-   "know (how to), can"
+   "know (how to)",
+   "can"
   ]
  },
  {
   "id": 143,
   "fr": "savent",
   "en": [
-   "know (how to), can"
+   "know (how to)",
+   "can"
   ]
  },
  {
@@ -1090,7 +1187,8 @@
   "id": 153,
   "fr": "non",
   "en": [
-   "no, not"
+   "no",
+   "not"
   ]
  },
  {
@@ -1118,7 +1216,10 @@
   "id": 157,
   "fr": "monsieur (m)",
   "en": [
-   "Sir, Mr, (sing), gentleman"
+   "Sir",
+   "Mr",
+   "(sing)",
+   "gentleman"
   ]
  },
  {
@@ -1132,7 +1233,9 @@
   "id": 159,
   "fr": "alors",
   "en": [
-   "so, well, then"
+   "so",
+   "well",
+   "then"
   ]
  },
  {
@@ -1153,7 +1256,8 @@
   "id": 162,
   "fr": "ne… personne",
   "en": [
-   "not anyone, no one",
+   "not anyone",
+   "no one",
    "nobody"
   ]
  },
@@ -1189,14 +1293,16 @@
   "id": 167,
   "fr": "passer; se passer",
   "en": [
-   "(to) spend time, pass"
+   "(to) spend time",
+   "pass"
   ]
  },
  {
   "id": 168,
   "fr": "(un) peu",
   "en": [
-   "a bit, (a) little"
+   "a bit",
+   "(a) little"
   ]
  },
  {
@@ -1224,14 +1330,17 @@
   "id": 172,
   "fr": "heure; heure(s) (f)",
   "en": [
-   "hour, time, o'clock"
+   "hour",
+   "time",
+   "o'clock"
   ]
  },
  {
   "id": 173,
   "fr": "rester",
   "en": [
-   "(to) stay, remain"
+   "(to) stay",
+   "remain"
   ]
  },
  {
@@ -1259,21 +1368,24 @@
   "id": 177,
   "fr": "porter",
   "en": [
-   "(to) wear, carry"
+   "(to) wear",
+   "carry"
   ]
  },
  {
   "id": 178,
   "fr": "parler",
   "en": [
-   "(to) speak, talk"
+   "(to) speak",
+   "talk"
   ]
  },
  {
   "id": 179,
   "fr": "fort (m)",
   "en": [
-   "strong, loud"
+   "strong",
+   "loud"
   ]
  },
  {
@@ -1287,14 +1399,16 @@
   "id": 181,
   "fr": "là",
   "en": [
-   "there, here"
+   "there",
+   "here"
   ]
  },
  {
   "id": 182,
   "fr": "certain (m)",
   "en": [
-   "certain, sure"
+   "certain",
+   "sure"
   ]
  },
  {
@@ -1322,7 +1436,8 @@
   "id": 186,
   "fr": "continuer (à/de + infinitive)",
   "en": [
-   "(to) continue (+ verb), carry on (+ verb)"
+   "(to) continue (+ verb)",
+   "carry on (+ verb)"
   ]
  },
  {
@@ -1357,7 +1472,9 @@
   "id": 191,
   "fr": "partie (f)",
   "en": [
-   "part, game, match"
+   "part",
+   "game",
+   "match"
   ]
  },
  {
@@ -1448,7 +1565,10 @@
   "id": 204,
   "fr": "place (f)",
   "en": [
-   "room, space, square, place"
+   "room",
+   "space",
+   "square",
+   "place"
   ]
  },
  {
@@ -1476,35 +1596,41 @@
   "id": 208,
   "fr": "connaître",
   "en": [
-   "(to) know, be familiar with"
+   "(to) know",
+   "be familiar with"
   ]
  },
  {
   "id": 209,
   "fr": "connais",
   "en": [
-   "know, am familiar with"
+   "know",
+   "am familiar with"
   ]
  },
  {
   "id": 210,
   "fr": "connaît",
   "en": [
-   "knows, is familiar with"
+   "knows",
+   "is familiar with"
   ]
  },
  {
   "id": 211,
   "fr": "connu",
   "en": [
-   "knew, was familiar with"
+   "knew",
+   "was familiar with"
   ]
  },
  {
   "id": 212,
   "fr": "jusque",
   "en": [
-   "to, up to, until"
+   "to",
+   "up to",
+   "until"
   ]
  },
  {
@@ -1546,14 +1672,17 @@
   "id": 218,
   "fr": "petit (m)",
   "en": [
-   "short, small, little"
+   "short",
+   "small",
+   "little"
   ]
  },
  {
   "id": 219,
   "fr": "commencer (à + infinitive)",
   "en": [
-   "(to) start (+ verb), begin (+ verb)"
+   "(to) start (+ verb)",
+   "begin (+ verb)"
   ]
  },
  {
@@ -1581,7 +1710,8 @@
   "id": 223,
   "fr": "donc",
   "en": [
-   "so, therefore"
+   "so",
+   "therefore"
   ]
  },
  {
@@ -1623,7 +1753,8 @@
   "id": 229,
   "fr": "chaque",
   "en": [
-   "each, every"
+   "each",
+   "every"
   ]
  },
  {
@@ -1637,21 +1768,25 @@
   "id": 231,
   "fr": "travail (m)",
   "en": [
-   "work (sing), job, task"
+   "work (sing)",
+   "job",
+   "task"
   ]
  },
  {
   "id": 232,
   "fr": "femme (f)",
   "en": [
-   "woman, wife"
+   "woman",
+   "wife"
   ]
  },
  {
   "id": 233,
   "fr": "attendre",
   "en": [
-   "(to) wait (for), expect"
+   "(to) wait (for)",
+   "expect"
   ]
  },
  {
@@ -1700,14 +1835,16 @@
   "id": 240,
   "fr": "ne… rien",
   "en": [
-   "not anything, nothing"
+   "not anything",
+   "nothing"
   ]
  },
  {
   "id": 241,
   "fr": "cours (m)",
   "en": [
-   "course, lessons",
+   "course",
+   "lessons",
    "run"
   ]
  },
@@ -1715,14 +1852,17 @@
   "id": 242,
   "fr": "affaires (fpl)",
   "en": [
-   "business, matters"
+   "business",
+   "matters"
   ]
  },
  {
   "id": 243,
   "fr": "nom (m)",
   "en": [
-   "full name, surname, name"
+   "full name",
+   "surname",
+   "name"
   ]
  },
  {
@@ -1750,7 +1890,8 @@
   "id": 247,
   "fr": "car",
   "en": [
-   "because, for"
+   "because",
+   "for"
   ]
  },
  {
@@ -1771,7 +1912,8 @@
   "id": 250,
   "fr": "ne… jamais",
   "en": [
-   "never, not ever"
+   "never",
+   "not ever"
   ]
  },
  {
@@ -1785,14 +1927,16 @@
   "id": 252,
   "fr": "revenir",
   "en": [
-   "(to) come back, return"
+   "(to) come back",
+   "return"
   ]
  },
  {
   "id": 253,
   "fr": "moyen (m)",
   "en": [
-   "means, way"
+   "means",
+   "way"
   ]
  },
  {
@@ -1813,7 +1957,8 @@
   "id": 256,
   "fr": "peut-être",
   "en": [
-   "maybe, perhaps"
+   "maybe",
+   "perhaps"
   ]
  },
  {
@@ -1841,7 +1986,8 @@
   "id": 260,
   "fr": "meilleur(e)(s) (m)",
   "en": [
-   "better, best"
+   "better",
+   "best"
   ]
  },
  {
@@ -1855,7 +2001,9 @@
   "id": 262,
   "fr": "trop",
   "en": [
-   "too much, too many, too"
+   "too much",
+   "too many",
+   "too"
   ]
  },
  {
@@ -1904,7 +2052,8 @@
   "id": 269,
   "fr": "répondre (à + noun)",
   "en": [
-   "(to) answer (+ noun), reply to (+ noun)"
+   "(to) answer (+ noun)",
+   "reply to (+ noun)"
   ]
  },
  {
@@ -1932,7 +2081,9 @@
   "id": 273,
   "fr": "chez",
   "en": [
-   "at, to, with (someone's place)"
+   "at",
+   "to",
+   "with (someone's place)"
   ]
  },
  {
@@ -1946,7 +2097,8 @@
   "id": 275,
   "fr": "accepter",
   "en": [
-   "(to) accept, admit"
+   "(to) accept",
+   "admit"
   ]
  },
  {
@@ -1960,7 +2112,8 @@
   "id": 277,
   "fr": "plusieurs",
   "en": [
-   "several, many"
+   "several",
+   "many"
   ]
  },
  {
@@ -2023,7 +2176,9 @@
   "id": 286,
   "fr": "près",
   "en": [
-   "nearby, close by, near"
+   "nearby",
+   "close by",
+   "near"
   ]
  },
  {
@@ -2051,7 +2206,8 @@
   "id": 290,
   "fr": "puis",
   "en": [
-   "then, so"
+   "then",
+   "so"
   ]
  },
  {
@@ -2079,7 +2235,8 @@
   "id": 294,
   "fr": "surtout",
   "en": [
-   "especially, above all"
+   "especially",
+   "above all"
   ]
  },
  {
@@ -2093,7 +2250,9 @@
   "id": 296,
   "fr": "propre (m, f)",
   "en": [
-   "clean, proper, own"
+   "clean",
+   "proper",
+   "own"
   ]
  },
  {
@@ -2114,21 +2273,24 @@
   "id": 299,
   "fr": "région (f)",
   "en": [
-   "region, area"
+   "region",
+   "area"
   ]
  },
  {
   "id": 300,
   "fr": "aimer",
   "en": [
-   "(to) like, love"
+   "(to) like",
+   "love"
   ]
  },
  {
   "id": 301,
   "fr": "sens (m)",
   "en": [
-   "sense, meaning"
+   "sense",
+   "meaning"
   ]
  },
  {
@@ -2142,14 +2304,18 @@
   "id": 303,
   "fr": "également",
   "en": [
-   "also, too, as well, equally"
+   "also",
+   "too",
+   "as well",
+   "equally"
   ]
  },
  {
   "id": 304,
   "fr": "façon (f)",
   "en": [
-   "way, manner"
+   "way",
+   "manner"
   ]
  },
  {
@@ -2198,7 +2364,9 @@
   "id": 311,
   "fr": "gagner",
   "en": [
-   "(to) win, earn, gain"
+   "(to) win",
+   "earn",
+   "gain"
   ]
  },
  {
@@ -2219,7 +2387,8 @@
   "id": 314,
   "fr": "histoire (f)",
   "en": [
-   "history, story"
+   "history",
+   "story"
   ]
  },
  {
@@ -2254,21 +2423,24 @@
   "id": 319,
   "fr": "sûr (m)",
   "en": [
-   "safe, sure"
+   "safe",
+   "sure"
   ]
  },
  {
   "id": 320,
   "fr": "bureau (m)",
   "en": [
-   "desk, office"
+   "desk",
+   "office"
   ]
  },
  {
   "id": 321,
   "fr": "mauvais (m)",
   "en": [
-   "bad, wrong"
+   "bad",
+   "wrong"
   ]
  },
  {
@@ -2307,7 +2479,8 @@
   "id": 326,
   "fr": "réussir (à + infinitive) (à + noun)",
   "en": [
-   "(to) succeed (in + verb), pass (an exam)"
+   "(to) succeed (in + verb)",
+   "pass (an exam)"
   ]
  },
  {
@@ -2343,7 +2516,7 @@
   "fr": "public (m)",
   "en": [
    "public",
-   "public, audience"
+   "audience"
   ]
  },
  {
@@ -2392,7 +2565,11 @@
   "id": 338,
   "fr": "madame (f)",
   "en": [
-   "Mrs, Ms, (sing), madam, lady"
+   "Mrs",
+   "Ms",
+   "(sing)",
+   "madam",
+   "lady"
   ]
  },
  {
@@ -2434,14 +2611,18 @@
   "id": 344,
   "fr": "essayer (de + infinitive)",
   "en": [
-   "(to) try (+ verb), attempt (+verb)"
+   "(to) try (+ verb)",
+   "attempt (+verb)"
   ]
  },
  {
   "id": 345,
   "fr": "juste (m, f)",
   "en": [
-   "right, true, correct, fair"
+   "right",
+   "true",
+   "correct",
+   "fair"
   ]
  },
  {
@@ -2449,7 +2630,9 @@
   "fr": "étranger (m)",
   "en": [
    "foreign",
-   "foreigner, stranger, abroad"
+   "foreigner",
+   "stranger",
+   "abroad"
   ]
  },
  {
@@ -2463,28 +2646,34 @@
   "id": 348,
   "fr": "sortir",
   "en": [
-   "(to) go out, exit, take out, release"
+   "(to) go out",
+   "exit",
+   "take out",
+   "release"
   ]
  },
  {
   "id": 349,
   "fr": "prix (m)",
   "en": [
-   "price, prize"
+   "price",
+   "prize"
   ]
  },
  {
   "id": 350,
   "fr": "longtemps",
   "en": [
-   "a long time, a long while"
+   "a long time",
+   "a long while"
   ]
  },
  {
   "id": 351,
   "fr": "courant (m)",
   "en": [
-   "current, common"
+   "current",
+   "common"
   ]
  },
  {
@@ -2505,7 +2694,8 @@
   "id": 354,
   "fr": "liberté (f)",
   "en": [
-   "liberty, freedom"
+   "liberty",
+   "freedom"
   ]
  },
  {
@@ -2519,14 +2709,17 @@
   "id": 356,
   "fr": "maison (f)",
   "en": [
-   "house, home"
+   "house",
+   "home"
   ]
  },
  {
   "id": 357,
   "fr": "d'abord",
   "en": [
-   "first of all, firstly, to start with"
+   "first of all",
+   "firstly",
+   "(to) start with"
   ]
  },
  {
@@ -2547,7 +2740,8 @@
   "id": 360,
   "fr": "rencontrer",
   "en": [
-   "(to) meet, run into"
+   "(to) meet",
+   "run into"
   ]
  },
  {
@@ -2596,14 +2790,17 @@
   "id": 367,
   "fr": "entrer",
   "en": [
-   "(to) enter, go in, come in"
+   "(to) enter",
+   "go in",
+   "come in"
   ]
  },
  {
   "id": 368,
   "fr": "proposer",
   "en": [
-   "(to) propose, offer"
+   "(to) propose",
+   "offer"
   ]
  },
  {
@@ -2680,7 +2877,8 @@
   "id": 379,
   "fr": "sorte (f)",
   "en": [
-   "sort, kind"
+   "sort",
+   "kind"
   ]
  },
  {
@@ -2701,14 +2899,17 @@
   "id": 382,
   "fr": "livre (m, f)",
   "en": [
-   "book, pound"
+   "book",
+   "pound"
   ]
  },
  {
   "id": 383,
   "fr": "vraiment",
   "en": [
-   "truly, really, very"
+   "truly",
+   "really",
+   "very"
   ]
  },
  {
@@ -2729,7 +2930,8 @@
   "id": 386,
   "fr": "forme (f)",
   "en": [
-   "form, shape"
+   "form",
+   "shape"
   ]
  },
  {
@@ -2799,7 +3001,8 @@
   "id": 396,
   "fr": "chef (m)",
   "en": [
-   "boss, cook"
+   "boss",
+   "cook"
   ]
  },
  {
@@ -2862,7 +3065,8 @@
   "id": 405,
   "fr": "malgré",
   "en": [
-   "despite, in spite of"
+   "despite",
+   "in spite of"
   ]
  },
  {
@@ -2876,7 +3080,8 @@
   "id": 407,
   "fr": "sérieux (m)",
   "en": [
-   "conscientious, responsible"
+   "conscientious",
+   "responsible"
   ]
  },
  {
@@ -2890,7 +3095,8 @@
   "id": 409,
   "fr": "terminer (de + infinitive)",
   "en": [
-   "(to) finish (+ verb), end"
+   "(to) finish (+ verb)",
+   "end"
   ]
  },
  {
@@ -2932,21 +3138,24 @@
   "id": 415,
   "fr": "occasion (f)",
   "en": [
-   "chance, opportunity"
+   "chance",
+   "opportunity"
   ]
  },
  {
   "id": 416,
   "fr": "regarder",
   "en": [
-   "(to) watch, look at"
+   "(to) watch",
+   "look at"
   ]
  },
  {
   "id": 417,
   "fr": "résultat (m)",
   "en": [
-   "result, follow-up"
+   "result",
+   "follow-up"
   ]
  },
  {
@@ -2960,14 +3169,18 @@
   "id": 419,
   "fr": "terre (f)",
   "en": [
-   "earth, world, soil, land"
+   "earth",
+   "world",
+   "soil",
+   "land"
   ]
  },
  {
   "id": 420,
   "fr": "confiance (f)",
   "en": [
-   "confidence, trust"
+   "confidence",
+   "trust"
   ]
  },
  {
@@ -2988,7 +3201,10 @@
   "id": 423,
   "fr": "but (m)",
   "en": [
-   "goal, aim, objective, purpose"
+   "goal",
+   "aim",
+   "objective",
+   "purpose"
   ]
  },
  {
@@ -3002,7 +3218,8 @@
   "id": 425,
   "fr": "grave (m, f)",
   "en": [
-   "serious, grave"
+   "serious",
+   "grave"
   ]
  },
  {
@@ -3023,7 +3240,8 @@
   "id": 428,
   "fr": "nécessaire (m, f)",
   "en": [
-   "necessary, required"
+   "necessary",
+   "required"
   ]
  },
  {
@@ -3037,7 +3255,9 @@
   "id": 430,
   "fr": "réponse (f)",
   "en": [
-   "reply, response, answer"
+   "reply",
+   "response",
+   "answer"
   ]
  },
  {
@@ -3114,7 +3334,8 @@
   "id": 441,
   "fr": "sécurité (f)",
   "en": [
-   "security, safety"
+   "security",
+   "safety"
   ]
  },
  {
@@ -3128,7 +3349,8 @@
   "id": 443,
   "fr": "presque",
   "en": [
-   "almost, nearly"
+   "almost",
+   "nearly"
   ]
  },
  {
@@ -3163,7 +3385,8 @@
   "id": 448,
   "fr": "règle (f)",
   "en": [
-   "rule, ruler"
+   "rule",
+   "ruler"
   ]
  },
  {
@@ -3205,7 +3428,8 @@
   "id": 454,
   "fr": "quitter; se quitter",
   "en": [
-   "(to) leave somewhere, take off"
+   "(to) leave somewhere",
+   "take off"
   ]
  },
  {
@@ -3261,14 +3485,18 @@
   "id": 462,
   "fr": "tour (m, f)",
   "en": [
-   "turn, tour, tower"
+   "turn",
+   "tour",
+   "tower"
   ]
  },
  {
   "id": 463,
   "fr": "voilà",
   "en": [
-   "right, there, here"
+   "right",
+   "there",
+   "here"
   ]
  },
  {
@@ -3296,14 +3524,16 @@
   "id": 467,
   "fr": "interdire (à ...)",
   "en": [
-   "(to) forbid, ban (from someone)"
+   "(to) forbid",
+   "ban (from someone)"
   ]
  },
  {
   "id": 468,
   "fr": "finir (de + infinitive)",
   "en": [
-   "(to) end, finish"
+   "(to) end",
+   "finish"
   ]
  },
  {
@@ -3486,7 +3716,8 @@
   "id": 494,
   "fr": "rapidement",
   "en": [
-   "quickly, rapidly"
+   "quickly",
+   "rapidly"
   ]
  },
  {
@@ -3542,7 +3773,8 @@
   "id": 502,
   "fr": "article (m)",
   "en": [
-   "article, item"
+   "article",
+   "item"
   ]
  },
  {
@@ -3570,7 +3802,8 @@
   "id": 506,
   "fr": "capable (m, f)",
   "en": [
-   "able, capable"
+   "able",
+   "capable"
   ]
  },
  {
@@ -3584,7 +3817,8 @@
   "id": 508,
   "fr": "erreur (f)",
   "en": [
-   "mistake, error"
+   "mistake",
+   "error"
   ]
  },
  {
@@ -3626,7 +3860,8 @@
   "id": 514,
   "fr": "fille (f)",
   "en": [
-   "girl, daughter"
+   "girl",
+   "daughter"
   ]
  },
  {
@@ -3661,7 +3896,8 @@
   "id": 519,
   "fr": "directeur (m)",
   "en": [
-   "head teacher, manager"
+   "head teacher",
+   "manager"
   ]
  },
  {
@@ -3682,7 +3918,8 @@
   "id": 522,
   "fr": "endroit (m)",
   "en": [
-   "place, spot"
+   "place",
+   "spot"
   ]
  },
  {
@@ -3724,7 +3961,8 @@
   "id": 528,
   "fr": "participer à + noun",
   "en": [
-   "(to) take part in + noun, participate in + noun"
+   "(to) take part in + noun",
+   "participate in + noun"
   ]
  },
  {
@@ -3745,7 +3983,8 @@
   "id": 531,
   "fr": "rapide (m, f)",
   "en": [
-   "fast, quick"
+   "fast",
+   "quick"
   ]
  },
  {
@@ -3759,7 +3998,9 @@
   "id": 533,
   "fr": "environ",
   "en": [
-   "about, thereabouts, or so"
+   "about",
+   "thereabouts",
+   "or so"
   ]
  },
  {
@@ -3794,7 +4035,9 @@
   "id": 538,
   "fr": "réserver",
   "en": [
-   "(to) reserve, book, keep"
+   "(to) reserve",
+   "book",
+   "keep"
   ]
  },
  {
@@ -3857,14 +4100,16 @@
   "id": 547,
   "fr": "vite",
   "en": [
-   "quickly, fast"
+   "quickly",
+   "fast"
   ]
  },
  {
   "id": 548,
   "fr": "langue (f)",
   "en": [
-   "language, tongue"
+   "language",
+   "tongue"
   ]
  },
  {
@@ -3920,7 +4165,8 @@
   "id": 556,
   "fr": "employer",
   "en": [
-   "(to) use, employ"
+   "(to) use",
+   "employ"
   ]
  },
  {
@@ -3948,14 +4194,16 @@
   "id": 560,
   "fr": "d'accord",
   "en": [
-   "okay, alright"
+   "okay",
+   "alright"
   ]
  },
  {
   "id": 561,
   "fr": "discuter (de + noun)",
   "en": [
-   "(to) discuss, talk about (+ noun)"
+   "(to) discuss",
+   "talk about (+ noun)"
   ]
  },
  {
@@ -3976,35 +4224,40 @@
   "id": 564,
   "fr": "avis (m)",
   "en": [
-   "opinion, mind"
+   "opinion",
+   "mind"
   ]
  },
  {
   "id": 565,
   "fr": "pire(s) (m, f)",
   "en": [
-   "worse, worst"
+   "worse",
+   "worst"
   ]
  },
  {
   "id": 566,
   "fr": "pire",
   "en": [
-   "worse, less well"
+   "worse",
+   "less well"
   ]
  },
  {
   "id": 567,
   "fr": "remplir",
   "en": [
-   "(to) fill (up), (in)"
+   "(to) fill (up)",
+   "(in)"
   ]
  },
  {
   "id": 568,
   "fr": "frapper",
   "en": [
-   "(to) hit, knock"
+   "(to) hit",
+   "knock"
   ]
  },
  {
@@ -4018,7 +4271,8 @@
   "id": 570,
   "fr": "fermer",
   "en": [
-   "(to) close, shut"
+   "(to) close",
+   "shut"
   ]
  },
  {
@@ -4060,7 +4314,8 @@
   "id": 576,
   "fr": "quelqu'un",
   "en": [
-   "somebody, someone"
+   "somebody",
+   "someone"
   ]
  },
  {
@@ -4116,7 +4371,8 @@
   "id": 584,
   "fr": "neuf (m)",
   "en": [
-   "nine, (brand) new"
+   "nine",
+   "(brand) new"
   ]
  },
  {
@@ -4130,14 +4386,16 @@
   "id": 586,
   "fr": "construire",
   "en": [
-   "(to) build, construct"
+   "(to) build",
+   "construct"
   ]
  },
  {
   "id": 587,
   "fr": "combien?",
   "en": [
-   "how many?, how much?"
+   "how many?",
+   "how much?"
   ]
  },
  {
@@ -4158,7 +4416,8 @@
   "id": 590,
   "fr": "cher (m)",
   "en": [
-   "expensive, dear"
+   "expensive",
+   "dear"
   ]
  },
  {
@@ -4179,7 +4438,8 @@
   "id": 593,
   "fr": "entrée (f)",
   "en": [
-   "entrance, starter"
+   "entrance",
+   "starter"
   ]
  },
  {
@@ -4200,7 +4460,9 @@
   "id": 596,
   "fr": "pièce (f)",
   "en": [
-   "piece, room, play"
+   "piece",
+   "room",
+   "play"
   ]
  },
  {
@@ -4214,7 +4476,9 @@
   "id": 598,
   "fr": "situer; se situer",
   "en": [
-   "(to) place, put, situate"
+   "(to) place",
+   "put",
+   "situate"
   ]
  },
  {
@@ -4228,7 +4492,8 @@
   "id": 600,
   "fr": "augmenter; s'augmenter",
   "en": [
-   "(to) increase, raise"
+   "(to) increase",
+   "raise"
   ]
  },
  {
@@ -4256,28 +4521,33 @@
   "id": 604,
   "fr": "faute (f)",
   "en": [
-   "mistake, error, fault"
+   "mistake",
+   "error",
+   "fault"
   ]
  },
  {
   "id": 605,
   "fr": "lever; se lever",
   "en": [
-   "(to) lift, raise"
+   "(to) lift",
+   "raise"
   ]
  },
  {
   "id": 606,
   "fr": "proche",
   "en": [
-   "nearby, close"
+   "nearby",
+   "close"
   ]
  },
  {
   "id": 607,
   "fr": "imaginer",
   "en": [
-   "(to) invent, imagine"
+   "(to) invent",
+   "imagine"
   ]
  },
  {
@@ -4326,7 +4596,8 @@
   "id": 614,
   "fr": "chemin (m)",
   "en": [
-   "way, path"
+   "way",
+   "path"
   ]
  },
  {
@@ -4403,21 +4674,25 @@
   "id": 625,
   "fr": "tâche (f)",
   "en": [
-   "task, chore"
+   "task",
+   "chore"
   ]
  },
  {
   "id": 626,
   "fr": "euh",
   "en": [
-   "er, um, uh"
+   "er",
+   "um",
+   "uh"
   ]
  },
  {
   "id": 627,
   "fr": "raconter",
   "en": [
-   "(to) tell, narrate"
+   "(to) tell",
+   "narrate"
   ]
  },
  {
@@ -4445,7 +4720,9 @@
   "id": 631,
   "fr": "ouvert (m)",
   "en": [
-   "opened, open, unlocked"
+   "opened",
+   "open",
+   "unlocked"
   ]
  },
  {
@@ -4466,7 +4743,8 @@
   "id": 634,
   "fr": "voyage (m)",
   "en": [
-   "trip, journey"
+   "trip",
+   "journey"
   ]
  },
  {
@@ -4487,7 +4765,8 @@
   "id": 637,
   "fr": "commercial (m)",
   "en": [
-   "commercial, shopping"
+   "commercial",
+   "shopping"
   ]
  },
  {
@@ -4515,7 +4794,8 @@
   "id": 641,
   "fr": "client (m)",
   "en": [
-   "customer, client"
+   "customer",
+   "client"
   ]
  },
  {
@@ -4550,7 +4830,10 @@
   "id": 646,
   "fr": "rentrer",
   "en": [
-   "(to) go in, come in, come back (in), go back (in)"
+   "(to) go in",
+   "come in",
+   "come back (in)",
+   "go back (in)"
   ]
  },
  {
@@ -4634,7 +4917,9 @@
   "id": 658,
   "fr": "carte (f)",
   "en": [
-   "menu, map, card"
+   "menu",
+   "map",
+   "card"
   ]
  },
  {
@@ -4648,7 +4933,8 @@
   "id": 660,
   "fr": "complet (m)",
   "en": [
-   "full, complete"
+   "full",
+   "complete"
   ]
  },
  {
@@ -4683,7 +4969,8 @@
   "id": 665,
   "fr": "construction (f)",
   "en": [
-   "construction, building"
+   "construction",
+   "building"
   ]
  },
  {
@@ -4718,7 +5005,8 @@
   "id": 670,
   "fr": "bord (m)",
   "en": [
-   "edge, side"
+   "edge",
+   "side"
   ]
  },
  {
@@ -4732,21 +5020,26 @@
   "id": 672,
   "fr": "retourner",
   "en": [
-   "(to) return, go back, turn over, turn around"
+   "(to) return",
+   "go back",
+   "turn over",
+   "turn around"
   ]
  },
  {
   "id": 673,
   "fr": "animal (m)",
   "en": [
-   "animal, pet"
+   "animal",
+   "pet"
   ]
  },
  {
   "id": 674,
   "fr": "animaux (mpl)",
   "en": [
-   "animals, pets"
+   "animals",
+   "pets"
   ]
  },
  {
@@ -4767,7 +5060,8 @@
   "id": 677,
   "fr": "salaire (m)",
   "en": [
-   "salary, wage"
+   "salary",
+   "wage"
   ]
  },
  {
@@ -4795,7 +5089,8 @@
   "id": 681,
   "fr": "ferme (f)",
   "en": [
-   "farm, firm"
+   "farm",
+   "firm"
   ]
  },
  {
@@ -4865,7 +5160,8 @@
   "id": 691,
   "fr": "regretter",
   "en": [
-   "(to) be sorry, regret"
+   "(to) be sorry",
+   "regret"
   ]
  },
  {
@@ -4914,7 +5210,8 @@
   "id": 698,
   "fr": "élève (m, f)",
   "en": [
-   "pupil, student"
+   "pupil",
+   "student"
   ]
  },
  {
@@ -4928,7 +5225,8 @@
   "id": 700,
   "fr": "visite (f)",
   "en": [
-   "visit, tour"
+   "visit",
+   "tour"
   ]
  },
  {
@@ -5082,7 +5380,8 @@
   "id": 722,
   "fr": "emporter",
   "en": [
-   "(to) take with, take away"
+   "(to) take with",
+   "take away"
   ]
  },
  {
@@ -5103,7 +5402,8 @@
   "id": 725,
   "fr": "mode (f)",
   "en": [
-   "way, fashion"
+   "way",
+   "fashion"
   ]
  },
  {
@@ -5138,7 +5438,8 @@
   "id": 730,
   "fr": "note (f)",
   "en": [
-   "mark, grade"
+   "mark",
+   "grade"
   ]
  },
  {
@@ -5229,7 +5530,8 @@
   "id": 743,
   "fr": "quartier (m)",
   "en": [
-   "district, quarter"
+   "district",
+   "quarter"
   ]
  },
  {
@@ -5327,7 +5629,8 @@
   "id": 757,
   "fr": "mariage (m)",
   "en": [
-   "marriage, wedding"
+   "marriage",
+   "wedding"
   ]
  },
  {
@@ -5355,7 +5658,8 @@
   "id": 761,
   "fr": "actif (m)",
   "en": [
-   "active, energetic"
+   "active",
+   "energetic"
   ]
  },
  {
@@ -5397,7 +5701,9 @@
   "id": 767,
   "fr": "fabriquer",
   "en": [
-   "(to) manufacture, produce, make"
+   "(to) manufacture",
+   "produce",
+   "make"
   ]
  },
  {
@@ -5425,7 +5731,8 @@
   "id": 771,
   "fr": "enregistrer",
   "en": [
-   "(to) record, save"
+   "(to) record",
+   "save"
   ]
  },
  {
@@ -5488,7 +5795,8 @@
   "id": 780,
   "fr": "rechercher",
   "en": [
-   "(to) look for, collect"
+   "(to) look for",
+   "collect"
   ]
  },
  {
@@ -5537,7 +5845,8 @@
   "id": 787,
   "fr": "bateau (m)",
   "en": [
-   "boat, ship"
+   "boat",
+   "ship"
   ]
  },
  {
@@ -5551,7 +5860,8 @@
   "id": 789,
   "fr": "course (f)",
   "en": [
-   "race, shopping"
+   "race",
+   "shopping"
   ]
  },
  {
@@ -5565,7 +5875,8 @@
   "id": 791,
   "fr": "exercice (m)",
   "en": [
-   "written exercise, physical exercise"
+   "written exercise",
+   "physical exercise"
   ]
  },
  {
@@ -5628,7 +5939,8 @@
   "id": 800,
   "fr": "terrible (m)",
   "en": [
-   "terrible, dreadful"
+   "terrible",
+   "dreadful"
   ]
  },
  {
@@ -5782,7 +6094,8 @@
   "id": 822,
   "fr": "concours (m)",
   "en": [
-   "entrance exam, competition"
+   "entrance exam",
+   "competition"
   ]
  },
  {
@@ -5796,7 +6109,8 @@
   "id": 824,
   "fr": "désirer",
   "en": [
-   "(to) want, desire"
+   "(to) want",
+   "desire"
   ]
  },
  {
@@ -5831,21 +6145,24 @@
   "id": 829,
   "fr": "inquiéter; s'inquiéter (de + noun)",
   "en": [
-   "(to) bother, disturb"
+   "(to) bother",
+   "disturb"
   ]
  },
  {
   "id": 830,
   "fr": "inquiet (m)",
   "en": [
-   "worried, anxious"
+   "worried",
+   "anxious"
   ]
  },
  {
   "id": 831,
   "fr": "inquiète (f)",
   "en": [
-   "worried, anxious"
+   "worried",
+   "anxious"
   ]
  },
  {
@@ -5866,7 +6183,9 @@
   "id": 834,
   "fr": "supporter",
   "en": [
-   "(to) tolerate, bear, put up with"
+   "(to) tolerate",
+   "bear",
+   "put up with"
   ]
  },
  {
@@ -5894,7 +6213,8 @@
   "id": 838,
   "fr": "appareil (m)",
   "en": [
-   "apparatus, device"
+   "apparatus",
+   "device"
   ]
  },
  {
@@ -5930,7 +6250,8 @@
   "id": 843,
   "fr": "entretien (m)",
   "en": [
-   "interview, maintenance"
+   "interview",
+   "maintenance"
   ]
  },
  {
@@ -5986,14 +6307,18 @@
   "id": 851,
   "fr": "personnage (m)",
   "en": [
-   "character, individual, person"
+   "character",
+   "individual",
+   "person"
   ]
  },
  {
   "id": 852,
   "fr": "tableau (m)",
   "en": [
-   "board, picture, painting"
+   "board",
+   "picture",
+   "painting"
   ]
  },
  {
@@ -6014,7 +6339,8 @@
   "id": 855,
   "fr": "inquiétude (f)",
   "en": [
-   "worry, anxiety"
+   "worry",
+   "anxiety"
   ]
  },
  {
@@ -6056,7 +6382,8 @@
   "id": 861,
   "fr": "employé (m)",
   "en": [
-   "employee, worker"
+   "employee",
+   "worker"
   ]
  },
  {
@@ -6070,7 +6397,8 @@
   "id": 863,
   "fr": "fête (f)",
   "en": [
-   "party, festival"
+   "party",
+   "festival"
   ]
  },
  {
@@ -6091,7 +6419,8 @@
   "id": 866,
   "fr": "taille (f)",
   "en": [
-   "size, height"
+   "size",
+   "height"
   ]
  },
  {
@@ -6105,7 +6434,8 @@
   "id": 868,
   "fr": "diminuer",
   "en": [
-   "(to) lower, decrease"
+   "(to) lower",
+   "decrease"
   ]
  },
  {
@@ -6119,7 +6449,8 @@
   "id": 870,
   "fr": "communiquer",
   "en": [
-   "(to) pass on, communicate"
+   "(to) pass on",
+   "communicate"
   ]
  },
  {
@@ -6154,14 +6485,16 @@
   "id": 875,
   "fr": "vol (m)",
   "en": [
-   "flight, theft"
+   "flight",
+   "theft"
   ]
  },
  {
   "id": 876,
   "fr": "marcher",
   "en": [
-   "(to) walk, work"
+   "(to) walk",
+   "work"
   ]
  },
  {
@@ -6182,7 +6515,8 @@
   "id": 879,
   "fr": "seconde (f)",
   "en": [
-   "second, year 11"
+   "second",
+   "year 11"
   ]
  },
  {
@@ -6203,14 +6537,16 @@
   "id": 882,
   "fr": "cour (f)",
   "en": [
-   "courtyard, playground"
+   "courtyard",
+   "playground"
   ]
  },
  {
   "id": 883,
   "fr": "souci (m)",
   "en": [
-   "worry, concern"
+   "worry",
+   "concern"
   ]
  },
  {
@@ -6273,7 +6609,8 @@
   "id": 892,
   "fr": "métier (m)",
   "en": [
-   "job, occupation"
+   "job",
+   "occupation"
   ]
  },
  {
@@ -6308,7 +6645,8 @@
   "id": 897,
   "fr": "garçon (m)",
   "en": [
-   "boy, waiter"
+   "boy",
+   "waiter"
   ]
  },
  {
@@ -6350,7 +6688,8 @@
   "id": 903,
   "fr": "voler (à ...)",
   "en": [
-   "(to) fly, steal (from someone)"
+   "(to) fly",
+   "steal (from someone)"
   ]
  },
  {
@@ -6392,14 +6731,16 @@
   "id": 909,
   "fr": "enseignement (m)",
   "en": [
-   "education, teaching"
+   "education",
+   "teaching"
   ]
  },
  {
   "id": 910,
   "fr": "corriger",
   "en": [
-   "(to) correct, mark"
+   "(to) correct",
+   "mark"
   ]
  },
  {
@@ -6483,7 +6824,8 @@
   "id": 922,
   "fr": "spectacle (m)",
   "en": [
-   "sight, show"
+   "sight",
+   "show"
   ]
  },
  {
@@ -6525,7 +6867,8 @@
   "id": 928,
   "fr": "théâtre (m)",
   "en": [
-   "theatre, drama"
+   "theatre",
+   "drama"
   ]
  },
  {
@@ -6539,7 +6882,9 @@
   "id": 930,
   "fr": "descendre",
   "en": [
-   "(to) go down, ride down, drive down"
+   "(to) go down",
+   "ride down",
+   "drive down"
   ]
  },
  {
@@ -6588,7 +6933,8 @@
   "id": 937,
   "fr": "thème (m)",
   "en": [
-   "theme, topic"
+   "theme",
+   "topic"
   ]
  },
  {
@@ -6623,7 +6969,8 @@
   "id": 942,
   "fr": "calme (m, f)",
   "en": [
-   "calm, quiet"
+   "calm",
+   "quiet"
   ]
  },
  {
@@ -6672,7 +7019,8 @@
   "id": 949,
   "fr": "compétence (f)",
   "en": [
-   "competence, skill"
+   "competence",
+   "skill"
   ]
  },
  {
@@ -6686,7 +7034,9 @@
   "id": 951,
   "fr": "intégrer; s'intégrer",
   "en": [
-   "(to) incorporate, integrate, include"
+   "(to) incorporate",
+   "integrate",
+   "include"
   ]
  },
  {
@@ -6707,7 +7057,8 @@
   "id": 954,
   "fr": "là-bas",
   "en": [
-   "over there, out there"
+   "over there",
+   "out there"
   ]
  },
  {
@@ -6784,21 +7135,24 @@
   "id": 965,
   "fr": "goût (m)",
   "en": [
-   "taste, flavour"
+   "taste",
+   "flavour"
   ]
  },
  {
   "id": 966,
   "fr": "catastrophe (f)",
   "en": [
-   "catastrophe, disaster"
+   "catastrophe",
+   "disaster"
   ]
  },
  {
   "id": 967,
   "fr": "manifestation (f)",
   "en": [
-   "demonstration, event"
+   "demonstration",
+   "event"
   ]
  },
  {
@@ -6826,7 +7180,8 @@
   "id": 971,
   "fr": "content (m)",
   "en": [
-   "glad, pleased"
+   "glad",
+   "pleased"
   ]
  },
  {
@@ -6847,7 +7202,8 @@
   "id": 974,
   "fr": "chaud (m)",
   "en": [
-   "hot, warm"
+   "hot",
+   "warm"
   ]
  },
  {
@@ -6924,7 +7280,8 @@
   "id": 985,
   "fr": "café (m)",
   "en": [
-   "café, coffee"
+   "café",
+   "coffee"
   ]
  },
  {
@@ -6994,7 +7351,8 @@
   "id": 995,
   "fr": "médicament (m)",
   "en": [
-   "medicine, drug"
+   "medicine",
+   "drug"
   ]
  },
  {
@@ -7015,14 +7373,16 @@
   "id": 998,
   "fr": "stade (m)",
   "en": [
-   "stadium, stage"
+   "stadium",
+   "stage"
   ]
  },
  {
   "id": 999,
   "fr": "bonjour (m)",
   "en": [
-   "hello, good morning"
+   "hello",
+   "good morning"
   ]
  },
  {
@@ -7043,7 +7403,8 @@
   "id": 1002,
   "fr": "excuser (de/pour + noun)",
   "en": [
-   "(to) excuse (for + noun), forgive (for + noun)"
+   "(to) excuse (for + noun)",
+   "forgive (for + noun)"
   ]
  },
  {
@@ -7064,7 +7425,8 @@
   "id": 1005,
   "fr": "inquiétant (m)",
   "en": [
-   "worrying, disturbing"
+   "worrying",
+   "disturbing"
   ]
  },
  {
@@ -7106,7 +7468,8 @@
   "id": 1011,
   "fr": "adolescent/ado (m)",
   "en": [
-   "teenager, adolescent"
+   "teenager",
+   "adolescent"
   ]
  },
  {
@@ -7141,7 +7504,8 @@
   "id": 1016,
   "fr": "coucher; se coucher",
   "en": [
-   "(to) lie down, sleep"
+   "(to) lie down",
+   "sleep"
   ]
  },
  {
@@ -7162,7 +7526,8 @@
   "id": 1019,
   "fr": "probable",
   "en": [
-   "probable, likely"
+   "probable",
+   "likely"
   ]
  },
  {
@@ -7232,7 +7597,8 @@
   "id": 1029,
   "fr": "cadeau (m)",
   "en": [
-   "present, gift"
+   "present",
+   "gift"
   ]
  },
  {
@@ -7253,14 +7619,17 @@
   "id": 1032,
   "fr": "adorer",
   "en": [
-   "(to) really like, love, adore"
+   "(to) really like",
+   "love",
+   "adore"
   ]
  },
  {
   "id": 1033,
   "fr": "appartement (m)",
   "en": [
-   "apartment, flat"
+   "apartment",
+   "flat"
   ]
  },
  {
@@ -7274,35 +7643,42 @@
   "id": 1035,
   "fr": "sac (m)",
   "en": [
-   "bag, sack"
+   "bag",
+   "sack"
   ]
  },
  {
   "id": 1036,
   "fr": "dîner (m)",
   "en": [
-   "dinner, (to) have dinner"
+   "dinner",
+   "(to) have dinner"
   ]
  },
  {
   "id": 1037,
   "fr": "malheureux",
   "en": [
-   "unhappy, sad, unfortunate, regrettable"
+   "unhappy",
+   "sad",
+   "unfortunate",
+   "regrettable"
   ]
  },
  {
   "id": 1038,
   "fr": "vêtement (m)",
   "en": [
-   "garment, item or article of clothing"
+   "garment",
+   "item or article of clothing"
   ]
  },
  {
   "id": 1039,
   "fr": "joli (m)",
   "en": [
-   "pretty, attractive"
+   "pretty",
+   "attractive"
   ]
  },
  {
@@ -7393,28 +7769,32 @@
   "id": 1052,
   "fr": "glace (f)",
   "en": [
-   "ice cream, ice"
+   "ice cream",
+   "ice"
   ]
  },
  {
   "id": 1053,
   "fr": "gare (f)",
   "en": [
-   "station, railway station"
+   "station",
+   "railway station"
   ]
  },
  {
   "id": 1054,
   "fr": "informatique (f)",
   "en": [
-   "computer science, computing"
+   "computer science",
+   "computing"
   ]
  },
  {
   "id": 1055,
   "fr": "foot(ball) (m)",
   "en": [
-   "football, soccer"
+   "football",
+   "soccer"
   ]
  },
  {
@@ -7428,7 +7808,8 @@
   "id": 1057,
   "fr": "cuisine (f)",
   "en": [
-   "cooking, kitchen"
+   "cooking",
+   "kitchen"
   ]
  },
  {
@@ -7456,7 +7837,10 @@
   "id": 1061,
   "fr": "sportif (m)",
   "en": [
-   "athletic, competitive, sporty, sporting"
+   "athletic",
+   "competitive",
+   "sporty",
+   "sporting"
   ]
  },
  {
@@ -7470,21 +7854,24 @@
   "id": 1063,
   "fr": "déjeuner (m)",
   "en": [
-   "lunch, (to) have lunch"
+   "lunch",
+   "(to) have lunch"
   ]
  },
  {
   "id": 1064,
   "fr": "disputer; se disputer",
   "en": [
-   "(to) scold, tell off"
+   "(to) scold",
+   "tell off"
   ]
  },
  {
   "id": 1065,
   "fr": "salon (m)",
   "en": [
-   "lounge, living room"
+   "lounge",
+   "living room"
   ]
  },
  {
@@ -7498,7 +7885,8 @@
   "id": 1067,
   "fr": "lycée (m)",
   "en": [
-   "college, sixth form"
+   "college",
+   "sixth form"
   ]
  },
  {
@@ -7512,7 +7900,9 @@
   "id": 1069,
   "fr": "agréable (m, f)",
   "en": [
-   "pleasant, nice, agreeable"
+   "pleasant",
+   "nice",
+   "agreeable"
   ]
  },
  {
@@ -7533,7 +7923,8 @@
   "id": 1072,
   "fr": "détester",
   "en": [
-   "(to) hate, detest"
+   "(to) hate",
+   "detest"
   ]
  },
  {
@@ -7547,7 +7938,8 @@
   "id": 1074,
   "fr": "boulot (m)",
   "en": [
-   "work, job"
+   "work",
+   "job"
   ]
  },
  {
@@ -7582,14 +7974,16 @@
   "id": 1079,
   "fr": "copain (m)",
   "en": [
-   "friend, boyfriend"
+   "friend",
+   "boyfriend"
   ]
  },
  {
   "id": 1080,
   "fr": "copine (f)",
   "en": [
-   "friend, girlfriend"
+   "friend",
+   "girlfriend"
   ]
  },
  {
@@ -7610,7 +8004,9 @@
   "id": 1083,
   "fr": "Mademoiselle (f)",
   "en": [
-   "Miss, Ms, (sing), miss"
+   "Miss",
+   "Ms",
+   "(sing)"
   ]
  },
  {
@@ -7652,7 +8048,8 @@
   "id": 1089,
   "fr": "star (f)",
   "en": [
-   "star, celebrity"
+   "star",
+   "celebrity"
   ]
  },
  {
@@ -7666,7 +8063,8 @@
   "id": 1091,
   "fr": "célibataire (m, f)",
   "en": [
-   "single, unmarried"
+   "single",
+   "unmarried"
   ]
  },
  {
@@ -7680,7 +8078,10 @@
   "id": 1093,
   "fr": "inconvénient (m)",
   "en": [
-   "snag, drawback, disadvantage, inconvenience"
+   "snag",
+   "drawback",
+   "disadvantage",
+   "inconvenience"
   ]
  },
  {
@@ -7715,7 +8116,8 @@
   "id": 1098,
   "fr": "bain (m)",
   "en": [
-   "bath, bathing"
+   "bath",
+   "bathing"
   ]
  },
  {
@@ -7729,7 +8131,8 @@
   "id": 1100,
   "fr": "château (m)",
   "en": [
-   "castle, palace"
+   "castle",
+   "palace"
   ]
  },
  {
@@ -7750,7 +8153,8 @@
   "id": 1103,
   "fr": "boisson (f)",
   "en": [
-   "drink, beverage"
+   "drink",
+   "beverage"
   ]
  },
  {
@@ -7778,7 +8182,9 @@
   "id": 1107,
   "fr": "timide (m, f)",
   "en": [
-   "timid, shy, bashful"
+   "timid",
+   "shy",
+   "bashful"
   ]
  },
  {
@@ -7792,7 +8198,8 @@
   "id": 1109,
   "fr": "génial (m)",
   "en": [
-   "great, brilliant"
+   "great",
+   "brilliant"
   ]
  },
  {
@@ -7813,7 +8220,8 @@
   "id": 1112,
   "fr": "portable (m)",
   "en": [
-   "mobile phone, laptop"
+   "mobile phone",
+   "laptop"
   ]
  },
  {
@@ -7834,14 +8242,20 @@
   "id": 1115,
   "fr": "sympathique/sympa (m, f)",
   "en": [
-   "nice, kind, friendly"
+   "nice",
+   "kind",
+   "friendly"
   ]
  },
  {
   "id": 1116,
   "fr": "toilette (f)",
   "en": [
-   "washing, toilet, lavatory, bathroom, restroom"
+   "washing",
+   "toilet",
+   "lavatory",
+   "bathroom",
+   "restroom"
   ]
  },
  {
@@ -7855,28 +8269,34 @@
   "id": 1118,
   "fr": "affreux (m)",
   "en": [
-   "dreadful, awful, horrible"
+   "dreadful",
+   "awful",
+   "horrible"
   ]
  },
  {
   "id": 1119,
   "fr": "serveur (m)",
   "en": [
-   "waiter, server"
+   "waiter",
+   "server"
   ]
  },
  {
   "id": 1120,
   "fr": "interdit (m)",
   "en": [
-   "prohibited, banned, prohibited, banned"
+   "prohibited",
+   "banned"
   ]
  },
  {
   "id": 1121,
   "fr": "brouillard (m)",
   "en": [
-   "fog, mist, haze"
+   "fog",
+   "mist",
+   "haze"
   ]
  },
  {
@@ -7897,7 +8317,8 @@
   "id": 1124,
   "fr": "vélo (m)",
   "en": [
-   "bike, bicycle"
+   "bike",
+   "bicycle"
   ]
  },
  {
@@ -7932,7 +8353,10 @@
   "id": 1129,
   "fr": "amusant (m)",
   "en": [
-   "funny, fun, enjoyable, amusing"
+   "funny",
+   "fun",
+   "enjoyable",
+   "amusing"
   ]
  },
  {
@@ -7946,21 +8370,24 @@
   "id": 1131,
   "fr": "bavard (m)",
   "en": [
-   "chatty, talkative"
+   "chatty",
+   "talkative"
   ]
  },
  {
   "id": 1132,
   "fr": "beau-père (m)",
   "en": [
-   "step-father, father-in-law"
+   "step-father",
+   "father-in-law"
   ]
  },
  {
   "id": 1133,
   "fr": "belle-mère (f)",
   "en": [
-   "step-mother, mother-in-law"
+   "step-mother",
+   "mother-in-law"
   ]
  },
  {
@@ -8023,7 +8450,8 @@
   "id": 1142,
   "fr": "défilé (m)",
   "en": [
-   "parade, procession"
+   "parade",
+   "procession"
   ]
  },
  {
@@ -8100,7 +8528,8 @@
   "id": 1153,
   "fr": "hétéro (m, f)",
   "en": [
-   "straight, heterosexual"
+   "straight",
+   "heterosexual"
   ]
  },
  {
@@ -8128,7 +8557,9 @@
   "id": 1157,
   "fr": "méchant (m)",
   "en": [
-   "nasty, naughty, mean"
+   "nasty",
+   "naughty",
+   "mean"
   ]
  },
  {
@@ -8184,7 +8615,8 @@
   "id": 1165,
   "fr": "passionnant (m)",
   "en": [
-   "exciting, thrilling"
+   "exciting",
+   "thrilling"
   ]
  },
  {
@@ -8352,7 +8784,8 @@
   "id": 1189,
   "fr": "il y a; il y avait; il y aura",
   "en": [
-   "there is, ago"
+   "there is",
+   "ago"
   ]
  },
  {
@@ -8395,7 +8828,8 @@
   "id": 1195,
   "fr": "ça va/ça va?",
   "en": [
-   "it's fine, it's OK"
+   "it's fine",
+   "it's OK"
   ]
  },
  {
@@ -8444,7 +8878,8 @@
   "id": 1202,
   "fr": "il faut + infinitive",
   "en": [
-   "it is/it's necessary + verb, must + verb"
+   "it is/it's necessary + verb",
+   "must + verb"
   ]
  },
  {
@@ -8479,14 +8914,16 @@
   "id": 1207,
   "fr": "tout le monde",
   "en": [
-   "everyone, everybody"
+   "everyone",
+   "everybody"
   ]
  },
  {
   "id": 1208,
   "fr": "Fête Nationale (f)",
   "en": [
-   "Bastille Day, French national holiday"
+   "Bastille Day",
+   "French national holiday"
   ]
  },
  {
@@ -8725,49 +9162,61 @@
   "id": 1242,
   "fr": "ne… que",
   "en": [
-   "only, nothing but"
+   "only",
+   "nothing but"
   ]
  },
  {
   "id": 1243,
   "fr": "pu",
   "en": [
-   "was/were able to, could"
+   "was/were able to",
+   "could"
   ]
  },
  {
   "id": 1244,
   "fr": "ferais",
   "en": [
-   "would do, would make, would"
+   "would do",
+   "would make",
+   "would"
   ]
  },
  {
   "id": 1245,
   "fr": "ferait",
   "en": [
-   "would do, would make, would"
+   "would do",
+   "would make",
+   "would"
   ]
  },
  {
   "id": 1246,
   "fr": "ferai",
   "en": [
-   "will do, will make, will"
+   "will do",
+   "will make",
+   "will"
   ]
  },
  {
   "id": 1247,
   "fr": "feras",
   "en": [
-   "will do, will make, will"
+   "will do",
+   "will make",
+   "will"
   ]
  },
  {
   "id": 1248,
   "fr": "fera",
   "en": [
-   "will do, will make, will"
+   "will do",
+   "will make",
+   "will"
   ]
  },
  {
@@ -8795,7 +9244,8 @@
   "id": 1252,
   "fr": "elle; (à) elle (f)",
   "en": [
-   "she, it (subj)"
+   "she",
+   "it (subj)"
   ]
  },
  {
@@ -8858,7 +9308,8 @@
   "id": 1261,
   "fr": "cela",
   "en": [
-   "that, it (formal)"
+   "that",
+   "it (formal)"
   ]
  },
  {
@@ -8872,21 +9323,26 @@
   "id": 1263,
   "fr": "ne… aucun(e) (m)",
   "en": [
-   "no, not one, not any"
+   "no",
+   "not one",
+   "not any"
   ]
  },
  {
   "id": 1264,
   "fr": "lui; (à) lui (m, f)",
   "en": [
-   "(to) him, (to) her, (to) it (indirect obj)"
+   "(to) him",
+   "(to) her",
+   "(to) it (indirect obj)"
   ]
  },
  {
   "id": 1265,
   "fr": "su",
   "en": [
-   "knew (how to), could"
+   "knew (how to)",
+   "could"
   ]
  },
  {
@@ -8900,14 +9356,16 @@
   "id": 1267,
   "fr": "rendre; se rendre",
   "en": [
-   "(to) return, give back"
+   "(to) return",
+   "give back"
   ]
  },
  {
   "id": 1268,
   "fr": "depuis",
   "en": [
-   "for, since"
+   "for",
+   "since"
   ]
  },
  {
@@ -8921,28 +9379,32 @@
   "id": 1270,
   "fr": "cas (m)",
   "en": [
-   "case, scenario"
+   "case",
+   "scenario"
   ]
  },
  {
   "id": 1271,
   "fr": "permettre (à … de + infinitive)",
   "en": [
-   "(to) allow (someone + verb), allowing (someone + verb)"
+   "(to) allow (someone + verb)",
+   "allowing (someone + verb)"
   ]
  },
  {
   "id": 1272,
   "fr": "permis (à … de + infinitive)",
   "en": [
-   "allowed, permitted (someone + verb)"
+   "allowed",
+   "permitted (someone + verb)"
   ]
  },
  {
   "id": 1273,
   "fr": "occuper; s'occuper de + noun",
   "en": [
-   "(to) fill, keep busy"
+   "(to) fill",
+   "keep busy"
   ]
  },
  {
@@ -8984,21 +9446,24 @@
   "id": 1279,
   "fr": "dès",
   "en": [
-   "from, as soon as"
+   "from",
+   "as soon as"
   ]
  },
  {
   "id": 1280,
   "fr": "rapport (m)",
   "en": [
-   "relationship, report"
+   "relationship",
+   "report"
   ]
  },
  {
   "id": 1281,
   "fr": "laisser",
   "en": [
-   "(to) leave, (to) let"
+   "(to) leave",
+   "(to) let"
   ]
  },
  {
@@ -9040,14 +9505,15 @@
   "id": 1287,
   "fr": "rappeler; se rappeler",
   "en": [
-   "to call back"
+   "(to) call back"
   ]
  },
  {
   "id": 1288,
   "fr": "présenter",
   "en": [
-   "(to) present, show"
+   "(to) present",
+   "show"
   ]
  },
  {
@@ -9061,7 +9527,8 @@
   "id": 1290,
   "fr": "poser",
   "en": [
-   "(to) put, ask"
+   "(to) put",
+   "ask"
   ]
  },
  {
@@ -9075,7 +9542,8 @@
   "id": 1292,
   "fr": "offrir à …",
   "en": [
-   "(to) give someone, offer someone"
+   "(to) give someone",
+   "offer someone"
   ]
  },
  {
@@ -9089,7 +9557,8 @@
   "id": 1294,
   "fr": "compte (m)",
   "en": [
-   "account, count"
+   "account",
+   "count"
   ]
  },
  {
@@ -9159,7 +9628,8 @@
   "id": 1304,
   "fr": "manière (f)",
   "en": [
-   "manner, way"
+   "manner",
+   "way"
   ]
  },
  {
@@ -9201,7 +9671,9 @@
   "id": 1310,
   "fr": "concerner",
   "en": [
-   "(to) affect, concern, relate to"
+   "(to) affect",
+   "concern",
+   "relate to"
   ]
  },
  {
@@ -9215,14 +9687,16 @@
   "id": 1312,
   "fr": "obtenir",
   "en": [
-   "(to) get, obtain"
+   "(to) get",
+   "obtain"
   ]
  },
  {
   "id": 1313,
   "fr": "sujet (m)",
   "en": [
-   "subject, topic"
+   "subject",
+   "topic"
   ]
  },
  {
@@ -9236,7 +9710,8 @@
   "id": 1315,
   "fr": "recherche (f)",
   "en": [
-   "research, search"
+   "research",
+   "search"
   ]
  },
  {
@@ -9250,7 +9725,8 @@
   "id": 1317,
   "fr": "ailleurs",
   "en": [
-   "elsewhere, somewhere else"
+   "elsewhere",
+   "somewhere else"
   ]
  },
  {
@@ -9271,14 +9747,17 @@
   "id": 1320,
   "fr": "nombreux (m)",
   "en": [
-   "many, numerous, plentiful"
+   "many",
+   "numerous",
+   "plentiful"
   ]
  },
  {
   "id": 1321,
   "fr": "produire",
   "en": [
-   "(to) produce, make"
+   "(to) produce",
+   "make"
   ]
  },
  {
@@ -9306,14 +9785,17 @@
   "id": 1325,
   "fr": "défendre",
   "en": [
-   "(to) defend, stand up for, forbid"
+   "(to) defend",
+   "stand up for",
+   "forbid"
   ]
  },
  {
   "id": 1326,
   "fr": "cheffe (f)",
   "en": [
-   "boss, cook"
+   "boss",
+   "cook"
   ]
  },
  {
@@ -9334,7 +9816,8 @@
   "id": 1329,
   "fr": "ancien (m)",
   "en": [
-   "former, ancient"
+   "former",
+   "ancient"
   ]
  },
  {
@@ -9348,7 +9831,8 @@
   "id": 1331,
   "fr": "objet (m)",
   "en": [
-   "object, subject line"
+   "object",
+   "subject line"
   ]
  },
  {
@@ -9369,7 +9853,8 @@
   "id": 1334,
   "fr": "réaliser",
   "en": [
-   "(to) realise, achieve"
+   "(to) realise",
+   "achieve"
   ]
  },
  {
@@ -9383,7 +9868,8 @@
   "id": 1336,
   "fr": "plupart (de) (f)",
   "en": [
-   "most, the majority (of)"
+   "most",
+   "the majority (of)"
   ]
  },
  {
@@ -9397,7 +9883,8 @@
   "id": 1338,
   "fr": "type (m)",
   "en": [
-   "type, guy"
+   "type",
+   "guy"
   ]
  },
  {
@@ -9418,7 +9905,8 @@
   "id": 1341,
   "fr": "entier (m)",
   "en": [
-   "whole, full"
+   "whole",
+   "full"
   ]
  },
  {
@@ -9432,14 +9920,18 @@
   "id": 1343,
   "fr": "pourtant",
   "en": [
-   "yet, nonetheless, nevertheless"
+   "yet",
+   "nonetheless",
+   "nevertheless"
   ]
  },
  {
   "id": 1344,
   "fr": "époque (f)",
   "en": [
-   "era, period, time"
+   "era",
+   "period",
+   "time"
   ]
  },
  {
@@ -9460,7 +9952,8 @@
   "id": 1347,
   "fr": "demande (f)",
   "en": [
-   "request, demand"
+   "request",
+   "demand"
   ]
  },
  {
@@ -9481,14 +9974,17 @@
   "id": 1350,
   "fr": "obliger",
   "en": [
-   "(to) require, force, oblige"
+   "(to) require",
+   "force",
+   "oblige"
   ]
  },
  {
   "id": 1351,
   "fr": "déclarer",
   "en": [
-   "(to) announce, report"
+   "(to) announce",
+   "report"
   ]
  },
  {
@@ -9509,7 +10005,8 @@
   "id": 1354,
   "fr": "lancer",
   "en": [
-   "(to) throw, launch"
+   "(to) throw",
+   "launch"
   ]
  },
  {
@@ -9523,14 +10020,17 @@
   "id": 1356,
   "fr": "objectif (m)",
   "en": [
-   "objective, aim, goal"
+   "objective",
+   "aim",
+   "goal"
   ]
  },
  {
   "id": 1357,
   "fr": "annoncer",
   "en": [
-   "(to) announce, make public"
+   "(to) announce",
+   "make public"
   ]
  },
  {
@@ -9551,7 +10051,8 @@
   "id": 1360,
   "fr": "puisque",
   "en": [
-   "as, because"
+   "as",
+   "because"
   ]
  },
  {
@@ -9565,14 +10066,17 @@
   "id": 1362,
   "fr": "garder",
   "en": [
-   "(to) keep, take care of, look after"
+   "(to) keep",
+   "take care of",
+   "look after"
   ]
  },
  {
   "id": 1363,
   "fr": "placer; se placer",
   "en": [
-   "(to) put, place"
+   "(to) put",
+   "place"
   ]
  },
  {
@@ -9586,21 +10090,25 @@
   "id": 1365,
   "fr": "esprit (m)",
   "en": [
-   "mind, spirit"
+   "mind",
+   "spirit"
   ]
  },
  {
   "id": 1366,
   "fr": "diriger; se diriger",
   "en": [
-   "(to) direct, guide"
+   "(to) direct",
+   "guide"
   ]
  },
  {
   "id": 1367,
   "fr": "noter",
   "en": [
-   "(to) mark, write down, notice"
+   "(to) mark",
+   "write down",
+   "notice"
   ]
  },
  {
@@ -9614,14 +10122,17 @@
   "id": 1369,
   "fr": "mondial (m)",
   "en": [
-   "worldwide, global"
+   "worldwide",
+   "global"
   ]
  },
  {
   "id": 1370,
   "fr": "genre (m)",
   "en": [
-   "type, kind, sort"
+   "type",
+   "kind",
+   "sort"
   ]
  },
  {
@@ -9635,7 +10146,8 @@
   "id": 1372,
   "fr": "c'est-à-dire",
   "en": [
-   "in other words, that is to say"
+   "in other words",
+   "that is to say"
   ]
  },
  {
@@ -9649,7 +10161,9 @@
   "id": 1374,
   "fr": "conseil (m)",
   "en": [
-   "advice, counsel, council"
+   "advice",
+   "counsel",
+   "council"
   ]
  },
  {
@@ -9670,21 +10184,25 @@
   "id": 1377,
   "fr": "direction (f)",
   "en": [
-   "direction, management"
+   "direction",
+   "management"
   ]
  },
  {
   "id": 1378,
   "fr": "manquer",
   "en": [
-   "(to) fail to catch, be missing, miss"
+   "(to) fail to catch",
+   "be missing",
+   "miss"
   ]
  },
  {
   "id": 1379,
   "fr": "indiquer",
   "en": [
-   "(to) indicate, show"
+   "(to) indicate",
+   "show"
   ]
  },
  {
@@ -9712,7 +10230,9 @@
   "id": 1383,
   "fr": "voie (f)",
   "en": [
-   "street, route, way"
+   "street",
+   "route",
+   "way"
   ]
  },
  {
@@ -9740,7 +10260,8 @@
   "id": 1387,
   "fr": "contraire (f)",
   "en": [
-   "opposite, contrary"
+   "opposite",
+   "contrary"
   ]
  },
  {
@@ -9754,7 +10275,8 @@
   "id": 1389,
   "fr": "profiter de + noun",
   "en": [
-   "(to) make the most of + noun, enjoy + noun"
+   "(to) make the most of + noun",
+   "enjoy + noun"
   ]
  },
  {
@@ -9775,7 +10297,8 @@
   "id": 1392,
   "fr": "précis (m)",
   "en": [
-   "precise, accurate"
+   "precise",
+   "accurate"
   ]
  },
  {
@@ -9789,7 +10312,8 @@
   "id": 1394,
   "fr": "arme (m)",
   "en": [
-   "weapon, arms"
+   "weapon",
+   "arms"
   ]
  },
  {
@@ -9803,14 +10327,17 @@
   "id": 1396,
   "fr": "image (f)",
   "en": [
-   "picture, image"
+   "picture",
+   "image"
   ]
  },
  {
   "id": 1397,
   "fr": "contrôle (m)",
   "en": [
-   "test, check, inspection"
+   "test",
+   "check",
+   "inspection"
   ]
  },
  {
@@ -9824,7 +10351,8 @@
   "id": 1399,
   "fr": "tourner",
   "en": [
-   "(to) turn, go round"
+   "(to) turn",
+   "go round"
   ]
  },
  {
@@ -9838,7 +10366,8 @@
   "id": 1401,
   "fr": "admettre",
   "en": [
-   "(to) admit, confess"
+   "(to) admit",
+   "confess"
   ]
  },
  {
@@ -9880,7 +10409,8 @@
   "id": 1407,
   "fr": "origine (f)",
   "en": [
-   "origin, source"
+   "origin",
+   "source"
   ]
  },
  {
@@ -9894,7 +10424,8 @@
   "id": 1409,
   "fr": "actuellement",
   "en": [
-   "at present, at the moment"
+   "at present",
+   "at the moment"
   ]
  },
  {
@@ -9908,14 +10439,16 @@
   "id": 1411,
   "fr": "abandonner",
   "en": [
-   "(to) give up, abandon"
+   "(to) give up",
+   "abandon"
   ]
  },
  {
   "id": 1412,
   "fr": "battre; se battre",
   "en": [
-   "(to) beat, hit"
+   "(to) beat",
+   "hit"
   ]
  },
  {
@@ -9929,21 +10462,24 @@
   "id": 1414,
   "fr": "le pire",
   "en": [
-   "the worst, the least well"
+   "the worst",
+   "the least well"
   ]
  },
  {
   "id": 1415,
   "fr": "chiffre (m)",
   "en": [
-   "figure, number"
+   "figure",
+   "number"
   ]
  },
  {
   "id": 1416,
   "fr": "divers (m)",
   "en": [
-   "varied, diverse"
+   "varied",
+   "diverse"
   ]
  },
  {
@@ -9957,21 +10493,25 @@
   "id": 1418,
   "fr": "lutte (f)",
   "en": [
-   "struggle, fight, conflict"
+   "struggle",
+   "fight",
+   "conflict"
   ]
  },
  {
   "id": 1419,
   "fr": "air (m)",
   "en": [
-   "air, appearance"
+   "air",
+   "appearance"
   ]
  },
  {
   "id": 1420,
   "fr": "instant (m)",
   "en": [
-   "instant, moment"
+   "instant",
+   "moment"
   ]
  },
  {
@@ -9999,14 +10539,16 @@
   "id": 1424,
   "fr": "dépendre de",
   "en": [
-   "(to) depend on + noun, depending on + noun"
+   "(to) depend on + noun",
+   "depending on + noun"
   ]
  },
  {
   "id": 1425,
   "fr": "scène (f)",
   "en": [
-   "stage, scene"
+   "stage",
+   "scene"
   ]
  },
  {
@@ -10041,14 +10583,16 @@
   "id": 1430,
   "fr": "connaissance (f)",
   "en": [
-   "knowledge, acquaintance"
+   "knowledge",
+   "acquaintance"
   ]
  },
  {
   "id": 1431,
   "fr": "souligner",
   "en": [
-   "(to) underline, stress"
+   "(to) underline",
+   "stress"
   ]
  },
  {
@@ -10111,7 +10655,8 @@
   "id": 1440,
   "fr": "champ (m)",
   "en": [
-   "field, realm"
+   "field",
+   "realm"
   ]
  },
  {
@@ -10153,28 +10698,32 @@
   "id": 1446,
   "fr": "enquête (f)",
   "en": [
-   "survey, investigation"
+   "survey",
+   "investigation"
   ]
  },
  {
   "id": 1447,
   "fr": "terrain (m)",
   "en": [
-   "ground, terrain"
+   "ground",
+   "terrain"
   ]
  },
  {
   "id": 1448,
   "fr": "remarquer",
   "en": [
-   "(to) remark, notice"
+   "(to) remark",
+   "notice"
   ]
  },
  {
   "id": 1449,
   "fr": "lien (m)",
   "en": [
-   "link, bond"
+   "link",
+   "bond"
   ]
  },
  {
@@ -10188,14 +10737,16 @@
   "id": 1451,
   "fr": "critique (f)",
   "en": [
-   "criticism, critic"
+   "criticism",
+   "critic"
   ]
  },
  {
   "id": 1452,
   "fr": "définir",
   "en": [
-   "(to) define, defining"
+   "(to) define",
+   "defining"
   ]
  },
  {
@@ -10209,14 +10760,16 @@
   "id": 1454,
   "fr": "nécessité (f)",
   "en": [
-   "necessity, need"
+   "necessity",
+   "need"
   ]
  },
  {
   "id": 1455,
   "fr": "commerce (m)",
   "en": [
-   "trade, commerce"
+   "trade",
+   "commerce"
   ]
  },
  {
@@ -10265,21 +10818,24 @@
   "id": 1462,
   "fr": "complète (f)",
   "en": [
-   "full, complete"
+   "full",
+   "complete"
   ]
  },
  {
   "id": 1463,
   "fr": "manifester",
   "en": [
-   "(to) protest, demonstrate"
+   "(to) protest",
+   "demonstrate"
   ]
  },
  {
   "id": 1464,
   "fr": "conseiller (à … de + infinitive)",
   "en": [
-   "(to) advise, recommend (to someone + verb)"
+   "(to) advise",
+   "recommend (to someone + verb)"
   ]
  },
  {
@@ -10370,7 +10926,8 @@
   "id": 1477,
   "fr": "autrement",
   "en": [
-   "differently, another way"
+   "differently",
+   "another way"
   ]
  },
  {
@@ -10391,14 +10948,16 @@
   "id": 1480,
   "fr": "lutter",
   "en": [
-   "(to) fight, struggle"
+   "(to) fight",
+   "struggle"
   ]
  },
  {
   "id": 1481,
   "fr": "contenir",
   "en": [
-   "(to) contain, include"
+   "(to) contain",
+   "include"
   ]
  },
  {
@@ -10419,7 +10978,8 @@
   "id": 1484,
   "fr": "renvoyer",
   "en": [
-   "(to) send back, resend"
+   "(to) send back",
+   "resend"
   ]
  },
  {
@@ -10440,14 +11000,16 @@
   "id": 1487,
   "fr": "réfléchir (à + noun)",
   "en": [
-   "(to) reflect (on), think (about)"
+   "(to) reflect (on)",
+   "think (about)"
   ]
  },
  {
   "id": 1488,
   "fr": "apprécier",
   "en": [
-   "(to) appreciate, like"
+   "(to) appreciate",
+   "like"
   ]
  },
  {
@@ -10468,7 +11030,9 @@
   "id": 1491,
   "fr": "contrôler",
   "en": [
-   "(to) check, inspect, control"
+   "(to) check",
+   "inspect",
+   "control"
   ]
  },
  {
@@ -10510,7 +11074,8 @@
   "id": 1497,
   "fr": "établissement (m)",
   "en": [
-   "establishment, organisation"
+   "establishment",
+   "organisation"
   ]
  },
  {
@@ -10573,14 +11138,16 @@
   "id": 1506,
   "fr": "exact (m)",
   "en": [
-   "exact, correct"
+   "exact",
+   "correct"
   ]
  },
  {
   "id": 1507,
   "fr": "étape (f)",
   "en": [
-   "stage, step"
+   "stage",
+   "step"
   ]
  },
  {
@@ -10594,7 +11161,8 @@
   "id": 1509,
   "fr": "distribuer",
   "en": [
-   "(to) hand out, give out"
+   "(to) hand out",
+   "give out"
   ]
  },
  {
@@ -10608,7 +11176,8 @@
   "id": 1511,
   "fr": "règlement (m)",
   "en": [
-   "rule, regulation"
+   "rule",
+   "regulation"
   ]
  },
  {
@@ -10643,7 +11212,8 @@
   "id": 1516,
   "fr": "vivant (m)",
   "en": [
-   "alive, living"
+   "alive",
+   "living"
   ]
  },
  {
@@ -10657,14 +11227,16 @@
   "id": 1518,
   "fr": "prévenir",
   "en": [
-   "(to) let know, warn"
+   "(to) let know",
+   "warn"
   ]
  },
  {
   "id": 1519,
   "fr": "sauver; se sauver",
   "en": [
-   "(to) rescue, save"
+   "(to) rescue",
+   "save"
   ]
  },
  {
@@ -10699,7 +11271,8 @@
   "id": 1524,
   "fr": "efficace (m, f)",
   "en": [
-   "efficient, effective"
+   "efficient",
+   "effective"
   ]
  },
  {
@@ -10727,14 +11300,17 @@
   "id": 1528,
   "fr": "échelle (f)",
   "en": [
-   "ladder, scale"
+   "ladder",
+   "scale"
   ]
  },
  {
   "id": 1529,
   "fr": "pratiquer",
   "en": [
-   "(to) do, play, practise (a language)"
+   "(to) do",
+   "play",
+   "practise (a language)"
   ]
  },
  {
@@ -10755,7 +11331,9 @@
   "id": 1532,
   "fr": "bénéficier de + noun",
   "en": [
-   "(to) get, receive, benefit from + noun"
+   "(to) get",
+   "receive",
+   "benefit from + noun"
   ]
  },
  {
@@ -10832,7 +11410,8 @@
   "id": 1543,
   "fr": "entièrement",
   "en": [
-   "entirely, completely"
+   "entirely",
+   "completely"
   ]
  },
  {
@@ -10860,7 +11439,8 @@
   "id": 1547,
   "fr": "marque (f)",
   "en": [
-   "brand, mark"
+   "brand",
+   "mark"
   ]
  },
  {
@@ -10881,7 +11461,9 @@
   "id": 1550,
   "fr": "gérer",
   "en": [
-   "(to) manage, handle, deal with"
+   "(to) manage",
+   "handle",
+   "deal with"
   ]
  },
  {
@@ -10986,7 +11568,8 @@
   "id": 1565,
   "fr": "durée (f)",
   "en": [
-   "length, duration"
+   "length",
+   "duration"
   ]
  },
  {
@@ -11021,7 +11604,9 @@
   "id": 1570,
   "fr": "essai (m)",
   "en": [
-   "attempt, try, test"
+   "attempt",
+   "try",
+   "test"
   ]
  },
  {
@@ -11042,14 +11627,16 @@
   "id": 1573,
   "fr": "interrompre",
   "en": [
-   "(to) interrupt, halt"
+   "(to) interrupt",
+   "halt"
   ]
  },
  {
   "id": 1574,
   "fr": "unir",
   "en": [
-   "(to) unite, join"
+   "(to) unite",
+   "join"
   ]
  },
  {
@@ -11063,7 +11650,8 @@
   "id": 1576,
   "fr": "sol (m)",
   "en": [
-   "floor, ground"
+   "floor",
+   "ground"
   ]
  },
  {
@@ -11140,7 +11728,8 @@
   "id": 1587,
   "fr": "tromper; se tromper",
   "en": [
-   "(to) cheat, deceive"
+   "(to) cheat",
+   "deceive"
   ]
  },
  {
@@ -11154,7 +11743,8 @@
   "id": 1589,
   "fr": "adapter; s'adapter",
   "en": [
-   "(to) adapt, adjust"
+   "(to) adapt",
+   "adjust"
   ]
  },
  {
@@ -11168,7 +11758,8 @@
   "id": 1591,
   "fr": "conscient (m)",
   "en": [
-   "conscious, aware"
+   "conscious",
+   "aware"
   ]
  },
  {
@@ -11182,7 +11773,8 @@
   "id": 1593,
   "fr": "siège (m)",
   "en": [
-   "seat, bench"
+   "seat",
+   "bench"
   ]
  },
  {
@@ -11203,21 +11795,25 @@
   "id": 1596,
   "fr": "hésiter",
   "en": [
-   "(to) be unsure, hesitate"
+   "(to) be unsure",
+   "hesitate"
   ]
  },
  {
   "id": 1597,
   "fr": "avouer",
   "en": [
-   "(to) admit to, confess to"
+   "(to) admit to",
+   "confess to"
   ]
  },
  {
   "id": 1598,
   "fr": "étonnant (m)",
   "en": [
-   "surprising, amazing, incredible"
+   "surprising",
+   "amazing",
+   "incredible"
   ]
  },
  {
@@ -11231,7 +11827,8 @@
   "id": 1600,
   "fr": "instruction (f)",
   "en": [
-   "instruction, direction"
+   "instruction",
+   "direction"
   ]
  },
  {
@@ -11273,14 +11870,16 @@
   "id": 1606,
   "fr": "rythme (m)",
   "en": [
-   "rhythm, rate"
+   "rhythm",
+   "rate"
   ]
  },
  {
   "id": 1607,
   "fr": "consommateur (m)",
   "en": [
-   "consumer, customer"
+   "consumer",
+   "customer"
   ]
  },
  {
@@ -11301,14 +11900,16 @@
   "id": 1610,
   "fr": "annuel (m)",
   "en": [
-   "annual, yearly"
+   "annual",
+   "yearly"
   ]
  },
  {
   "id": 1611,
   "fr": "commentaire (m)",
   "en": [
-   "comment, remark"
+   "comment",
+   "remark"
   ]
  },
  {
@@ -11329,7 +11930,9 @@
   "id": 1614,
   "fr": "porte-parole (m, f)",
   "en": [
-   "spokesperson, spokeswoman, spokesman"
+   "spokesperson",
+   "spokeswoman",
+   "spokesman"
   ]
  },
  {
@@ -11392,21 +11995,24 @@
   "id": 1623,
   "fr": "étroit (m)",
   "en": [
-   "narrow, tight"
+   "narrow",
+   "tight"
   ]
  },
  {
   "id": 1624,
   "fr": "plainte (f)",
   "en": [
-   "moan, complaint"
+   "moan",
+   "complaint"
   ]
  },
  {
   "id": 1625,
   "fr": "émotion (f)",
   "en": [
-   "emotion, feeling"
+   "emotion",
+   "feeling"
   ]
  },
  {
@@ -11434,7 +12040,8 @@
   "id": 1629,
   "fr": "attentat (m)",
   "en": [
-   "attack, assassination attempt"
+   "attack",
+   "assassination attempt"
   ]
  },
  {
@@ -11483,7 +12090,8 @@
   "id": 1636,
   "fr": "préserver",
   "en": [
-   "(to) preserve, protect"
+   "(to) preserve",
+   "protect"
   ]
  },
  {
@@ -11497,7 +12105,8 @@
   "id": 1638,
   "fr": "scandale (m)",
   "en": [
-   "scandal, uproar"
+   "scandal",
+   "uproar"
   ]
  },
  {
@@ -11511,7 +12120,8 @@
   "id": 1640,
   "fr": "choc (m)",
   "en": [
-   "shock, clash"
+   "shock",
+   "clash"
   ]
  },
  {
@@ -11532,14 +12142,17 @@
   "id": 1643,
   "fr": "brûler",
   "en": [
-   "(to) burn, be on fire"
+   "(to) burn",
+   "be on fire"
   ]
  },
  {
   "id": 1644,
   "fr": "grandir",
   "en": [
-   "(to) get bigger, get taller, grow",
+   "(to) get bigger",
+   "get taller",
+   "grow",
    "(to) grow up"
   ]
  },
@@ -11568,14 +12181,17 @@
   "id": 1648,
   "fr": "crier",
   "en": [
-   "(to) shout, scream, cry out"
+   "(to) shout",
+   "scream",
+   "cry out"
   ]
  },
  {
   "id": 1649,
   "fr": "électeur (m)",
   "en": [
-   "elector, voter"
+   "elector",
+   "voter"
   ]
  },
  {
@@ -11589,7 +12205,8 @@
   "id": 1651,
   "fr": "inventer",
   "en": [
-   "(to) invent, make up"
+   "(to) invent",
+   "make up"
   ]
  },
  {
@@ -11610,14 +12227,16 @@
   "id": 1654,
   "fr": "arabe (m, f)",
   "en": [
-   "Arabic, Arab"
+   "Arabic",
+   "Arab"
   ]
  },
  {
   "id": 1655,
   "fr": "diffuser",
   "en": [
-   "(to) diffuse, broadcast"
+   "(to) diffuse",
+   "broadcast"
   ]
  },
  {
@@ -11638,7 +12257,8 @@
   "id": 1658,
   "fr": "annuler",
   "en": [
-   "(to) cancel, undo"
+   "(to) cancel",
+   "undo"
   ]
  },
  {
@@ -11652,7 +12272,8 @@
   "id": 1660,
   "fr": "blesser",
   "en": [
-   "(to) hurt, injure"
+   "(to) hurt",
+   "injure"
   ]
  },
  {
@@ -11694,7 +12315,8 @@
   "id": 1666,
   "fr": "maman (f)",
   "en": [
-   "mum, mummy"
+   "mum",
+   "mummy"
   ]
  },
  {
@@ -11715,7 +12337,8 @@
   "id": 1669,
   "fr": "salut",
   "en": [
-   "hi, bye"
+   "hi",
+   "bye"
   ]
  },
  {
@@ -11778,7 +12401,8 @@
   "id": 1678,
   "fr": "heureusement",
   "en": [
-   "fortunately, luckily"
+   "fortunately",
+   "luckily"
   ]
  },
  {
@@ -11799,7 +12423,8 @@
   "id": 1681,
   "fr": "feuille (f)",
   "en": [
-   "leaf, sheet"
+   "leaf",
+   "sheet"
   ]
  },
  {
@@ -11813,7 +12438,8 @@
   "id": 1683,
   "fr": "accueil (m)",
   "en": [
-   "welcome, reception"
+   "welcome",
+   "reception"
   ]
  },
  {
@@ -11827,7 +12453,9 @@
   "id": 1685,
   "fr": "paysage (m)",
   "en": [
-   "landscape, scenery, countryside"
+   "landscape",
+   "scenery",
+   "countryside"
   ]
  },
  {
@@ -11841,7 +12469,8 @@
   "id": 1687,
   "fr": "tournée (f)",
   "en": [
-   "tour, round"
+   "tour",
+   "round"
   ]
  },
  {
@@ -11855,7 +12484,8 @@
   "id": 1689,
   "fr": "formidable (m,f)",
   "en": [
-   "terrific, astounding"
+   "terrific",
+   "astounding"
   ]
  },
  {
@@ -11869,7 +12499,8 @@
   "id": 1691,
   "fr": "ranger",
   "en": [
-   "(to) tidy, put away"
+   "(to) tidy",
+   "put away"
   ]
  },
  {
@@ -11904,14 +12535,17 @@
   "id": 1696,
   "fr": "banlieue (f)",
   "en": [
-   "suburbs, outskirts"
+   "suburbs",
+   "outskirts"
   ]
  },
  {
   "id": 1697,
   "fr": "rentrée (f)",
   "en": [
-   "reopening, return, start of the school year"
+   "reopening",
+   "return",
+   "start of the school year"
   ]
  },
  {
@@ -11946,7 +12580,8 @@
   "id": 1702,
   "fr": "métro (m)",
   "en": [
-   "underground, metro"
+   "underground",
+   "metro"
   ]
  },
  {
@@ -11960,7 +12595,8 @@
   "id": 1704,
   "fr": "bagage (m)",
   "en": [
-   "luggage, baggage"
+   "luggage",
+   "baggage"
   ]
  },
  {
@@ -11995,14 +12631,17 @@
   "id": 1709,
   "fr": "joyeux (m)",
   "en": [
-   "merry, joyful, happy"
+   "merry",
+   "joyful",
+   "happy"
   ]
  },
  {
   "id": 1710,
   "fr": "harceler",
   "en": [
-   "(to) bully, harass"
+   "(to) bully",
+   "harass"
   ]
  },
  {
@@ -12121,7 +12760,8 @@
   "id": 1727,
   "fr": "sabbatique (m, f)",
   "en": [
-   "sabbatical, gap"
+   "sabbatical",
+   "gap"
   ]
  },
  {
@@ -12163,7 +12803,8 @@
   "id": 1733,
   "fr": "en plus",
   "en": [
-   "in addition, also"
+   "in addition",
+   "also"
   ]
  },
  {
@@ -12219,7 +12860,8 @@
   "id": 1741,
   "fr": "ne… plus",
   "en": [
-   "not anymore, no longer"
+   "not anymore",
+   "no longer"
   ]
  },
  {

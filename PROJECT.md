@@ -85,7 +85,7 @@ holds the publishable key.
 | --- | --- |
 | `js/sha256.js` | Small synchronous SHA-256 used by the scheduler (no Web Crypto dependency, so tests and replay are deterministic). |
 | `js/scheduler.js` | `SchedulerConfig`, `SchedulerEngine`, `CardState`, `Event`, `initialOrder`, `uniformInt`, `h64`, `intervalMinutes`, `rebuild`, constants. Pure, no I/O. |
-| `js/checker.js` | Normalization, alternative/parenthetical expansion, Damerau-Levenshtein typo tolerance, `splitDefinitions`. |
+| `js/checker.js` | Normalization, alternative/parenthetical expansion, Damerau-Levenshtein typo tolerance. Definitions are array elements; commas are literal. |
 | `js/store.js` | Binary codecs, CRC16, IndexedDB `BrowserStore`, localStorage settings (config, require-all, sound, volume), import/archive helpers. |
 | `js/sounds.js` | Recording file naming, `index.json` parsing/probing, mixed-deck sound id mapping. |
 | `js/sync.js` | Supabase auth, progress merge/push/pull, timing/skip merge, suggestions toggle. |
@@ -180,21 +180,29 @@ The volume is global. Switching modes never merges history.
 
 ```json
 // de_en / fr_en / la_en
-{ "id": 0, "de": "Haus", "en": ["house"] }
+{ "id": 2681, "de": "sich verletzen, verletzte, verletzt",
+  "en": ["(to) be injured", "(to) get injured"] }
 
 // en_de
-{ "id": 0, "prompt": "house", "answers": ["Haus"], "source_ids": [0] }
+{ "id": 0, "prompt": "days of the week",
+  "answers": ["(die) Wochentage"], "source_ids": [0] }
 
 // de_multi
 {
   "id": 0, "direction": "de_en", "answer_language": "English",
-  "prompt": "Haus", "answers": ["house"],
+  "prompt": "(das) Haus", "answers": ["house"],
   "source_mode": "de_en", "source_id": 0, "german_id": 0
 }
 ```
 
 Rules: unique sequential ids starting at 0, ids < 32768 (15-bit packed field),
 one prompt and at least one non-empty answer, UTF-8, CRLF, one-space indent.
+Each `en`/`answers` element is exactly one definition; never pack
+comma-separated glosses into one string. English infinitives use `(to) ...` and
+German noun articles use `(der)/(die)/(das) ...`; the parentheses make the text
+optional for checking. Required articles in fixed phrases (`die Nase voll
+haben`, `die ganze Zeit`) stay bare. German principal parts in a prompt (`sich
+verletzen, verletzte, verletzt`) are not definitions and stay in one string.
 `de_multi` is built from `de_en` and `en_de`; current size is exactly twice the
 DE → EN deck. `GERMAN_DECK_VERSION = "2026-11-27-gcse"` in `app.js`; bumping it
 archives and clears each browser's German and mixed logs once.
@@ -440,7 +448,7 @@ Holds `byId`, `records`, `sidecar`, `answerLengths`, `promptGroups`, `engine`,
 Key helpers:
 
 - `_answers(id)` — raw answer array.
-- `_definitions(id)` — comma/slash/semicolon-split definitions (multi mode).
+- `_definitions(id)` — the raw answer array; one element is one definition.
 - `cleanedAnswer` — trims, drops a leading `(the) `/`(to) `, removes
   parenthetical notes.
 - `_answerLength` — min cleaned length (single) or sum (multi).
@@ -453,14 +461,15 @@ Key helpers:
   box_count?,is_new?,is_first_try_return?,strong_streak?,is_strong?,hint?}`.
 - `_hint(id)` — for LEARNING cards with `lapses>0` and streak 0 or 1; first and
   last letter of the first cleaned answer.
-- `_displayAnswer(id)` — deduplicated answers joined with `", "`.
+- `_displayAnswer(id)` — deduplicated definitions joined with `"\n"`, so the
+  UI can list one per line.
 
 `submit()`:
 
 1. Validate the id and gather answers/definitions.
-2. Single mode: `check(typed, [...answers, ...definitions])` (any split gloss
-   is accepted). Multi mode: every box filled, `matchDefinitions`, all boxes
-   must be right.
+2. Single mode: `check(typed, definitions)` (any array element is accepted).
+   Multi mode: every box filled, one box per element, `matchDefinitions`, all
+   boxes must be right.
 3. `typo` → one retry on the same card (`typoUsedFor`); second typo = wrong.
    A typo is not logged.
 4. Append a 6-byte record; append a timing sidecar record if latency was
@@ -518,8 +527,10 @@ Matching:
   `matched:null`.
 - `distance` counts edits; `matched` is the original deck answer.
 
-`splitDefinitions` splits on comma, non-numeric slash and semicolon at
-parenthesis depth 0, preserving `(sport, music)` as one definition.
+Definitions are stored one per array element. The checker never splits commas;
+a comma inside an element is literal. A slash, semicolon or the word `or`
+inside one element describes alternative forms of that same definition, not
+extra definitions or boxes.
 
 The checker is intentionally forgiving on case, punctuation, accents via
 NFKC, and common contractions; it does not use a spell-check dictionary.
@@ -698,8 +709,8 @@ The UI auto-pushes 1.2 s after an answer, on mode switch, on sign-in and on
 - Correct → green `Correct!`. On a **new card answered correctly on its first
   presentation**, the definition is appended in the feedback line (`Correct!
   <answer>`) so the learner sees the meaning even if they guessed.
-- Wrong → red `Wrong:` plus the accepted answer(s), or per-box green/red chips
-  in multi mode. The wrong line remains under the next prompt and is clickable
+- Wrong → red `Wrong:` plus the accepted definitions on separate lines, or
+  per-box green/red chips in multi mode. The wrong line remains under the next prompt and is clickable
   to save/remove a suggestion.
 - Typo → orange `Typo? Try again.` and the same card stays; a second typo is
   logged wrong.
@@ -770,13 +781,13 @@ immediately on input, independent of Save.
 
 ## 13. Tests
 
-`npm test` uses `node --test`; no dependencies. Current suite: 88 tests.
+`npm test` uses `node --test`; no dependencies. Current suite: 92 tests.
 
 | File | Covers |
 | --- | --- |
-| `checker.test.js` | Python fixture parity, definition splitting, parentheticals, numeric slashes, empty answers. |
-| `decks.test.js` | Deck parse, id continuity, non-empty prompts/answers, multi deck half/half, English→German source ids. |
-| `multi.test.js` | Box matching, duplicate-use rejection, near-miss rejection, per-box feedback, comma-gloss boxes, single-answer alternatives, blank box refusal, require-all persistence. |
+| `checker.test.js` | Python fixture parity, commas as literal text, parentheticals, numeric slashes, empty answers. |
+| `decks.test.js` | Deck parse, id continuity, one-definition-per-element format, optional `to`/article markers, the 2681 verb example, ICE related definitions, multi deck half/half, exact source mirrors, English→German source ids. |
+| `multi.test.js` | Box matching, duplicate-use rejection, near-miss rejection, per-box feedback, one box per array element, comma-literal elements, single-answer alternatives, blank box refusal, require-all persistence. |
 | `scheduler.test.js` | SHA-256, defaults, seeds/orders, uniform draws, intervals, Python trace parity, rebuild, learning-limit starvation rule, wrong-gap regression, jittered learning step, strong slot guard, legacy settings. |
 | `settings-ui.test.js` | Every config key has an input and help text; volume markup exists. |
 | `sounds-data.test.js` | Every German card has an indexed non-empty MP3; mixed German cards map to recorded ids. |
@@ -842,6 +853,11 @@ notes and configuration are not.
 - Every card needs a prompt and at least one non-empty answer.
 - `de_multi` must remain exactly half `de_en` and half `en_de`; mirror deck
   corrections into it. `german_id` must point at a recorded DE → EN id.
+- Every `en`/`answers` element is one definition. Never encode separate
+  definitions with top-level commas; split them into array elements. Use
+  `(to) ...` for English infinitives and `(der)/(die)/(das) ...` for German
+  noun articles. Prepositional `to and fro`, `to them` and `to where?` keep a
+  bare `to`.
 - `en_de.answers` may contain multiple accepted German translations.
 - `data/de_en/sounds/index.json` must list every recorded DE → EN id; the
   sound data test enforces this.
@@ -958,8 +974,11 @@ no screenshot harness.
   35–40 learning step. It now fills the wait with unseen cards (even past
   `l_max`) and only serves an early card when the deck has no unseen cards
   left. Regression test added.
-- **First-try definition:** a correct answer on a brand-new card now shows
-  `Correct! <definition>` instead of only `Correct!`.
+- **Definition format:** every definition is its own `en`/`answers` element.
+  Comma-packed glosses were split across all five decks; runtime no longer
+  splits commas or semicolons. English infinitives use `(to) ...`, German noun
+  articles use `(der)/(die)/(das) ...`, and the feedback line lists definitions
+  on separate lines. The deck tests enforce the format and exact mirrors.
 
 ---
 
@@ -976,8 +995,8 @@ no screenshot harness.
 - Browser autoplay rules can delay the first recording until interaction.
 - `npm test` does not run a browser or IndexedDB; UI and audio need manual
   verification. Chrome was not installed on the development machine, so the
-  bar animations, volume boost and the new first-try feedback were not visually
-  verified here.
+  bar animations, volume boost, first-try feedback and the new multi-line
+  definition list were not visually verified here.
 - Suggestion deletion needs the service-role key in `.env` plus the `delete`
   grant in Supabase; both are configured now. `--clear` still exports before
   deleting, so the local JSON is the review backup.

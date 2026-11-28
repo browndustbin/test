@@ -2,6 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
+import { check } from "../js/checker.js";
+
 const MAX_WORD_ID = 0x7fff;
 
 // Mirror of the practice directions in app.js: each deck names its prompt
@@ -17,6 +19,32 @@ const DECKS = {
 const loadDeck = (file) => JSON.parse(readFileSync(
     new URL(`../data/${file}`, import.meta.url), "utf8"
 ));
+
+// Definitions are stored one per array element.  A comma inside parentheses
+// is part of an explanatory note, not a separator.
+function commaParts(text) {
+    const parts = [];
+    let current = "";
+    let depth = 0;
+    for (const character of text) {
+        if (character === "(") depth += 1;
+        else if (character === ")" && depth > 0) depth -= 1;
+        if (character === "," && depth === 0) {
+            parts.push(current);
+            current = "";
+        } else {
+            current += character;
+        }
+    }
+    parts.push(current);
+    return parts;
+}
+
+const BARE_TO_ALLOWED = new Set([
+    "to and fro",
+    "to them (indirect obj)",
+    "to where?",
+]);
 
 for (const [mode, deck] of Object.entries(DECKS)) {
     test(`${mode} deck is well formed`, () => {
@@ -38,6 +66,26 @@ for (const [mode, deck] of Object.entries(DECKS)) {
             for (const answer of answers) {
                 assert.equal(typeof answer, "string");
                 assert.ok(answer.trim().length > 0);
+                assert.equal(
+                    commaParts(answer).length,
+                    1,
+                    `${mode} #${index} has comma-separated definitions: ${answer}`,
+                );
+                if (/^to\s+/i.test(answer)) {
+                    assert.ok(
+                        BARE_TO_ALLOWED.has(answer),
+                        `${mode} #${index} has a bare infinitive to: ${answer}`,
+                    );
+                }
+                if (mode === "en_de" || (
+                    mode === "de_multi" && word.direction === "en_de"
+                )) {
+                    assert.doesNotMatch(
+                        answer,
+                        /^(der|die|das)\s+[A-ZÄÖÜ]/u,
+                        `${mode} #${index} has a bare article: ${answer}`,
+                    );
+                }
             }
             const folded = answers.map((answer) => answer.toLowerCase());
             assert.equal(new Set(folded).size, folded.length);
@@ -89,5 +137,45 @@ test("english to german entries point back at german ids", () => {
     for (const word of loadDeck(DECKS.en_de.file)) {
         assert.ok(Array.isArray(word.source_ids) && word.source_ids.length > 0);
         for (const id of word.source_ids) assert.ok(german.has(id));
+    }
+});
+
+test("verb translations are separate definitions with optional to", () => {
+    const word = loadDeck(DECKS.de_en.file).find((entry) => entry.id === 2681);
+    assert.deepEqual(word.en, ["(to) be injured", "(to) get injured"]);
+});
+
+test("ICE accepts its related definitions", () => {
+    const word = loadDeck(DECKS.de_en.file).find((entry) => entry.id === 1807);
+    for (const answer of [
+        "fast long-distance train",
+        "high-speed train",
+        "intercity express",
+        "express train",
+    ]) {
+        assert.equal(check(answer, word.en).outcome, "right", answer);
+    }
+});
+
+test("multi cards mirror their source definitions", () => {
+    const german = new Map(
+        loadDeck(DECKS.de_en.file).map((word) => [word.id, word])
+    );
+    const reverse = new Map(
+        loadDeck(DECKS.en_de.file).map((word) => [word.id, word])
+    );
+    for (const word of loadDeck(DECKS.de_multi.file)) {
+        const source = word.direction === "de_en"
+            ? german.get(word.source_id)
+            : reverse.get(word.source_id);
+        assert.ok(source, `missing source for multi #${word.id}`);
+        assert.equal(
+            word.prompt,
+            word.direction === "de_en" ? source.de : source.prompt,
+        );
+        assert.deepEqual(
+            word.answers,
+            word.direction === "de_en" ? source.en : source.answers,
+        );
     }
 });

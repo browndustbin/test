@@ -1164,7 +1164,7 @@ import {
                 renderBoxFeedback(result);
             } else {
                 const answer = result.display_answer ||
-                    (result.correct_answers || []).join(", ") || "";
+                    (result.correct_answers || []).join("\n") || "";
                 renderWrongFeedback(answer);
             }
             scheduleAdvance();

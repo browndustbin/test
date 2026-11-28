@@ -3,14 +3,18 @@
   "id": 0,
   "la": "a, ab",
   "en": [
-   "from, away from, by (as prefix: away)"
+   "from",
+   "away from",
+   "by (as prefix: away)"
   ]
  },
  {
   "id": 1,
   "la": "absum",
   "en": [
-   "be absent, be away, be distant from"
+   "be absent",
+   "be away",
+   "be distant from"
   ]
  },
  {
@@ -31,28 +35,35 @@
   "id": 4,
   "la": "accipio",
   "en": [
-   "accept, take in, receive"
+   "accept",
+   "take in",
+   "receive"
   ]
  },
  {
   "id": 5,
   "la": "ad",
   "en": [
-   "to, towards, at"
+   "to",
+   "towards",
+   "at"
   ]
  },
  {
   "id": 6,
   "la": "adeo",
   "en": [
-   "so much, so greatly, to such an extent"
+   "so much",
+   "so greatly",
+   "(to) such an extent"
   ]
  },
  {
   "id": 7,
   "la": "adsum",
   "en": [
-   "be here, be present"
+   "be here",
+   "be present"
   ]
  },
  {
@@ -80,7 +91,9 @@
   "id": 11,
   "la": "ago",
   "en": [
-   "do, act, drive"
+   "do",
+   "act",
+   "drive"
   ]
  },
  {
@@ -94,21 +107,27 @@
   "id": 13,
   "la": "alius",
   "en": [
-   "other, another, else"
+   "other",
+   "another",
+   "else"
   ]
  },
  {
   "id": 14,
   "la": "alter",
   "en": [
-   "the other, another, one (of two), the second (of two)"
+   "the other",
+   "another",
+   "one (of two)",
+   "the second (of two)"
   ]
  },
  {
   "id": 15,
   "la": "altus",
   "en": [
-   "high, deep"
+   "high",
+   "deep"
   ]
  },
  {
@@ -129,7 +148,8 @@
   "id": 18,
   "la": "amo",
   "en": [
-   "love, like"
+   "love",
+   "like"
   ]
  },
  {
@@ -143,14 +163,17 @@
   "id": 20,
   "la": "ancilla (f)",
   "en": [
-   "slave-girl, slave-woman"
+   "slave-girl",
+   "slave-woman"
   ]
  },
  {
   "id": 21,
   "la": "animus (m)",
   "en": [
-   "spirit, soul, mind"
+   "spirit",
+   "soul",
+   "mind"
   ]
  },
  {
@@ -171,7 +194,8 @@
   "id": 24,
   "la": "appropinquo",
   "en": [
-   "approach, come near to"
+   "approach",
+   "come near to"
   ]
  },
  {
@@ -185,14 +209,16 @@
   "id": 26,
   "la": "arma (n pl)",
   "en": [
-   "arms, weapons"
+   "arms",
+   "weapons"
   ]
  },
  {
   "id": 27,
   "la": "ars (f)",
   "en": [
-   "art, skill"
+   "art",
+   "skill"
   ]
  },
  {
@@ -206,7 +232,8 @@
   "id": 29,
   "la": "audax",
   "en": [
-   "bold, daring"
+   "bold",
+   "daring"
   ]
  },
  {
@@ -220,14 +247,17 @@
   "id": 31,
   "la": "audio",
   "en": [
-   "hear, listen to"
+   "hear",
+   "listen to"
   ]
  },
  {
   "id": 32,
   "la": "aufero",
   "en": [
-   "take away, carry off, steal"
+   "take away",
+   "carry off",
+   "steal"
   ]
  },
  {
@@ -269,7 +299,8 @@
   "id": 38,
   "la": "brevis",
   "en": [
-   "short, brief"
+   "short",
+   "brief"
   ]
  },
  {
@@ -283,21 +314,26 @@
   "id": 40,
   "la": "caelum (n)",
   "en": [
-   "sky, heaven"
+   "sky",
+   "heaven"
   ]
  },
  {
   "id": 41,
   "la": "capio",
   "en": [
-   "take, catch, capture, make (a plan)"
+   "take",
+   "catch",
+   "capture",
+   "make (a plan)"
   ]
  },
  {
   "id": 42,
   "la": "captivus (m)",
   "en": [
-   "captive, prisoner"
+   "captive",
+   "prisoner"
   ]
  },
  {
@@ -318,7 +354,8 @@
   "id": 45,
   "la": "celer",
   "en": [
-   "quick, fast"
+   "quick",
+   "fast"
   ]
  },
  {
@@ -332,14 +369,16 @@
   "id": 47,
   "la": "cena (f)",
   "en": [
-   "dinner, meal"
+   "dinner",
+   "meal"
   ]
  },
  {
   "id": 48,
   "la": "ceteri",
   "en": [
-   "the rest, the others"
+   "the rest",
+   "the others"
   ]
  },
  {
@@ -374,14 +413,17 @@
   "id": 53,
   "la": "clamor (m)",
   "en": [
-   "shout, shouting, noise"
+   "shout",
+   "shouting",
+   "noise"
   ]
  },
  {
   "id": 54,
   "la": "clarus",
   "en": [
-   "famous, clear"
+   "famous",
+   "clear"
   ]
  },
  {
@@ -395,35 +437,40 @@
   "id": 56,
   "la": "cogito",
   "en": [
-   "think, consider"
+   "think",
+   "consider"
   ]
  },
  {
   "id": 57,
   "la": "cognosco",
   "en": [
-   "get to know, find out"
+   "get to know",
+   "find out"
   ]
  },
  {
   "id": 58,
   "la": "cogo",
   "en": [
-   "force, compel"
+   "force",
+   "compel"
   ]
  },
  {
   "id": 59,
   "la": "comes (m)",
   "en": [
-   "comrade, companion"
+   "comrade",
+   "companion"
   ]
  },
  {
   "id": 60,
   "la": "conficio",
   "en": [
-   "finish, wear out"
+   "finish",
+   "wear out"
   ]
  },
  {
@@ -437,14 +484,17 @@
   "id": 62,
   "la": "consilium (n)",
   "en": [
-   "plan, idea, advice"
+   "plan",
+   "idea",
+   "advice"
   ]
  },
  {
   "id": 63,
   "la": "conspicio",
   "en": [
-   "catch sight of, notice"
+   "catch sight of",
+   "notice"
   ]
  },
  {
@@ -479,14 +529,17 @@
   "id": 68,
   "la": "convenio",
   "en": [
-   "come together, gather, meet"
+   "come together",
+   "gather",
+   "meet"
   ]
  },
  {
   "id": 69,
   "la": "copiae (f pl)",
   "en": [
-   "forces, troops"
+   "forces",
+   "troops"
   ]
  },
  {
@@ -507,7 +560,8 @@
   "id": 72,
   "la": "credo",
   "en": [
-   "believe, trust"
+   "believe",
+   "trust"
   ]
  },
  {
@@ -522,14 +576,16 @@
   "la": "cum",
   "en": [
    "with",
-   "when, since"
+   "when",
+   "since"
   ]
  },
  {
   "id": 75,
   "la": "cupio",
   "en": [
-   "want, desire"
+   "want",
+   "desire"
   ]
  },
  {
@@ -543,7 +599,8 @@
   "id": 77,
   "la": "cura (f)",
   "en": [
-   "care, worry"
+   "care",
+   "worry"
   ]
  },
  {
@@ -571,7 +628,9 @@
   "id": 81,
   "la": "de",
   "en": [
-   "from, down from, about"
+   "from",
+   "down from",
+   "about"
   ]
  },
  {
@@ -585,7 +644,10 @@
   "id": 83,
   "la": "debeo",
   "en": [
-   "owe, ought, should, must"
+   "owe",
+   "ought",
+   "should",
+   "must"
   ]
  },
  {
@@ -613,7 +675,8 @@
   "id": 87,
   "la": "descendo",
   "en": [
-   "go down, come down"
+   "go down",
+   "come down"
   ]
  },
  {
@@ -627,7 +690,9 @@
   "id": 89,
   "la": "dico",
   "en": [
-   "say, speak, tell"
+   "say",
+   "speak",
+   "tell"
   ]
  },
  {
@@ -662,7 +727,8 @@
   "id": 94,
   "la": "discedo",
   "en": [
-   "depart, leave"
+   "depart",
+   "leave"
   ]
  },
  {
@@ -711,7 +777,8 @@
   "id": 101,
   "la": "donum (n)",
   "en": [
-   "gift, present"
+   "gift",
+   "present"
   ]
  },
  {
@@ -725,14 +792,16 @@
   "id": 103,
   "la": "duco",
   "en": [
-   "lead, take"
+   "lead",
+   "take"
   ]
  },
  {
   "id": 104,
   "la": "dum",
   "en": [
-   "while, until"
+   "while",
+   "until"
   ]
  },
  {
@@ -746,7 +815,9 @@
   "id": 106,
   "la": "e, ex",
   "en": [
-   "from, out of, out"
+   "from",
+   "out of",
+   "out"
   ]
  },
  {
@@ -767,7 +838,8 @@
   "id": 109,
   "la": "ego",
   "en": [
-   "I, me"
+   "I",
+   "me"
   ]
  },
  {
@@ -816,7 +888,8 @@
   "id": 116,
   "la": "et",
   "en": [
-   "and, even"
+   "and",
+   "even"
   ]
  },
  {
@@ -830,7 +903,8 @@
   "id": 118,
   "la": "etiam",
   "en": [
-   "also, even"
+   "also",
+   "even"
   ]
  },
  {
@@ -844,7 +918,8 @@
   "id": 120,
   "la": "exspecto",
   "en": [
-   "wait for, expect"
+   "wait for",
+   "expect"
   ]
  },
  {
@@ -858,21 +933,24 @@
   "id": 122,
   "la": "facio",
   "en": [
-   "make, do"
+   "make",
+   "do"
   ]
  },
  {
   "id": 123,
   "la": "faveo",
   "en": [
-   "favour, support"
+   "favour",
+   "support"
   ]
  },
  {
   "id": 124,
   "la": "felix",
   "en": [
-   "fortunate, happy"
+   "fortunate",
+   "happy"
   ]
  },
  {
@@ -886,14 +964,17 @@
   "id": 126,
   "la": "fero",
   "en": [
-   "bring, carry, bear"
+   "bring",
+   "carry",
+   "bear"
   ]
  },
  {
   "id": 127,
   "la": "ferox",
   "en": [
-   "fierce, ferocious"
+   "fierce",
+   "ferocious"
   ]
  },
  {
@@ -907,7 +988,8 @@
   "id": 129,
   "la": "fidelis",
   "en": [
-   "faithful, loyal"
+   "faithful",
+   "loyal"
   ]
  },
  {
@@ -949,7 +1031,8 @@
   "id": 135,
   "la": "forum (n)",
   "en": [
-   "forum, market place"
+   "forum",
+   "market place"
   ]
  },
  {
@@ -970,35 +1053,42 @@
   "id": 138,
   "la": "fugio",
   "en": [
-   "run away, flee"
+   "run away",
+   "flee"
   ]
  },
  {
   "id": 139,
   "la": "gaudeo",
   "en": [
-   "be pleased, rejoice"
+   "be pleased",
+   "rejoice"
   ]
  },
  {
   "id": 140,
   "la": "gaudium (n)",
   "en": [
-   "joy, pleasure"
+   "joy",
+   "pleasure"
   ]
  },
  {
   "id": 141,
   "la": "gens (f)",
   "en": [
-   "family, tribe, race, people"
+   "family",
+   "tribe",
+   "race",
+   "people"
   ]
  },
  {
   "id": 142,
   "la": "gero",
   "en": [
-   "wear (clothes), wage (war)"
+   "wear (clothes)",
+   "wage (war)"
   ]
  },
  {
@@ -1012,14 +1102,16 @@
   "id": 144,
   "la": "gravis",
   "en": [
-   "heavy, serious"
+   "heavy",
+   "serious"
   ]
  },
  {
   "id": 145,
   "la": "habeo",
   "en": [
-   "have, hold"
+   "have",
+   "hold"
   ]
  },
  {
@@ -1040,7 +1132,10 @@
   "id": 148,
   "la": "hic",
   "en": [
-   "this, he, she, it"
+   "this",
+   "he",
+   "she",
+   "it"
   ]
  },
  {
@@ -1054,7 +1149,8 @@
   "id": 150,
   "la": "homo (m)",
   "en": [
-   "man, human being"
+   "man",
+   "human being"
   ]
  },
  {
@@ -1068,7 +1164,8 @@
   "id": 152,
   "la": "hortor",
   "en": [
-   "encourage, urge"
+   "encourage",
+   "urge"
   ]
  },
  {
@@ -1103,7 +1200,8 @@
   "id": 157,
   "la": "iam",
   "en": [
-   "now, already"
+   "now",
+   "already"
   ]
  },
  {
@@ -1131,57 +1229,70 @@
   "id": 161,
   "la": "igitur",
   "en": [
-   "therefore, and so"
+   "therefore",
+   "and so"
   ]
  },
  {
   "id": 162,
   "la": "ille",
   "en": [
-   "that, he, she, it"
+   "that",
+   "he",
+   "she",
+   "it"
   ]
  },
  {
   "id": 163,
   "la": "imperator (m)",
   "en": [
-   "emperor, general, leader"
+   "emperor",
+   "general",
+   "leader"
   ]
  },
  {
   "id": 164,
   "la": "imperium (n)",
   "en": [
-   "empire, power, command"
+   "empire",
+   "power",
+   "command"
   ]
  },
  {
   "id": 165,
   "la": "impero",
   "en": [
-   "order, command"
+   "order",
+   "command"
   ]
  },
  {
   "id": 166,
   "la": "in",
   "en": [
-   "in, on",
-   "into, onto"
+   "in",
+   "on",
+   "into",
+   "onto"
   ]
  },
  {
   "id": 167,
   "la": "incendo",
   "en": [
-   "burn, set on fire"
+   "burn",
+   "set on fire"
   ]
  },
  {
   "id": 168,
   "la": "infelix",
   "en": [
-   "unlucky, unhappy"
+   "unlucky",
+   "unhappy"
   ]
  },
  {
@@ -1209,28 +1320,32 @@
   "id": 172,
   "la": "inquit",
   "en": [
-   "he/she says, he/she said"
+   "he/she says",
+   "he/she said"
   ]
  },
  {
   "id": 173,
   "la": "insula (f)",
   "en": [
-   "island, block of flats"
+   "island",
+   "block of flats"
   ]
  },
  {
   "id": 174,
   "la": "intellego",
   "en": [
-   "understand, realise"
+   "understand",
+   "realise"
   ]
  },
  {
   "id": 175,
   "la": "inter",
   "en": [
-   "among, between"
+   "among",
+   "between"
   ]
  },
  {
@@ -1272,7 +1387,10 @@
   "id": 181,
   "la": "ipse",
   "en": [
-   "himself, herself, itself, themselves"
+   "himself",
+   "herself",
+   "itself",
+   "themselves"
   ]
  },
  {
@@ -1293,21 +1411,29 @@
   "id": 184,
   "la": "is",
   "en": [
-   "this, that, he, she, it, them"
+   "this",
+   "that",
+   "he",
+   "she",
+   "it",
+   "them"
   ]
  },
  {
   "id": 185,
   "la": "ita",
   "en": [
-   "in this way, to such an extent, so"
+   "in this way",
+   "(to) such an extent",
+   "so"
   ]
  },
  {
   "id": 186,
   "la": "itaque",
   "en": [
-   "and so, therefore"
+   "and so",
+   "therefore"
   ]
  },
  {
@@ -1342,21 +1468,24 @@
   "id": 191,
   "la": "labor (m)",
   "en": [
-   "work, toil"
+   "work",
+   "toil"
   ]
  },
  {
   "id": 192,
   "la": "laboro",
   "en": [
-   "work, toil"
+   "work",
+   "toil"
   ]
  },
  {
   "id": 193,
   "la": "lacrimo",
   "en": [
-   "weep, cry"
+   "weep",
+   "cry"
   ]
  },
  {
@@ -1384,7 +1513,8 @@
   "id": 197,
   "la": "lego",
   "en": [
-   "read, choose"
+   "read",
+   "choose"
   ]
  },
  {
@@ -1398,7 +1528,8 @@
   "id": 199,
   "la": "libenter",
   "en": [
-   "willingly, gladly"
+   "willingly",
+   "gladly"
   ]
  },
  {
@@ -1426,7 +1557,8 @@
   "id": 203,
   "la": "libertus (m)",
   "en": [
-   "freedman, ex-slave"
+   "freedman",
+   "ex-slave"
   ]
  },
  {
@@ -1447,21 +1579,25 @@
   "id": 206,
   "la": "loquor",
   "en": [
-   "speak, talk"
+   "speak",
+   "talk"
   ]
  },
  {
   "id": 207,
   "la": "lux (f)",
   "en": [
-   "light, daylight"
+   "light",
+   "daylight"
   ]
  },
  {
   "id": 208,
   "la": "magnus",
   "en": [
-   "big, large, great"
+   "big",
+   "large",
+   "great"
   ]
  },
  {
@@ -1475,21 +1611,24 @@
   "id": 210,
   "la": "malus",
   "en": [
-   "evil, bad"
+   "evil",
+   "bad"
   ]
  },
  {
   "id": 211,
   "la": "maneo",
   "en": [
-   "remain, stay"
+   "remain",
+   "stay"
   ]
  },
  {
   "id": 212,
   "la": "manus (f)",
   "en": [
-   "hand, group of people"
+   "hand",
+   "group of people"
   ]
  },
  {
@@ -1545,21 +1684,26 @@
   "id": 220,
   "la": "minime",
   "en": [
-   "very little, least, no"
+   "very little",
+   "least",
+   "no"
   ]
  },
  {
   "id": 221,
   "la": "miror",
   "en": [
-   "wonder at, admire"
+   "wonder at",
+   "admire"
   ]
  },
  {
   "id": 222,
   "la": "miser",
   "en": [
-   "miserable, wretched, sad"
+   "miserable",
+   "wretched",
+   "sad"
   ]
  },
  {
@@ -1573,14 +1717,17 @@
   "id": 224,
   "la": "modus (m)",
   "en": [
-   "manner, way, kind"
+   "manner",
+   "way",
+   "kind"
   ]
  },
  {
   "id": 225,
   "la": "moneo",
   "en": [
-   "warn, advise"
+   "warn",
+   "advise"
   ]
  },
  {
@@ -1629,7 +1776,8 @@
   "id": 232,
   "la": "multus",
   "en": [
-   "much, many"
+   "much",
+   "many"
   ]
  },
  {
@@ -1650,7 +1798,8 @@
   "id": 235,
   "la": "narro",
   "en": [
-   "tell, relate"
+   "tell",
+   "relate"
   ]
  },
  {
@@ -1685,14 +1834,19 @@
   "id": 240,
   "la": "ne",
   "en": [
-   "that ... not, so that ... not, that, lest"
+   "that ... not",
+   "so that ... not",
+   "that",
+   "lest"
   ]
  },
  {
   "id": 241,
   "la": "nec, neque",
   "en": [
-   "and not, nor, neither"
+   "and not",
+   "nor",
+   "neither"
   ]
  },
  {
@@ -1706,7 +1860,8 @@
   "id": 243,
   "la": "nemo",
   "en": [
-   "no one, nobody"
+   "no one",
+   "nobody"
   ]
  },
  {
@@ -1727,14 +1882,16 @@
   "id": 246,
   "la": "nisi",
   "en": [
-   "unless, except"
+   "unless",
+   "except"
   ]
  },
  {
   "id": 247,
   "la": "nolo",
   "en": [
-   "not want, refuse"
+   "not want",
+   "refuse"
   ]
  },
  {
@@ -1762,14 +1919,16 @@
   "id": 251,
   "la": "nonnulli",
   "en": [
-   "some, several"
+   "some",
+   "several"
   ]
  },
  {
   "id": 252,
   "la": "nos",
   "en": [
-   "we, us"
+   "we",
+   "us"
   ]
  },
  {
@@ -1797,7 +1956,8 @@
   "id": 256,
   "la": "nullus",
   "en": [
-   "not any, no"
+   "not any",
+   "no"
   ]
  },
  {
@@ -1832,14 +1992,17 @@
   "id": 261,
   "la": "nuntio",
   "en": [
-   "announce, report"
+   "announce",
+   "report"
   ]
  },
  {
   "id": 262,
   "la": "nuntius (m)",
   "en": [
-   "messenger, message, news"
+   "messenger",
+   "message",
+   "news"
   ]
  },
  {
@@ -1860,21 +2023,24 @@
   "id": 265,
   "la": "olim",
   "en": [
-   "once, some time ago"
+   "once",
+   "some time ago"
   ]
  },
  {
   "id": 266,
   "la": "omnis",
   "en": [
-   "all, every"
+   "all",
+   "every"
   ]
  },
  {
   "id": 267,
   "la": "opprimo",
   "en": [
-   "crush, overwhelm"
+   "crush",
+   "overwhelm"
   ]
  },
  {
@@ -1902,14 +2068,16 @@
   "id": 271,
   "la": "paene",
   "en": [
-   "almost, nearly"
+   "almost",
+   "nearly"
   ]
  },
  {
   "id": 272,
   "la": "paro",
   "en": [
-   "prepare, provide"
+   "prepare",
+   "provide"
   ]
  },
  {
@@ -1937,21 +2105,24 @@
   "id": 276,
   "la": "patior",
   "en": [
-   "suffer, endure"
+   "suffer",
+   "endure"
   ]
  },
  {
   "id": 277,
   "la": "patria (f)",
   "en": [
-   "country, homeland"
+   "country",
+   "homeland"
   ]
  },
  {
   "id": 278,
   "la": "pauci",
   "en": [
-   "few, a few"
+   "few",
+   "a few"
   ]
  },
  {
@@ -1979,14 +2150,16 @@
   "id": 282,
   "la": "per",
   "en": [
-   "through, along"
+   "through",
+   "along"
   ]
  },
  {
   "id": 283,
   "la": "pereo",
   "en": [
-   "die, perish"
+   "die",
+   "perish"
   ]
  },
  {
@@ -2021,7 +2194,9 @@
   "id": 288,
   "la": "peto",
   "en": [
-   "make for, seek, beg/ask for"
+   "make for",
+   "seek",
+   "beg/ask for"
   ]
  },
  {
@@ -2035,14 +2210,17 @@
   "id": 290,
   "la": "poenas do",
   "en": [
-   "pay the penalty, be punished"
+   "pay the penalty",
+   "be punished"
   ]
  },
  {
   "id": 291,
   "la": "pono",
   "en": [
-   "put, place, set up"
+   "put",
+   "place",
+   "set up"
   ]
  },
  {
@@ -2056,21 +2234,25 @@
   "id": 293,
   "la": "porto",
   "en": [
-   "carry, bear, take"
+   "carry",
+   "bear",
+   "take"
   ]
  },
  {
   "id": 294,
   "la": "possum",
   "en": [
-   "can, be able"
+   "can",
+   "be able"
   ]
  },
  {
   "id": 295,
   "la": "post",
   "en": [
-   "after, behind"
+   "after",
+   "behind"
   ]
  },
  {
@@ -2084,7 +2266,8 @@
   "id": 297,
   "la": "postquam",
   "en": [
-   "after, when"
+   "after",
+   "when"
   ]
  },
  {
@@ -2098,7 +2281,9 @@
   "id": 299,
   "la": "praemium (n)",
   "en": [
-   "prize, reward, profit"
+   "prize",
+   "reward",
+   "profit"
   ]
  },
  {
@@ -2119,21 +2304,25 @@
   "id": 302,
   "la": "princeps (m)",
   "en": [
-   "chief, emperor"
+   "chief",
+   "emperor"
   ]
  },
  {
   "id": 303,
   "la": "pro",
   "en": [
-   "in front of, for, in return for"
+   "in front of",
+   "for",
+   "in return for"
   ]
  },
  {
   "id": 304,
   "la": "procedo",
   "en": [
-   "advance, proceed"
+   "advance",
+   "proceed"
   ]
  },
  {
@@ -2175,14 +2364,16 @@
   "id": 310,
   "la": "propter",
   "en": [
-   "on account of, because of"
+   "on account of",
+   "because of"
   ]
  },
  {
   "id": 311,
   "la": "proximus",
   "en": [
-   "nearest, next to"
+   "nearest",
+   "next to"
   ]
  },
  {
@@ -2210,7 +2401,8 @@
   "id": 315,
   "la": "pulcher",
   "en": [
-   "beautiful, handsome"
+   "beautiful",
+   "handsome"
   ]
  },
  {
@@ -2231,7 +2423,9 @@
   "id": 318,
   "la": "quaero",
   "en": [
-   "search for, look for, ask"
+   "search for",
+   "look for",
+   "ask"
   ]
  },
  {
@@ -2246,7 +2440,8 @@
   "la": "quam",
   "en": [
    "as … as possible",
-   "than, how … ? how … !"
+   "than",
+   "how … ? how … !"
   ]
  },
  {
@@ -2281,14 +2476,17 @@
   "id": 325,
   "la": "qui",
   "en": [
-   "who, which"
+   "who",
+   "which"
   ]
  },
  {
   "id": 326,
   "la": "quidam",
   "en": [
-   "one, a certain, some"
+   "one",
+   "a certain",
+   "some"
   ]
  },
  {
@@ -2323,7 +2521,8 @@
   "id": 331,
   "la": "quoque",
   "en": [
-   "also, too"
+   "also",
+   "too"
   ]
  },
  {
@@ -2337,7 +2536,8 @@
   "id": 333,
   "la": "rapio",
   "en": [
-   "seize, grab"
+   "seize",
+   "grab"
   ]
  },
  {
@@ -2351,21 +2551,26 @@
   "id": 335,
   "la": "reddo",
   "en": [
-   "give back, restore"
+   "give back",
+   "restore"
   ]
  },
  {
   "id": 336,
   "la": "redeo",
   "en": [
-   "go back, come back, return"
+   "go back",
+   "come back",
+   "return"
   ]
  },
  {
   "id": 337,
   "la": "refero",
   "en": [
-   "bring/carry back, report, tell"
+   "bring/carry back",
+   "report",
+   "tell"
   ]
  },
  {
@@ -2393,21 +2598,25 @@
   "id": 341,
   "la": "regredior",
   "en": [
-   "go back, return"
+   "go back",
+   "return"
   ]
  },
  {
   "id": 342,
   "la": "relinquo",
   "en": [
-   "leave, leave behind"
+   "leave",
+   "leave behind"
   ]
  },
  {
   "id": 343,
   "la": "res (f)",
   "en": [
-   "thing, matter, event"
+   "thing",
+   "matter",
+   "event"
   ]
  },
  {
@@ -2435,14 +2644,16 @@
   "id": 347,
   "la": "rideo",
   "en": [
-   "laugh, smile"
+   "laugh",
+   "smile"
   ]
  },
  {
   "id": 348,
   "la": "rogo",
   "en": [
-   "ask, ask for"
+   "ask",
+   "ask for"
   ]
  },
  {
@@ -2477,7 +2688,8 @@
   "id": 353,
   "la": "saevus",
   "en": [
-   "savage, cruel"
+   "savage",
+   "cruel"
   ]
  },
  {
@@ -2526,7 +2738,10 @@
   "id": 360,
   "la": "se",
   "en": [
-   "himself, herself, itself, themselves"
+   "himself",
+   "herself",
+   "itself",
+   "themselves"
   ]
  },
  {
@@ -2568,7 +2783,8 @@
   "id": 366,
   "la": "sentio",
   "en": [
-   "feel, notice"
+   "feel",
+   "notice"
   ]
  },
  {
@@ -2582,7 +2798,9 @@
   "id": 368,
   "la": "servo",
   "en": [
-   "save, protect, keep"
+   "save",
+   "protect",
+   "keep"
   ]
  },
  {
@@ -2603,7 +2821,8 @@
   "id": 371,
   "la": "sic",
   "en": [
-   "thus, in this way"
+   "thus",
+   "in this way"
   ]
  },
  {
@@ -2645,21 +2864,26 @@
   "id": 377,
   "la": "solus",
   "en": [
-   "alone, lonely, only, on one's own"
+   "alone",
+   "lonely",
+   "only",
+   "on one's own"
   ]
  },
  {
   "id": 378,
   "la": "specto",
   "en": [
-   "look at, watch"
+   "look at",
+   "watch"
   ]
  },
  {
   "id": 379,
   "la": "spero",
   "en": [
-   "hope, expect"
+   "hope",
+   "expect"
   ]
  },
  {
@@ -2673,7 +2897,8 @@
   "id": 381,
   "la": "statim",
   "en": [
-   "at once, immediately"
+   "at once",
+   "immediately"
   ]
  },
  {
@@ -2687,14 +2912,16 @@
   "id": 383,
   "la": "stultus",
   "en": [
-   "stupid, foolish"
+   "stupid",
+   "foolish"
   ]
  },
  {
   "id": 384,
   "la": "sub",
   "en": [
-   "under, beneath"
+   "under",
+   "beneath"
   ]
  },
  {
@@ -2715,49 +2942,60 @@
   "id": 387,
   "la": "summus",
   "en": [
-   "highest, greatest, top (of)"
+   "highest",
+   "greatest",
+   "top (of)"
   ]
  },
  {
   "id": 388,
   "la": "supero",
   "en": [
-   "overcome, overpower"
+   "overcome",
+   "overpower"
   ]
  },
  {
   "id": 389,
   "la": "surgo",
   "en": [
-   "get up, stand up, rise"
+   "get up",
+   "stand up",
+   "rise"
   ]
  },
  {
   "id": 390,
   "la": "suus",
   "en": [
-   "his, her, its, their (own)"
+   "his",
+   "her",
+   "its",
+   "their (own)"
   ]
  },
  {
   "id": 391,
   "la": "taberna (f)",
   "en": [
-   "shop, inn"
+   "shop",
+   "inn"
   ]
  },
  {
   "id": 392,
   "la": "taceo",
   "en": [
-   "be silent, be quiet"
+   "be silent",
+   "be quiet"
   ]
  },
  {
   "id": 393,
   "la": "talis",
   "en": [
-   "such, of such a kind"
+   "such",
+   "of such a kind"
   ]
  },
  {
@@ -2778,14 +3016,16 @@
   "id": 396,
   "la": "tandem",
   "en": [
-   "at last, finally"
+   "at last",
+   "finally"
   ]
  },
  {
   "id": 397,
   "la": "tantus",
   "en": [
-   "so great, such a great"
+   "so great",
+   "such a great"
   ]
  },
  {
@@ -2820,7 +3060,9 @@
   "id": 402,
   "la": "terra (f)",
   "en": [
-   "ground, land, country"
+   "ground",
+   "land",
+   "country"
   ]
  },
  {
@@ -2834,14 +3076,17 @@
   "id": 404,
   "la": "timeo",
   "en": [
-   "fear, be afraid"
+   "fear",
+   "be afraid"
   ]
  },
  {
   "id": 405,
   "la": "tollo",
   "en": [
-   "raise, lift up, hold up"
+   "raise",
+   "lift up",
+   "hold up"
   ]
  },
  {
@@ -2862,7 +3107,8 @@
   "id": 408,
   "la": "trado",
   "en": [
-   "hand over, hand down"
+   "hand over",
+   "hand down"
   ]
  },
  {
@@ -2911,14 +3157,16 @@
   "id": 415,
   "la": "tuus",
   "en": [
-   "your (singular), yours"
+   "your (singular)",
+   "yours"
   ]
  },
  {
   "id": 416,
   "la": "ubi",
   "en": [
-   "where? where, when"
+   "where? where",
+   "when"
   ]
  },
  {
@@ -2946,8 +3194,11 @@
   "id": 420,
   "la": "ut",
   "en": [
-   "that, so that, in order that",
-   "as, when"
+   "that",
+   "so that",
+   "in order that",
+   "as",
+   "when"
   ]
  },
  {
@@ -2968,7 +3219,8 @@
   "id": 423,
   "la": "vehementer",
   "en": [
-   "violently, loudly"
+   "violently",
+   "loudly"
   ]
  },
  {
@@ -3003,14 +3255,17 @@
   "id": 428,
   "la": "vester",
   "en": [
-   "your (plural), yours"
+   "your (plural)",
+   "yours"
   ]
  },
  {
   "id": 429,
   "la": "via (f)",
   "en": [
-   "street, road, way"
+   "street",
+   "road",
+   "way"
   ]
  },
  {
@@ -3031,21 +3286,25 @@
   "id": 432,
   "la": "videor",
   "en": [
-   "seem, appear"
+   "seem",
+   "appear"
   ]
  },
  {
   "id": 433,
   "la": "villa (f)",
   "en": [
-   "house, country villa"
+   "house",
+   "country villa"
   ]
  },
  {
   "id": 434,
   "la": "vinco",
   "en": [
-   "conquer, win, be victorious"
+   "conquer",
+   "win",
+   "be victorious"
   ]
  },
  {
@@ -3066,7 +3325,8 @@
   "id": 437,
   "la": "virtus (f)",
   "en": [
-   "courage, virtue"
+   "courage",
+   "virtue"
   ]
  },
  {
@@ -3080,7 +3340,8 @@
   "id": 439,
   "la": "vivo",
   "en": [
-   "live, be alive"
+   "live",
+   "be alive"
   ]
  },
  {
@@ -3094,7 +3355,9 @@
   "id": 441,
   "la": "volo",
   "en": [
-   "want, wish, be willing"
+   "want",
+   "wish",
+   "be willing"
   ]
  },
  {
@@ -3108,14 +3371,16 @@
   "id": 443,
   "la": "vox (f)",
   "en": [
-   "voice, shout"
+   "voice",
+   "shout"
   ]
  },
  {
   "id": 444,
   "la": "vulnero",
   "en": [
-   "wound, injure"
+   "wound",
+   "injure"
   ]
  },
  {

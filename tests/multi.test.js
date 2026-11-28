@@ -118,7 +118,7 @@ test("all-definitions mode moves on only when every box is right", async () => {
         result.box_results.map((box) => box.right),
         [true, true],
     );
-    assert.equal(result.display_answer, answersFor(card).join(", "));
+    assert.equal(result.display_answer, answersFor(card).join("\n"));
     assert.equal(store.progress.length, RECORD_SIZE);
     assert.equal(decodeRecords(store.progress)[0].right, true);
 });
@@ -138,9 +138,9 @@ test("a wrong box is logged wrong and marked in the result", async () => {
     assert.equal(decodeRecords(store.progress)[0].right, false);
 });
 
-test("comma-separated glosses are separate definition boxes", async () => {
+test("each array element is a separate definition box", async () => {
     const store = new MemoryStore("de_en");
-    const words = [{ id: 0, de: "faveo", en: ["favour, support"] }];
+    const words = [{ id: 0, de: "faveo", en: ["favour", "support"] }];
     const trainer = await makeTrainer(store, words);
     const card = trainer.start().card;
     assert.equal(card.box_count, 2);
@@ -148,12 +148,24 @@ test("comma-separated glosses are separate definition boxes", async () => {
     const result = await trainer.submit(card.id, ["support", "favour"]);
     assert.equal(result.outcome, "right");
     assert.deepEqual(result.correct_answers, ["favour", "support"]);
-    assert.equal(result.display_answer, "favour, support");
+    assert.equal(result.display_answer, "favour\nsupport");
 });
 
-test("single-answer mode accepts any comma-separated definition", async () => {
+test("a comma inside one element stays one definition box", async () => {
     const store = new MemoryStore("de_en");
-    const words = [{ id: 0, de: "de/d'", en: ["some, any"] }];
+    const words = [{ id: 0, de: "faveo", en: ["favour, support"] }];
+    const trainer = await makeTrainer(store, words);
+    const card = trainer.start().card;
+    assert.equal(card.box_count, 1);
+
+    const result = await trainer.submit(card.id, ["favour, support"]);
+    assert.equal(result.outcome, "right");
+    assert.deepEqual(result.correct_answers, ["favour, support"]);
+});
+
+test("single-answer mode accepts any definition element", async () => {
+    const store = new MemoryStore("de_en");
+    const words = [{ id: 0, de: "de/d'", en: ["some", "any"] }];
     const trainer = await makeTrainer(store, words);
     trainer.setConfig({ require_all: 0 });
     const card = trainer.start().card;
@@ -161,9 +173,6 @@ test("single-answer mode accepts any comma-separated definition", async () => {
 
     const single = await trainer.submit(card.id, "any");
     assert.equal(single.outcome, "right");
-
-    const whole = await trainer.submit(card.id, "some, any");
-    assert.equal(whole.outcome, "right");
 });
 
 test("blank or missing boxes are refused without logging", async () => {

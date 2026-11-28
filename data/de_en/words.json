@@ -2826,7 +2826,7 @@
   "de": "liegen, lag, gelegen",
   "en": [
    "(to) lie",
-   "to be situated (in)"
+   "(to) be situated (in)"
   ]
  },
  {
@@ -2940,7 +2940,7 @@
   "de": "alle sein, war alle, alle gewesen",
   "en": [
    "(to) be all gone",
-   "to have run out (of)"
+   "(to) have run out (of)"
   ]
  },
  {
@@ -4462,7 +4462,7 @@
   "de": "sich verstehen mit, verstand mich mit, sich verstanden",
   "en": [
    "(to) get on with",
-   "to get along with"
+   "(to) get along with"
   ]
  },
  {
@@ -4557,7 +4557,7 @@
   "de": "reichen, reichte, gereicht",
   "en": [
    "(to) reach",
-   "to be enough"
+   "(to) be enough"
   ]
  },
  {
@@ -5120,7 +5120,7 @@
   "de": "heiraten, heiratete, geheiratet",
   "en": [
    "(to) get married",
-   "to marry"
+   "(to) marry"
   ]
  },
  {
@@ -5935,7 +5935,7 @@
   "de": "einkaufen, kaufte ein, eingekauft",
   "en": [
    "buy",
-   "to shop"
+   "(to) shop"
   ]
  },
  {
@@ -6886,7 +6886,7 @@
   "de": "zu Fuß gehen, ging zu Fuß, zu Fuß gegangen",
   "en": [
    "(to) walk",
-   "to go on foot"
+   "(to) go on foot"
   ]
  },
  {
@@ -8446,7 +8446,7 @@
   "de": "leisten, leistete, geleistet",
   "en": [
    "(to) perform",
-   "to achieve"
+   "(to) achieve"
   ]
  },
  {
@@ -8724,7 +8724,7 @@
   "de": "nerven, nervte, genervt",
   "en": [
    "(to) annoy",
-   "to irritate"
+   "(to) irritate"
   ]
  },
  {
@@ -9023,7 +9023,7 @@
   "de": "erzählen, erzählte, erzählt",
   "en": [
    "(to) tell",
-   "to narrate"
+   "(to) narrate"
   ]
  },
  {
@@ -9093,8 +9093,8 @@
   "de": "leiden, litt, gelitten",
   "en": [
    "(to) suffer",
-   "to stand",
-   "to bear"
+   "(to) stand",
+   "(to) bear"
   ]
  },
  {
@@ -9403,7 +9403,7 @@
   "de": "retten, rettete, gerettet",
   "en": [
    "(to) save",
-   "to rescue"
+   "(to) rescue"
   ]
  },
  {
@@ -10156,7 +10156,7 @@
   "de": "stellen, stellte, gestellt",
   "en": [
    "(to) place",
-   "to put"
+   "(to) put"
   ]
  },
  {
@@ -10186,7 +10186,7 @@
   "de": "ziehen, zog, gezogen",
   "en": [
    "(to) move",
-   "to pull"
+   "(to) pull"
   ]
  },
  {
@@ -10545,7 +10545,7 @@
   "de": "kämpfen, kämpfte, gekämpft",
   "en": [
    "(to) fight",
-   "to struggle"
+   "(to) struggle"
   ]
  },
  {
@@ -10639,7 +10639,7 @@
   "de": "zurücktreten, trat zurück, zurückgetreten",
   "en": [
    "(to) resign",
-   "to step back"
+   "(to) step back"
   ]
  },
  {
@@ -10690,7 +10690,7 @@
   "de": "miterleben, erlebte mit, miterlebt",
   "en": [
    "(to) experience",
-   "to live through"
+   "(to) live through"
   ]
  },
  {
@@ -10789,7 +10789,7 @@
   "de": "glänzen, glänzte, geglänzt",
   "en": [
    "(to) shine",
-   "to glitter"
+   "(to) glitter"
   ]
  },
  {
@@ -11075,7 +11075,7 @@
   "de": "veröffentlichen, veröffentlichte, veröffentlicht",
   "en": [
    "(to) publish",
-   "to release"
+   "(to) release"
   ]
  },
  {
@@ -11171,7 +11171,7 @@
   "de": "wandern, wanderte, gewandert",
   "en": [
    "(to) go for a walk",
-   "to hike"
+   "(to) hike"
   ]
  },
  {
@@ -11869,7 +11869,7 @@
   "de": "ausschlafen, schlief aus, ausgeschlafen",
   "en": [
    "(to) sleep in",
-   "to have a lie in"
+   "(to) have a lie in"
   ]
  },
  {
@@ -12134,7 +12134,7 @@
   "de": "gucken, guckte, geguckt",
   "en": [
    "(to) look",
-   "to watch"
+   "(to) watch"
   ]
  },
  {
@@ -12459,8 +12459,8 @@
   "de": "schulen, schulte, geschult",
   "en": [
    "(to) school",
-   "to train",
-   "to educate"
+   "(to) train",
+   "(to) educate"
   ]
  },
  {
@@ -12564,7 +12564,7 @@
   "de": "besitzen, besaß, besessen",
   "en": [
    "(to) possess",
-   "to own"
+   "(to) own"
   ]
  },
  {
@@ -13064,8 +13064,10 @@
   "id": 1793,
   "de": "es/das stimmt (nicht)",
   "en": [
-   "that’s right, that’s correct",
-   "that’s not right, that’s not correct"
+   "that’s right",
+   "that’s correct",
+   "that’s not right",
+   "that’s not correct"
   ]
  },
  {
@@ -13173,7 +13175,8 @@
   "id": 1808,
   "de": "LKW (Lastkraftwagen)",
   "en": [
-   "HGV, lorry"
+   "HGV",
+   "lorry"
   ]
  },
  {
@@ -13194,7 +13197,7 @@
   "id": 1811,
   "de": "auf die Nerven gehen",
   "en": [
-   "to get on one’s nerves"
+   "(to) get on one’s nerves"
   ]
  },
  {
@@ -13215,7 +13218,8 @@
   "id": 1814,
   "de": "bevorzugen",
   "en": [
-   "to favour, to prefer"
+   "(to) favour",
+   "(to) prefer"
   ]
  },
  {
@@ -13236,7 +13240,7 @@
   "id": 1817,
   "de": "sich entschuldigen",
   "en": [
-   "to apologise"
+   "(to) apologise"
   ]
  },
  {
@@ -13250,7 +13254,7 @@
   "id": 1819,
   "de": "füttern",
   "en": [
-   "to feed"
+   "(to) feed"
   ]
  },
  {
@@ -13278,21 +13282,23 @@
   "id": 1823,
   "de": "gern haben",
   "en": [
-   "to like"
+   "(to) like"
   ]
  },
  {
   "id": 1824,
   "de": "(das) Geschlecht",
   "en": [
-   "sex, gender"
+   "sex",
+   "gender"
   ]
  },
  {
   "id": 1825,
   "de": "glatt",
   "en": [
-   "straight, smooth"
+   "straight",
+   "smooth"
   ]
  },
  {
@@ -13320,14 +13326,16 @@
   "id": 1829,
   "de": "humorlos",
   "en": [
-   "humourless, no sense of humour"
+   "humourless",
+   "no sense of humour"
   ]
  },
  {
   "id": 1830,
   "de": "humorvoll",
   "en": [
-   "humorous, witty"
+   "humorous",
+   "witty"
   ]
  },
  {
@@ -13341,14 +13349,15 @@
   "id": 1832,
   "de": "ich kann … nicht leiden",
   "en": [
-   "I can’t stand …, I don’t like …"
+   "I can’t stand …",
+   "I don’t like …"
   ]
  },
  {
   "id": 1833,
   "de": "kennen lernen",
   "en": [
-   "to get to know"
+   "(to) get to know"
   ]
  },
  {
@@ -13376,14 +13385,16 @@
   "id": 1837,
   "de": "nennen",
   "en": [
-   "to name, to call"
+   "(to) name",
+   "(to) call"
   ]
  },
  {
   "id": 1838,
   "de": "ordentlich",
   "en": [
-   "tidy, neat"
+   "tidy",
+   "neat"
   ]
  },
  {
@@ -13404,14 +13415,15 @@
   "id": 1841,
   "de": "sich schämen",
   "en": [
-   "to be ashamed, to feel ashamed"
+   "(to) be ashamed",
+   "(to) feel ashamed"
   ]
  },
  {
   "id": 1842,
   "de": "sich scheiden lassen",
   "en": [
-   "to get divorced"
+   "(to) get divorced"
   ]
  },
  {
@@ -13439,7 +13451,8 @@
   "id": 1846,
   "de": "sorgen (für)",
   "en": [
-   "to care for, to look after"
+   "(to) care for",
+   "(to) look after"
   ]
  },
  {
@@ -13474,35 +13487,38 @@
   "id": 1851,
   "de": "(der) Typ",
   "en": [
-   "type, person, bloke"
+   "type",
+   "person",
+   "bloke"
   ]
  },
  {
   "id": 1852,
   "de": "unternehmungslustig",
   "en": [
-   "adventurous, like doing lots of things"
+   "adventurous",
+   "like doing lots of things"
   ]
  },
  {
   "id": 1853,
   "de": "unterstützen",
   "en": [
-   "to support"
+   "(to) support"
   ]
  },
  {
   "id": 1854,
   "de": "vergeben",
   "en": [
-   "to forgive"
+   "(to) forgive"
   ]
  },
  {
   "id": 1855,
   "de": "sich verloben",
   "en": [
-   "to get engaged"
+   "(to) get engaged"
   ]
  },
  {
@@ -13516,7 +13532,7 @@
   "id": 1857,
   "de": "weinen",
   "en": [
-   "to cry"
+   "(to) cry"
   ]
  },
  {
@@ -13551,7 +13567,7 @@
   "id": 1862,
   "de": "(aus) drucken",
   "en": [
-   "to print (out)"
+   "(to) print (out)"
   ]
  },
  {
@@ -13565,7 +13581,8 @@
   "id": 1864,
   "de": "(der) Bindestrich",
   "en": [
-   "dash, hyphen"
+   "dash",
+   "hyphen"
   ]
  },
  {
@@ -13579,14 +13596,14 @@
   "id": 1866,
   "de": "eingeben",
   "en": [
-   "to enter (data into computer/phone)"
+   "(to) enter (data into computer/phone)"
   ]
  },
  {
   "id": 1867,
   "de": "empfangen",
   "en": [
-   "to receive"
+   "(to) receive"
   ]
  },
  {
@@ -13607,14 +13624,16 @@
   "id": 1870,
   "de": "lehrreich",
   "en": [
-   "informative, instructive, educational"
+   "informative",
+   "instructive",
+   "educational"
   ]
  },
  {
   "id": 1871,
   "de": "löschen",
   "en": [
-   "to delete"
+   "(to) delete"
   ]
  },
  {
@@ -13635,7 +13654,7 @@
   "id": 1874,
   "de": "missbrauchen",
   "en": [
-   "to abuse"
+   "(to) abuse"
   ]
  },
  {
@@ -13706,7 +13725,7 @@
   "id": 1884,
   "de": "speichern",
   "en": [
-   "to save (data on computer)"
+   "(to) save (data on computer)"
   ]
  },
  {
@@ -13741,7 +13760,7 @@
   "id": 1889,
   "de": "angeln",
   "en": [
-   "to fish"
+   "(to) fish"
   ]
  },
  {
@@ -13776,7 +13795,7 @@
   "id": 1894,
   "de": "bedienen",
   "en": [
-   "to serve"
+   "(to) serve"
   ]
  },
  {
@@ -13790,14 +13809,14 @@
   "id": 1896,
   "de": "sich beschweren",
   "en": [
-   "to complain"
+   "(to) complain"
   ]
  },
  {
   "id": 1897,
   "de": "bezahlen",
   "en": [
-   "to pay"
+   "(to) pay"
   ]
  },
  {
@@ -13839,7 +13858,8 @@
   "id": 1903,
   "de": "(der) Braten",
   "en": [
-   "roast meat, joint"
+   "roast meat",
+   "joint"
   ]
  },
  {
@@ -13917,7 +13937,7 @@
   "id": 1914,
   "de": "fechten",
   "en": [
-   "to fence"
+   "(to) fence"
   ]
  },
  {
@@ -13931,7 +13951,7 @@
   "id": 1916,
   "de": "folgen",
   "en": [
-   "to follow"
+   "(to) follow"
   ]
  },
  {
@@ -13945,7 +13965,8 @@
   "id": 1918,
   "de": "(die) Frikadelle",
   "en": [
-   "rissole, meat ball"
+   "rissole",
+   "meat ball"
   ]
  },
  {
@@ -13959,7 +13980,8 @@
   "id": 1920,
   "de": "(das) Gasthaus",
   "en": [
-   "inn, pub"
+   "inn",
+   "pub"
   ]
  },
  {
@@ -14008,28 +14030,31 @@
   "id": 1927,
   "de": "holen",
   "en": [
-   "to fetch, to get"
+   "(to) fetch",
+   "(to) get"
   ]
  },
  {
   "id": 1928,
   "de": "(die) Imbissbude",
   "en": [
-   "snack bar, takeaway"
+   "snack bar",
+   "takeaway"
   ]
  },
  {
   "id": 1929,
   "de": "(der) Imbissstand",
   "en": [
-   "snack bar, takeaway"
+   "snack bar",
+   "takeaway"
   ]
  },
  {
   "id": 1930,
   "de": "Interesse haben an",
   "en": [
-   "to be interested in"
+   "(to) be interested in"
   ]
  },
  {
@@ -14106,7 +14131,7 @@
   "id": 1941,
   "de": "Lust haben etwas zu tun",
   "en": [
-   "to feel like doing something"
+   "(to) feel like doing something"
   ]
  },
  {
@@ -14120,7 +14145,8 @@
   "id": 1943,
   "de": "(die) Nudeln",
   "en": [
-   "noodles, pasta"
+   "noodles",
+   "pasta"
   ]
  },
  {
@@ -14190,14 +14216,14 @@
   "id": 1953,
   "de": "ringen",
   "en": [
-   "to wrestle"
+   "(to) wrestle"
   ]
  },
  {
   "id": 1954,
   "de": "rodeln",
   "en": [
-   "to go sledging"
+   "(to) go sledging"
   ]
  },
  {
@@ -14211,14 +14237,14 @@
   "id": 1956,
   "de": "Rollschuh laufen",
   "en": [
-   "to go roller skating"
+   "(to) go roller skating"
   ]
  },
  {
   "id": 1957,
   "de": "rudern",
   "en": [
-   "to row"
+   "(to) row"
   ]
  },
  {
@@ -14239,7 +14265,8 @@
   "id": 1960,
   "de": "satt sein",
   "en": [
-   "to be full up, have had enough (to eat)"
+   "(to) be full up",
+   "have had enough (to eat)"
   ]
  },
  {
@@ -14260,7 +14287,7 @@
   "id": 1963,
   "de": "schmecken",
   "en": [
-   "to taste"
+   "(to) taste"
   ]
  },
  {
@@ -14281,7 +14308,7 @@
   "id": 1966,
   "de": "segeln",
   "en": [
-   "to sail"
+   "(to) sail"
   ]
  },
  {
@@ -14351,7 +14378,7 @@
   "id": 1976,
   "de": "stricken",
   "en": [
-   "to knit"
+   "(to) knit"
   ]
  },
  {
@@ -14400,14 +14427,15 @@
   "id": 1983,
   "de": "(der) Trainingsschuh",
   "en": [
-   "sport shoe, trainers"
+   "sport shoe",
+   "trainers"
   ]
  },
  {
   "id": 1984,
   "de": "sich treffen",
   "en": [
-   "to meet (someone)"
+   "(to) meet (someone)"
   ]
  },
  {
@@ -14421,7 +14449,7 @@
   "id": 1986,
   "de": "turnen",
   "en": [
-   "to do gymnastics"
+   "(to) do gymnastics"
   ]
  },
  {
@@ -14442,7 +14470,7 @@
   "id": 1989,
   "de": "vorschlagen",
   "en": [
-   "to suggest"
+   "(to) suggest"
   ]
  },
  {
@@ -14456,7 +14484,8 @@
   "id": 1991,
   "de": "(die) Vorstellung",
   "en": [
-   "showing, performance"
+   "showing",
+   "performance"
   ]
  },
  {
@@ -14470,7 +14499,8 @@
   "id": 1993,
   "de": "(das) (Wiener) Schnitzel",
   "en": [
-   "veal cutlet (boneless), pork cutlet (boneless)"
+   "veal cutlet (boneless)",
+   "pork cutlet (boneless)"
   ]
  },
  {
@@ -14491,14 +14521,14 @@
   "id": 1996,
   "de": "werfen",
   "en": [
-   "to throw"
+   "(to) throw"
   ]
  },
  {
   "id": 1997,
   "de": "zahlen",
   "en": [
-   "to pay"
+   "(to) pay"
   ]
  },
  {
@@ -14512,7 +14542,9 @@
   "id": 1999,
   "de": "(das) Zeug",
   "en": [
-   "stuff, things, gear"
+   "stuff",
+   "things",
+   "gear"
   ]
  },
  {
@@ -14547,7 +14579,7 @@
   "id": 2004,
   "de": "anzünden",
   "en": [
-   "to light"
+   "(to) light"
   ]
  },
  {
@@ -14575,7 +14607,8 @@
   "id": 2008,
   "de": "(das) Fest",
   "en": [
-   "festival, celebration"
+   "festival",
+   "celebration"
   ]
  },
  {
@@ -14589,7 +14622,7 @@
   "id": 2010,
   "de": "sich freuen über",
   "en": [
-   "to be pleased about something"
+   "(to) be pleased about something"
   ]
  },
  {
@@ -14708,7 +14741,7 @@
   "id": 2027,
   "de": "verstecken",
   "en": [
-   "to hide"
+   "(to) hide"
   ]
  },
  {
@@ -14750,7 +14783,7 @@
   "id": 2033,
   "de": "anbieten",
   "en": [
-   "to offer"
+   "(to) offer"
   ]
  },
  {
@@ -14764,14 +14797,15 @@
   "id": 2035,
   "de": "anmachen",
   "en": [
-   "to turn on, to switch on"
+   "(to) turn on",
+   "(to) switch on"
   ]
  },
  {
   "id": 2036,
   "de": "anprobieren",
   "en": [
-   "to try on (clothes)"
+   "(to) try on (clothes)"
   ]
  },
  {
@@ -14785,14 +14819,17 @@
   "id": 2038,
   "de": "(der) Apparat",
   "en": [
-   "apparatus, appliance, gadget"
+   "apparatus",
+   "appliance",
+   "gadget"
   ]
  },
  {
   "id": 2039,
   "de": "ausmachen",
   "en": [
-   "to turn off, to switch off"
+   "(to) turn off",
+   "(to) switch off"
   ]
  },
  {
@@ -14827,7 +14864,7 @@
   "id": 2044,
   "de": "baden",
   "en": [
-   "to have a bath"
+   "(to) have a bath"
   ]
  },
  {
@@ -14862,7 +14899,7 @@
   "id": 2049,
   "de": "braten",
   "en": [
-   "to fry"
+   "(to) fry"
   ]
  },
  {
@@ -14890,7 +14927,8 @@
   "id": 2053,
   "de": "(der) Dachboden",
   "en": [
-   "attic, loft"
+   "attic",
+   "loft"
   ]
  },
  {
@@ -14982,7 +15020,8 @@
   "id": 2066,
   "de": "(die) Etage",
   "en": [
-   "floor, storey"
+   "floor",
+   "storey"
   ]
  },
  {
@@ -15017,7 +15056,8 @@
   "id": 2071,
   "de": "(der) Flur",
   "en": [
-   "hall, corridor"
+   "hall",
+   "corridor"
   ]
  },
  {
@@ -15060,14 +15100,16 @@
   "id": 2077,
   "de": "(die) Gegend",
   "en": [
-   "region, area"
+   "region",
+   "area"
   ]
  },
  {
   "id": 2078,
   "de": "(der) Hafen",
   "en": [
-   "harbour, port"
+   "harbour",
+   "port"
   ]
  },
  {
@@ -15102,7 +15144,8 @@
   "id": 2083,
   "de": "(der) Herd",
   "en": [
-   "cooker, stove"
+   "cooker",
+   "stove"
   ]
  },
  {
@@ -15130,7 +15173,8 @@
   "id": 2087,
   "de": "(die) Kasse",
   "en": [
-   "till, cash point"
+   "till",
+   "cash point"
   ]
  },
  {
@@ -15144,7 +15188,8 @@
   "id": 2089,
   "de": "(der) Kirchturm",
   "en": [
-   "church tower, spire"
+   "church tower",
+   "spire"
   ]
  },
  {
@@ -15158,14 +15203,14 @@
   "id": 2091,
   "de": "klingeln",
   "en": [
-   "to ring (bell)"
+   "(to) ring (bell)"
   ]
  },
  {
   "id": 2092,
   "de": "klopfen",
   "en": [
-   "to knock (door)"
+   "(to) knock (door)"
   ]
  },
  {
@@ -15249,28 +15294,30 @@
   "id": 2104,
   "de": "leeren",
   "en": [
-   "to empty"
+   "(to) empty"
   ]
  },
  {
   "id": 2105,
   "de": "legen",
   "en": [
-   "to lay, to put, to place (down)"
+   "(to) lay",
+   "(to) put",
+   "(to) place (down)"
   ]
  },
  {
   "id": 2106,
   "de": "liefern",
   "en": [
-   "to deliver"
+   "(to) deliver"
   ]
  },
  {
   "id": 2107,
   "de": "mähen",
   "en": [
-   "to mow"
+   "(to) mow"
   ]
  },
  {
@@ -15305,7 +15352,8 @@
   "id": 2112,
   "de": "mieten",
   "en": [
-   "to rent, to hire"
+   "(to) rent",
+   "(to) hire"
   ]
  },
  {
@@ -15403,7 +15451,8 @@
   "id": 2126,
   "de": "(das) Plakat",
   "en": [
-   "poster, billboard"
+   "poster",
+   "billboard"
   ]
  },
  {
@@ -15452,7 +15501,7 @@
   "id": 2133,
   "de": "sauber machen",
   "en": [
-   "to clean"
+   "(to) clean"
   ]
  },
  {
@@ -15473,7 +15522,7 @@
   "id": 2136,
   "de": "Schlange stehen",
   "en": [
-   "to queue"
+   "(to) queue"
   ]
  },
  {
@@ -15536,7 +15585,7 @@
   "id": 2145,
   "de": "stecken",
   "en": [
-   "to put (something into)"
+   "(to) put (something into)"
   ]
  },
  {
@@ -15550,7 +15599,8 @@
   "id": 2147,
   "de": "tanken",
   "en": [
-   "to fill up with petrol, to fill up with diesel"
+   "(to) fill up with petrol",
+   "(to) fill up with diesel"
   ]
  },
  {
@@ -15613,7 +15663,8 @@
   "id": 2156,
   "de": "(die) U-Bahn",
   "en": [
-   "underground train, tube"
+   "underground train",
+   "tube"
   ]
  },
  {
@@ -15690,14 +15741,14 @@
   "id": 2167,
   "de": "abhängig sein von",
   "en": [
-   "to be dependent on"
+   "(to) be dependent on"
   ]
  },
  {
   "id": 2168,
   "de": "abnehmen",
   "en": [
-   "to lose weight"
+   "(to) lose weight"
   ]
  },
  {
@@ -15725,14 +15776,14 @@
   "id": 2172,
   "de": "atmen",
   "en": [
-   "to breathe"
+   "(to) breathe"
   ]
  },
  {
   "id": 2173,
   "de": "aufhören",
   "en": [
-   "to stop"
+   "(to) stop"
   ]
  },
  {
@@ -15887,7 +15938,8 @@
   "id": 2195,
   "de": "(das) Heim",
   "en": [
-   "home, hostel"
+   "home",
+   "hostel"
   ]
  },
  {
@@ -15901,7 +15953,8 @@
   "id": 2197,
   "de": "in Form sein",
   "en": [
-   "to be in form, to be in (good) shape"
+   "(to) be in form",
+   "(to) be in (good) shape"
   ]
  },
  {
@@ -15950,7 +16003,8 @@
   "id": 2204,
   "de": "menschlich",
   "en": [
-   "human, humane"
+   "human",
+   "humane"
   ]
  },
  {
@@ -15985,35 +16039,38 @@
   "id": 2209,
   "de": "schädlich",
   "en": [
-   "damaging, harmful"
+   "damaging",
+   "harmful"
   ]
  },
  {
   "id": 2210,
   "de": "(der) Schmerz",
   "en": [
-   "pain, ache"
+   "pain",
+   "ache"
   ]
  },
  {
   "id": 2211,
   "de": "…schmerzen haben",
   "en": [
-   "to have …ache"
+   "(to) have …ache"
   ]
  },
  {
   "id": 2212,
   "de": "(die) Spritze",
   "en": [
-   "syringe, injection"
+   "syringe",
+   "injection"
   ]
  },
  {
   "id": 2213,
   "de": "spritzen",
   "en": [
-   "to inject"
+   "(to) inject"
   ]
  },
  {
@@ -16034,7 +16091,8 @@
   "id": 2216,
   "de": "mir ist übel",
   "en": [
-   "I feel ill, I feel sick"
+   "I feel ill",
+   "I feel sick"
   ]
  },
  {
@@ -16062,7 +16120,7 @@
   "id": 2220,
   "de": "weh tun",
   "en": [
-   "to hurt"
+   "(to) hurt"
   ]
  },
  {
@@ -16090,21 +16148,23 @@
   "id": 2224,
   "de": "zunehmen",
   "en": [
-   "to put on weight"
+   "(to) put on weight"
   ]
  },
  {
   "id": 2225,
   "de": "(der) Abfall",
   "en": [
-   "rubbish, waste"
+   "rubbish",
+   "waste"
   ]
  },
  {
   "id": 2226,
   "de": "(der) Abfalleimer",
   "en": [
-   "rubbish bin, litter bin"
+   "rubbish bin",
+   "litter bin"
   ]
  },
  {
@@ -16118,7 +16178,8 @@
   "id": 2228,
   "de": "(die) Achtung",
   "en": [
-   "respect, esteem"
+   "respect",
+   "esteem"
   ]
  },
  {
@@ -16139,7 +16200,7 @@
   "id": 2231,
   "de": "anbauen",
   "en": [
-   "to grow"
+   "(to) grow"
   ]
  },
  {
@@ -16153,14 +16214,14 @@
   "id": 2233,
   "de": "aussterben",
   "en": [
-   "to die out"
+   "(to) die out"
   ]
  },
  {
   "id": 2234,
   "de": "bedrohen",
   "en": [
-   "to threaten"
+   "(to) threaten"
   ]
  },
  {
@@ -16174,7 +16235,8 @@
   "id": 2236,
   "de": "biologisch",
   "en": [
-   "biological, organic"
+   "biological",
+   "organic"
   ]
  },
  {
@@ -16223,21 +16285,22 @@
   "id": 2243,
   "de": "entsorgen",
   "en": [
-   "to dispose of (waste, refuse, sewage)"
+   "(to) dispose of (waste, refuse, sewage)"
   ]
  },
  {
   "id": 2244,
   "de": "erfrieren",
   "en": [
-   "to freeze to death"
+   "(to) freeze to death"
   ]
  },
  {
   "id": 2245,
   "de": "(der) Fahrradweg",
   "en": [
-   "bicycle track, bicycle lane"
+   "bicycle track",
+   "bicycle lane"
   ]
  },
  {
@@ -16251,7 +16314,7 @@
   "id": 2247,
   "de": "fliehen",
   "en": [
-   "to flee"
+   "(to) flee"
   ]
  },
  {
@@ -16272,21 +16335,22 @@
   "id": 2250,
   "de": "heizen",
   "en": [
-   "to heat"
+   "(to) heat"
   ]
  },
  {
   "id": 2251,
   "de": "im Freien",
   "en": [
-   "outside, in the open air"
+   "outside",
+   "in the open air"
   ]
  },
  {
   "id": 2252,
   "de": "keinen festen Wohnsitz haben",
   "en": [
-   "to have no fixed abode"
+   "(to) have no fixed abode"
   ]
  },
  {
@@ -16307,7 +16371,8 @@
   "id": 2255,
   "de": "(der) Kunststoff",
   "en": [
-   "man-made material, synthetic material"
+   "man-made material",
+   "synthetic material"
   ]
  },
  {
@@ -16370,7 +16435,7 @@
   "id": 2264,
   "de": "reinigen",
   "en": [
-   "to clean"
+   "(to) clean"
   ]
  },
  {
@@ -16384,7 +16449,8 @@
   "id": 2266,
   "de": "schaden",
   "en": [
-   "to damage, to harm"
+   "(to) damage",
+   "(to) harm"
   ]
  },
  {
@@ -16398,7 +16464,9 @@
   "id": 2268,
   "de": "(die) Schale",
   "en": [
-   "skin (fruit), peel (potato), shell (egg)"
+   "skin (fruit)",
+   "peel (potato)",
+   "shell (egg)"
   ]
  },
  {
@@ -16468,7 +16536,8 @@
   "id": 2278,
   "de": "(die) Umfrage",
   "en": [
-   "survey, opinion poll"
+   "survey",
+   "opinion poll"
   ]
  },
  {
@@ -16489,7 +16558,8 @@
   "id": 2281,
   "de": "(die) Unterstützung",
   "en": [
-   "support, help"
+   "support",
+   "help"
   ]
  },
  {
@@ -16531,7 +16601,8 @@
   "id": 2287,
   "de": "vertreiben",
   "en": [
-   "to drive out, to expel"
+   "(to) drive out",
+   "(to) expel"
   ]
  },
  {
@@ -16559,28 +16630,31 @@
   "id": 2291,
   "de": "(das) Zuhause",
   "en": [
-   "home, house"
+   "home",
+   "house"
   ]
  },
  {
   "id": 2292,
   "de": "abfahren",
   "en": [
-   "to leave, to depart"
+   "(to) leave",
+   "(to) depart"
   ]
  },
  {
   "id": 2293,
   "de": "abholen",
   "en": [
-   "to collect, to pick up"
+   "(to) collect",
+   "(to) pick up"
   ]
  },
  {
   "id": 2294,
   "de": "ausfüllen",
   "en": [
-   "to fill in"
+   "(to) fill in"
   ]
  },
  {
@@ -16594,7 +16668,8 @@
   "id": 2296,
   "de": "aussteigen",
   "en": [
-   "to alight, to get off (bus)"
+   "(to) alight",
+   "(to) get off (bus)"
   ]
  },
  {
@@ -16615,7 +16690,9 @@
   "id": 2299,
   "de": "besichtigen",
   "en": [
-   "to sightsee, to visit, to have a look"
+   "(to) sightsee",
+   "(to) visit",
+   "(to) have a look"
   ]
  },
  {
@@ -16664,7 +16741,8 @@
   "id": 2306,
   "de": "einsteigen",
   "en": [
-   "to get in, to get on"
+   "(to) get in",
+   "(to) get on"
   ]
  },
  {
@@ -16678,7 +16756,8 @@
   "id": 2308,
   "de": "entwerten",
   "en": [
-   "to stamp a ticket, to validate a ticket"
+   "(to) stamp a ticket",
+   "(to) validate a ticket"
   ]
  },
  {
@@ -16776,7 +16855,8 @@
   "id": 2322,
   "de": "(das) Gleis",
   "en": [
-   "track, platform"
+   "track",
+   "platform"
   ]
  },
  {
@@ -16797,7 +16877,7 @@
   "id": 2325,
   "de": "herumfahren",
   "en": [
-   "to travel around"
+   "(to) travel around"
   ]
  },
  {
@@ -16867,7 +16947,9 @@
   "id": 2335,
   "de": "(die) Panne",
   "en": [
-   "breakdown, puncture, flat tyre"
+   "breakdown",
+   "puncture",
+   "flat tyre"
   ]
  },
  {
@@ -16895,7 +16977,7 @@
   "id": 2339,
   "de": "reisen",
   "en": [
-   "to travel"
+   "(to) travel"
   ]
  },
  {
@@ -16937,7 +17019,8 @@
   "id": 2345,
   "de": "(die) Rundfahrt",
   "en": [
-   "round trip, tour"
+   "round trip",
+   "tour"
   ]
  },
  {
@@ -16972,14 +17055,15 @@
   "id": 2350,
   "de": "(der) Sicherheitsgurt",
   "en": [
-   "safety belt, seat belt"
+   "safety belt",
+   "seat belt"
   ]
  },
  {
   "id": 2351,
   "de": "sich sonnen",
   "en": [
-   "to sunbathe"
+   "(to) sunbathe"
   ]
  },
  {
@@ -17000,7 +17084,8 @@
   "id": 2354,
   "de": "(der) Speisewagen",
   "en": [
-   "dining car, restaurant car (train)"
+   "dining car",
+   "restaurant car (train)"
   ]
  },
  {
@@ -17014,7 +17099,8 @@
   "id": 2356,
   "de": "(die) Stadtrundfahrt",
   "en": [
-   "sightseeing tour of a town, sightseeing tour of a city"
+   "sightseeing tour of a town",
+   "sightseeing tour of a city"
   ]
  },
  {
@@ -17049,14 +17135,14 @@
   "id": 2361,
   "de": "überqueren",
   "en": [
-   "to cross (road, sea)"
+   "(to) cross (road, sea)"
   ]
  },
  {
   "id": 2362,
   "de": "verpassen",
   "en": [
-   "to miss"
+   "(to) miss"
   ]
  },
  {
@@ -17077,21 +17163,23 @@
   "id": 2365,
   "de": "wegfahren",
   "en": [
-   "to leave, to travel away"
+   "(to) leave",
+   "(to) travel away"
   ]
  },
  {
   "id": 2366,
   "de": "weggehen",
   "en": [
-   "to leave, to go away"
+   "(to) leave",
+   "(to) go away"
   ]
  },
  {
   "id": 2367,
   "de": "weiterfahren",
   "en": [
-   "to travel on"
+   "(to) travel on"
   ]
  },
  {
@@ -17119,7 +17207,7 @@
   "id": 2371,
   "de": "zelten",
   "en": [
-   "to camp"
+   "(to) camp"
   ]
  },
  {
@@ -17133,14 +17221,16 @@
   "id": 2373,
   "de": "(der) Direktor",
   "en": [
-   "headteacher, principal"
+   "headteacher",
+   "principal"
   ]
  },
  {
   "id": 2374,
   "de": "klug",
   "en": [
-   "clever, intelligent"
+   "clever",
+   "intelligent"
   ]
  },
  {
@@ -17154,7 +17244,8 @@
   "id": 2376,
   "de": "(der) Schulleiter",
   "en": [
-   "headteacher, principal"
+   "headteacher",
+   "principal"
   ]
  },
  {
@@ -17175,7 +17266,8 @@
   "id": 2379,
   "de": "6 (ungenügend)",
   "en": [
-   "extremely poor, inadequate"
+   "extremely poor",
+   "inadequate"
   ]
  },
  {
@@ -17203,14 +17295,14 @@
   "id": 2383,
   "de": "antworten",
   "en": [
-   "to answer"
+   "(to) answer"
   ]
  },
  {
   "id": 2384,
   "de": "sich anziehen",
   "en": [
-   "to get dressed"
+   "(to) get dressed"
   ]
  },
  {
@@ -17238,14 +17330,14 @@
   "id": 2388,
   "de": "sich ausziehen",
   "en": [
-   "to get undressed"
+   "(to) get undressed"
   ]
  },
  {
   "id": 2389,
   "de": "bestehen",
   "en": [
-   "to pass (exam/test)"
+   "(to) pass (exam/test)"
   ]
  },
  {
@@ -17259,14 +17351,15 @@
   "id": 2391,
   "de": "fehlen",
   "en": [
-   "to be missing, to be absent"
+   "(to) be missing",
+   "(to) be absent"
   ]
  },
  {
   "id": 2392,
   "de": "fragen",
   "en": [
-   "to ask"
+   "(to) ask"
   ]
  },
  {
@@ -17329,7 +17422,7 @@
   "id": 2401,
   "de": "korrigieren",
   "en": [
-   "to correct"
+   "(to) correct"
   ]
  },
  {
@@ -17357,7 +17450,7 @@
   "id": 2405,
   "de": "malen",
   "en": [
-   "to paint"
+   "(to) paint"
   ]
  },
  {
@@ -17378,28 +17471,30 @@
   "id": 2408,
   "de": "nachsitzen",
   "en": [
-   "to have a detention"
+   "(to) have a detention"
   ]
  },
  {
   "id": 2409,
   "de": "(der) Notendruck",
   "en": [
-   "pressure to achieve good marks, pressure to achieve good grades"
+   "pressure to achieve good marks",
+   "pressure to achieve good grades"
   ]
  },
  {
   "id": 2410,
   "de": "plaudern",
   "en": [
-   "to chat, to talk"
+   "(to) chat",
+   "(to) talk"
   ]
  },
  {
   "id": 2411,
   "de": "sich rasieren",
   "en": [
-   "to shave"
+   "(to) shave"
   ]
  },
  {
@@ -17420,7 +17515,8 @@
   "id": 2414,
   "de": "rechnen",
   "en": [
-   "to calculate, to do sums"
+   "(to) calculate",
+   "(to) do sums"
   ]
  },
  {
@@ -17434,7 +17530,7 @@
   "id": 2416,
   "de": "sich schminken",
   "en": [
-   "to put on make-up"
+   "(to) put on make-up"
   ]
  },
  {
@@ -17455,14 +17551,14 @@
   "id": 2419,
   "de": "schwatzen/schwätzen",
   "en": [
-   "to chatter"
+   "(to) chatter"
   ]
  },
  {
   "id": 2420,
   "de": "sich setzen",
   "en": [
-   "to sit down"
+   "(to) sit down"
   ]
  },
  {
@@ -17483,7 +17579,8 @@
   "id": 2423,
   "de": "(die) Tafel",
   "en": [
-   "blackboard, whiteboard"
+   "blackboard",
+   "whiteboard"
   ]
  },
  {
@@ -17511,14 +17608,14 @@
   "id": 2427,
   "de": "wählen",
   "en": [
-   "to choose"
+   "(to) choose"
   ]
  },
  {
   "id": 2428,
   "de": "wiederholen",
   "en": [
-   "to repeat"
+   "(to) repeat"
   ]
  },
  {
@@ -17546,21 +17643,22 @@
   "id": 2432,
   "de": "zeichnen",
   "en": [
-   "to draw"
+   "(to) draw"
   ]
  },
  {
   "id": 2433,
   "de": "zuhören",
   "en": [
-   "to listen"
+   "(to) listen"
   ]
  },
  {
   "id": 2434,
   "de": "Azubi (Auszubildende)",
   "en": [
-   "apprentice, trainee"
+   "apprentice",
+   "trainee"
   ]
  },
  {
@@ -17581,14 +17679,16 @@
   "id": 2437,
   "de": "(die) Ausbildung",
   "en": [
-   "(job) training, education"
+   "(job) training",
+   "education"
   ]
  },
  {
   "id": 2438,
   "de": "(der) Ausbildungsplatz",
   "en": [
-   "vacancy for a trainee, place for a trainee"
+   "vacancy for a trainee",
+   "place for a trainee"
   ]
  },
  {
@@ -17609,7 +17709,7 @@
   "id": 2441,
   "de": "sich bewerben um",
   "en": [
-   "to apply for"
+   "(to) apply for"
   ]
  },
  {
@@ -17729,7 +17829,8 @@
   "id": 2458,
   "de": "(der) Bauarbeiter",
   "en": [
-   "building worker, construction worker"
+   "building worker",
+   "construction worker"
   ]
  },
  {
@@ -17750,14 +17851,15 @@
   "id": 2461,
   "de": "beschäftigt (sein)",
   "en": [
-   "(to be) busy, (to be) employed"
+   "(to be) busy",
+   "(to be) employed"
   ]
  },
  {
   "id": 2462,
   "de": "beschließen",
   "en": [
-   "to decide"
+   "(to) decide"
   ]
  },
  {
@@ -17785,7 +17887,7 @@
   "id": 2466,
   "de": "erfüllen",
   "en": [
-   "to fulfil"
+   "(to) fulfil"
   ]
  },
  {
@@ -17848,7 +17950,8 @@
   "id": 2475,
   "de": "(der) Kassierer",
   "en": [
-   "cashier, bank clerk"
+   "cashier",
+   "bank clerk"
   ]
  },
  {
@@ -17862,7 +17965,8 @@
   "id": 2477,
   "de": "(der) Koch",
   "en": [
-   "chef, cook"
+   "chef",
+   "cook"
   ]
  },
  {
@@ -17883,7 +17987,8 @@
   "id": 2480,
   "de": "(der) Maler",
   "en": [
-   "painter, decorator"
+   "painter",
+   "decorator"
   ]
  },
  {
@@ -17995,14 +18100,15 @@
   "id": 2496,
   "de": "(der) Angeber",
   "en": [
-   "show off, poser"
+   "show off",
+   "poser"
   ]
  },
  {
   "id": 2497,
   "de": "aufpassen (auf)",
   "en": [
-   "to look after"
+   "(to) look after"
   ]
  },
  {
@@ -18016,7 +18122,8 @@
   "id": 2499,
   "de": "(der/die) Bekannte",
   "en": [
-   "acquaintance, friend"
+   "acquaintance",
+   "friend"
   ]
  },
  {
@@ -18037,7 +18144,7 @@
   "id": 2502,
   "de": "einen (guten) Sinn für Humor haben",
   "en": [
-   "to have a (good) sense of humour"
+   "(to) have a (good) sense of humour"
   ]
  },
  {
@@ -18072,14 +18179,16 @@
   "id": 2507,
   "de": "minderjährig",
   "en": [
-   "(to be a) minor, (to be) under legal age"
+   "(to be a) minor",
+   "(to be) under legal age"
   ]
  },
  {
   "id": 2508,
   "de": "miteinander",
   "en": [
-   "with one another, together"
+   "with one another",
+   "together"
   ]
  },
  {
@@ -18100,7 +18209,8 @@
   "id": 2511,
   "de": "selbstbewusst",
   "en": [
-   "self-confident, self-assured"
+   "self-confident",
+   "self-assured"
   ]
  },
  {
@@ -18122,7 +18232,7 @@
   "id": 2514,
   "de": "verzeihen",
   "en": [
-   "to forgive"
+   "(to) forgive"
   ]
  },
  {
@@ -18143,14 +18253,14 @@
   "id": 2517,
   "de": "zurechtkommen mit",
   "en": [
-   "to cope with"
+   "(to) cope with"
   ]
  },
  {
   "id": 2518,
   "de": "zweifeln",
   "en": [
-   "to doubt"
+   "(to) doubt"
   ]
  },
  {
@@ -18213,7 +18323,8 @@
   "id": 2527,
   "de": "(das) Ergebnis",
   "en": [
-   "result, outcome"
+   "result",
+   "outcome"
   ]
  },
  {
@@ -18234,7 +18345,8 @@
   "id": 2530,
   "de": "(die) Flimmerkiste",
   "en": [
-   "TV, telly"
+   "TV",
+   "telly"
   ]
  },
  {
@@ -18353,7 +18465,8 @@
   "id": 2547,
   "de": "(das) Schlagzeug",
   "en": [
-   "percussion, drums"
+   "percussion",
+   "drums"
   ]
  },
  {
@@ -18416,7 +18529,8 @@
   "id": 2556,
   "de": "(das) Vergnügen",
   "en": [
-   "fun, enjoyment"
+   "fun",
+   "enjoyment"
   ]
  },
  {
@@ -18465,7 +18579,7 @@
   "id": 2563,
   "de": "ausschalten",
   "en": [
-   "to switch off"
+   "(to) switch off"
   ]
  },
  {
@@ -18493,7 +18607,7 @@
   "id": 2567,
   "de": "einschalten",
   "en": [
-   "to switch on"
+   "(to) switch on"
   ]
  },
  {
@@ -18521,7 +18635,8 @@
   "id": 2571,
   "de": "geräumig",
   "en": [
-   "roomy, spacious"
+   "roomy",
+   "spacious"
   ]
  },
  {
@@ -18542,7 +18657,8 @@
   "id": 2574,
   "de": "(die) Grünanlage",
   "en": [
-   "green area, park"
+   "green area",
+   "park"
   ]
  },
  {
@@ -18577,14 +18693,15 @@
   "id": 2579,
   "de": "pleite (sein)",
   "en": [
-   "to be skint"
+   "(to) be skint"
   ]
  },
  {
   "id": 2580,
   "de": "preiswert",
   "en": [
-   "good value for money, cheap"
+   "good value for money",
+   "cheap"
   ]
  },
  {
@@ -18619,14 +18736,16 @@
   "id": 2585,
   "de": "(das) Stadtviertel",
   "en": [
-   "district, part of the town"
+   "district",
+   "part of the town"
   ]
  },
  {
   "id": 2586,
   "de": "(das) Stockwerk",
   "en": [
-   "floor, storey"
+   "floor",
+   "storey"
   ]
  },
  {
@@ -18697,14 +18816,15 @@
   "id": 2596,
   "de": "begehen",
   "en": [
-   "to commit, to perpetrate"
+   "(to) commit",
+   "(to) perpetrate"
   ]
  },
  {
   "id": 2597,
   "de": "benachteiligen",
   "en": [
-   "to disadvantage someone"
+   "(to) disadvantage someone"
   ]
  },
  {
@@ -18718,7 +18838,8 @@
   "id": 2599,
   "de": "ehrenamtlich",
   "en": [
-   "honorary, voluntarily"
+   "honorary",
+   "voluntarily"
   ]
  },
  {
@@ -18732,7 +18853,7 @@
   "id": 2601,
   "de": "einatmen",
   "en": [
-   "to breathe in"
+   "(to) breathe in"
   ]
  },
  {
@@ -18746,21 +18867,22 @@
   "id": 2603,
   "de": "einnehmen",
   "en": [
-   "to take (in)"
+   "(to) take (in)"
   ]
  },
  {
   "id": 2604,
   "de": "(die) Entziehungskur",
   "en": [
-   "rehab for drug addiction, rehab for alcoholism"
+   "rehab for drug addiction",
+   "rehab for alcoholism"
   ]
  },
  {
   "id": 2605,
   "de": "sich erbrechen",
   "en": [
-   "to be sick"
+   "(to) be sick"
   ]
  },
  {
@@ -18802,7 +18924,8 @@
   "id": 2611,
   "de": "(die) Nahrung",
   "en": [
-   "food, nourishment"
+   "food",
+   "nourishment"
   ]
  },
  {
@@ -18830,14 +18953,16 @@
   "id": 2615,
   "de": "(das) Rauschgift",
   "en": [
-   "drug, narcotic"
+   "drug",
+   "narcotic"
   ]
  },
  {
   "id": 2616,
   "de": "(die) Straftat",
   "en": [
-   "criminal offence, criminal act"
+   "criminal offence",
+   "criminal act"
   ]
  },
  {
@@ -18921,28 +19046,28 @@
   "id": 2628,
   "de": "überschreiten",
   "en": [
-   "to exceed"
+   "(to) exceed"
   ]
  },
  {
   "id": 2629,
   "de": "verpesten",
   "en": [
-   "to pollute"
+   "(to) pollute"
   ]
  },
  {
   "id": 2630,
   "de": "verwenden",
   "en": [
-   "to use"
+   "(to) use"
   ]
  },
  {
   "id": 2631,
   "de": "wiederverwerten",
   "en": [
-   "to recycle"
+   "(to) recycle"
   ]
  },
  {
@@ -18956,14 +19081,15 @@
   "id": 2633,
   "de": "(das) Andenken",
   "en": [
-   "souvenir, memento"
+   "souvenir",
+   "memento"
   ]
  },
  {
   "id": 2634,
   "de": "sich ansehen etwas",
   "en": [
-   "to have a look at something"
+   "(to) have a look at something"
   ]
  },
  {
@@ -18991,21 +19117,21 @@
   "id": 2638,
   "de": "sich beeilen",
   "en": [
-   "to hurry"
+   "(to) hurry"
   ]
  },
  {
   "id": 2639,
   "de": "begleiten",
   "en": [
-   "to accompany"
+   "(to) accompany"
   ]
  },
  {
   "id": 2640,
   "de": "bestätigen",
   "en": [
-   "to confirm"
+   "(to) confirm"
   ]
  },
  {
@@ -19026,7 +19152,8 @@
   "id": 2643,
   "de": "(der) Empfang",
   "en": [
-   "welcoming, reception (hotel)"
+   "welcoming",
+   "reception (hotel)"
   ]
  },
  {
@@ -19061,7 +19188,8 @@
   "id": 2648,
   "de": "(der) Prospekt",
   "en": [
-   "brochure, leaflet"
+   "brochure",
+   "leaflet"
   ]
  },
  {
@@ -19103,7 +19231,8 @@
   "id": 2654,
   "de": "(der) Zuschlag",
   "en": [
-   "extra charge, surcharge"
+   "extra charge",
+   "surcharge"
   ]
  },
  {
@@ -19117,7 +19246,7 @@
   "id": 2656,
   "de": "abschreiben",
   "en": [
-   "to copy"
+   "(to) copy"
   ]
  },
  {
@@ -19145,14 +19274,14 @@
   "id": 2660,
   "de": "beantworten",
   "en": [
-   "to answer"
+   "(to) answer"
   ]
  },
  {
   "id": 2661,
   "de": "eine Frage stellen",
   "en": [
-   "to ask a question"
+   "(to) ask a question"
   ]
  },
  {
@@ -19180,14 +19309,15 @@
   "id": 2665,
   "de": "(die) Strafarbeit",
   "en": [
-   "punishment, lines"
+   "punishment",
+   "lines"
   ]
  },
  {
   "id": 2666,
   "de": "einstellen",
   "en": [
-   "to employ"
+   "(to) employ"
   ]
  },
  {
@@ -19215,7 +19345,8 @@
   "id": 2670,
   "de": "(die) Sozialkunde",
   "en": [
-   "social studies, politics"
+   "social studies",
+   "politics"
   ]
  },
  {
@@ -19229,87 +19360,94 @@
   "id": 2672,
   "de": "(die) Wirtschaftslehre",
   "en": [
-   "business studies, economics"
+   "business studies",
+   "economics"
   ]
  },
  {
   "id": 2673,
   "de": "(die) Besprechung",
   "en": [
-   "meeting, discussion"
+   "meeting",
+   "discussion"
   ]
  },
  {
   "id": 2674,
   "de": "(der) Betrieb",
   "en": [
-   "business, concern, works"
+   "business",
+   "concern",
+   "works"
   ]
  },
  {
   "id": 2675,
   "de": "kündigen",
   "en": [
-   "to hand in one's notice",
-   "to sack someone"
+   "(to) hand in one's notice",
+   "(to) sack someone"
   ]
  },
  {
   "id": 2676,
   "de": "vereinbaren",
   "en": [
-   "to agree, to arrange"
+   "(to) agree",
+   "(to) arrange"
   ]
  },
  {
   "id": 2677,
   "de": "küssen, küsste, geküsst",
   "en": [
-   "to kiss"
+   "(to) kiss"
   ]
  },
  {
   "id": 2678,
   "de": "sich beschreiben, beschrieb, beschrieben",
   "en": [
-   "to describe (oneself)"
+   "(to) describe (oneself)"
   ]
  },
  {
   "id": 2679,
   "de": "entwickeln, entwickelte, entwickelt",
   "en": [
-   "to develop"
+   "(to) develop"
   ]
  },
  {
   "id": 2680,
   "de": "sich unterhalten, unterhielt, unterhalten",
   "en": [
-   "to have a chat"
+   "(to) have a chat"
   ]
  },
  {
   "id": 2681,
   "de": "sich verletzen, verletzte, verletzt",
   "en": [
-   "to be injured, to get injured"
+   "(to) be injured",
+   "(to) get injured"
   ]
  },
  {
   "id": 2682,
   "de": "sich umziehen, zog um, umgezogen",
   "en": [
-   "to get changed, to change clothes"
+   "(to) get changed",
+   "(to) change clothes"
   ]
  },
  {
   "id": 2683,
   "de": "sich bewegen, bewegte, bewegt",
   "en": [
-   "to move",
-   "to get some exercise",
-   "to take some exercise"
+   "(to) move",
+   "(to) get some exercise",
+   "(to) take some exercise"
   ]
  }
 ]

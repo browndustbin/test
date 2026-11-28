@@ -1,5 +1,5 @@
 /* Trainer, direction router and UI boundary for the browser build. */
-import { check, casefold, splitDefinitions } from "./checker.js";
+import { check, casefold } from "./checker.js";
 import {
     EPOCH,
     Event,
@@ -257,17 +257,10 @@ export class Trainer {
         return word ? Array.from(word[this.answerKey] || [], String) : [];
     }
 
-    // English definitions are authored as arrays, but many entries also pack
-    // several glosses into one comma-separated string.  VTP6 counts each of
-    // those as a definition, so the all-definitions mode does the same.
+    // Each answer array element is one definition.  Commas are literal, so a
+    // parenthetical note such as "(sport, music)" stays inside its definition.
     _definitions(wordId) {
-        const definitions = [];
-        for (const answer of this._answers(wordId)) {
-            definitions.push(...splitDefinitions(answer));
-        }
-        return definitions.length
-            ? definitions
-            : this._answers(wordId);
+        return this._answers(wordId);
     }
 
     static cleanedAnswer(answer) {
@@ -417,7 +410,7 @@ export class Trainer {
             seen.add(key);
             answers.push(text);
         }
-        return answers.join(", ");
+        return answers.join("\n");
     }
 
     _stats() {
@@ -474,12 +467,9 @@ export class Trainer {
         const definitions = this.multi
             ? this._definitions(wordId)
             : answers;
-        // French and Latin pack several glosses into one comma-separated
-        // string.  In single-answer mode any one of those glosses counts,
-        // while the original entry is still accepted.
-        const accepted = this.multi
-            ? definitions
-            : [...answers, ...this._definitions(wordId)];
+        // Every array element is one definition; single-answer mode accepts
+        // any one of them.
+        const accepted = definitions;
         let result;
         let boxResults = null;
         if (this.multi) {

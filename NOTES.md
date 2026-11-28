@@ -100,6 +100,37 @@ tooling and deploy path).
   the live delete was blocked at the time; the grant was applied later and
   the rows were cleared (see the entry above).
 
+## 2026-11-28 - Definition arrays, optional to/articles, list display
+
+- Migrated every deck to the one-definition-per-array-element format. Packed
+  comma glosses are split into separate strings (129 `de_en`, 129 `de_multi`,
+  511 `fr_en`, 195 `la_en` elements); no top-level comma remains. German
+  principal parts such as `sich verletzen, verletzte, verletzt` are prompts,
+  not definitions, and stay packed.
+- English infinitives now use `(to) ...` (184 `de_en` elements plus mirrors,
+  1 `fr_en`). Prepositional phrases such as `to and fro`, `to them` and
+  `to where?` keep a bare `to`.
+- German noun answers now use `(der)/(die)/(das) ...`; 1,569 redundant
+  bare-plus-article pairs in `en_de` (and the same mirrors) were collapsed
+  (for example `Jahr` + `das Jahr` -> `(das) Jahr`). Existing `de_en` prompts
+  already used this style. Articles are parenthesized only when the article is
+  optional; fixed phrases such as `die Nase voll haben` and `die ganze Zeit`
+  keep a required article bare.
+- `js/trainer.js` no longer splits commas or semicolons at runtime: one answer
+  array element is one definition and one require-all box. `splitDefinitions`
+  was removed. Slash/`or` alternatives inside one element remain alternatives,
+  not extra boxes.
+- `display_answer` is newline-separated; `app.js`/`style.css` render the
+  accepted definitions as a list, one per line, instead of a comma join.
+- Why the ICE check felt wrong: card 1807 already accepts `intercity express`
+  in the local deck, but the deployed page was still serving the previous
+  data. The display now lists every accepted definition rather than looking
+  like a single answer; redeploy to update the live deck.
+- Tests: 92/92. Deck tests now reject top-level commas, bare infinitive `to`
+  (except the three prepositional phrases), and bare articles before German
+  nouns. They also require `de_multi` prompts/answers to mirror their sources
+  exactly.
+
 ## 2026-11-28 - Suggestion reviews add similar definitions
 
 - New standing rule: reviewing a suggestion means checking the whole family of

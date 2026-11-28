@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-import { check, splitDefinitions } from "../js/checker.js";
+import { check } from "../js/checker.js";
 
 const fixture = JSON.parse(readFileSync(
     new URL("./fixtures/reference.json", import.meta.url), "utf8"
@@ -19,29 +19,22 @@ test("answer checking matches the Python implementation", () => {
     }
 });
 
-test("definitions split like VTP6's all mode", () => {
-    assert.deepEqual(
-        splitDefinitions(["favour, support"]),
-        ["favour", "support"],
+test("commas are not definition separators", () => {
+    assert.equal(check("favour", ["favour, support"]).outcome, "wrong");
+    assert.equal(
+        check("favour, support", ["favour, support"]).outcome,
+        "right",
     );
-    assert.deepEqual(
-        splitDefinitions(["him, it (obj)"]),
-        ["him", "it (obj)"],
+    assert.equal(check("support", ["favour", "support"]).outcome, "right");
+    // A comma inside parentheses stays inside one definition.
+    assert.equal(
+        check("to do", ["to do (sport, music)"]).outcome,
+        "right",
     );
-    assert.deepEqual(splitDefinitions(["grey/gray"]), ["grey", "gray"]);
-    assert.deepEqual(splitDefinitions(["one; two"]), ["one", "two"]);
-    // Commas inside parentheses stay with their definition.
-    assert.deepEqual(
-        splitDefinitions(["to do (sport, music), to drive"]),
-        ["to do (sport, music)", "to drive"],
+    assert.equal(
+        check("to do sport music", ["to do (sport, music)"]).outcome,
+        "right",
     );
-    assert.deepEqual(
-        splitDefinitions(["sea (if feminine), lake (if masculine)"]),
-        ["sea (if feminine)", "lake (if masculine)"],
-    );
-    assert.deepEqual(splitDefinitions("a, b"), ["a", "b"]);
-    assert.deepEqual(splitDefinitions([" ", ", ", ""]), []);
-    assert.deepEqual(splitDefinitions([]), []);
 });
 
 test("optional parenthetical words are accepted both ways", () => {
@@ -71,10 +64,6 @@ test("slashes inside parentheses are not answer separators", () => {
 });
 
 test("numeric slashes are not definition separators", () => {
-    assert.deepEqual(
-        splitDefinitions(["a 1/2/5 Euro coin"]),
-        ["a 1/2/5 Euro coin"],
-    );
     assert.equal(
         check("a 1/2/5 Euro coin", ["a 1/2/5 Euro coin"]).outcome,
         "right",

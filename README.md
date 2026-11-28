@@ -153,23 +153,23 @@ configuration are not served.
 - **Require all definitions** is a per-direction setting, off by default
   except in **LA → EN**, where it starts on. It is hidden in **DE ⇄ EN**,
   because a mixed card can ask for a single German word as well as an English
-  definition. When it is on, the card shows one box per English definition.
-  Commas, slashes and semicolons separate definitions, while text inside
-  parentheses stays with its definition; this is
-  the same split VTP6 uses, and it is why most Latin entries have more than one
-  box. The boxes can be filled in any order, and a definition cannot be reused
-  unless the card lists it twice. **Enter** moves to the next box and only
-  submits from the last one, once every box is filled. On touch screens the
-  last box also has a small square `↵` submit button. When require-all is off,
-  typing any one comma-, slash- or semicolon-separated definition is accepted,
-  including an entry that packs several glosses into one string. A wrong
+  definition. When it is on, the card shows one box per definition stored in
+  the card's answer array. Each array element is one definition; commas are
+  literal, while a slash or `or` inside an element is an accepted alternative,
+  not a second box. The boxes can be filled in any order, and a definition
+  cannot be reused unless the card lists it twice. **Enter** moves to the next
+  box and only submits from the last one, once every box is filled. On touch
+  screens the last box also has a small square `↵` submit button. When
+  require-all is off, typing any one definition element is accepted, including
+  an element with several slash-separated synonyms. A wrong
   attempt keeps VTP6's italic red `Wrong:` line and lists your entries in box
   order, green for a box that was accepted and red for one that was not.
 - **Right** shows green `Correct!` and moves on after a short pause. On a new
   word answered correctly on its first presentation, the definition is shown
   after `Correct!` as well, so the meaning stays visible even if you guessed.
-  **Wrong** shows red `Wrong:` with the accepted definitions, or with your
-  entries in green/red when require-all is on. The red line is clickable; see
+  **Wrong** shows red `Wrong:` with the accepted definitions, one per line, or
+  with your entries in green/red when require-all is on. The red line is
+  clickable; see
   [Suggestions](#suggestions).
 - The top progress bar slides to its new position, and the strong-streak bar
   grows with each correct answer and fades in and out with the card. These are
@@ -425,13 +425,19 @@ never corrupts the answer log.
 `data/de_en/words.json` is the German → English database:
 
 ```json
-[{ "id": 0, "de": "Haus", "en": ["house"] }]
+[
+ { "id": 2681, "de": "sich verletzen, verletzte, verletzt",
+   "en": ["(to) be injured", "(to) get injured"] }
+]
 ```
 
 `data/en_de/words.json` is the separate English → German database:
 
 ```json
-[{ "id": 0, "prompt": "house", "answers": ["Haus"], "source_ids": [0] }]
+[
+ { "id": 0, "prompt": "days of the week",
+   "answers": ["(die) Wochentage"], "source_ids": [0] }
+]
 ```
 
 `data/de_multi/words.json` is the mixed German deck. It has exactly half
@@ -441,10 +447,10 @@ one trainer can serve both directions:
 ```json
 [
  { "id": 0, "direction": "de_en", "answer_language": "English",
-   "prompt": "Haus", "answers": ["house"], "source_mode": "de_en",
+   "prompt": "(das) Haus", "answers": ["house"], "source_mode": "de_en",
    "source_id": 0, "german_id": 0 },
  { "id": 1, "direction": "en_de", "answer_language": "German",
-   "prompt": "house", "answers": ["Haus"], "source_mode": "en_de",
+   "prompt": "house", "answers": ["(das) Haus"], "source_mode": "en_de",
    "source_id": 0, "german_id": 0 }
 ]
 ```
@@ -456,6 +462,14 @@ shape, with `fr` or `la` in place of `de`:
 [{ "id": 0, "fr": "la maison", "en": ["the house"] }]
 ```
 
+Every definition is its own array element. Do not pack comma-separated
+definitions into one string: commas are literal at runtime, and a comma-packed
+entry becomes one definition box. English infinitives use `(to) ...`; German
+nouns use `(der) ...`, `(die) ...` or `(das) ...`. The parentheses mark optional
+text, so both `be injured` and `to be injured` are accepted. Prepositional
+phrases such as `to and fro` keep their `to`, and required articles in fixed
+phrases such as `die Nase voll haben` stay outside the parentheses.
+
 The decks are static, canonical data in this repository. The Python converters
 from the desktop version were removed with that application, so edit the JSON
 directly if you add or correct entries. Keep `id` values unique, sequential
@@ -465,8 +479,10 @@ from `data/de_en/words.json` and `data/en_de/words.json`; rebuild it when either
 of those decks changes.
 
 `npm test` checks that every deck parses, that ids run from `0` without gaps,
-that each entry has a prompt and at least one non-empty answer, and that the
-multi deck is exactly half in each direction.
+that each entry has a prompt and at least one non-empty answer, that every
+definition is its own array element, that infinitive and noun markers follow
+the format, and that the multi deck is exactly half in each direction with
+exact copies of its source definitions.
 
 When the German decks are replaced, bump `GERMAN_DECK_VERSION` in `app.js`.
 The app then archives each browser's old German log (including the mixed deck)
