@@ -18,8 +18,9 @@ is intended to be visible in client code; it is not a service-role key.
 - `index.html`, `app.js` and `js/` are plain ES modules. No build step.
 - `data/de_en/words.json`, `data/en_de/words.json`,
   `data/de_multi/words.json`, `data/fr_en/words.json` and
-  `data/la_en/words.json` are fetched when the page opens. They are the only
-  data files the page fetches; the HTML, modules, styles and fonts are static
+  `data/la_en/words.json` are fetched when the page opens. Optional recordings
+  under `data/de_en/sounds/` and other sound directories are fetched only for
+  directions that have them; the HTML, modules, styles and fonts are static
   assets.
 - Each practice direction has its own answer log and timing sidecar in
   IndexedDB, plus its own settings in localStorage. Switching direction never
@@ -175,11 +176,20 @@ configuration are not served.
 - **Hint** appears for lapsed learning cards at the start of their strong
   streak and shows the first and last letter of the primary answer.
 - **Settings** exposes target retention, strong streak, wrong/learning return
-  gaps, the learning limit, new-card spacing, the daily-answer prior and the
-  require-all choice. The defaults are a 3-answer strong streak, a 6-card
-  learning limit and an 8-card wrong-answer return gap. Every direction keeps
-  its own values, saved under `vtp7:config:<mode>`; require-all is saved under
-  `vtp7:require-all:<mode>`.
+  gaps, the learning limit, new-card spacing, the daily-answer prior, the
+  require-all choice and, when recordings are available, card audio. The
+  defaults are a 3-answer strong streak, a 6-card learning limit and an 8-card
+  wrong-answer return gap. Every direction keeps its own values, saved under
+  `vtp7:config:<mode>`; require-all is saved under
+  `vtp7:require-all:<mode>` and card audio under `vtp7:sound:<mode>`.
+- **Play card audio** appears for a direction with recordings indexed. The
+  German recordings are shared by **DE → EN** and the German-prompt cards of
+  **DE ⇄ EN**; the English-prompt half stays silent so the answer is not
+  revealed. When on, the card's recording plays as the card appears, and the
+  speaker button beside **Hint** replays it. Browsers may hold the automatic
+  playback until the first interaction with the page; the speaker button
+  starts it by hand. Files follow the card id: `0000.mp3`, `0001.mp3`, and so
+  on.
 - **Theme** (the ◐ button next to Settings) switches between Classic (the
   original VTP6 palette), Midnight, Paper and Forest. The palettes are CSS and
   the choice lives in the URL hash; it survives reloads and works with
@@ -329,6 +339,7 @@ time are kept in this browser. There is no tracking, advertising or email.
 | Import archives | IndexedDB `vtp7` → `backups` | `<mode>/progress-import-...` |
 | Settings | localStorage | `vtp7:config:<mode>` |
 | Require all definitions | localStorage | `vtp7:require-all:<mode>` |
+| Card audio | localStorage | `vtp7:sound:<mode>` |
 | German deck version marker | localStorage | `vtp7:deck-version:<mode>` |
 | Last direction used | localStorage | `vtp7:mode` |
 | Sync session (removed on sign-out) | localStorage | `vtp7:sync-session` |
@@ -421,6 +432,28 @@ To clear old server-side German rows as well, delete them from
 `public.progress_sync` and `public.suggestions` in the Supabase SQL editor
 before users reload. French and Latin data are untouched.
 
+## Sound recordings
+
+German word recordings are included in `data/de_en/sounds/`, one file per
+DE → EN card: card `0` is `0000.mp3`, card `42` is `0042.mp3`. `index.json`
+lists the recorded German card ids (currently `0`–`2683`).
+
+- **DE → EN** plays the recording directly for each card.
+- **DE ⇄ EN** uses the same recordings for its German-prompt cards. Mixed
+  cards are interleaved, so each one maps through its `german_id`: the mixed
+  card whose German source is DE → EN card `42` plays `0042.mp3`. The
+  English-prompt half gets no audio, because hearing the German answer would
+  reveal it.
+- **EN → DE**, **FR → EN** and **LA → EN** have no recordings, so the setting
+  stays hidden there.
+
+Open **Settings** and tick **Play card audio** for the direction. The choice is
+saved under `vtp7:sound:<mode>`. To add audio to another direction, put files
+in `data/<mode>/sounds/`; an optional `index.json` can be a JSON array of ids or
+`{"ids": [...]}`. Without an index, the page probes `0000.mp3` and treats the
+direction as recorded when that file exists. A missing per-card file only hides
+that card's button.
+
 ## Scheduling summary
 
 The scheduler is a Barrier Slot Queue. Its order contains every id exactly once.
@@ -452,6 +485,7 @@ js/sha256.js               synchronous SHA-256 for deterministic scheduling
 js/scheduler.js            Barrier Slot Queue and settings
 js/checker.js              answer normalization and typo tolerance
 js/store.js                binary codecs, IndexedDB files, localStorage settings
+js/sounds.js               card-audio paths and sound index loading
 js/sync.js                 optional Supabase auth, progress sync and suggestions
 js/trainer.js              trainer, direction router and UI API
 supabase.sql               sync and suggestion schemas, RLS policies and grants
@@ -460,6 +494,7 @@ data/en_de/words.json      English → German deck
 data/de_multi/words.json   German both-ways deck
 data/fr_en/words.json      French → English deck
 data/la_en/words.json      Latin → English deck
+data/de_en/sounds/         German recordings and the recorded-id index
 fonts/                     bundled Manrope and Metropolis font files
 tests/                     Node test runner suite + Python-generated fixture
 .github/workflows/pages.yml GitHub Pages deployment

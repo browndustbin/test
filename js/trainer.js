@@ -352,6 +352,11 @@ export class Trainer {
         if (word.answer_language) {
             card.answer_language = String(word.answer_language);
         }
+        // Mixed German cards point back at the DE → EN entry, which is also
+        // the id used for the shared German word recordings.
+        if (word.german_id !== undefined) {
+            card.german_id = Number(word.german_id);
+        }
         if (this.multi) card.box_count = this._definitions(wordId).length;
         if (state.state === UNSEEN) {
             card.is_new = true;

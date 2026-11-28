@@ -10,7 +10,19 @@ import {
     resolveConfig,
     timestamp,
 } from "./js/trainer.js";
-import { BrowserStore, loadConfig, loadRequireAll } from "./js/store.js";
+import {
+    BrowserStore,
+    loadConfig,
+    loadRequireAll,
+    loadSoundEnabled,
+    saveSoundEnabled,
+} from "./js/store.js";
+import {
+    cardSoundId,
+    hasSound,
+    loadSoundIndex,
+    soundUrl,
+} from "./js/sounds.js";
 import { SchedulerConfig } from "./js/scheduler.js";
 import {
     forcePush,
@@ -48,6 +60,7 @@ import {
             accents: ["ä", "ö", "ü", "ß"],
             definitions: true,
             deckVersion: GERMAN_DECK_VERSION,
+            sounds: "data/de_en/sounds",
         },
         en_de: {
             label: "EN → DE",
@@ -60,6 +73,7 @@ import {
             accents: ["ä", "ö", "ü", "ß"],
             definitions: false,
             deckVersion: GERMAN_DECK_VERSION,
+            sounds: "data/en_de/sounds",
         },
         de_multi: {
             label: "DE ⇄ EN",
@@ -74,6 +88,12 @@ import {
             // avoids asking for every German synonym on the EN → DE half.
             definitions: false,
             deckVersion: GERMAN_DECK_VERSION,
+            // The German recordings are keyed by the DE → EN card id, which
+            // mixed cards carry as german_id.  The English-prompt half gets
+            // no audio because it would reveal the German answer.
+            sounds: "data/de_en/sounds",
+            soundId: "german_id",
+            soundDirections: ["de_en"],
         },
         fr_en: {
             label: "FR → EN",
@@ -85,6 +105,7 @@ import {
             promptAria: "Type the definition",
             accents: ["é", "è", "ê", "à", "ç", "ù", "î", "ô", "û", "œ"],
             definitions: true,
+            sounds: "data/fr_en/sounds",
         },
         la_en: {
             label: "LA → EN",
@@ -99,6 +120,7 @@ import {
             // Latin starts with every definition required; the other
             // directions keep the single-answer default.
             requireAll: true,
+            sounds: "data/la_en/sounds",
         },
     };
     const MODE_ORDER = ["de_en", "en_de", "de_multi", "fr_en", "la_en"];
@@ -168,6 +190,9 @@ import {
         streakText: $("streak-bar-text"),
         hintWrap: $("hint-wrap"),
         hintButton: $("hint-button"),
+        soundButton: $("sound-button"),
+        soundRow: $("sound-row"),
+        sound: $("cfg-sound"),
         input: $("classic-input"),
         boxes: $("answer-boxes"),
         answerLanguage: $("answer-language"),
@@ -256,6 +281,17 @@ import {
     let suggestionContext = null;
     let suggestionBusy = false;
     let suggestionSaved = false;
+
+    // Card audio is optional per direction.  The index says whether the
+    // direction has recordings at all; the preference is stored per mode.
+    const soundState = {
+        indexes: {},
+        enabled: false,
+        url: null,
+        key: null,
+        missing: new Set(),
+        audio: null,
+    };
 
     const safeText = (value) => (value == null ? "" : String(value));
 
@@ -599,6 +635,7 @@ import {
     }
 
     function applyMode(nextMode) {
+        const previousMode = mode;
         mode = MODES[nextMode] ? nextMode : "de_en";
         const info = MODES[mode];
         els.modeSwitch.textContent = info.label;
@@ -614,6 +651,14 @@ import {
             + "(IndexedDB). Back up downloads a copy, import restores one here, "
             + "and reset archives the old log first.";
         document.body.dataset.mode = mode;
+        soundState.enabled = loadSoundEnabled(mode);
+        syncSoundSettings();
+        if (previousMode !== mode) {
+            stopCardAudio();
+            soundState.url = null;
+            soundState.key = null;
+            els.soundButton.hidden = true;
+        }
         if (mode !== "de_multi") renderAnswerLanguage(null);
         els.requireAllRow.hidden = !info.definitions;
         renderAccents(info.accents);
@@ -785,6 +830,81 @@ import {
         });
     }
 
+    // -- optional card audio -------------------------------------------------
+    function syncSoundSettings(force = false) {
+        const index = soundState.indexes[mode];
+        const available = Boolean(index && index.available);
+        els.soundRow.hidden = !available;
+        els.sound.disabled = !available;
+        if (!available) {
+            if (force || els.settingsPanel.hidden) els.sound.checked = false;
+            return;
+        }
+        if (force || els.settingsPanel.hidden) {
+            els.sound.checked = loadSoundEnabled(mode);
+        }
+    }
+
+    function stopCardAudio() {
+        if (!soundState.audio) return;
+        soundState.audio.pause();
+        soundState.audio = null;
+    }
+
+    function markCardSoundMissing(key) {
+        if (!key) return;
+        soundState.missing.add(key);
+        if (key !== soundState.key) return;
+        els.soundButton.hidden = true;
+        soundState.url = null;
+    }
+
+    function playCardSound() {
+        const url = soundState.url;
+        if (!url) return;
+        stopCardAudio();
+        const key = soundState.key;
+        const audio = new Audio(url);
+        soundState.audio = audio;
+        audio.addEventListener("error", () => {
+            if (soundState.audio === audio) markCardSoundMissing(key);
+        });
+        const failed = (error) => {
+            // Autoplay blocking is expected before the first interaction.
+            // Keep the button visible so the user can start it by hand.
+            if (error && error.name === "NotAllowedError") return;
+            if (soundState.audio === audio) markCardSoundMissing(key);
+        };
+        try {
+            const played = audio.play();
+            if (played && typeof played.catch === "function") {
+                played.catch(failed);
+            }
+        } catch (error) {
+            failed(error);
+        }
+    }
+
+    function prepareCardSound(card) {
+        stopCardAudio();
+        soundState.url = null;
+        soundState.key = null;
+        els.soundButton.hidden = true;
+        if (!card || !soundState.enabled) return;
+        const info = modeInfo();
+        const soundId = cardSoundId(card, info);
+        if (soundId === null) return;
+        if (!hasSound(soundState.indexes[mode], soundId)) return;
+        const key = `${mode}:${soundId}`;
+        if (soundState.missing.has(key)) return;
+        const url = soundUrl(info.sounds, soundId);
+        if (!url) return;
+        soundState.url = url;
+        soundState.key = key;
+        els.soundButton.hidden = false;
+        playCardSound();
+    }
+
     function showCard(card) {
         cancelAdvance();
         cancelCardTiming();
@@ -802,6 +922,7 @@ import {
             resetHint();
             setAnswerEnabled(false);
             setFeedback("error", "Could not find a card to practise.");
+            prepareCardSound(null);
             return;
         }
         els.question.textContent = card.prompt || card.de || "";
@@ -823,6 +944,7 @@ import {
             focusAnswer();
             beginCardTiming();
         }, 30);
+        prepareCardSound(card);
     }
 
     function renderResult(payload) {
@@ -1032,6 +1154,7 @@ import {
         // The card payload already carries the current value, so the box
         // never flashes yesterday's state while get_config is in flight.
         els.requireAll.checked = requireAllActive;
+        syncSoundSettings(true);
         bridgeCall("get_config").then((result) => {
             if (!result || result.ok === false) return;
             for (const [key, id] of Object.entries(configFields)) {
@@ -1349,6 +1472,11 @@ import {
             if (!result || result.ok === false) {
                 throw new Error((result && result.error) || "Could not save settings.");
             }
+            if (soundState.indexes[mode] && soundState.indexes[mode].available) {
+                saveSoundEnabled(mode, els.sound.checked);
+                soundState.enabled = els.sound.checked;
+                if (!soundState.enabled) stopCardAudio();
+            }
             closeSettings();
             showToast("Settings saved.");
             // The next start() may return a different card, so do not leave
@@ -1584,6 +1712,9 @@ import {
         });
         els.skip.addEventListener("click", skipCard);
         els.hintButton.addEventListener("click", revealHint);
+        els.soundButton.addEventListener("click", () => {
+            if (soundState.enabled) playCardSound();
+        });
         els.modeSwitch.addEventListener("click", () => {
             setThemeMenu(false);
             setModeMenu(els.modeMenu.hidden);
@@ -1690,8 +1821,14 @@ import {
         booted = true;
         applyTheme();
         try {
-            const decks = await Promise.all(
-                MODE_ORDER.map((id) => loadWords(MODES[id].deck))
+            const [decks, sounds] = await Promise.all([
+                Promise.all(MODE_ORDER.map((id) => loadWords(MODES[id].deck))),
+                Promise.all(
+                    MODE_ORDER.map((id) => loadSoundIndex(MODES[id].sounds))
+                ),
+            ]);
+            soundState.indexes = Object.fromEntries(
+                MODE_ORDER.map((id, index) => [id, sounds[index]])
             );
             const clock = new AppClock();
             const pairs = await Promise.all(MODE_ORDER.map(async (id, index) => {

@@ -10,8 +10,10 @@ import {
     encodeTiming,
     loadConfig,
     loadRequireAll,
+    loadSoundEnabled,
     saveConfig,
     saveRequireAll,
+    saveSoundEnabled,
     sidecarHeader,
 } from "../js/store.js";
 import { SchedulerConfig } from "../js/scheduler.js";
@@ -142,5 +144,25 @@ test("require-all is stored per direction with a default", () => {
     assert.deepEqual([...entries.keys()].sort(), [
         "vtp7:require-all:fr_en",
         "vtp7:require-all:la_en",
+    ]);
+});
+
+test("card audio is stored per direction and starts off", () => {
+    const entries = new Map();
+    const storage = {
+        getItem: (key) => (entries.has(key) ? entries.get(key) : null),
+        setItem: (key, value) => entries.set(key, String(value)),
+    };
+
+    assert.equal(loadSoundEnabled("de_en", storage), false);
+    saveSoundEnabled("de_en", true, storage);
+    saveSoundEnabled("fr_en", false, storage);
+
+    assert.equal(loadSoundEnabled("de_en", storage), true);
+    assert.equal(loadSoundEnabled("fr_en", storage), false);
+    assert.equal(loadSoundEnabled("la_en", storage), false);
+    assert.deepEqual([...entries.keys()].sort(), [
+        "vtp7:sound:de_en",
+        "vtp7:sound:fr_en",
     ]);
 });

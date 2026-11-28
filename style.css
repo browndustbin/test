@@ -560,8 +560,8 @@ body {
 
 #streak-bar-text { min-width: 34px; color: var(--ink); }
 
-/* ---- hint -------------------------------------------------------------- */
-#hint-wrap {
+/* ---- hint and sound ---------------------------------------------------- */
+#question-tools {
     grid-column: 3;
     grid-row: 1;
     justify-self: end;
@@ -570,6 +570,47 @@ body {
     justify-content: flex-end;
     gap: 8px;
     min-height: 36px;
+}
+
+#hint-wrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    min-height: 36px;
+}
+
+.sound-button {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface-raised);
+    color: var(--ink);
+    cursor: pointer;
+    transition: background-color 80ms linear, border-color 80ms linear;
+}
+
+.sound-button:hover {
+    background: var(--surface-hover);
+    border-color: var(--line-strong);
+}
+
+.sound-button:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+}
+
+.sound-button svg {
+    width: 19px;
+    height: 19px;
+    display: block;
+    fill: currentColor;
 }
 
 .hint-button {

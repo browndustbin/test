@@ -32,10 +32,22 @@
                 <h1 id="classic-question">
                     <button type="button" class="start-button" id="skip-button">Skip →</button>
                     <span id="classic-question-text">Loading…</span>
-                    <span id="hint-wrap" hidden>
-                        <button type="button" class="hint-button" id="hint-button"
-                                title="Reveal the first and last letter of the answer"
-                                aria-label="Reveal the first and last letter of the answer">Hint</button>
+                    <span id="question-tools">
+                        <button type="button" class="sound-button" id="sound-button"
+                                title="Play the word again"
+                                aria-label="Play the word again" hidden>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M4 9.5h4L13 6v12l-5-3.5H4z"></path>
+                                <path d="M16 8.2a5.2 5.2 0 0 1 0 7.6M18.7 5.8a8.8 8.8 0 0 1 0 12.4"
+                                      fill="none" stroke="currentColor" stroke-width="1.8"
+                                      stroke-linecap="round"></path>
+                            </svg>
+                        </button>
+                        <span id="hint-wrap" hidden>
+                            <button type="button" class="hint-button" id="hint-button"
+                                    title="Reveal the first and last letter of the answer"
+                                    aria-label="Reveal the first and last letter of the answer">Hint</button>
+                        </span>
                     </span>
                 </h1>
 
@@ -110,6 +122,13 @@
                         Require all definitions
                     </span>
                     <small>One box per English definition, all required. On by default for LA → EN.</small>
+                </label>
+                <label class="settings-toggle" id="sound-row" for="cfg-sound" hidden>
+                    <span class="toggle-head">
+                        <input id="cfg-sound" type="checkbox">
+                        Play card audio
+                    </span>
+                    <small>Play the recording when a card appears; the speaker button replays it.</small>
                 </label>
                 <label for="cfg-retention">Target retention (‰)
                     <input id="cfg-retention" type="number" min="800" max="970" step="10">

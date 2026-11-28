@@ -110,7 +110,7 @@ function answerFor(card, words = WORDS) {
     return words.find((word) => word.id === card.id).en[0];
 }
 
-test("multi cards carry the language their answer uses", async () => {
+test("multi cards carry their answer language and German recording id", async () => {
     const store = new MemoryStore("de_multi");
     const words = [{
         id: 0,
@@ -118,6 +118,7 @@ test("multi cards carry the language their answer uses", async () => {
         answers: ["house"],
         direction: "de_en",
         answer_language: "English",
+        german_id: 3,
     }];
     const clock = new AppClock(new Date(2026, 0, 1, 9, 0, 0));
     const config = SchedulerConfig.fromMapping({ seed: "12345" });
@@ -129,6 +130,7 @@ test("multi cards carry the language their answer uses", async () => {
     const card = trainer.start().card;
     assert.equal(card.direction, "de_en");
     assert.equal(card.answer_language, "English");
+    assert.equal(card.german_id, 3);
 });
 
 test("the top-bar summary counts every wrong answer in the log", () => {

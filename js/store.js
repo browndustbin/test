@@ -31,6 +31,7 @@ const FILE_STORE = "files";
 const BACKUP_STORE = "backups";
 const CONFIG_PREFIX = "vtp7:config:";
 const REQUIRE_ALL_PREFIX = "vtp7:require-all:";
+const SOUND_PREFIX = "vtp7:sound:";
 
 export class StoreError extends Error {
     constructor(message) {
@@ -629,6 +630,28 @@ export function saveRequireAll(mode, enabled, storage = null) {
         const target = storage || globalThis.localStorage;
         if (!target) throw new Error("localStorage is unavailable");
         target.setItem(`${REQUIRE_ALL_PREFIX}${mode}`, enabled ? "1" : "0");
+    } catch (error) {
+        throw new StoreError(`Could not save settings: ${error.message}`);
+    }
+}
+
+// Card audio is off until the user turns it on for a direction that actually
+// has recordings.  A missing or corrupt value falls back to off.
+export function loadSoundEnabled(mode, storage = null) {
+    try {
+        const target = storage || globalThis.localStorage;
+        if (!target) return false;
+        return target.getItem(`${SOUND_PREFIX}${mode}`) === "1";
+    } catch {
+        return false;
+    }
+}
+
+export function saveSoundEnabled(mode, enabled, storage = null) {
+    try {
+        const target = storage || globalThis.localStorage;
+        if (!target) throw new Error("localStorage is unavailable");
+        target.setItem(`${SOUND_PREFIX}${mode}`, enabled ? "1" : "0");
     } catch (error) {
         throw new StoreError(`Could not save settings: ${error.message}`);
     }
