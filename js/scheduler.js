@@ -464,6 +464,23 @@ export class SchedulerEngine {
             (index) => this.readyAt.get(this.order[index]) <= this.V
         );
         if (ready.length) return ready[0];
+        // Nothing in the reviewed queue is ready yet.  Pulling the card with
+        // the earliest readyAt forward would collapse its gap: a wrong card
+        // inserted g_wrong slots back could reappear after two presentations,
+        // and a learning card could lose its whole 35-card step.  Use an
+        // unseen card as filler instead, even when the learning limit has
+        // paused intake, because a new card keeps every existing cooldown
+        // intact.  Only a fully-seen deck falls through to the early card.
+        for (let index = 0; index < this.order.length; index += 1) {
+            const wordId = this.order[index];
+            if (
+                wordId !== last
+                && this.states.get(wordId).state === UNSEEN
+                && this.readyAt.get(wordId) <= this.V
+            ) {
+                return index;
+            }
+        }
         let best = candidates[0];
         for (const index of candidates) {
             const current = this.readyAt.get(this.order[index]);

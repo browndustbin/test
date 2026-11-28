@@ -164,17 +164,28 @@ test("rebuilding from the log produces the same order", () => {
     assert.deepEqual(stateSnapshot(rebuilt), trace.final.states);
 });
 
-test("the learning limit pauses new cards", () => {
+test("the learning limit pauses new cards while a reviewed card is ready", () => {
     const config = SchedulerConfig.fromMapping({ l_max: 3, s_new: 5 });
     const engine = new SchedulerEngine([...Array(40).keys()], config);
     let sawFull = false;
     let newWhileFull = 0;
+    let newWhileStarved = 0;
     for (let step = 0; step < 400; step += 1) {
         const wordId = engine.nextId();
         const isNew = engine.states.get(wordId).state === UNSEEN;
         if (engine.learning >= config.l_max) {
             sawFull = true;
-            if (isNew) newWhileFull += 1;
+            if (isNew) {
+                // A new card may only fill the queue when every reviewed
+                // card is still cooling down.
+                const reviewedReady = engine.order.some((id) => (
+                    id !== engine.last
+                    && engine.states.get(id).state !== UNSEEN
+                    && engine.readyAt.get(id) <= engine.V
+                ));
+                if (reviewedReady) newWhileFull += 1;
+                else newWhileStarved += 1;
+            }
         }
         engine.apply(Event.answer(
             wordId, step % 3 !== 0, step * 5, 2000, 2600, 0
@@ -182,7 +193,41 @@ test("the learning limit pauses new cards", () => {
         engine.check();
     }
     assert.ok(sawFull, "the trace reaches the learning limit");
-    assert.equal(newWhileFull, 0, "no new card while the limit is reached");
+    assert.equal(newWhileFull, 0, "no new card while a reviewed card is ready");
+    assert.ok(newWhileStarved > 0, "new cards fill a starved queue");
+});
+
+test("a wrong card keeps its return gap when intake is paused", () => {
+    const size = 400;
+    const config = SchedulerConfig.fromMapping({ seed: "12345" });
+    const engine = new SchedulerEngine([...Array(size).keys()], config);
+    const wrongAt = new Map();
+    for (let step = 0; step < config.l_max; step += 1) {
+        const wordId = engine.nextId();
+        assert.equal(engine.states.get(wordId).state, UNSEEN);
+        wrongAt.set(wordId, step);
+        engine.apply(Event.answer(
+            wordId, false, step * 5, 1000, 1100, 0
+        ));
+    }
+    assert.equal(engine.learning, config.l_max);
+    let returned = 0;
+    for (let step = config.l_max; step < 20; step += 1) {
+        const wordId = engine.nextId();
+        if (wrongAt.has(wordId)) {
+            assert.equal(
+                step - wrongAt.get(wordId), config.g_wrong,
+                `word ${wordId} returned after ${step - wrongAt.get(wordId)}`,
+            );
+            wrongAt.delete(wordId);
+            returned += 1;
+        }
+        engine.apply(Event.answer(
+            wordId, true, step * 5, 1000, 1100, 0
+        ));
+        engine.check();
+    }
+    assert.equal(returned, config.l_max);
 });
 
 test("learning step returns after a seeded jittered gap", () => {

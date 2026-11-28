@@ -143,12 +143,13 @@
                             <span>Volume</span>
                             <output id="cfg-volume-value" for="cfg-volume">100%</output>
                         </span>
-                        <input id="cfg-volume" type="range" min="0" max="200" step="5" value="100">
+                        <input id="cfg-volume" type="range" min="0" max="200" step="5"
+                               value="100" aria-label="Card audio volume">
                     </label>
                 </div>
 
                 <div id="settings-quick" class="settings-grid settings-grid-quick">
-                    <label data-help="Pause new cards while this many lapsed cards are still in learning.">
+                    <label data-help="Pause new cards while this many lapsed cards are ready to return. When they are all cooling down, unseen cards fill the gap so the gaps stay intact.">
                         Learning limit
                         <input id="cfg-learning-limit" data-config-key="l_max"
                                type="number" min="2" max="50" step="1">

@@ -59598,7 +59598,8 @@
   "answer_language": "German",
   "prompt": "simple",
   "answers": [
-   "einfach"
+   "einfach",
+   "leicht"
   ],
   "source_mode": "en_de",
   "source_id": 256,
@@ -61043,7 +61044,8 @@
   "answer_language": "English",
   "prompt": "(der) Führerschein",
   "answers": [
-   "driving licence"
+   "driving licence",
+   "driver's licence"
   ],
   "source_mode": "de_en",
   "source_id": 2444,

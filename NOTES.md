@@ -1,5 +1,40 @@
 # Project notes
 
+Full internal reference: `PROJECT.md` (files, scheduler, formats, tests,
+tooling and deploy path).
+
+## 2026-11-28 - Suggestion review cleared
+
+- Reviewed 10 rows (9 `de_en`, 1 `de_multi`). The five earlier corrections
+  were already present in the decks: `simple` (252), `to get along with`
+  (603), `to marry` (694), `to shop` (808), `begin` (811).
+- New valid correction: card 2444 `(der) Führerschein` now also accepts
+  **driver's licence** (which covers the reported "drivers licence") in
+  `data/de_en` and the DE -> EN mirror id 4888 in `data/de_multi`.
+- Rejected as learner errors: "to get ones nerves" (1811), "shame" (2267),
+  "other time" (2636), "today morning" (`de_multi` 1542).
+- The service-role delete grant is now active: `--clear` exported and deleted
+  all 10 rows, and a follow-up export reports 0 suggestions.
+
+## 2026-11-28 - Wrong-return spacing and first-try definition
+
+- The queue fallback used to serve the card with the earliest `readyAt` when
+  every reviewed card was cooling down. That collapsed the documented gaps: a
+  wrong card could come back after 2–6 presentations instead of 8, and a
+  learning card could lose most of its 35–40-card step. The fallback now uses
+  an unseen card as filler, even when `l_max` has paused intake, and only
+  serves an early reviewed card when the deck has no unseen cards left.
+  `tests/scheduler.test.js` has a regression asserting the exact 8-card gap
+  with the learning limit full.
+- The learning-limit help now says the limit pauses new cards while lapsed
+  cards are ready to return; unseen fillers are allowed during cooldowns.
+- A correct answer on a brand-new card now shows `Correct! <definition>` in the
+  feedback line, so the meaning is visible even when the first attempt was a
+  guess.
+- Added `PROJECT.md`, a complete internal reference covering every file,
+  scheduler parameter and branch, storage format, API, test, tool and deploy
+  path. `README.md` links the scheduling rule and the new feedback behavior.
+
 ## 2026-11-28 - Settings redesign
 
 - Settings now opens on a quick view:
@@ -50,6 +85,20 @@
   boosted. The card audio switch remains per direction and is unchanged.
 - Volume changes apply to the currently playing recording and are saved
   immediately, even if the settings dialog is closed without Save.
+
+## 2026-11-28 - Suggestion review
+
+- Applied valid alternatives to `data/de_en` and the direct `de_multi`
+  mirrors: `leicht` accepts **simple**, `sich verstehen mit` accepts **to get
+  along with**, `heiraten` accepts **to marry**, `einkaufen` accepts **to
+  shop**, and `beginnen` accepts **begin**. The reverse `simple` card now also
+  accepts **leicht**.
+- The remaining rows were learner errors: `to get ones nerves` for `auf die
+  Nerven gehen`, `shame` for `Schaden`, `other time` for `Auskunft`, and `today
+  morning` for `heute Morgen`.
+- `node tools/review-suggestions.mjs --clear` exported the 9 rows again but
+  the live delete was blocked at the time; the grant was applied later and
+  the rows were cleared (see the entry above).
 
 ## Suggestion review workflow (standing instruction)
 

@@ -165,9 +165,11 @@ configuration are not served.
   including an entry that packs several glosses into one string. A wrong
   attempt keeps VTP6's italic red `Wrong:` line and lists your entries in box
   order, green for a box that was accepted and red for one that was not.
-- **Right** shows green `Correct!` and moves on after a short pause. **Wrong**
-  shows red `Wrong:` with the accepted definitions, or with your entries in
-  green/red when require-all is on. The red line is clickable; see
+- **Right** shows green `Correct!` and moves on after a short pause. On a new
+  word answered correctly on its first presentation, the definition is shown
+  after `Correct!` as well, so the meaning stays visible even if you guessed.
+  **Wrong** shows red `Wrong:` with the accepted definitions, or with your
+  entries in green/red when require-all is on. The red line is clickable; see
   [Suggestions](#suggestions).
 - The top progress bar slides to its new position, and the strong-streak bar
   grows with each correct answer and fades in and out with the card. These are
@@ -506,7 +508,9 @@ presentations.
 
 These gaps are counted in actual presentations, with a per-card cooldown, so
 skipping unseen cards or inserting new cards cannot make a learning card return
-early. Cards with identical prompts share a cooldown. Strong cards are placed
+early. When every reviewed card is still cooling down, an unseen card fills the
+wait rather than pulling a reviewed card forward; only a fully-seen deck falls
+back to the earliest-ready card. Cards with identical prompts share a cooldown. Strong cards are placed
 uniformly in the last 75% of the deck using a deterministic SHA-256 draw, and
 a strong card cannot become ready before that slot. A 2N
 presentation staleness barrier moves long-unseen cards into a first-in-first-out
@@ -532,6 +536,7 @@ js/sync.js                 optional Supabase auth, progress sync and suggestions
 js/trainer.js              trainer, direction router and UI API
 supabase.sql               sync and suggestion schemas, RLS policies and grants
 tools/review-suggestions.mjs owner export and cleanup of the suggestions table
+PROJECT.md                 complete internal reference (files, scheduler, formats, tests)
 NOTES.md                   settings and review-workflow notes
 data/de_en/words.json      German → English deck
 data/en_de/words.json      English → German deck

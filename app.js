@@ -1152,7 +1152,14 @@ import {
             }
             setAnswerEnabled(false);
             if (result.outcome === "right") {
-                setFeedback("correct", "Correct!");
+                // A new word answered correctly on its first presentation is
+                // still worth showing in full: the learner may have guessed.
+                const firstTry = Boolean(currentCard && currentCard.is_new);
+                setFeedback(
+                    "correct",
+                    "Correct!",
+                    firstTry ? result.display_answer || "" : ""
+                );
             } else if (Array.isArray(result.box_results)) {
                 renderBoxFeedback(result);
             } else {

@@ -2747,10 +2747,12 @@
   "id": 256,
   "prompt": "simple",
   "answers": [
-   "einfach"
+   "einfach",
+   "leicht"
   ],
   "source_ids": [
-   235
+   235,
+   252
   ]
  },
  {
