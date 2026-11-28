@@ -232,6 +232,31 @@ user can only read and delete their own suggestion rows. The project owner can
 review all rows in the Supabase table editor or with a service-role query; no
 private key is needed in the browser.
 
+#### Reviewing suggestions as the owner
+
+Row-level security lets each account read only its own rows, so the publishable
+key in `js/sync.js` cannot list everybody's suggestions. There are two ways for
+the owner to review them:
+
+- **Dashboard export:** in Supabase open **Table Editor -> suggestions**,
+export the table as CSV, save it as `review/suggestions.csv` (the `review/`
+folder is gitignored), and ask for a review.
+- **Repeatable local export:** create a `.env` file in the project root with
+`SUPABASE_SERVICE_ROLE_KEY=...` (Project Settings -> API keys; use the secret
+key or the legacy `service_role` key), then run
+`node tools/review-suggestions.mjs`. It reads `public.suggestions`, joins each
+row to its deck card, and writes `review/suggestions.md` plus the raw
+`review/suggestions.json`. Ask for a review of the Markdown file.
+
+The export script is read-only. A service-role or secret key bypasses row-level
+security, so keep it in `.env` only: never commit it, paste it into chat, or put
+it in client code. Delete the key and the `review/` files when finished, and
+rotate the key in Supabase if it was ever exposed.
+
+The latest [`supabase.sql`](supabase.sql) grants `select` on the suggestions
+table to `service_role`; re-run it once if the export reports `permission
+denied for table suggestions`.
+
 ## Optional sync across devices
 
 Sync is off until you sign in from the **Sync** button in the top bar. It uses
@@ -489,6 +514,7 @@ js/sounds.js               card-audio paths and sound index loading
 js/sync.js                 optional Supabase auth, progress sync and suggestions
 js/trainer.js              trainer, direction router and UI API
 supabase.sql               sync and suggestion schemas, RLS policies and grants
+tools/review-suggestions.mjs read-only owner export of the suggestions table
 data/de_en/words.json      German → English deck
 data/en_de/words.json      English → German deck
 data/de_multi/words.json   German both-ways deck

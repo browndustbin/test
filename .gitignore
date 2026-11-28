@@ -10,6 +10,10 @@ data/*/backups/
 data/app.lock
 data/error.log
 
+# Local owner exports and the Supabase secret key
+.env
+review/
+
 # Tooling
 node_modules/
 .DS_Store
