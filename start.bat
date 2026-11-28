@@ -171,7 +171,8 @@ echo 1. Open the repository's Actions tab and wait for the green check.
 echo 2. If the deploy fails, open Settings, then Pages, and set Source to
 echo    "GitHub Actions", then re-run the workflow from the Actions tab.
 echo 3. The live address is shown at the top of Settings, then Pages.
-pause
+rem Give the final message five seconds, then close automatically.
+timeout /t 5 /nobreak >nul 2>&1
 exit /b 0
 
 :push_failed
