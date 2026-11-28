@@ -32,6 +32,9 @@ const BACKUP_STORE = "backups";
 const CONFIG_PREFIX = "vtp7:config:";
 const REQUIRE_ALL_PREFIX = "vtp7:require-all:";
 const SOUND_PREFIX = "vtp7:sound:";
+const VOLUME_KEY = "vtp7:volume";
+const DEFAULT_VOLUME = 1;
+const MAX_VOLUME = 2;
 
 export class StoreError extends Error {
     constructor(message) {
@@ -652,6 +655,36 @@ export function saveSoundEnabled(mode, enabled, storage = null) {
         const target = storage || globalThis.localStorage;
         if (!target) throw new Error("localStorage is unavailable");
         target.setItem(`${SOUND_PREFIX}${mode}`, enabled ? "1" : "0");
+    } catch (error) {
+        throw new StoreError(`Could not save settings: ${error.message}`);
+    }
+}
+
+// Playback volume is a device preference shared by every direction.  Values
+// above 1 boost quiet recordings through a Web Audio gain stage.
+export function loadVolume(storage = null) {
+    try {
+        const target = storage || globalThis.localStorage;
+        if (!target) return DEFAULT_VOLUME;
+        const raw = target.getItem(VOLUME_KEY);
+        if (raw === null) return DEFAULT_VOLUME;
+        const value = Number(raw);
+        if (!Number.isFinite(value)) return DEFAULT_VOLUME;
+        return Math.min(MAX_VOLUME, Math.max(0, value));
+    } catch {
+        return DEFAULT_VOLUME;
+    }
+}
+
+export function saveVolume(volume, storage = null) {
+    const value = Number(volume);
+    const clamped = Number.isFinite(value)
+        ? Math.min(MAX_VOLUME, Math.max(0, value))
+        : DEFAULT_VOLUME;
+    try {
+        const target = storage || globalThis.localStorage;
+        if (!target) throw new Error("localStorage is unavailable");
+        target.setItem(VOLUME_KEY, String(clamped));
     } catch (error) {
         throw new StoreError(`Could not save settings: ${error.message}`);
     }

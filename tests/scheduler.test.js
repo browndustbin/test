@@ -7,6 +7,7 @@ import {
     Event,
     SchedulerConfig,
     SchedulerEngine,
+    STRONG,
     UNSEEN,
     defaultSeed,
     initialOrder,
@@ -58,6 +59,7 @@ test("default configuration uses the browser defaults", () => {
         k_strong: 3,
         l_max: 6,
         g_step1_jitter: 5,
+        strong_ready_guard: 1,
     };
     assert.deepEqual(
         config.toDict(),
@@ -95,7 +97,7 @@ test("interval arithmetic is unchanged", () => {
     }
 });
 
-test("the engine trace matches the Python scheduler step for step (jitter off)", () => {
+test("the engine trace matches the Python scheduler step for step (guards off)", () => {
     const trace = fixture.engine_trace;
     const config = SchedulerConfig.fromMapping(trace.config);
     const lengths = Object.fromEntries(
@@ -201,6 +203,25 @@ test("learning step returns after a seeded jittered gap", () => {
     engine.apply(Event.answer(first, true, 20, 2000, 2100, 0));
     const target = engine.readyAt.get(first) - (engine.V - 1);
     assert.ok(target >= 35 && target <= 40, `target ${target}`);
+});
+
+test("a strong card waits for its random deck slot", () => {
+    const size = 200;
+    const config = SchedulerConfig.fromMapping({ seed: "12345" });
+    const engine = new SchedulerEngine([...Array(size).keys()], config);
+    for (let step = 0; step < 1000; step += 1) {
+        const wordId = engine.nextId();
+        engine.apply(Event.answer(
+            wordId, true, step * 5, 2000, 2100, 0
+        ));
+        if (engine.states.get(wordId).state !== STRONG) continue;
+        const target = engine.readyAt.get(wordId) - (engine.V - 1);
+        const slot = engine.order.indexOf(wordId);
+        assert.ok(target >= Math.floor(size / 4), `target ${target}`);
+        assert.ok(target >= slot, `target ${target}, slot ${slot}`);
+        return;
+    }
+    assert.fail("the trace never produced a strong card");
 });
 
 test("legacy settings migrate and invalid settings are rejected", () => {

@@ -82,9 +82,9 @@ grant select, insert, delete
 grant usage, select
     on sequence public.suggestions_id_seq to authenticated;
 
--- The owner review export (tools/review-suggestions.mjs) reads through the
--- service role.  It bypasses row-level security but still needs a table
--- grant; without this it fails with "permission denied for table
--- suggestions".  Service-role keys are server-side only and never belong in
--- client code.
-grant select on public.suggestions to service_role;
+-- The owner review tool (tools/review-suggestions.mjs) reads through the
+-- service role, and deletes the reviewed rows when run with --clear.  The
+-- service role bypasses row-level security but still needs table grants;
+-- without them it fails with "permission denied for table suggestions".
+-- Service-role keys are server-side only and never belong in client code.
+grant select, delete on public.suggestions to service_role;

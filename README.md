@@ -169,18 +169,25 @@ configuration are not served.
   shows red `Wrong:` with the accepted definitions, or with your entries in
   green/red when require-all is on. The red line is clickable; see
   [Suggestions](#suggestions).
+- The top progress bar slides to its new position, and the strong-streak bar
+  grows with each correct answer and fades in and out with the card. These are
+  visual transitions only; they never delay the next presentation.
 - A **typo** is not logged. It gives one retry on the same card. A second typo
   counts as wrong.
 - **Skip →** records a durable skip and moves the card back without treating it
   as an answer.
 - **Hint** appears for lapsed learning cards at the start of their strong
   streak and shows the first and last letter of the primary answer.
-- **Settings** exposes target retention, strong streak, wrong/learning return
-  gaps (the learning-step gap is randomized by up to 5 cards), the learning
-  limit, new-card spacing, the daily-answer prior, the
-  require-all choice and, when recordings are available, card audio. The
-  defaults are a 3-answer strong streak, a 6-card learning limit and an 8-card
-  wrong-answer return gap. Every direction keeps its own values, saved under
+- **Settings** opens with the two switch-style choices: **Require all
+  definitions** and, when recordings are available, **Play card audio**.
+  **Learning limit** and **Strong streak** sit below them. Hover or focus any
+  control to see its description. **More settings** exposes every scheduler
+  parameter for the current direction, including the seed, queue gaps,
+  retention, calibration, stability, growth, latency and day-boundary values.
+  The defaults are a 3-answer strong streak, a 6-card learning limit and an
+  8-card wrong-answer return gap; the learning step is 35 cards plus a seeded
+  0–5-card jitter. **Strong slot guard** is on by default and keeps a strong
+  card from returning before its random slot in the last 75% of the deck. Every direction keeps its own values under
   `vtp7:config:<mode>`; require-all is saved under
   `vtp7:require-all:<mode>` and card audio under `vtp7:sound:<mode>`.
 - **Play card audio** appears for a direction with recordings indexed. The
@@ -191,23 +198,26 @@ configuration are not served.
   playback until the first interaction with the page; the speaker button
   starts it by hand. Files follow the card id: `0000.mp3`, `0001.mp3`, and so
   on.
+- **Volume** sits under the audio switch. It runs from 0 to 200% and is shared
+  by every direction; above 100% boosts quiet recordings through a Web Audio
+  gain stage. Changes are saved immediately.
 - **Theme** (the ◐ button next to Settings) switches between Classic (the
   original VTP6 palette), Midnight, Paper and Forest. The palettes are CSS and
   the choice lives in the URL hash; it survives reloads and works with
   back/forward navigation.
-- **Settings → Debug: next 100** shows the next 100 cards without changing the
-  order. **Back up progress** downloads the active direction's binary log and
-  timing sidecar. **Import backup** restores a downloaded `.bin` (with an
-  optional `.tsc`) or an old desktop `progress.bin` / `progress.bin.tsc` /
-  `config.json` set into the current direction; switch direction first if the
-  backup belongs to another deck. For old desktop data, also select its `config.json`; that
-  restores the scheduler settings and seed, which is what puts the imported
-  words back in their original order and preserves the learning state. Import
-  validates the word ids, archives the existing log as
-  `progress-import-...`, then rebuilds the order. **Reset progress** asks for a
-  second click, archives the old log inside IndexedDB, then starts a fresh
-  order. When signed in, import and reset also replace the remote log for that
-  direction.
+- **Settings → More settings → Debug: next 100** shows the next 100 cards
+  without changing the order. **Back up progress** downloads the active
+  direction's binary log and timing sidecar. **Import backup** restores a
+  downloaded `.bin` (with an optional `.tsc`) or an old desktop `progress.bin`
+  / `progress.bin.tsc` / `config.json` set into the current direction; switch
+  direction first if the backup belongs to another deck. For old desktop data,
+  also select its `config.json`; that restores the scheduler settings and seed,
+  which is what puts the imported words back in their original order and
+  preserves the learning state. Import validates the word ids, archives the
+  existing log as `progress-import-...`, then rebuilds the order. **Reset
+  progress** asks for a second click, archives the old log inside IndexedDB,
+  then starts a fresh order. When signed in, import and reset also replace the
+  remote log for that direction.
 - **Sync** in the top bar is optional. Signed in, answers are pushed in the
   background and merged when you open the site, switch direction, or press
   **Sync now**. The sync name is the only credential.
@@ -247,16 +257,20 @@ folder is gitignored), and ask for a review.
 key or the legacy `service_role` key), then run
 `node tools/review-suggestions.mjs`. It reads `public.suggestions`, joins each
 row to its deck card, and writes `review/suggestions.md` plus the raw
-`review/suggestions.json`. Ask for a review of the Markdown file.
+`review/suggestions.json`.
 
-The export script is read-only. A service-role or secret key bypasses row-level
+When a review is requested, the valid corrections are written to the deck
+first, then `node tools/review-suggestions.mjs --clear` exports again and
+deletes every suggestion row present at that moment. The JSON file is the local
+backup for the review. A service-role or secret key bypasses row-level
 security, so keep it in `.env` only: never commit it, paste it into chat, or put
 it in client code. Delete the key and the `review/` files when finished, and
 rotate the key in Supabase if it was ever exposed.
 
-The latest [`supabase.sql`](supabase.sql) grants `select` on the suggestions
-table to `service_role`; re-run it once if the export reports `permission
-denied for table suggestions`.
+The latest [`supabase.sql`](supabase.sql) grants `select` and `delete` on the
+suggestions table to `service_role`; re-run it once if the export reports
+`permission denied for table suggestions`, or if `--clear` reports a delete
+permission error.
 
 ## Optional sync across devices
 
@@ -484,15 +498,17 @@ that card's button.
 
 The scheduler is a Barrier Slot Queue. Its order contains every id exactly once.
 A wrong answer keeps the card away for at least 8 presentations; the first
-correct answer after a lapse keeps it away for at least 35. Three consecutive
-correct answers make a lapsed card strong. A new word answered correctly on its
+correct answer after a lapse keeps it away for 35–40 by default (35 plus a
+seeded 0–5 jitter). Three consecutive correct answers make a lapsed card
+strong. A new word answered correctly on its
 first exposure needs one more correct answer and is kept away for at least 15
 presentations.
 
 These gaps are counted in actual presentations, with a per-card cooldown, so
 skipping unseen cards or inserting new cards cannot make a learning card return
 early. Cards with identical prompts share a cooldown. Strong cards are placed
-uniformly in the last 75% of the deck using a deterministic SHA-256 draw. A 2N
+uniformly in the last 75% of the deck using a deterministic SHA-256 draw, and
+a strong card cannot become ready before that slot. A 2N
 presentation staleness barrier moves long-unseen cards into a first-in-first-out
 prefix. Response latency grades a correct answer Hard, Good or Easy; hidden
 windows and blur mark latency unknown.
@@ -515,7 +531,8 @@ js/sounds.js               card-audio paths and sound index loading
 js/sync.js                 optional Supabase auth, progress sync and suggestions
 js/trainer.js              trainer, direction router and UI API
 supabase.sql               sync and suggestion schemas, RLS policies and grants
-tools/review-suggestions.mjs read-only owner export of the suggestions table
+tools/review-suggestions.mjs owner export and cleanup of the suggestions table
+NOTES.md                   settings and review-workflow notes
 data/de_en/words.json      German → English deck
 data/en_de/words.json      English → German deck
 data/de_multi/words.json   German both-ways deck

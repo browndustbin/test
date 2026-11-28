@@ -15,7 +15,9 @@ import {
     loadConfig,
     loadRequireAll,
     loadSoundEnabled,
+    loadVolume,
     saveSoundEnabled,
+    saveVolume,
 } from "./js/store.js";
 import {
     cardSoundId,
@@ -193,6 +195,9 @@ import {
         soundButton: $("sound-button"),
         soundRow: $("sound-row"),
         sound: $("cfg-sound"),
+        volumeRow: $("volume-row"),
+        volume: $("cfg-volume"),
+        volumeValue: $("cfg-volume-value"),
         input: $("classic-input"),
         boxes: $("answer-boxes"),
         answerLanguage: $("answer-language"),
@@ -209,6 +214,13 @@ import {
         settingsPanel: $("settings-panel"),
         settingsSave: $("settings-save"),
         settingsClose: $("settings-close"),
+        settingsMain: $("settings-main"),
+        settingsAdvanced: $("settings-advanced"),
+        settingsQuick: $("settings-quick"),
+        settingsQuickAdvanced: $("settings-quick-advanced"),
+        settingsMore: $("settings-more"),
+        settingsBack: $("settings-back"),
+        settingsMoreActions: $("settings-more-actions"),
         debugButton: $("debug-button"),
         debugPanel: $("debug-panel"),
         debugClose: $("debug-close"),
@@ -241,15 +253,19 @@ import {
         syncError: $("sync-error"),
     };
 
-    const configFields = {
-        retention: "cfg-retention",
-        k_strong: "cfg-strong",
-        g_wrong: "cfg-wrong",
-        g_step1: "cfg-step1",
-        l_max: "cfg-learning-limit",
-        s_new: "cfg-new",
-        lambda0: "cfg-lambda",
-    };
+    function configInputs() {
+        return Array.from(
+            els.settingsPanel.querySelectorAll("[data-config-key]")
+        );
+    }
+
+    function fillConfigInputs(config) {
+        if (!config) return;
+        for (const input of configInputs()) {
+            const value = config[input.dataset.configKey];
+            if (value !== undefined) input.value = String(value);
+        }
+    }
 
     const FLAG_HIDDEN = 2;
     // Safety floor only; the deck fits above this at the minimum window size.
@@ -287,10 +303,14 @@ import {
     const soundState = {
         indexes: {},
         enabled: false,
+        volume: loadVolume(),
         url: null,
         key: null,
         missing: new Set(),
         audio: null,
+        context: null,
+        source: null,
+        gain: null,
     };
 
     const safeText = (value) => (value == null ? "" : String(value));
@@ -735,6 +755,12 @@ import {
         }, 100);
     }
 
+    function hideStreakProgress() {
+        els.streakWrap.classList.remove("is-visible");
+        els.streakWrap.setAttribute("aria-hidden", "true");
+        els.streakBar.style.width = "0%";
+    }
+
     function renderCardMeta(card) {
         els.question.classList.toggle("is-new", Boolean(card && card.is_new));
         els.question.classList.toggle(
@@ -744,18 +770,23 @@ import {
         els.question.classList.toggle("is-strong", Boolean(card && card.is_strong));
         const streak = card && card.strong_streak;
         if (!streak) {
-            els.streakWrap.hidden = true;
+            hideStreakProgress();
             return;
         }
         const current = Math.max(0, Number(streak.current) || 0);
         const required = Math.max(1, Number(streak.required) || 1);
         const shown = Math.min(current, required);
+        if (!els.streakWrap.classList.contains("is-visible")) {
+            els.streakBar.style.width = "0%";
+            void els.streakBar.offsetWidth;
+        }
         els.streakBar.style.width = `${(shown / required) * 100}%`;
         els.streakText.textContent = `${shown} / ${required}`;
         els.streakTrack.setAttribute("aria-valuemax", String(required));
         els.streakTrack.setAttribute("aria-valuenow", String(shown));
         els.streakTrack.setAttribute("aria-valuetext", `${shown} of ${required}`);
-        els.streakWrap.hidden = false;
+        els.streakWrap.classList.add("is-visible");
+        els.streakWrap.removeAttribute("aria-hidden");
     }
 
     function resetHint() {
@@ -831,11 +862,21 @@ import {
     }
 
     // -- optional card audio -------------------------------------------------
+    function renderVolume() {
+        const percent = Math.round(soundState.volume * 100);
+        els.volume.value = String(percent);
+        els.volumeValue.textContent = `${percent}%`;
+        els.volume.setAttribute("aria-valuetext", `${percent}%`);
+    }
+
     function syncSoundSettings(force = false) {
         const index = soundState.indexes[mode];
         const available = Boolean(index && index.available);
         els.soundRow.hidden = !available;
         els.sound.disabled = !available;
+        els.volumeRow.hidden = !available;
+        els.volume.disabled = !available;
+        if (available) renderVolume();
         if (!available) {
             if (force || els.settingsPanel.hidden) els.sound.checked = false;
             return;
@@ -845,9 +886,56 @@ import {
         }
     }
 
+    function ensureAudioGraph(audio) {
+        if (soundState.gain) return true;
+        const Context = window.AudioContext || window.webkitAudioContext;
+        if (!Context) return false;
+        try {
+            if (!soundState.context) soundState.context = new Context();
+            const context = soundState.context;
+            if (context.state === "suspended") {
+                const resumed = context.resume();
+                if (resumed && typeof resumed.catch === "function") {
+                    resumed.catch(() => {});
+                }
+            }
+            const source = context.createMediaElementSource(audio);
+            const gain = context.createGain();
+            gain.gain.value = soundState.volume;
+            source.connect(gain);
+            gain.connect(context.destination);
+            soundState.source = source;
+            soundState.gain = gain;
+            return true;
+        } catch {
+            return false;
+        }
+    }
+
+    function applyAudioVolume() {
+        const audio = soundState.audio;
+        if (!audio) return;
+        if (soundState.volume > 1 && !soundState.gain) {
+            ensureAudioGraph(audio);
+        }
+        if (soundState.gain) {
+            audio.volume = 1;
+            soundState.gain.gain.value = soundState.volume;
+            return;
+        }
+        audio.volume = Math.min(1, Math.max(0, soundState.volume));
+    }
+
     function stopCardAudio() {
-        if (!soundState.audio) return;
-        soundState.audio.pause();
+        if (soundState.audio) soundState.audio.pause();
+        if (soundState.source) {
+            try { soundState.source.disconnect(); } catch (error) { /* ignore */ }
+        }
+        if (soundState.gain) {
+            try { soundState.gain.disconnect(); } catch (error) { /* ignore */ }
+        }
+        soundState.source = null;
+        soundState.gain = null;
         soundState.audio = null;
     }
 
@@ -866,6 +954,7 @@ import {
         const key = soundState.key;
         const audio = new Audio(url);
         soundState.audio = audio;
+        applyAudioVolume();
         audio.addEventListener("error", () => {
             if (soundState.audio === audio) markCardSoundMissing(key);
         });
@@ -918,7 +1007,7 @@ import {
             els.question.classList.remove("is-new");
             els.question.classList.remove("is-first-try-return");
             els.question.classList.remove("is-strong");
-            els.streakWrap.hidden = true;
+            hideStreakProgress();
             resetHint();
             setAnswerEnabled(false);
             setFeedback("error", "Could not find a card to practise.");
@@ -1147,30 +1236,87 @@ import {
         input.dispatchEvent(new Event("input", { bubbles: true }));
     }
 
+    let settingsHelp = null;
+
+    function settingsHelpNode() {
+        if (settingsHelp) return settingsHelp;
+        settingsHelp = document.createElement("div");
+        settingsHelp.className = "settings-help";
+        settingsHelp.setAttribute("role", "tooltip");
+        settingsHelp.hidden = true;
+        document.body.append(settingsHelp);
+        return settingsHelp;
+    }
+
+    function hideSettingsHelp() {
+        if (settingsHelp) settingsHelp.hidden = true;
+    }
+
+    function showSettingsHelp(target) {
+        if (els.settingsPanel.hidden) return;
+        const text = target.dataset.help;
+        if (!text) return;
+        const tip = settingsHelpNode();
+        tip.textContent = text;
+        tip.hidden = false;
+        const rect = target.getBoundingClientRect();
+        const tipRect = tip.getBoundingClientRect();
+        const margin = 8;
+        const left = Math.min(
+            Math.max(margin, rect.left),
+            window.innerWidth - tipRect.width - margin
+        );
+        let top = rect.bottom + 8;
+        if (top + tipRect.height > window.innerHeight - margin) {
+            top = rect.top - tipRect.height - 8;
+        }
+        tip.style.left = `${Math.round(left)}px`;
+        tip.style.top = `${Math.round(Math.max(margin, top))}px`;
+    }
+
+    function showSettingsView(view = "main") {
+        const advanced = view === "advanced";
+        if (advanced) {
+            els.settingsQuickAdvanced.append(els.settingsQuick);
+        } else {
+            els.settingsMain.insertBefore(
+                els.settingsQuick,
+                els.settingsMoreActions
+            );
+        }
+        els.settingsMain.hidden = advanced;
+        els.settingsAdvanced.hidden = !advanced;
+        hideSettingsHelp();
+    }
+
+    function focusFirstSettingsField(container) {
+        const first = container.querySelector("[data-config-key]");
+        if (first) first.focus();
+    }
+
     function openSettings() {
         setModeMenu(false);
         setThemeMenu(false);
         els.settingsPanel.hidden = false;
+        showSettingsView("main");
         // The card payload already carries the current value, so the box
         // never flashes yesterday's state while get_config is in flight.
         els.requireAll.checked = requireAllActive;
         syncSoundSettings(true);
         bridgeCall("get_config").then((result) => {
             if (!result || result.ok === false) return;
-            for (const [key, id] of Object.entries(configFields)) {
-                const value = result.config[key];
-                if (value !== undefined) $(id).value = value;
-            }
+            fillConfigInputs(result.config);
             if (result.require_all !== undefined) {
                 requireAllActive = Boolean(result.require_all);
                 els.requireAll.checked = requireAllActive;
             }
-            const first = $(Object.values(configFields)[0]);
-            if (first) first.focus();
+            focusFirstSettingsField(els.settingsQuick);
         }).catch((error) => showToast(error.message, true));
     }
 
     function closeSettings() {
+        hideSettingsHelp();
+        showSettingsView("main");
         els.settingsPanel.hidden = true;
         resetArmed = false;
         clearTimeout(resetTimer);
@@ -1459,10 +1605,11 @@ import {
 
     async function saveSettings() {
         const values = {};
-        for (const [key, id] of Object.entries(configFields)) {
-            const raw = $(id).value.trim();
+        for (const input of configInputs()) {
+            const raw = input.value.trim();
             if (raw === "") continue;
-            values[key] = Number(raw);
+            const key = input.dataset.configKey;
+            values[key] = key === "seed" ? raw : Number(raw);
         }
         if (modeInfo().definitions) {
             values.require_all = els.requireAll.checked ? 1 : 0;
@@ -1715,6 +1862,20 @@ import {
         els.soundButton.addEventListener("click", () => {
             if (soundState.enabled) playCardSound();
         });
+        els.volume.addEventListener("input", () => {
+            const percent = Number(els.volume.value);
+            soundState.volume = Math.max(0, Math.min(2, percent / 100));
+            els.volumeValue.textContent = `${Math.round(soundState.volume * 100)}%`;
+            els.volume.setAttribute(
+                "aria-valuetext", `${Math.round(soundState.volume * 100)}%`
+            );
+            try {
+                saveVolume(soundState.volume);
+            } catch (error) {
+                showToast(error.message || String(error), true);
+            }
+            applyAudioVolume();
+        });
         els.modeSwitch.addEventListener("click", () => {
             setThemeMenu(false);
             setModeMenu(els.modeMenu.hidden);
@@ -1752,6 +1913,21 @@ import {
         els.settingsButton.addEventListener("click", openSettings);
         els.settingsClose.addEventListener("click", closeSettings);
         els.settingsSave.addEventListener("click", saveSettings);
+        els.settingsMore.addEventListener("click", () => {
+            showSettingsView("advanced");
+            focusFirstSettingsField(els.settingsAdvanced);
+        });
+        els.settingsBack.addEventListener("click", () => {
+            showSettingsView("main");
+            focusFirstSettingsField(els.settingsQuick);
+        });
+        for (const target of els.settingsPanel.querySelectorAll("[data-help]")) {
+            target.addEventListener("mouseenter", () => showSettingsHelp(target));
+            target.addEventListener("mouseleave", hideSettingsHelp);
+            target.addEventListener("focusin", () => showSettingsHelp(target));
+            target.addEventListener("focusout", hideSettingsHelp);
+        }
+        els.settingsPanel.addEventListener("scroll", hideSettingsHelp, true);
         els.debugButton.addEventListener("click", openDebug);
         els.debugClose.addEventListener("click", closeDebug);
         els.backup.addEventListener("click", backupProgress);
@@ -1866,10 +2042,7 @@ import {
                 throw new Error((started && started.error) || "Could not load the trainer.");
             }
             if (config && config.ok !== false) {
-                for (const [key, id] of Object.entries(configFields)) {
-                    const value = config.config[key];
-                    if (value !== undefined) $(id).value = value;
-                }
+                fillConfigInputs(config.config);
             }
             renderResult(started);
             showCard(started.card);

@@ -11,9 +11,11 @@ import {
     loadConfig,
     loadRequireAll,
     loadSoundEnabled,
+    loadVolume,
     saveConfig,
     saveRequireAll,
     saveSoundEnabled,
+    saveVolume,
     sidecarHeader,
 } from "../js/store.js";
 import { SchedulerConfig } from "../js/scheduler.js";
@@ -145,6 +147,27 @@ test("require-all is stored per direction with a default", () => {
         "vtp7:require-all:fr_en",
         "vtp7:require-all:la_en",
     ]);
+});
+
+test("card volume is global and clamped to the supported range", () => {
+    const entries = new Map();
+    const storage = {
+        getItem: (key) => (entries.has(key) ? entries.get(key) : null),
+        setItem: (key, value) => entries.set(key, String(value)),
+    };
+
+    assert.equal(loadVolume(storage), 1);
+    saveVolume(1.5, storage);
+    assert.equal(loadVolume(storage), 1.5);
+    assert.equal(entries.get("vtp7:volume"), "1.5");
+
+    saveVolume(9, storage);
+    assert.equal(loadVolume(storage), 2);
+    saveVolume(-1, storage);
+    assert.equal(loadVolume(storage), 0);
+
+    entries.set("vtp7:volume", "not a number");
+    assert.equal(loadVolume(storage), 1);
 });
 
 test("card audio is stored per direction and starts off", () => {

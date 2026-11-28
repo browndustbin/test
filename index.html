@@ -52,7 +52,7 @@
                 </h1>
 
                 <div id="streak-bar-slot">
-                    <div id="streak-bar-wrap" hidden>
+                    <div id="streak-bar-wrap" aria-hidden="true">
                         <div id="streak-bar-track" role="progressbar"
                              aria-label="Strong streak progress"
                              aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
@@ -112,70 +112,237 @@
             aria-label="Open settings">⚙</button>
 
     <div id="settings-panel" class="overlay" hidden>
-        <section class="panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+        <section class="panel settings-panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
             <h2 id="settings-title">Settings</h2>
-            <p class="panel-note">Changes apply immediately and are saved in this browser for the current direction.</p>
-            <div class="settings-grid">
-                <label class="settings-toggle" id="require-all-row" for="cfg-require-all">
-                    <span class="toggle-head">
-                        <input id="cfg-require-all" type="checkbox">
-                        Require all definitions
-                    </span>
-                    <small>One box per English definition, all required. On by default for LA → EN.</small>
-                </label>
-                <label class="settings-toggle" id="sound-row" for="cfg-sound" hidden>
-                    <span class="toggle-head">
-                        <input id="cfg-sound" type="checkbox">
-                        Play card audio
-                    </span>
-                    <small>Play the recording when a card appears; the speaker button replays it.</small>
-                </label>
-                <label for="cfg-retention">Target retention (‰)
-                    <input id="cfg-retention" type="number" min="800" max="970" step="10">
-                    <small>Due when recall chance falls below this.</small>
-                </label>
-                <label for="cfg-strong">Strong streak (lapsed words)
-                    <input id="cfg-strong" type="number" min="2" max="10" step="1">
-                    <small>Correct answers in a row after a wrong answer. New words need two.</small>
-                </label>
-                <label for="cfg-wrong">Wrong return (cards)
-                    <input id="cfg-wrong" type="number" min="2" max="50" step="1">
-                    <small>Wrong cards return after this many presentations.</small>
-                </label>
-                <label for="cfg-step1">Learning step (cards)
-                    <input id="cfg-step1" type="number" min="3" max="200" step="1">
-                    <small>First correct after a wrong answer; the return gap is jittered by up to 5 cards.</small>
-                </label>
-                <label for="cfg-learning-limit">Learning limit
-                    <input id="cfg-learning-limit" type="number" min="2" max="50" step="1">
-                    <small>Maximum lapsed words in learning before new intake pauses.</small>
-                </label>
-                <label for="cfg-new">New-card spacing
-                    <input id="cfg-new" type="number" min="5" max="100" step="1">
-                    <small>Presentations between forced new cards.</small>
-                </label>
-                <label for="cfg-lambda">Daily answers prior
-                    <input id="cfg-lambda" type="number" min="10" max="500" step="1">
-                    <small>Used to turn intervals into deck positions.</small>
-                </label>
+
+            <div id="settings-main" class="settings-view">
+                <div class="settings-toggle-list">
+                    <label class="settings-toggle" id="require-all-row" for="cfg-require-all"
+                           data-help="Show one box per English definition and require every box. On by default for LA → EN.">
+                        <span class="toggle-head">
+                            <input id="cfg-require-all" type="checkbox">
+                            <span class="toggle-track" aria-hidden="true">
+                                <span class="toggle-thumb"></span>
+                            </span>
+                            <span class="toggle-label">Require all definitions</span>
+                        </span>
+                    </label>
+                    <label class="settings-toggle" id="sound-row" for="cfg-sound" hidden
+                           data-help="Play the recording when a card appears. The speaker button replays it; English-prompt cards stay silent.">
+                        <span class="toggle-head">
+                            <input id="cfg-sound" type="checkbox">
+                            <span class="toggle-track" aria-hidden="true">
+                                <span class="toggle-thumb"></span>
+                            </span>
+                            <span class="toggle-label">Play card audio</span>
+                        </span>
+                    </label>
+                    <label class="settings-volume" id="volume-row" for="cfg-volume" hidden
+                           data-help="Recording volume. Above 100% boosts quiet recordings; the setting is shared by every direction.">
+                        <span class="volume-head">
+                            <span>Volume</span>
+                            <output id="cfg-volume-value" for="cfg-volume">100%</output>
+                        </span>
+                        <input id="cfg-volume" type="range" min="0" max="200" step="5" value="100">
+                    </label>
+                </div>
+
+                <div id="settings-quick" class="settings-grid settings-grid-quick">
+                    <label data-help="Pause new cards while this many lapsed cards are still in learning.">
+                        Learning limit
+                        <input id="cfg-learning-limit" data-config-key="l_max"
+                               type="number" min="2" max="50" step="1">
+                    </label>
+                    <label data-help="Correct answers in a row after a wrong answer. New words need two.">
+                        Strong streak (lapsed words)
+                        <input id="cfg-strong" data-config-key="k_strong"
+                               type="number" min="2" max="10" step="1">
+                    </label>
+                </div>
+
+                <div class="panel-actions" id="settings-more-actions">
+                    <button type="button" class="ghost-button" id="settings-more">More settings →</button>
+                </div>
             </div>
 
-            <div class="panel-actions">
+            <div id="settings-advanced" class="settings-view" hidden>
+                <p class="panel-note">Every scheduler parameter for this direction. Hover a field for a description. Changes apply after Save.</p>
+
+                <div class="settings-section">
+                    <h3>Quick</h3>
+                    <div id="settings-quick-advanced"></div>
+                </div>
+
+                <div class="settings-section">
+                    <h3>Queue</h3>
+                    <div class="settings-grid">
+                        <label data-help="Deck shuffle seed. Changing it reorders cards without clearing progress.">
+                            Seed
+                            <input id="cfg-seed" data-config-key="seed" type="text"
+                                   inputmode="numeric" autocomplete="off" spellcheck="false">
+                        </label>
+                        <label data-help="Wrong cards return after this many presentations.">
+                            Wrong return (cards)
+                            <input id="cfg-wrong" data-config-key="g_wrong"
+                                   type="number" min="2" max="50" step="1">
+                        </label>
+                        <label data-help="Minimum gap after the first correct answer on a lapsed card. The actual gap is randomized up to the jitter.">
+                            Learning step (cards)
+                            <input id="cfg-step1" data-config-key="g_step1"
+                                   type="number" min="2" max="200" step="1">
+                        </label>
+                        <label data-help="Extra random cards added to the learning-step return, 0–50.">
+                            Learning-step jitter
+                            <input id="cfg-step-jitter" data-config-key="g_step1_jitter"
+                                   type="number" min="0" max="50" step="1">
+                        </label>
+                        <label data-help="Presentations between forced new cards.">
+                            New-card spacing
+                            <input id="cfg-new" data-config-key="s_new"
+                                   type="number" min="5" max="100" step="1">
+                        </label>
+                        <label data-help="Where a skipped card returns in the queue.">
+                            Skip return (cards)
+                            <input id="cfg-skip-gap" data-config-key="skip_gap"
+                                   type="number" min="5" max="10000" step="1">
+                        </label>
+                        <label data-help="Look-ahead multiplier for the queue horizon.">
+                            Queue horizon multiplier
+                            <input id="cfg-delta" data-config-key="delta"
+                                   type="number" min="2" max="4" step="1">
+                        </label>
+                        <label data-help="Show an overdue card at least every N presentations.">
+                            Overdue cadence
+                            <input id="cfg-od-every" data-config-key="od_every"
+                                   type="number" min="2" max="4" step="1">
+                        </label>
+                        <label data-help="1 makes a strong card wait until its random slot in the last 75% of the deck; 0 uses only the interval cooldown.">
+                            Strong slot guard (0/1)
+                            <input id="cfg-strong-guard" data-config-key="strong_ready_guard"
+                                   type="number" min="0" max="1" step="1">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3>Review timing</h3>
+                    <div class="settings-grid">
+                        <label data-help="Target recall chance in per mille. Higher means shorter review intervals.">
+                            Target retention (‰)
+                            <input id="cfg-retention" data-config-key="retention"
+                                   type="number" min="800" max="970" step="10">
+                        </label>
+                        <label data-help="Prior daily answer count used to convert intervals into card positions.">
+                            Daily answers prior
+                            <input id="cfg-lambda" data-config-key="lambda0"
+                                   type="number" min="10" max="500" step="1">
+                        </label>
+                        <label data-help="How fast interval calibration reacts to right and wrong answers.">
+                            Calibration speed
+                            <input id="cfg-calib-eta" data-config-key="calib_eta"
+                                   type="number" min="5" max="50" step="1">
+                        </label>
+                        <label data-help="Share of stability kept after a lapse, in per mille.">
+                            Stability kept after lapse (‰)
+                            <input id="cfg-lapse-keep" data-config-key="lapse_keep"
+                                   type="number" min="100" max="500" step="10">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3>Stability</h3>
+                    <div class="settings-grid">
+                        <label data-help="Initial stability after a wrong answer, in minutes.">
+                            First stability: again (min)
+                            <input id="cfg-s0-again" data-config-key="s0_again"
+                                   type="number" min="1" max="1000000000" step="1">
+                        </label>
+                        <label data-help="Initial stability for a hard first correct, in minutes.">
+                            First stability: hard (min)
+                            <input id="cfg-s0-hard" data-config-key="s0_hard"
+                                   type="number" min="1" max="1000000000" step="1">
+                        </label>
+                        <label data-help="Initial stability for a good first correct, in minutes.">
+                            First stability: good (min)
+                            <input id="cfg-s0-good" data-config-key="s0_good"
+                                   type="number" min="1" max="1000000000" step="1">
+                        </label>
+                        <label data-help="Initial stability for an easy first correct, in minutes.">
+                            First stability: easy (min)
+                            <input id="cfg-s0-easy" data-config-key="s0_easy"
+                                   type="number" min="1" max="1000000000" step="1">
+                        </label>
+                        <label data-help="Stability growth after a hard review.">
+                            Growth: hard
+                            <input id="cfg-growth-hard" data-config-key="growth_hard"
+                                   type="number" min="300" max="4000" step="10">
+                        </label>
+                        <label data-help="Stability growth after a good review.">
+                            Growth: good
+                            <input id="cfg-growth-good" data-config-key="growth_good"
+                                   type="number" min="300" max="4000" step="10">
+                        </label>
+                        <label data-help="Stability growth after an easy review.">
+                            Growth: easy
+                            <input id="cfg-growth-easy" data-config-key="growth_easy"
+                                   type="number" min="300" max="4000" step="10">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3>Latency and day</h3>
+                    <div class="settings-grid">
+                        <label data-help="Latency ratio below this counts as easy.">
+                            Easy latency threshold
+                            <input id="cfg-fast" data-config-key="fast"
+                                   type="number" min="400" max="900" step="10">
+                        </label>
+                        <label data-help="Latency ratio at or above this counts as hard.">
+                            Hard latency threshold
+                            <input id="cfg-slow" data-config-key="slow"
+                                   type="number" min="1300" max="3000" step="10">
+                        </label>
+                        <label data-help="Minutes after midnight that start a new study day.">
+                            Day start offset (min)
+                            <input id="cfg-day-offset" data-config-key="day_offset"
+                                   type="number" min="0" max="1439" step="1">
+                        </label>
+                        <label data-help="Recent answers used for the latency baseline.">
+                            Baseline window (answers)
+                            <input id="cfg-baseline-window" data-config-key="baseline_window"
+                                   type="number" min="20" max="200" step="1">
+                        </label>
+                        <label data-help="Minimum answers before the latency baseline is used.">
+                            Baseline minimum answers
+                            <input id="cfg-baseline-min" data-config-key="baseline_min"
+                                   type="number" min="1" max="200" step="1">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="panel-actions">
+                    <button type="button" class="ghost-button" id="settings-back">← Quick settings</button>
+                </div>
+
+                <hr>
+
+                <div class="data-actions">
+                    <button type="button" class="ghost-button" id="debug-button">Debug: next 100</button>
+                    <button type="button" class="ghost-button" id="backup-button">Back up progress</button>
+                    <button type="button" class="ghost-button" id="import-button">Import backup</button>
+                    <button type="button" class="ghost-button danger" id="reset-button">Reset progress</button>
+                    <input type="file" id="import-input"
+                           accept=".bin,.tsc,.json,application/json,application/octet-stream" multiple hidden>
+                </div>
+                <p class="panel-note" id="data-hint">Progress and timing for DE → EN are stored in this browser (IndexedDB). Back up downloads a copy, import restores the .bin log, optional .tsc timing file and old config.json here, and reset archives the old log in this browser first.</p>
+            </div>
+
+            <div class="panel-actions settings-footer">
                 <button type="button" class="start-button small" id="settings-save">Save</button>
                 <button type="button" class="ghost-button" id="settings-close">Close</button>
             </div>
-
-            <hr>
-
-            <div class="data-actions">
-                <button type="button" class="ghost-button" id="debug-button">Debug: next 100</button>
-                <button type="button" class="ghost-button" id="backup-button">Back up progress</button>
-                <button type="button" class="ghost-button" id="import-button">Import backup</button>
-                <button type="button" class="ghost-button danger" id="reset-button">Reset progress</button>
-                <input type="file" id="import-input"
-                       accept=".bin,.tsc,.json,application/json,application/octet-stream" multiple hidden>
-            </div>
-            <p class="panel-note" id="data-hint">Progress and timing for DE → EN are stored in this browser (IndexedDB). Back up downloads a copy, import restores the .bin log, optional .tsc timing file and old config.json here, and reset archives the old log in this browser first.</p>
         </section>
     </div>
 

@@ -33,6 +33,7 @@ const DEFAULTS = {
     g_wrong: 8,
     g_step1: 35,
     g_step1_jitter: 5,
+    strong_ready_guard: 1,
     k_strong: 3,
     delta: 2,
     od_every: 2,
@@ -131,6 +132,7 @@ export class SchedulerConfig {
         inRange("g_wrong", this.g_wrong, 2, 50);
         inRange("g_step1", this.g_step1, this.g_wrong + 1, 200);
         inRange("g_step1_jitter", this.g_step1_jitter, 0, 50);
+        inRange("strong_ready_guard", this.strong_ready_guard, 0, 1);
         inRange("k_strong", this.k_strong, 2, 10);
         inRange("delta", this.delta, 2, 4);
         inRange("od_every", this.od_every, 2, 4);
@@ -524,7 +526,7 @@ export class SchedulerEngine {
             this.answerTs.push(Number(event.ts));
             this.answerRecords.push(event);
             const oldState = state.state;
-            const [strong, target, reason] = this._updateMemory(
+            let [strong, target, reason] = this._updateMemory(
                 wordId, event, oldState
             );
             const barrier = this._barrier();
@@ -538,6 +540,13 @@ export class SchedulerEngine {
                 q = uniformInt(
                     lower, high, this.config.seed, [wordId, this.V, state.reps]
                 );
+                // The random slot is in the last 75% of the deck.  Without
+                // this guard a strong card can still be picked by the
+                // fallback path as soon as its interval cooldown expires,
+                // even though hundreds of other cards sit before it.
+                if (this.config.strong_ready_guard) {
+                    target = Math.max(target, q);
+                }
                 this.reasons.set(
                     wordId,
                     `${state.streak} in a row → random slot ${q + 1} `

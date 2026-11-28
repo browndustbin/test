@@ -1,14 +1,17 @@
 #!/usr/bin/env node
-/* Read-only owner export of public.suggestions.
+/* Owner export and cleanup of public.suggestions.
  *
  * Row-level security only lets a signed-in account see its own suggestion
  * rows, so reviewing all of them needs the Supabase secret/service-role key.
  * Keep that key in .env (gitignored); never commit it or paste it into chat.
  *
  *   node tools/review-suggestions.mjs
+ *   node tools/review-suggestions.mjs --clear
  *
  * Writes review/suggestions.md (human review, joined with the deck cards)
- * and review/suggestions.json (raw rows).
+ * and review/suggestions.json (raw rows).  With --clear, it also deletes the
+ * rows returned by this export.  Always update the decks first and keep the
+ * JSON file until the cleanup has succeeded.
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -18,6 +21,7 @@ const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const OUT_DIR = join(ROOT, "review");
 const PAGE_SIZE = 1000;
 const MODES = ["de_en", "en_de", "de_multi", "fr_en", "la_en"];
+const CLEAR = process.argv.includes("--clear");
 
 try {
     process.loadEnvFile(join(ROOT, ".env"));
@@ -101,6 +105,48 @@ async function fetchSuggestions() {
         if (page.length < PAGE_SIZE) break;
     }
     return rows;
+}
+
+async function clearSuggestions(rows) {
+    const ids = [...new Set(rows.map((row) => Number(row.id)))]
+        .filter((id) => Number.isSafeInteger(id) && id >= 0);
+    let deleted = 0;
+    for (let index = 0; index < ids.length; index += 100) {
+        const chunk = ids.slice(index, index + 100);
+        const query = `id=in.(${chunk.join(",")})`;
+        const response = await fetch(
+            `${baseUrl}/rest/v1/suggestions?${query}`,
+            {
+                method: "DELETE",
+                headers: {
+                    apikey: key,
+                    Authorization: `Bearer ${key}`,
+                    Prefer: "return=minimal",
+                },
+            },
+        );
+        if (!response.ok) {
+            const body = await response.text().catch(() => "");
+            if (
+                response.status === 403
+                && /permission denied for table suggestions/i.test(body)
+            ) {
+                fail(
+                    "The service role cannot delete suggestion rows yet.\n"
+                    + "Run this once in the Supabase SQL editor, then retry:\n"
+                    + "  grant delete on public.suggestions to service_role;\n"
+                    + "The latest supabase.sql includes this grant."
+                );
+            }
+            fail(
+                `Clearing suggestions failed: ${response.status} `
+                + `${response.statusText}`
+                + (body ? `: ${body.slice(0, 400)}` : "")
+            );
+        }
+        deleted += chunk.length;
+    }
+    return deleted;
 }
 
 const decks = new Map();
@@ -232,4 +278,14 @@ console.log(
 for (const mode of MODES) {
     const count = rows.filter((row) => row.mode === mode).length;
     if (count) console.log(`  ${mode}: ${count}`);
+}
+
+if (CLEAR) {
+    const deleted = await clearSuggestions(rows);
+    console.log(
+        deleted
+            ? `Cleared ${deleted} suggestion${deleted === 1 ? "" : "s"} `
+                + "from public.suggestions."
+            : "No suggestion rows to clear."
+    );
 }

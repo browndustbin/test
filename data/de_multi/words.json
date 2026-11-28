@@ -6302,7 +6302,8 @@
   "answers": [
    "easy",
    "light",
-   "easily"
+   "easily",
+   "simple"
   ],
   "source_mode": "de_en",
   "source_id": 252,
@@ -15133,7 +15134,8 @@
   "answer_language": "English",
   "prompt": "sich verstehen mit, verstand mich mit, sich verstanden",
   "answers": [
-   "(to) get on with"
+   "(to) get on with",
+   "to get along with"
   ],
   "source_mode": "de_en",
   "source_id": 603,
@@ -17396,7 +17398,8 @@
   "answer_language": "English",
   "prompt": "heiraten, heiratete, geheiratet",
   "answers": [
-   "(to) get married"
+   "(to) get married",
+   "to marry"
   ],
   "source_mode": "de_en",
   "source_id": 694,
@@ -20251,7 +20254,8 @@
   "answer_language": "English",
   "prompt": "einkaufen, kaufte ein, eingekauft",
   "answers": [
-   "buy"
+   "buy",
+   "to shop"
   ],
   "source_mode": "de_en",
   "source_id": 808,
@@ -20325,7 +20329,8 @@
   "answer_language": "English",
   "prompt": "beginnen, begann, begonnen",
   "answers": [
-   "start"
+   "start",
+   "begin"
   ],
   "source_mode": "de_en",
   "source_id": 811,
