@@ -863,7 +863,9 @@ notes and configuration are not.
   bare `to`. Required-article fixed names such as `die Schweiz`, `das Rote
   Kreuz` and `die Nase voll haben` keep a bare article. A definition must
   contain at least one normalizable word; annotations alone (`(sing)`) are not
-  definitions.
+  definitions. Do not store the same sense twice as spelling/annotation
+  variants (`from` plus `from (time)`, `complete` plus `complete(ly)`); the
+  parentheses already accept both forms.
 - `en_de.answers` may contain multiple accepted German translations.
 - `data/de_en/sounds/index.json` must list every recorded DE → EN id; the
   sound data test enforces this.

@@ -467,7 +467,9 @@ shape, with `fr` or `la` in place of `de`:
 
 Every definition is its own array element. Do not pack comma-separated
 definitions into one string: commas are literal at runtime, and a comma-packed
-entry becomes one definition box. English infinitives use `(to) ...`; German
+entry becomes one definition box. Do not add a second element for a spelling or
+annotation variant (`from` plus `from (time)`); the parentheses already accept
+both forms. English infinitives use `(to) ...`; German
 nouns use `(der) ...`, `(die) ...` or `(das) ...`. The parentheses mark optional
 text, so both `be injured` and `to be injured` are accepted. Prepositional
 phrases such as `to and fro` keep their `to`, and required articles in fixed

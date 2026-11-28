@@ -1133,7 +1133,6 @@
   "de": "zuerst",
   "en": [
    "(at) first",
-   "first",
    "first of all"
   ]
  },
@@ -1155,7 +1154,6 @@
   "id": 158,
   "de": "ab",
   "en": [
-   "from",
    "from (time)"
   ]
  },
@@ -2650,8 +2648,7 @@
   "de": "seit",
   "en": [
    "since",
-   "for (length of time)",
-   "for"
+   "for (length of time)"
   ]
  },
  {
@@ -2779,8 +2776,7 @@
   "id": 372,
   "de": "her~",
   "en": [
-   "from (towards the speaker)",
-   "from (toward the speaker)"
+   "from (towards the speaker)"
   ]
  },
  {
@@ -3063,10 +3059,8 @@
   "de": "ganz",
   "en": [
    "whole",
-   "complete",
-   "quite",
    "complete(ly)",
-   "completely",
+   "quite",
    "all the"
   ]
  },
@@ -17668,7 +17662,9 @@
   "id": 2435,
   "de": "(der) Abiturient",
   "en": [
-   "person doing the Abitur"
+   "person doing the Abitur",
+   "A-level student",
+   "high school senior"
   ]
  },
  {

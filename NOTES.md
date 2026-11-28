@@ -101,6 +101,26 @@ tooling and deploy path).
   the live delete was blocked at the time; the grant was applied later and
   the rows were cleared (see the entry above).
 
+## 2026-11-28 - Suggestion review: Abiturient
+
+- Card 2435 `(der) Abiturient` now accepts **person doing the Abitur**,
+  **A-level student** and **high school senior** in `de_en` and the DE -> EN
+  mirror (mixed id 4870). "GCSE candidate" was rejected: GCSEs correspond to
+  `mittlere Reife`, not the Abitur.
+- The one-row review was cleared; a follow-up export reports 0 suggestions.
+
+## 2026-11-28 - First-try display cleanup
+
+- The app already hides the definition list on a first-try correct answer when
+  the card has one definition. Several cards still counted as multiple because
+  they stored the same sense twice as spelling/annotation variants.
+- Collapsed those definitions: `de_en` 155 (`(at) first`), 158 (`from (time)`),
+  354 (`for (length of time)`), 372 (`from (towards the speaker)`) and 409
+  (`complete(ly)`); `en_de` 1737 (`kennenlernen`); `fr_en` 134
+  (`less (…than)`). The `de_multi` mirrors were rebuilt.
+- One-definition cards such as `de_en` 158 and 372 now have one array element,
+  so a first-try correct answer shows only `Correct!`.
+
 ## 2026-11-28 - start.bat auto-close
 
 - The successful end of `start.bat` now waits five seconds with

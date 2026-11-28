@@ -3806,7 +3806,6 @@
   "prompt": "zuerst",
   "answers": [
    "(at) first",
-   "first",
    "first of all"
   ],
   "source_mode": "de_en",
@@ -3881,7 +3880,6 @@
   "answer_language": "English",
   "prompt": "ab",
   "answers": [
-   "from",
    "from (time)"
   ],
   "source_mode": "de_en",
@@ -8759,8 +8757,7 @@
   "prompt": "seit",
   "answers": [
    "since",
-   "for (length of time)",
-   "for"
+   "for (length of time)"
   ],
   "source_mode": "de_en",
   "source_id": 354,
@@ -9199,8 +9196,7 @@
   "answer_language": "English",
   "prompt": "her~",
   "answers": [
-   "from (towards the speaker)",
-   "from (toward the speaker)"
+   "from (towards the speaker)"
   ],
   "source_mode": "de_en",
   "source_id": 372,
@@ -10116,10 +10112,8 @@
   "prompt": "ganz",
   "answers": [
    "whole",
-   "complete",
-   "quite",
    "complete(ly)",
-   "completely",
+   "quite",
    "all the"
   ],
   "source_mode": "de_en",
@@ -28780,8 +28774,7 @@
   "answer_language": "German",
   "prompt": "get to know",
   "answers": [
-   "kennenlernen",
-   "kennen lernen"
+   "kennenlernen"
   ],
   "source_mode": "en_de",
   "source_id": 1737,
@@ -59547,7 +59540,9 @@
   "answer_language": "English",
   "prompt": "(der) Abiturient",
   "answers": [
-   "person doing the Abitur"
+   "person doing the Abitur",
+   "A-level student",
+   "high school senior"
   ],
   "source_mode": "de_en",
   "source_id": 2435,
