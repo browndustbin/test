@@ -28,9 +28,10 @@ tooling and deploy path).
   with the learning limit full.
 - The learning-limit help now says the limit pauses new cards while lapsed
   cards are ready to return; unseen fillers are allowed during cooldowns.
-- A correct answer on a brand-new card now shows `Correct! <definition>` in the
+- A correct answer on a brand-new card shows `Correct! <definition>` in the
   feedback line, so the meaning is visible even when the first attempt was a
-  guess.
+  guess. This now applies only when the card has more than one definition; a
+  single-definition card shows just `Correct!`.
 - Added `PROJECT.md`, a complete internal reference covering every file,
   scheduler parameter and branch, storage format, API, test, tool and deploy
   path. `README.md` links the scheduling rule and the new feedback behavior.
@@ -120,16 +121,27 @@ tooling and deploy path).
   array element is one definition and one require-all box. `splitDefinitions`
   was removed. Slash/`or` alternatives inside one element remain alternatives,
   not extra boxes.
-- `display_answer` is newline-separated; `app.js`/`style.css` render the
-  accepted definitions as a list, one per line, instead of a comma join.
+- `display_answer` stays comma-separated for the learner; only the stored
+  `en`/`answers` arrays use one definition per element. The display joins the
+  elements with `", "`, so the UI format is unchanged.
 - Why the ICE check felt wrong: card 1807 already accepts `intercity express`
   in the local deck, but the deployed page was still serving the previous
   data. The display now lists every accepted definition rather than looking
   like a single answer; redeploy to update the live deck.
+- Audit of all 511 French and 195 Latin comma elements found five
+  annotation-only parts, now fixed: `(sing)` removed from `fr_en` 157, 338 and
+  1083; `fr_en` 567 `(in)` became `(to) fill in`; and `la_en` 239
+  `(introduces question)` became `introduces a question` so the card is
+  answerable.
+- Required-article audit: `die Schweiz`, `die Deutsche Demokratische Republik
+  (DDR)`, `das Rote Kreuz` and `die Nase voll haben` stay bare across
+  `de_en`, `en_de` and `de_multi`. The 23 fixed phrases with an intervening
+  adjective (for example `die ganze Zeit`, `der saure Regen`) also stay bare.
 - Tests: 92/92. Deck tests now reject top-level commas, bare infinitive `to`
-  (except the three prepositional phrases), and bare articles before German
-  nouns. They also require `de_multi` prompts/answers to mirror their sources
-  exactly.
+  (except the three prepositional phrases), parenthetical-only definitions and
+  bare articles before German nouns (with a whitelist for the required-article
+  names above). They also require `de_multi` prompts/answers to mirror their
+  sources exactly.
 
 ## 2026-11-28 - Suggestion reviews add similar definitions
 

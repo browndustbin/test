@@ -3819,7 +3819,7 @@
   "answer_language": "German",
   "prompt": "be fed up",
   "answers": [
-   "(die) Nase voll haben"
+   "die Nase voll haben"
   ],
   "source_mode": "en_de",
   "source_id": 254,
@@ -10632,7 +10632,7 @@
   "answer_language": "German",
   "prompt": "Switzerland",
   "answers": [
-   "(die) Schweiz"
+   "die Schweiz"
   ],
   "source_mode": "en_de",
   "source_id": 727,
@@ -15888,7 +15888,7 @@
   "id": 1286,
   "direction": "de_en",
   "answer_language": "English",
-  "prompt": "(die) Schweiz",
+  "prompt": "die Schweiz",
   "answers": [
    "Switzerland"
   ],
@@ -35325,7 +35325,7 @@
   "id": 2880,
   "direction": "de_en",
   "answer_language": "English",
-  "prompt": "(die) Deutsche Demokratische Republik (DDR)",
+  "prompt": "die Deutsche Demokratische Republik (DDR)",
   "answers": [
    "(the) German Democratic Republic",
    "(the) GDR",
@@ -39995,8 +39995,7 @@
   "answer_language": "German",
   "prompt": "Red Cross",
   "answers": [
-   "Rotes Kreuz",
-   "(das) Rote Kreuz"
+   "das Rote Kreuz"
   ],
   "source_mode": "en_de",
   "source_id": 2304,
@@ -54020,7 +54019,7 @@
   "id": 4416,
   "direction": "de_en",
   "answer_language": "English",
-  "prompt": "(das) Rote Kreuz",
+  "prompt": "das Rote Kreuz",
   "answers": [
    "Red Cross"
   ],

@@ -118,7 +118,7 @@ test("all-definitions mode moves on only when every box is right", async () => {
         result.box_results.map((box) => box.right),
         [true, true],
     );
-    assert.equal(result.display_answer, answersFor(card).join("\n"));
+    assert.equal(result.display_answer, answersFor(card).join(", "));
     assert.equal(store.progress.length, RECORD_SIZE);
     assert.equal(decodeRecords(store.progress)[0].right, true);
 });
@@ -148,7 +148,7 @@ test("each array element is a separate definition box", async () => {
     const result = await trainer.submit(card.id, ["support", "favour"]);
     assert.equal(result.outcome, "right");
     assert.deepEqual(result.correct_answers, ["favour", "support"]);
-    assert.equal(result.display_answer, "favour\nsupport");
+    assert.equal(result.display_answer, "favour, support");
 });
 
 test("a comma inside one element stays one definition box", async () => {

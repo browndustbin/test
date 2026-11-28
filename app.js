@@ -1152,19 +1152,23 @@ import {
             }
             setAnswerEnabled(false);
             if (result.outcome === "right") {
-                // A new word answered correctly on its first presentation is
-                // still worth showing in full: the learner may have guessed.
+                // Show the definition after a first-try correct answer only
+                // when there is another definition to learn.  A one-definition
+                // card has nothing extra to reveal.
                 const firstTry = Boolean(currentCard && currentCard.is_new);
+                const extraDefinitions = firstTry
+                    && Array.isArray(result.correct_answers)
+                    && result.correct_answers.length > 1;
                 setFeedback(
                     "correct",
                     "Correct!",
-                    firstTry ? result.display_answer || "" : ""
+                    extraDefinitions ? result.display_answer || "" : ""
                 );
             } else if (Array.isArray(result.box_results)) {
                 renderBoxFeedback(result);
             } else {
                 const answer = result.display_answer ||
-                    (result.correct_answers || []).join("\n") || "";
+                    (result.correct_answers || []).join(", ") || "";
                 renderWrongFeedback(answer);
             }
             scheduleAdvance();

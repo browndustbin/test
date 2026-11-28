@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-import { check } from "../js/checker.js";
+import { check, normalize } from "../js/checker.js";
 
 const MAX_WORD_ID = 0x7fff;
 
@@ -46,6 +46,14 @@ const BARE_TO_ALLOWED = new Set([
     "to where?",
 ]);
 
+// The article is grammatically required in these fixed names/phrases, so it
+// stays outside the optional-article parentheses.
+const REQUIRED_ARTICLE_ANSWERS = new Set([
+    "die Nase voll haben",
+    "die Schweiz",
+    "das Rote Kreuz",
+]);
+
 for (const [mode, deck] of Object.entries(DECKS)) {
     test(`${mode} deck is well formed`, () => {
         const words = loadDeck(deck.file);
@@ -66,6 +74,10 @@ for (const [mode, deck] of Object.entries(DECKS)) {
             for (const answer of answers) {
                 assert.equal(typeof answer, "string");
                 assert.ok(answer.trim().length > 0);
+                assert.ok(
+                    normalize(answer).length > 0,
+                    `${mode} #${index} definition is only a note: ${answer}`,
+                );
                 assert.equal(
                     commaParts(answer).length,
                     1,
@@ -80,9 +92,10 @@ for (const [mode, deck] of Object.entries(DECKS)) {
                 if (mode === "en_de" || (
                     mode === "de_multi" && word.direction === "en_de"
                 )) {
-                    assert.doesNotMatch(
-                        answer,
-                        /^(der|die|das)\s+[A-ZÄÖÜ]/u,
+                    const hasBareArticle = /^(der|die|das)\s+[A-ZÄÖÜ]/u
+                        .test(answer);
+                    assert.ok(
+                        !hasBareArticle || REQUIRED_ARTICLE_ANSWERS.has(answer),
                         `${mode} #${index} has a bare article: ${answer}`,
                     );
                 }

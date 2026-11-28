@@ -410,7 +410,7 @@ export class Trainer {
             seen.add(key);
             answers.push(text);
         }
-        return answers.join("\n");
+        return answers.join(", ");
     }
 
     _stats() {

@@ -165,10 +165,11 @@ configuration are not served.
   attempt keeps VTP6's italic red `Wrong:` line and lists your entries in box
   order, green for a box that was accepted and red for one that was not.
 - **Right** shows green `Correct!` and moves on after a short pause. On a new
-  word answered correctly on its first presentation, the definition is shown
-  after `Correct!` as well, so the meaning stays visible even if you guessed.
-  **Wrong** shows red `Wrong:` with the accepted definitions, one per line, or
-  with your entries in green/red when require-all is on. The red line is
+  word answered correctly on its first presentation, its definitions are shown
+  after `Correct!` only when the card has more than one; a one-definition card
+  shows just `Correct!`.
+  **Wrong** shows red `Wrong:` with the accepted definitions, comma-separated,
+  or with your entries in green/red when require-all is on. The red line is
   clickable; see
   [Suggestions](#suggestions).
 - The top progress bar slides to its new position, and the strong-streak bar
@@ -480,9 +481,10 @@ of those decks changes.
 
 `npm test` checks that every deck parses, that ids run from `0` without gaps,
 that each entry has a prompt and at least one non-empty answer, that every
-definition is its own array element, that infinitive and noun markers follow
-the format, and that the multi deck is exactly half in each direction with
-exact copies of its source definitions.
+definition is its own array element, that a definition is not only a
+parenthetical note, that infinitive and noun markers follow the format, and
+that the multi deck is exactly half in each direction with exact copies of its
+source definitions.
 
 When the German decks are replaced, bump `GERMAN_DECK_VERSION` in `app.js`.
 The app then archives each browser's old German log (including the mixed deck)

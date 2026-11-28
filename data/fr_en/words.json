@@ -1218,7 +1218,6 @@
   "en": [
    "Sir",
    "Mr",
-   "(sing)",
    "gentleman"
   ]
  },
@@ -2567,7 +2566,6 @@
   "en": [
    "Mrs",
    "Ms",
-   "(sing)",
    "madam",
    "lady"
   ]
@@ -4249,7 +4247,7 @@
   "fr": "remplir",
   "en": [
    "(to) fill (up)",
-   "(in)"
+   "(to) fill in"
   ]
  },
  {
@@ -8005,8 +8003,7 @@
   "fr": "Mademoiselle (f)",
   "en": [
    "Miss",
-   "Ms",
-   "(sing)"
+   "Ms"
   ]
  },
  {

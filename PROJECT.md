@@ -461,8 +461,8 @@ Key helpers:
   box_count?,is_new?,is_first_try_return?,strong_streak?,is_strong?,hint?}`.
 - `_hint(id)` — for LEARNING cards with `lapses>0` and streak 0 or 1; first and
   last letter of the first cleaned answer.
-- `_displayAnswer(id)` — deduplicated definitions joined with `"\n"`, so the
-  UI can list one per line.
+- `_displayAnswer(id)` — deduplicated definitions joined with `", "` for
+  the feedback line.
 
 `submit()`:
 
@@ -476,7 +476,8 @@ Key helpers:
    supplied; `FLAG_RETRY` set if the retry was used.
 5. `engine.apply(Event.answer(...))`; return `outcome`, `correct_answers`,
    `display_answer`, `box_results`, `card`, `next_card`, `stats`, `progress`.
-6. The UI shows the definition for a first-try correct answer (see §11).
+6. The UI shows the definitions for a first-try correct answer only when the
+   card has more than one (see §11).
 
 Other methods:
 
@@ -707,9 +708,10 @@ The UI auto-pushes 1.2 s after an answer, on mode switch, on sign-in and on
 - `submitAnswer()` records `latFirst` at the first Enter and `latTotal` at
   submit. Empty input is ignored; multi boxes must all be filled.
 - Correct → green `Correct!`. On a **new card answered correctly on its first
-  presentation**, the definition is appended in the feedback line (`Correct!
-  <answer>`) so the learner sees the meaning even if they guessed.
-- Wrong → red `Wrong:` plus the accepted definitions on separate lines, or
+  presentation**, the definitions are appended in the feedback line
+  (`Correct! <answer>`) only when the card has more than one definition. A
+  one-definition card shows just `Correct!`; there is nothing extra to learn.
+- Wrong → red `Wrong:` plus the accepted definitions, comma-separated, or
   per-box green/red chips in multi mode. The wrong line remains under the next prompt and is clickable
   to save/remove a suggestion.
 - Typo → orange `Typo? Try again.` and the same card stays; a second typo is
@@ -786,7 +788,7 @@ immediately on input, independent of Save.
 | File | Covers |
 | --- | --- |
 | `checker.test.js` | Python fixture parity, commas as literal text, parentheticals, numeric slashes, empty answers. |
-| `decks.test.js` | Deck parse, id continuity, one-definition-per-element format, optional `to`/article markers, the 2681 verb example, ICE related definitions, multi deck half/half, exact source mirrors, English→German source ids. |
+| `decks.test.js` | Deck parse, id continuity, one-definition-per-element format, optional `to`/article markers, parenthetical-only rejection, required-article whitelist, the 2681 verb example, ICE related definitions, multi deck half/half, exact source mirrors, English→German source ids. |
 | `multi.test.js` | Box matching, duplicate-use rejection, near-miss rejection, per-box feedback, one box per array element, comma-literal elements, single-answer alternatives, blank box refusal, require-all persistence. |
 | `scheduler.test.js` | SHA-256, defaults, seeds/orders, uniform draws, intervals, Python trace parity, rebuild, learning-limit starvation rule, wrong-gap regression, jittered learning step, strong slot guard, legacy settings. |
 | `settings-ui.test.js` | Every config key has an input and help text; volume markup exists. |
@@ -857,7 +859,10 @@ notes and configuration are not.
   definitions with top-level commas; split them into array elements. Use
   `(to) ...` for English infinitives and `(der)/(die)/(das) ...` for German
   noun articles. Prepositional `to and fro`, `to them` and `to where?` keep a
-  bare `to`.
+  bare `to`. Required-article fixed names such as `die Schweiz`, `das Rote
+  Kreuz` and `die Nase voll haben` keep a bare article. A definition must
+  contain at least one normalizable word; annotations alone (`(sing)`) are not
+  definitions.
 - `en_de.answers` may contain multiple accepted German translations.
 - `data/de_en/sounds/index.json` must list every recorded DE → EN id; the
   sound data test enforces this.
@@ -977,8 +982,8 @@ no screenshot harness.
 - **Definition format:** every definition is its own `en`/`answers` element.
   Comma-packed glosses were split across all five decks; runtime no longer
   splits commas or semicolons. English infinitives use `(to) ...`, German noun
-  articles use `(der)/(die)/(das) ...`, and the feedback line lists definitions
-  on separate lines. The deck tests enforce the format and exact mirrors.
+  articles use `(der)/(die)/(das) ...`, and the feedback line joins the
+  definitions with commas. The deck tests enforce the format and exact mirrors.
 
 ---
 
@@ -995,8 +1000,8 @@ no screenshot harness.
 - Browser autoplay rules can delay the first recording until interaction.
 - `npm test` does not run a browser or IndexedDB; UI and audio need manual
   verification. Chrome was not installed on the development machine, so the
-  bar animations, volume boost, first-try feedback and the new multi-line
-  definition list were not visually verified here.
+  bar animations, volume boost, first-try feedback and the comma-separated
+  definition display were not visually verified here.
 - Suggestion deletion needs the service-role key in `.env` plus the `delete`
   grant in Supabase; both are configured now. `--clear` still exports before
   deleting, so the local JSON is the review backup.

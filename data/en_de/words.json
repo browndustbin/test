@@ -2657,7 +2657,7 @@
   "id": 254,
   "prompt": "be fed up",
   "answers": [
-   "(die) Nase voll haben"
+   "die Nase voll haben"
   ],
   "source_ids": [
    232
@@ -7637,7 +7637,7 @@
   "id": 727,
   "prompt": "Switzerland",
   "answers": [
-   "(die) Schweiz"
+   "die Schweiz"
   ],
   "source_ids": [
    643
@@ -23874,8 +23874,7 @@
   "id": 2304,
   "prompt": "Red Cross",
   "answers": [
-   "Rotes Kreuz",
-   "(das) Rote Kreuz"
+   "das Rote Kreuz"
   ],
   "source_ids": [
    2208
