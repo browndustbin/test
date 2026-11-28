@@ -101,6 +101,12 @@ tooling and deploy path).
   the live delete was blocked at the time; the grant was applied later and
   the rows were cleared (see the entry above).
 
+## 2026-11-28 - start.bat auto-close
+
+- The successful end of `start.bat` now waits five seconds with
+  `timeout /t 5 /nobreak` and closes instead of requiring a keypress. Error
+  paths keep their `pause` so failures can still be read.
+
 ## 2026-11-28 - Suggestion review: genial
 
 - Card 511 `genial` now accepts **brilliant**, **ingenious**, **inspired** and

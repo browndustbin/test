@@ -81,6 +81,8 @@ GitHub account and Git for Windows for these steps.
      repository, and remembers them afterwards.
    - It runs the tests (when Node is installed), commits any changes and
      pushes the current branch.
+   - After a successful deploy it waits five seconds and closes the window
+     automatically. Error messages still wait for a key so you can read them.
 4. **Watch the deploy.** Open your fork's **Actions** tab. The **Deploy vtp7
    to GitHub Pages** run should go green in a minute or two. Then open
    `https://YOUR-USERNAME.github.io/YOUR-REPO/`.

@@ -836,7 +836,8 @@ Checks Git and repository, derives the branch, asks for a GitHub URL if the
 `origin` is missing/empty, dry-run pushes to confirm access, asks for git
 name/email if unset, runs `npm test` when Node exists, `git add -A`, commits
 `Deploy vtp7 site` if there are changes, and pushes with output captured to a
-temp log. Failure paths print targeted auth/remote fixes.
+temp log. On success it waits five seconds (`timeout /t 5 /nobreak`) and exits;
+failure paths still pause so their diagnostics remain readable.
 
 ### GitHub Actions (`.github/workflows/pages.yml`)
 
