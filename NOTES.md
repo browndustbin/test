@@ -3,6 +3,44 @@
 Full internal reference: `PROJECT.md` (files, scheduler, formats, tests,
 tooling and deploy path).
 
+## 2026-12-05 - Suggestion rows keep the typo attempt
+
+- The trainer now keeps the first typo attempt (`typo`) and returns it as
+  `typo_answers` on the final answer after a retry.
+- A wrong-answer suggestion stores that array as `details.typoAnswers`, so the
+  Supabase row carries both the typo and the final typed answer. No schema
+  change: `details` is already `jsonb`.
+- `tools/review-suggestions.mjs` prints a **Typo attempt** line when present.
+- Tests: 92/92.
+
+## 2026-12-05 - Suggestion review
+
+- Reviewed and cleared 17 rows (16 `de_en`, 1 `la_en`) from one account.
+- Added accepted answer families: `weekday` (0), `(to) be annoyed` (790),
+  `(to) feed oneself` (793), `nearby`/`close by` (853), `firm`/`solid`/
+  `secure` (1702), `(to) tutor` (1709), `(the) solar energy` (1720),
+  `(to) roller skate` (1956), `traditional music` (1988), `schnitzel`/
+  `breaded cutlet` (1993), `(to) depend on` (2167), `bicycle path`/
+  `bike path`/`cycle path` (2245), `A-level candidate` (2435),
+  `vocational school`/`trade school` (2440), `(to) have a look at`/
+  `(to) look at something`/`(to) watch something` (2634), `conference`/
+  `consultation` (2673), and `lucky`/`fruitful` (`la_en` 124).
+- Mirrored all 16 `de_en` changes into the direct `de_multi` cards; tests pass
+  92/92.
+- Rejected as learner errors: "to be annoy" (790), "skae" (1956), "folk song"
+  (1988; *Volkslied*), "a" (1993), "work school" (2440), "chat" (2673), and
+  "festival" for adjective `fest` (1702; *das Fest* is card 2008).
+- The `--clear` run exported and deleted all 17 rows; the local backup remains
+  in `review/suggestions.json`.
+
+## 2026-11-28 - Minimum learning amount
+
+- Renamed the quick setting **Learning limit** to **Minimum learning amount**.
+  The value is a floor, not a cap: lapses and large learning gaps can push
+  `learning` above `l_max`. The scheduler behaviour and the stored config key
+  (`l_max`) are unchanged.
+- Updated the help text, README, PROJECT and test names to the new term.
+
 ## 2026-11-28 - Suggestion review cleared
 
 - Reviewed 10 rows (9 `de_en`, 1 `de_multi`). The five earlier corrections
@@ -22,11 +60,11 @@ tooling and deploy path).
   every reviewed card was cooling down. That collapsed the documented gaps: a
   wrong card could come back after 2–6 presentations instead of 8, and a
   learning card could lose most of its 35–40-card step. The fallback now uses
-  an unseen card as filler, even when `l_max` has paused intake, and only
-  serves an early reviewed card when the deck has no unseen cards left.
+  an unseen card as filler, even when the minimum learning amount is met, and
+  only serves an early reviewed card when the deck has no unseen cards left.
   `tests/scheduler.test.js` has a regression asserting the exact 8-card gap
-  with the learning limit full.
-- The learning-limit help now says the limit pauses new cards while lapsed
+  with the minimum learning amount met.
+- The minimum-learning-amount help now says it pauses new cards while lapsed
   cards are ready to return; unseen fillers are allowed during cooldowns.
 - A correct answer on a brand-new card shows `Correct! <definition>` in the
   feedback line, so the meaning is visible even when the first attempt was a
@@ -40,7 +78,7 @@ tooling and deploy path).
 
 - Settings now opens on a quick view:
   - switch-style **Require all definitions** and **Play card audio** toggles;
-  - **Learning limit** and **Strong streak**;
+  - **Minimum learning amount** and **Strong streak**;
   - a **More settings** button.
 - Hovering or focusing any setting shows its description in a floating tooltip.
   The advanced fields use the same hover descriptions.

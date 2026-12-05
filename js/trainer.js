@@ -221,8 +221,9 @@ export class Trainer {
             this.answerLengths,
             this.promptGroups,
         );
-        // A typo buys exactly one retry on the current card.
-        this.typoUsedFor = null;
+        // A typo buys exactly one retry on the current card.  Keep the word
+        // id and what was typed so a suggestion can record both attempts.
+        this.typo = null;
     }
 
     static async create(words, store, config, clock, options = {}) {
@@ -455,7 +456,7 @@ export class Trainer {
 
     // -- API ------------------------------------------------------------------
     start() {
-        this.typoUsedFor = null;
+        this.typo = null;
         return this._payload(this._nextCard());
     }
 
@@ -498,11 +499,16 @@ export class Trainer {
         let outcome = result.outcome;
 
         // The first typo is not logged and gets one retry.  A second typo on
-        // the same card counts as wrong and is logged as such.
-        const retryUsed = this.typoUsedFor === wordId;
+        // the same card counts as wrong and is logged as such.  Keep the first
+        // attempt so a suggestion can show both the typo and the final answer.
+        const retryUsed = Boolean(this.typo && this.typo.wordId === wordId);
         if (outcome === "typo" && retryUsed) outcome = "wrong";
         if (outcome === "typo") {
-            this.typoUsedFor = wordId;
+            this.typo = {
+                wordId,
+                answers: (Array.isArray(typed) ? typed : [typed])
+                    .map((value) => String(value)),
+            };
             const stats = this._stats();
             return {
                 ok: true,
@@ -512,6 +518,7 @@ export class Trainer {
                 correct_answers: null,
                 display_answer: null,
                 box_results: null,
+                typo_answers: null,
                 card: this._card(wordId),
                 next_card: this._card(wordId),
                 stats,
@@ -577,7 +584,8 @@ export class Trainer {
             timingSaved ? latTotalMs : null,
             timingSaved ? allFlags : 0,
         ));
-        this.typoUsedFor = null;
+        const typoAnswers = retryUsed ? this.typo.answers : null;
+        this.typo = null;
         const stats = this._stats();
         return {
             ok: true,
@@ -587,6 +595,7 @@ export class Trainer {
             correct_answers: definitions,
             display_answer: this._displayAnswer(wordId),
             box_results: boxResults,
+            typo_answers: typoAnswers,
             card: this._card(wordId),
             next_card: this._nextCard(),
             stats,
@@ -626,7 +635,7 @@ export class Trainer {
             flags: Number(flags) || 0,
         });
         this.engine.apply(Event.skip(wordId, ts, latMs, flags));
-        this.typoUsedFor = null;
+        this.typo = null;
         return this._payload(this._nextCard());
     }
 
@@ -758,7 +767,7 @@ export class Trainer {
         this.records = records;
         this.sidecar = decoded;
         this.engine = this._rebuildEngine();
-        this.typoUsedFor = null;
+        this.typo = null;
         return this._payload(this._nextCard());
     }
 
@@ -847,7 +856,7 @@ export class Trainer {
             }
         }
         this.engine = this._rebuildEngine();
-        this.typoUsedFor = null;
+        this.typo = null;
         const payload = this._payload(this._nextCard());
         payload.archived = archived;
         payload.imported = records.length;
@@ -882,7 +891,7 @@ export class Trainer {
         this.records = [];
         this.sidecar = emptySidecar();
         this.engine = this._rebuildEngine();
-        this.typoUsedFor = null;
+        this.typo = null;
         const payload = this._payload(this._nextCard());
         payload.archived = archived;
         return payload;

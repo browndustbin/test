@@ -240,11 +240,16 @@ function markdownFor(rows) {
             const typed = JSON.stringify(row.typed_answers ?? []);
             const accepted = JSON.stringify(row.accepted_answers ?? []);
             const details = JSON.stringify(row.details ?? {});
+            const typo = row.details && Array.isArray(row.details.typoAnswers)
+                ? row.details.typoAnswers : [];
             lines.push(
                 `### Card ${wordId}`,
                 "",
                 `- **Stored prompt:** ${row.prompt || "*(empty)*"}`,
                 `- **Deck card:** ${deckCardLine(mode, wordId)}`,
+                ...(typo.length
+                    ? [`- **Typo attempt:** ${JSON.stringify(typo)}`]
+                    : []),
                 `- **Typed:** ${typed}`,
                 `- **Accepted:** ${accepted}`,
                 `- **Details:** ${details}`,

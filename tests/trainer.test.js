@@ -162,6 +162,7 @@ test("answers are written, replayed and counted", async () => {
         started.card.id, answerFor(started.card), 700, 900, 0
     );
     assert.equal(result.outcome, "right");
+    assert.equal(result.typo_answers, null);
     assert.equal(result.stats.today_right, 1);
     assert.equal(store.progress.length, RECORD_SIZE);
     assert.deepEqual(decodeRecords(store.progress), [
@@ -179,12 +180,15 @@ test("the first typo is retried and the second is logged wrong", async () => {
     const card = trainer.start().card;
     const answer = answerFor(card, words);
 
-    const first = await trainer.submit(card.id, answer.slice(0, -1), 700, 900, 0);
+    const typo = answer.slice(0, -1);
+    const first = await trainer.submit(card.id, typo, 700, 900, 0);
     assert.equal(first.outcome, "typo");
+    assert.equal(first.typo_answers, null);
     assert.equal(store.progress, null);
 
-    const second = await trainer.submit(card.id, answer.slice(0, -1), 700, 900, 0);
+    const second = await trainer.submit(card.id, typo, 700, 900, 0);
     assert.equal(second.outcome, "wrong");
+    assert.deepEqual(second.typo_answers, [typo]);
     assert.equal(store.progress.length, RECORD_SIZE);
     assert.equal(decodeRecords(store.progress)[0].right, false);
 });

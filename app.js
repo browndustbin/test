@@ -397,22 +397,29 @@ import {
         const acceptedAnswers = Array.isArray(result.correct_answers)
             ? result.correct_answers.map((value) => safeText(value))
             : [];
+        const typoAnswers = Array.isArray(result.typo_answers)
+            ? result.typo_answers
+                .map((value) => safeText(value).trim())
+                .filter(Boolean)
+            : [];
+        const details = {
+            displayAnswer: result.display_answer || "",
+            requireAll: Boolean(result.require_all ?? requireAllActive),
+            boxResults: Array.isArray(result.box_results)
+                ? result.box_results.map((box) => ({
+                    text: safeText(box.text),
+                    right: Boolean(box.right),
+                }))
+                : null,
+        };
+        if (typoAnswers.length) details.typoAnswers = typoAnswers;
         suggestionContext = {
             mode: result.mode || mode,
             wordId: card.id,
             prompt: card.prompt || "",
             typedAnswers,
             acceptedAnswers,
-            details: {
-                displayAnswer: result.display_answer || "",
-                requireAll: Boolean(result.require_all ?? requireAllActive),
-                boxResults: Array.isArray(result.box_results)
-                    ? result.box_results.map((box) => ({
-                        text: safeText(box.text),
-                        right: Boolean(box.right),
-                    }))
-                    : null,
-            },
+            details,
         };
         suggestionSaved = false;
         els.feedback.classList.remove("feedback-saved");

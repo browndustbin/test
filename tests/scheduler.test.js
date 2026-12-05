@@ -164,7 +164,7 @@ test("rebuilding from the log produces the same order", () => {
     assert.deepEqual(stateSnapshot(rebuilt), trace.final.states);
 });
 
-test("the learning limit pauses new cards while a reviewed card is ready", () => {
+test("the minimum learning amount pauses new cards while a reviewed card is ready", () => {
     const config = SchedulerConfig.fromMapping({ l_max: 3, s_new: 5 });
     const engine = new SchedulerEngine([...Array(40).keys()], config);
     let sawFull = false;
@@ -192,7 +192,7 @@ test("the learning limit pauses new cards while a reviewed card is ready", () =>
         ));
         engine.check();
     }
-    assert.ok(sawFull, "the trace reaches the learning limit");
+    assert.ok(sawFull, "the trace reaches the minimum learning amount");
     assert.equal(newWhileFull, 0, "no new card while a reviewed card is ready");
     assert.ok(newWhileStarved > 0, "new cards fill a starved queue");
 });

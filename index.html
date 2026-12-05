@@ -149,9 +149,9 @@
                 </div>
 
                 <div id="settings-quick" class="settings-grid settings-grid-quick">
-                    <label data-help="Pause new cards while this many lapsed cards are ready to return. When they are all cooling down, unseen cards fill the gap so the gaps stay intact.">
-                        Learning limit
-                        <input id="cfg-learning-limit" data-config-key="l_max"
+                    <label data-help="Target minimum for the Learning counter. New cards pause once at least this many lapsed cards are in learning. The actual amount can rise above it when lapsed cards are spaced far apart; when they are all cooling down, unseen cards fill the gap so the gaps stay intact.">
+                        Minimum learning amount
+                        <input id="cfg-min-learning-amount" data-config-key="l_max"
                                type="number" min="2" max="50" step="1">
                     </label>
                     <label data-help="Correct answers in a row after a wrong answer. New words need two.">

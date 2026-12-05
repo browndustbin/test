@@ -3,7 +3,8 @@
   "id": 0,
   "de": "(der) Wochentag, (die) Wochentage",
   "en": [
-   "(the) day of the week"
+   "(the) day of the week",
+   "(the) weekday"
   ]
  },
  {
@@ -5805,7 +5806,8 @@
   "id": 790,
   "de": "sich ärgern, ärgerte mich, sich geärgert",
   "en": [
-   "get annoyed"
+   "(to) get annoyed",
+   "(to) be annoyed"
   ]
  },
  {
@@ -5826,7 +5828,8 @@
   "id": 793,
   "de": "sich ernähren, ernährte mich, sich ernährt",
   "en": [
-   "eat"
+   "(to) eat",
+   "(to) feed oneself"
   ]
  },
  {
@@ -6252,7 +6255,9 @@
   "id": 853,
   "de": "in der Nähe",
   "en": [
-   "near"
+   "near",
+   "nearby",
+   "close by"
   ]
  },
  {
@@ -12405,7 +12410,10 @@
   "id": 1702,
   "de": "fest",
   "en": [
-   "fixed"
+   "fixed",
+   "firm",
+   "solid",
+   "secure"
   ]
  },
  {
@@ -12457,7 +12465,8 @@
   "en": [
    "(to) school",
    "(to) train",
-   "(to) educate"
+   "(to) educate",
+   "(to) tutor"
   ]
  },
  {
@@ -12539,7 +12548,8 @@
   "id": 1720,
   "de": "(die) Sonnenenergie",
   "en": [
-   "(the) solar power"
+   "(the) solar power",
+   "(the) solar energy"
   ]
  },
  {
@@ -14234,7 +14244,8 @@
   "id": 1956,
   "de": "Rollschuh laufen",
   "en": [
-   "(to) go roller skating"
+   "(to) go roller skating",
+   "(to) roller skate"
   ]
  },
  {
@@ -14460,7 +14471,8 @@
   "id": 1988,
   "de": "(die) Volksmusik",
   "en": [
-   "folk music"
+   "folk music",
+   "traditional music"
   ]
  },
  {
@@ -14497,7 +14509,9 @@
   "de": "(das) (Wiener) Schnitzel",
   "en": [
    "veal cutlet (boneless)",
-   "pork cutlet (boneless)"
+   "pork cutlet (boneless)",
+   "schnitzel",
+   "breaded cutlet"
   ]
  },
  {
@@ -15738,7 +15752,8 @@
   "id": 2167,
   "de": "abhängig sein von",
   "en": [
-   "(to) be dependent on"
+   "(to) be dependent on",
+   "(to) depend on"
   ]
  },
  {
@@ -16297,7 +16312,10 @@
   "de": "(der) Fahrradweg",
   "en": [
    "bicycle track",
-   "bicycle lane"
+   "bicycle lane",
+   "bicycle path",
+   "bike path",
+   "cycle path"
   ]
  },
  {
@@ -17664,6 +17682,7 @@
   "en": [
    "person doing the Abitur",
    "A-level student",
+   "A-level candidate",
    "high school senior"
   ]
  },
@@ -17701,7 +17720,9 @@
   "id": 2440,
   "de": "(die) Berufsschule",
   "en": [
-   "vocational training school"
+   "vocational training school",
+   "vocational school",
+   "trade school"
   ]
  },
  {
@@ -19088,7 +19109,10 @@
   "id": 2634,
   "de": "sich ansehen etwas",
   "en": [
-   "(to) have a look at something"
+   "(to) have a look at something",
+   "(to) have a look at",
+   "(to) look at something",
+   "(to) watch something"
   ]
  },
  {
@@ -19368,7 +19392,9 @@
   "de": "(die) Besprechung",
   "en": [
    "meeting",
-   "discussion"
+   "discussion",
+   "conference",
+   "consultation"
   ]
  },
  {

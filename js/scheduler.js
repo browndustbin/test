@@ -397,8 +397,8 @@ export class SchedulerEngine {
     _selectIndex() {
         if (!this.order.length) return null;
         const last = this.last;
-        // The learning limit pauses new intake: while lapsed learning cards
-        // fill the limit, only cards already in rotation may be shown.
+        // The minimum learning amount gates new intake: once lapsed learning
+        // cards reach it, only cards already in rotation may be shown.
         const gate = this.learning < this.config.l_max;
 
         let firstUnseen = null;
@@ -468,8 +468,8 @@ export class SchedulerEngine {
         // the earliest readyAt forward would collapse its gap: a wrong card
         // inserted g_wrong slots back could reappear after two presentations,
         // and a learning card could lose its whole 35-card step.  Use an
-        // unseen card as filler instead, even when the learning limit has
-        // paused intake, because a new card keeps every existing cooldown
+        // unseen card as filler instead, even when the minimum learning
+        // amount is met, because a new card keeps every existing cooldown
         // intact.  Only a fully-seen deck falls through to the early card.
         for (let index = 0; index < this.order.length; index += 1) {
             const wordId = this.order[index];

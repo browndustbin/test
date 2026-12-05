@@ -254,7 +254,7 @@ decimal string.
 | `delta` | 2 | 2–4. Horizon multiplier (`2N` presentations by default). |
 | `od_every` | 2 | 2–4. Show an overdue card at least every N presentations. |
 | `s_new` | 20 | 5–100. Forced new-card spacing (when the first-unseen path is used). |
-| `l_max` | 6 | 2–50. Learning limit (lapsed cards in learning). |
+| `l_max` | 6 | 2–50. Minimum learning amount (lapsed cards in learning); a floor, not a cap. |
 | `skip_gap` | 50 | 5–10000. Where a skipped seen card returns. |
 | `retention` | 900 | 800–970 per mille. Target recall. |
 | `lambda0` | 80 | 10–500. Prior daily answer volume. |
@@ -282,8 +282,9 @@ settings never loses progress.
 
 Priority order:
 
-1. **Forced new card:** if `gate` (`learning < l_max`) and there is an unseen,
-   ready, non-`last` card, and `V - lastIntake >= s_new`, return its index.
+1. **Forced new card:** if below the minimum learning amount (`gate`, i.e.
+   `learning < l_max`) and there is an unseen, ready, non-`last` card, and
+   `V - lastIntake >= s_new`, return its index.
 2. **Barrier:** `barrier` = length of the contiguous overdue prefix.
 3. **Normal position:** first index ≥ barrier that is non-`last`, `readyAt <= V`,
    and (`due !== null` OR `gate`). When the gate is open, unseen cards qualify;
@@ -293,9 +294,9 @@ Priority order:
    position exists.
 5. **Fallback (queue starved):**
    - prefer any candidate that is ready;
-   - otherwise **use an unseen card as filler**, even if the learning limit is
-     full. This is what preserves wrong/learning gaps when no reviewed card is
-     ready. It only applies while unseen cards remain;
+   - otherwise **use an unseen card as filler**, even if the minimum learning
+     amount is already met. This is what preserves wrong/learning gaps when no
+     reviewed card is ready. It only applies while unseen cards remain;
    - on a fully-seen deck, serve the candidate with the smallest `readyAt`
      (the only way to keep the session moving).
 
@@ -418,10 +419,12 @@ when records are passed: right/total/percent; it never resets at midnight.
   `g_step1 .. g_step1 + jitter`.
 - `s_new` is only a forced-intake pacing for the first-unseen path; the normal
   position path can introduce new cards sooner when the gate is open.
-- `l_max` pauses new intake only while a ready reviewed card exists. When every
-  reviewed card is cooling down, new cards fill the wait (starvation filler),
-  so cooldowns are not collapsed. A fully-seen deck cannot do this and falls
-  back to the earliest-ready card.
+- `l_max` is the **minimum learning amount**, not a cap. It pauses new intake
+  only while a ready reviewed card exists; `learning` can exceed it after
+  lapses, especially while large learning gaps keep cards in LEARNING. When
+  every reviewed card is cooling down, new cards fill the wait (starvation
+  filler), so cooldowns are not collapsed. A fully-seen deck cannot do this and
+  falls back to the earliest-ready card.
 - `delta` sets `due = V + 2N`; it does not change immediate cooldowns.
 
 ---
@@ -443,7 +446,7 @@ when records are passed: right/total/percent; it never resets at midnight.
 
 Constructor options: `mode`, `promptKey`, `answerKey`, `multi`.
 Holds `byId`, `records`, `sidecar`, `answerLengths`, `promptGroups`, `engine`,
-`typoUsedFor`.
+`typo` (the retry state).
 
 Key helpers:
 
@@ -470,8 +473,9 @@ Key helpers:
 2. Single mode: `check(typed, definitions)` (any array element is accepted).
    Multi mode: every box filled, one box per element, `matchDefinitions`, all
    boxes must be right.
-3. `typo` → one retry on the same card (`typoUsedFor`); second typo = wrong.
-   A typo is not logged.
+3. `typo` → one retry on the same card (`typo` keeps the word id and first
+   attempt); second typo = wrong. A typo is not logged, but the final result
+   returns `typo_answers` so a suggestion can keep both attempts.
 4. Append a 6-byte record; append a timing sidecar record if latency was
    supplied; `FLAG_RETRY` set if the retry was used.
 5. `engine.apply(Event.answer(...))`; return `outcome`, `correct_answers`,
@@ -650,7 +654,9 @@ fall back to defaults; a blocked localStorage never stops practice.
 
 - `id bigint identity`;
 - `user_id`, `mode`, `word_id`, `prompt`;
-- `typed_answers jsonb`, `accepted_answers jsonb`, `details jsonb`;
+- `typed_answers jsonb`, `accepted_answers jsonb`, `details jsonb`
+  (`displayAnswer`, `requireAll`, `boxResults`, and `typoAnswers` after a
+  retried typo);
 - `created_at`;
 - unique `(user_id, mode, word_id)` (the toggle key).
 
@@ -676,7 +682,8 @@ gets `select, delete` on `suggestions` for the owner review tool.
   answers. `forcePush` replaces the row (import/reset).
 - `toggleSuggestion` finds an existing row for `(user, mode, word_id)`; delete
   if present, insert otherwise. It stores prompt, typed answers, accepted
-  answers and display/box details.
+  answers and display/box details, including `typoAnswers` when a retry
+  followed a typo.
 
 The UI auto-pushes 1.2 s after an answer, on mode switch, on sign-in and on
 **Sync now**. Import/reset force-push; settings save pushes settings only.
@@ -737,8 +744,8 @@ The UI auto-pushes 1.2 s after an answer, on mode switch, on sign-in and on
 ### Settings
 
 Quick view: require-all (when the mode supports definitions), play card audio
-(when recordings exist), global volume range 0–200%, learning limit, strong
-streak. Advanced view: every `SchedulerConfig` field, with hover/focus help
+(when recordings exist), global volume range 0–200%, minimum learning
+amount, strong streak. Advanced view: every `SchedulerConfig` field, with hover/focus help
 tooltips. `tests/settings-ui.test.js` enforces one input per config key and a
 `data-help` description for each.
 
@@ -790,7 +797,7 @@ immediately on input, independent of Save.
 | `checker.test.js` | Python fixture parity, commas as literal text, parentheticals, numeric slashes, empty answers. |
 | `decks.test.js` | Deck parse, id continuity, one-definition-per-element format, optional `to`/article markers, parenthetical-only rejection, required-article whitelist, the 2681 verb example, ICE related definitions, multi deck half/half, exact source mirrors, English→German source ids. |
 | `multi.test.js` | Box matching, duplicate-use rejection, near-miss rejection, per-box feedback, one box per array element, comma-literal elements, single-answer alternatives, blank box refusal, require-all persistence. |
-| `scheduler.test.js` | SHA-256, defaults, seeds/orders, uniform draws, intervals, Python trace parity, rebuild, learning-limit starvation rule, wrong-gap regression, jittered learning step, strong slot guard, legacy settings. |
+| `scheduler.test.js` | SHA-256, defaults, seeds/orders, uniform draws, intervals, Python trace parity, rebuild, minimum-learning-amount starvation rule, wrong-gap regression, jittered learning step, strong slot guard, legacy settings. |
 | `settings-ui.test.js` | Every config key has an input and help text; volume markup exists. |
 | `sounds-data.test.js` | Every German card has an indexed non-empty MP3; mixed German cards map to recorded ids. |
 | `sounds.test.js` | Naming, URL joining, index parsing, mixed-card mapping, manifest/probe/missing behavior. |
@@ -888,8 +895,9 @@ notes and configuration are not.
 - `due` (overdue barrier) is not `readyAt` (cooldown). Changing one does not
   change the other.
 - `learning` excludes first-try cards (`lapses===0, streak===1, step===1`).
-  The learning limit therefore counts lapsed/returning cards, not every new
-  card.
+  The minimum learning amount therefore counts lapsed/returning cards, not
+  every new card. It is a floor, not a cap: lapses can push `learning` above
+  `l_max`.
 - `strong_ready_guard` and `g_step1_jitter` are browser additions; the Python
   parity fixture must keep them at 0 when comparing traces.
 - `s_new` is not a hard cap on new cards: the position path and starvation
@@ -979,9 +987,9 @@ no screenshot harness.
   rows were exported and cleared.
 - **Wrong-return spacing:** the fallback used to serve the earliest cooling
   card when the queue was starved, collapsing the 8-card wrong gap and the
-  35–40 learning step. It now fills the wait with unseen cards (even past
-  `l_max`) and only serves an early card when the deck has no unseen cards
-  left. Regression test added.
+  35–40 learning step. It now fills the wait with unseen cards (even past the
+  minimum learning amount, `l_max`) and only serves an early card when the deck
+  has no unseen cards left. Regression test added.
 - **Definition format:** every definition is its own `en`/`answers` element.
   Comma-packed glosses were split across all five decks; runtime no longer
   splits commas or semicolons. English infinitives use `(to) ...`, German noun

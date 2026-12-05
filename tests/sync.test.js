@@ -359,7 +359,7 @@ const SUGGESTION = {
     prompt: "der Hund",
     typedAnswers: ["the cat"],
     acceptedAnswers: ["the dog"],
-    details: { requireAll: false },
+    details: { requireAll: false, typoAnswers: ["the dgo"] },
 };
 
 test("toggleSuggestion inserts a review row for the current card", async () => {
@@ -394,7 +394,7 @@ test("toggleSuggestion inserts a review row for the current card", async () => {
         prompt: "der Hund",
         typed_answers: ["the cat"],
         accepted_answers: ["the dog"],
-        details: { requireAll: false },
+        details: { requireAll: false, typoAnswers: ["the dgo"] },
         user_id: SESSION.user_id,
     });
     assert.equal(post.options.headers.Prefer, "return=minimal");

@@ -185,14 +185,16 @@ configuration are not served.
   streak and shows the first and last letter of the primary answer.
 - **Settings** opens with the two switch-style choices: **Require all
   definitions** and, when recordings are available, **Play card audio**.
-  **Learning limit** and **Strong streak** sit below them. Hover or focus any
-  control to see its description. **More settings** exposes every scheduler
-  parameter for the current direction, including the seed, queue gaps,
-  retention, calibration, stability, growth, latency and day-boundary values.
-  The defaults are a 3-answer strong streak, a 6-card learning limit and an
-  8-card wrong-answer return gap; the learning step is 35 cards plus a seeded
-  0–5-card jitter. **Strong slot guard** is on by default and keeps a strong
-  card from returning before its random slot in the last 75% of the deck. Every direction keeps its own values under
+  **Minimum learning amount** and **Strong streak** sit below them. Hover or
+  focus any control to see its description. **More settings** exposes every
+  scheduler parameter for the current direction, including the seed, queue
+  gaps, retention, calibration, stability, growth, latency and day-boundary
+  values. The defaults are a 3-answer strong streak, a minimum learning amount
+  of 6 cards and an 8-card wrong-answer return gap; the learning step is 35
+  cards plus a seeded 0–5-card jitter. The minimum is a floor, not a cap: the
+  Learning counter can rise above it when lapsed cards are spaced far apart.
+  **Strong slot guard** is on by default and keeps a strong card from
+  returning before its random slot in the last 75% of the deck. Every direction keeps its own values under
   `vtp7:config:<mode>`; require-all is saved under
   `vtp7:require-all:<mode>` and card audio under `vtp7:sound:<mode>`.
 - **Play card audio** appears for a direction with recordings indexed. The
@@ -238,8 +240,9 @@ configuration are not served.
 Click the red **Wrong:** feedback to save that card for review. The red line
 stays under the next prompt until you answer again, so it remains clickable.
 Clicking the same feedback again removes your suggestion. The suggestion stores
-the question, your typed answer(s), the accepted answer(s), and box-level
-results in Supabase's `public.suggestions` table. This is a written review
+the question, your typed answer(s), the accepted answer(s), box-level
+results, and the first typo attempt when the answer was retried, in Supabase's
+`public.suggestions` table. This is a written review
 flag, not a correction that changes the deck automatically.
 
 Suggestions use the same sync account as progress, so you must be signed in

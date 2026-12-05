@@ -5,7 +5,8 @@
   "answer_language": "English",
   "prompt": "(der) Wochentag, (die) Wochentage",
   "answers": [
-   "(the) day of the week"
+   "(the) day of the week",
+   "(the) weekday"
   ],
   "source_mode": "de_en",
   "source_id": 0,
@@ -19471,7 +19472,8 @@
   "answer_language": "English",
   "prompt": "sich ärgern, ärgerte mich, sich geärgert",
   "answers": [
-   "get annoyed"
+   "(to) get annoyed",
+   "(to) be annoyed"
   ],
   "source_mode": "de_en",
   "source_id": 790,
@@ -19545,7 +19547,8 @@
   "answer_language": "English",
   "prompt": "sich ernähren, ernährte mich, sich ernährt",
   "answers": [
-   "eat"
+   "(to) eat",
+   "(to) feed oneself"
   ],
   "source_mode": "de_en",
   "source_id": 793,
@@ -20998,7 +21001,9 @@
   "answer_language": "English",
   "prompt": "in der Nähe",
   "answers": [
-   "near"
+   "near",
+   "nearby",
+   "close by"
   ],
   "source_mode": "de_en",
   "source_id": 853,
@@ -41710,7 +41715,10 @@
   "answer_language": "English",
   "prompt": "fest",
   "answers": [
-   "fixed"
+   "fixed",
+   "firm",
+   "solid",
+   "secure"
   ],
   "source_mode": "de_en",
   "source_id": 1702,
@@ -41881,7 +41889,8 @@
   "answers": [
    "(to) school",
    "(to) train",
-   "(to) educate"
+   "(to) educate",
+   "(to) tutor"
   ],
   "source_mode": "de_en",
   "source_id": 1709,
@@ -42152,7 +42161,8 @@
   "answer_language": "English",
   "prompt": "(die) Sonnenenergie",
   "answers": [
-   "(the) solar power"
+   "(the) solar power",
+   "(the) solar energy"
   ],
   "source_mode": "de_en",
   "source_id": 1720,
@@ -47890,7 +47900,8 @@
   "answer_language": "English",
   "prompt": "Rollschuh laufen",
   "answers": [
-   "(to) go roller skating"
+   "(to) go roller skating",
+   "(to) roller skate"
   ],
   "source_mode": "de_en",
   "source_id": 1956,
@@ -48660,7 +48671,8 @@
   "answer_language": "English",
   "prompt": "(die) Volksmusik",
   "answers": [
-   "folk music"
+   "folk music",
+   "traditional music"
   ],
   "source_mode": "de_en",
   "source_id": 1988,
@@ -48782,7 +48794,9 @@
   "prompt": "(das) (Wiener) Schnitzel",
   "answers": [
    "veal cutlet (boneless)",
-   "pork cutlet (boneless)"
+   "pork cutlet (boneless)",
+   "schnitzel",
+   "breaded cutlet"
   ],
   "source_mode": "de_en",
   "source_id": 1993,
@@ -53023,7 +53037,8 @@
   "answer_language": "English",
   "prompt": "abhängig sein von",
   "answers": [
-   "(to) be dependent on"
+   "(to) be dependent on",
+   "(to) depend on"
   ],
   "source_mode": "de_en",
   "source_id": 2167,
@@ -54917,7 +54932,10 @@
   "prompt": "(der) Fahrradweg",
   "answers": [
    "bicycle track",
-   "bicycle lane"
+   "bicycle lane",
+   "bicycle path",
+   "bike path",
+   "cycle path"
   ],
   "source_mode": "de_en",
   "source_id": 2245,
@@ -59542,6 +59560,7 @@
   "answers": [
    "person doing the Abitur",
    "A-level student",
+   "A-level candidate",
    "high school senior"
   ],
   "source_mode": "de_en",
@@ -59665,7 +59684,9 @@
   "answer_language": "English",
   "prompt": "(die) Berufsschule",
   "answers": [
-   "vocational training school"
+   "vocational training school",
+   "vocational school",
+   "trade school"
   ],
   "source_mode": "de_en",
   "source_id": 2440,
@@ -64356,7 +64377,10 @@
   "answer_language": "English",
   "prompt": "sich ansehen etwas",
   "answers": [
-   "(to) have a look at something"
+   "(to) have a look at something",
+   "(to) have a look at",
+   "(to) look at something",
+   "(to) watch something"
   ],
   "source_mode": "de_en",
   "source_id": 2634,
@@ -65299,7 +65323,9 @@
   "prompt": "(die) Besprechung",
   "answers": [
    "meeting",
-   "discussion"
+   "discussion",
+   "conference",
+   "consultation"
   ],
   "source_mode": "de_en",
   "source_id": 2673,
