@@ -226,6 +226,18 @@ tooling and deploy path).
 - The one-row review that produced this suggestion was cleared; a follow-up
   export reports 0 suggestions.
 
+## 2026-12-05 - Focus stays in the answer box
+
+- Clicking the speaker or an accent button now leaves the caret in the
+  answer box, so typing can continue right away. The accent click already
+  focused the active box after inserting; the press itself no longer takes
+  focus first, and a pointer click on the speaker puts focus back.
+- Suggestion review: card 2026 `Tag der Deutschen Einheit (3 Okt)` now also
+  accepts **German Unity Day**, in `data/de_en` and the DE -> EN mirror id
+  4052 in `data/de_multi`. The typed "german independence day" remains a
+  learner error: the holiday marks reunification, not independence.
+- The one-row review was cleared.
+
 ## Suggestion review workflow (standing instruction)
 
 When the user says **review suggestions**, do not ask for confirmation. Apply

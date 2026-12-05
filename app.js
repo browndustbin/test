@@ -1254,6 +1254,18 @@ import {
         input.dispatchEvent(new Event("input", { bubbles: true }));
     }
 
+    // The speaker and the accent row act on the answer box, so a pointer press
+    // on them must not take the caret away: without this the browser focuses
+    // the button and the next keystroke is lost.
+    function keepAnswerFocus(event) {
+        event.preventDefault();
+    }
+
+    function restoreAnswerFocus() {
+        const target = activeAnswerInput();
+        if (target && !target.disabled) target.focus();
+    }
+
     let settingsHelp = null;
 
     function settingsHelpNode() {
@@ -1877,8 +1889,12 @@ import {
         });
         els.skip.addEventListener("click", skipCard);
         els.hintButton.addEventListener("click", revealHint);
-        els.soundButton.addEventListener("click", () => {
+        els.soundButton.addEventListener("mousedown", keepAnswerFocus);
+        els.soundButton.addEventListener("click", (event) => {
             if (soundState.enabled) playCardSound();
+            // Keyboard activation keeps its focus on the button; a pointer
+            // click belongs back in the answer box.
+            if (event.detail > 0) restoreAnswerFocus();
         });
         els.volume.addEventListener("input", () => {
             const percent = Number(els.volume.value);
@@ -1984,6 +2000,7 @@ import {
         document.addEventListener("visibilitychange", () => {
             if (document.hidden) markCardHidden();
         });
+        els.accents.addEventListener("mousedown", keepAnswerFocus);
         els.accents.addEventListener("click", (event) => {
             const target = event.target.closest(".accent-button");
             if (!target || els.input.disabled) return;
