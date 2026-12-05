@@ -3,6 +3,32 @@
 Full internal reference: `PROJECT.md` (files, scheduler, formats, tests,
 tooling and deploy path).
 
+## 2026-12-05 - Suggestion click keeps the answer focus
+
+- Clicking the clickable wrong-answer line (which saves or removes a review
+  suggestion) no longer moves focus off the answer box: a `mousedown` guard
+  calls `preventDefault` while `feedbackKind === "wrong"`. Text in other
+  feedback lines stays selectable.
+- Suggestion review: `(das) Familienmitglied` (1818) now also accepts
+  **family member**, and `(der) Kakao` (1932) also accepts **cacao**. Both
+  were mirrored into the DE -> EN `de_multi` cards.
+- Cleared 2 `de_en` rows from one account; a follow-up export reports 0
+  suggestions.
+- Tests: 92/92.
+
+## 2026-12-05 - Suggestion review and Stehcafé definition
+
+- Added valid answers: `besichtigen` (2299) accepts **to view**, and
+  `(der) Feuerwehrmann` (2467) accepts **firefighter** and **fireman**.
+  Both changes mirrored into the DE -> EN `de_multi` cards 4598 and 4934.
+- Rewrote the `(das) Stehcafé` definition (1974). The old text contradicted
+  itself ("tables ... but no seating"); it now reads **standing café; small
+  area with standing tables in a bakery or supermarket**. Mirrored into
+  `en_de` 2067 and `de_multi` 2869/3948.
+- Reviewed and cleared 2 `de_en` rows from one account; a follow-up export
+  reports 0 suggestions.
+- Tests: 92/92.
+
 ## 2026-12-05 - Suggestion rows keep the typo attempt
 
 - The trainer now keeps the first typo attempt (`typo`) and returns it as

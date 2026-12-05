@@ -35193,7 +35193,7 @@
   "id": 2869,
   "direction": "en_de",
   "answer_language": "German",
-  "prompt": "small area with tables in a bakery or supermarket (but no seating)",
+  "prompt": "standing café; small area with standing tables in a bakery or supermarket",
   "answers": [
    "(das) Stehcafé"
   ],
@@ -44540,7 +44540,8 @@
   "answer_language": "English",
   "prompt": "(das) Familienmitglied",
   "answers": [
-   "member of the family"
+   "member of the family",
+   "family member"
   ],
   "source_mode": "de_en",
   "source_id": 1818,
@@ -47323,7 +47324,8 @@
   "answer_language": "English",
   "prompt": "(der) Kakao",
   "answers": [
-   "cocoa"
+   "cocoa",
+   "cacao"
   ],
   "source_mode": "de_en",
   "source_id": 1932,
@@ -48334,7 +48336,7 @@
   "answer_language": "English",
   "prompt": "(das) Stehcafé",
   "answers": [
-   "small area with tables in a bakery or supermarket (but no seating)"
+   "standing café; small area with standing tables in a bakery or supermarket"
   ],
   "source_mode": "de_en",
   "source_id": 1974,
@@ -56256,6 +56258,7 @@
   "answers": [
    "(to) sightsee",
    "(to) visit",
+   "(to) view",
    "(to) have a look"
   ],
   "source_mode": "de_en",
@@ -60342,7 +60345,9 @@
   "answer_language": "English",
   "prompt": "(der) Feuerwehrmann",
   "answers": [
-   "fire fighter"
+   "firefighter",
+   "fire fighter",
+   "fireman"
   ],
   "source_mode": "de_en",
   "source_id": 2467,

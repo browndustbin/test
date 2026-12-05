@@ -13254,7 +13254,8 @@
   "id": 1818,
   "de": "(das) Familienmitglied",
   "en": [
-   "member of the family"
+   "member of the family",
+   "family member"
   ]
  },
  {
@@ -14075,7 +14076,8 @@
   "id": 1932,
   "de": "(der) Kakao",
   "en": [
-   "cocoa"
+   "cocoa",
+   "cacao"
   ]
  },
  {
@@ -14372,7 +14374,7 @@
   "id": 1974,
   "de": "(das) Stehcafé",
   "en": [
-   "small area with tables in a bakery or supermarket (but no seating)"
+   "standing café; small area with standing tables in a bakery or supermarket"
   ]
  },
  {
@@ -16708,6 +16710,7 @@
   "en": [
    "(to) sightsee",
    "(to) visit",
+   "(to) view",
    "(to) have a look"
   ]
  },
@@ -17915,7 +17918,9 @@
   "id": 2467,
   "de": "(der) Feuerwehrmann",
   "en": [
-   "fire fighter"
+   "firefighter",
+   "fire fighter",
+   "fireman"
   ]
  },
  {

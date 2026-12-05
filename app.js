@@ -1848,6 +1848,11 @@ import {
                 setFeedback(null, "");
             }
         });
+        // Clicking the wrong-answer line saves a review suggestion.  Keep the
+        // caret in the answer box: a pointer press must not focus the line.
+        els.feedback.addEventListener("mousedown", (event) => {
+            if (feedbackKind === "wrong") keepAnswerFocus(event);
+        });
         els.feedback.addEventListener("click", toggleCurrentSuggestion);
         els.feedback.addEventListener("keydown", (event) => {
             if (event.key !== "Enter" && event.key !== " ") return;
