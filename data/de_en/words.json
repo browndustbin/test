@@ -7466,7 +7466,9 @@
   "id": 1020,
   "de": "versetzt werden, wurde versetzt, versetzt geworden",
   "en": [
-   "(to) be moved up a year"
+   "(to) be moved up a year",
+   "(to) move up a year",
+   "(to) move up a school year"
   ]
  },
  {
@@ -8981,7 +8983,8 @@
   "id": 1229,
   "de": "zum Lachen bringen, brachte zum Lachen, zum Lachen gebracht",
   "en": [
-   "(to) make (sb) laugh"
+   "(to) make (sb) laugh",
+   "(to) make someone laugh"
   ]
  },
  {
@@ -10813,7 +10816,8 @@
   "id": 1482,
   "de": "sich leisten, leistete mir, sich geleistet",
   "en": [
-   "(to) afford"
+   "(to) afford",
+   "(to) be able to afford"
   ]
  },
  {
@@ -14374,7 +14378,7 @@
   "id": 1974,
   "de": "(das) Stehcafé",
   "en": [
-   "standing café; small area with standing tables in a bakery or supermarket"
+   "standing café (no seating)"
   ]
  },
  {
@@ -18691,7 +18695,7 @@
   "id": 2575,
   "de": "(das) Mehrfamilienhaus",
   "en": [
-   "house for several families (three to six storeys)"
+   "multi-family house"
   ]
  },
  {
@@ -19203,7 +19207,7 @@
   "id": 2646,
   "de": "(die) Gepäckaufbewahrung",
   "en": [
-   "place where one can leave luggage for payment (station, airport)"
+   "luggage storage"
   ]
  },
  {
@@ -19246,7 +19250,7 @@
   "id": 2652,
   "de": "wegen Betriebsferien (pl) geschlossen",
   "en": [
-   "(firm/shop/attraction) closed because of holiday"
+   "closed for company holidays"
   ]
  },
  {

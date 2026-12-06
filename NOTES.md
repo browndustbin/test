@@ -3,6 +3,28 @@
 Full internal reference: `PROJECT.md` (files, scheduler, formats, tests,
 tooling and deploy path).
 
+## 2026-12-06 - Short definitions and suggestion review
+
+- Shortened every definition over 45 characters. `(das) Stehcafé` is now
+  **standing café (no seating)**, `(das) Mehrfamilienhaus` is
+  **multi-family house**, `(die) Gepäckaufbewahrung` is **luggage storage**,
+  and `wegen Betriebsferien (pl) geschlossen` is **closed for company
+  holidays**. The matching `en_de` prompts (2067, 2672, 2739, 2746) and the
+  `de_multi` cards in both directions were updated. The longest definition is
+  now 39 characters.
+- Applied valid answer families: `versetzt werden` (1020) also accepts
+  **to move up a year** and **to move up a school year**; `zum Lachen
+  bringen` (1229) also accepts **to make someone laugh**; `sich leisten`
+  (1482) also accepts **to be able to afford**. The DE -> EN `de_multi`
+  cards 2040, 2458 and 2964 mirror the new arrays.
+- Learner errors: "to put in a good mood" for `zum Lachen bringen` (that is
+  *aufheitern*), "to achieve" for `sich leisten` (*erreichen*), and
+  "warehouse" for `(das) Warenhaus` (*department store*; *Lagerhaus* is a
+  warehouse).
+- Cleared 4 `de_en` rows from one account; a follow-up export reports 0
+  suggestions.
+- Tests: 92/92.
+
 ## 2026-12-05 - Suggestion click keeps the answer focus
 
 - Clicking the clickable wrong-answer line (which saves or removes a review

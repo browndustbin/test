@@ -25080,7 +25080,9 @@
   "answer_language": "English",
   "prompt": "versetzt werden, wurde versetzt, versetzt geworden",
   "answers": [
-   "(to) be moved up a year"
+   "(to) be moved up a year",
+   "(to) move up a year",
+   "(to) move up a school year"
   ],
   "source_mode": "de_en",
   "source_id": 1020,
@@ -30179,7 +30181,8 @@
   "answer_language": "English",
   "prompt": "zum Lachen bringen, brachte zum Lachen, zum Lachen gebracht",
   "answers": [
-   "(to) make (sb) laugh"
+   "(to) make (sb) laugh",
+   "(to) make someone laugh"
   ],
   "source_mode": "de_en",
   "source_id": 1229,
@@ -35193,7 +35196,7 @@
   "id": 2869,
   "direction": "en_de",
   "answer_language": "German",
-  "prompt": "standing café; small area with standing tables in a bakery or supermarket",
+  "prompt": "standing café (no seating)",
   "answers": [
    "(das) Stehcafé"
   ],
@@ -36349,7 +36352,8 @@
   "answer_language": "English",
   "prompt": "sich leisten, leistete mir, sich geleistet",
   "answers": [
-   "(to) afford"
+   "(to) afford",
+   "(to) be able to afford"
   ],
   "source_mode": "de_en",
   "source_id": 1482,
@@ -46917,7 +46921,7 @@
   "id": 3831,
   "direction": "en_de",
   "answer_language": "German",
-  "prompt": "house for several families (three to six storeys)",
+  "prompt": "multi-family house",
   "answers": [
    "(das) Mehrfamilienhaus"
   ],
@@ -48154,7 +48158,7 @@
   "id": 3933,
   "direction": "en_de",
   "answer_language": "German",
-  "prompt": "place where one can leave luggage for payment (station, airport)",
+  "prompt": "luggage storage",
   "answers": [
    "(die) Gepäckaufbewahrung"
   ],
@@ -48274,7 +48278,7 @@
   "id": 3943,
   "direction": "en_de",
   "answer_language": "German",
-  "prompt": "(firm/shop/attraction) closed because of holiday",
+  "prompt": "closed for company holidays",
   "answers": [
    "wegen Betriebsferien geschlossen"
   ],
@@ -48336,7 +48340,7 @@
   "answer_language": "English",
   "prompt": "(das) Stehcafé",
   "answers": [
-   "standing café; small area with standing tables in a bakery or supermarket"
+   "standing café (no seating)"
   ],
   "source_mode": "de_en",
   "source_id": 1974,
@@ -62955,7 +62959,7 @@
   "answer_language": "English",
   "prompt": "(das) Mehrfamilienhaus",
   "answers": [
-   "house for several families (three to six storeys)"
+   "multi-family house"
   ],
   "source_mode": "de_en",
   "source_id": 2575,
@@ -64675,7 +64679,7 @@
   "answer_language": "English",
   "prompt": "(die) Gepäckaufbewahrung",
   "answers": [
-   "place where one can leave luggage for payment (station, airport)"
+   "luggage storage"
   ],
   "source_mode": "de_en",
   "source_id": 2646,
@@ -64820,7 +64824,7 @@
   "answer_language": "English",
   "prompt": "wegen Betriebsferien (pl) geschlossen",
   "answers": [
-   "(firm/shop/attraction) closed because of holiday"
+   "closed for company holidays"
   ],
   "source_mode": "de_en",
   "source_id": 2652,

@@ -21460,7 +21460,7 @@
  },
  {
   "id": 2067,
-  "prompt": "standing café; small area with standing tables in a bakery or supermarket",
+  "prompt": "standing café (no seating)",
   "answers": [
    "(das) Stehcafé"
   ],
@@ -27587,7 +27587,7 @@
  },
  {
   "id": 2672,
-  "prompt": "house for several families (three to six storeys)",
+  "prompt": "multi-family house",
   "answers": [
    "(das) Mehrfamilienhaus"
   ],
@@ -28262,7 +28262,7 @@
  },
  {
   "id": 2739,
-  "prompt": "place where one can leave luggage for payment (station, airport)",
+  "prompt": "luggage storage",
   "answers": [
    "(die) Gepäckaufbewahrung"
   ],
@@ -28332,7 +28332,7 @@
  },
  {
   "id": 2746,
-  "prompt": "(firm/shop/attraction) closed because of holiday",
+  "prompt": "closed for company holidays",
   "answers": [
    "wegen Betriebsferien geschlossen"
   ],

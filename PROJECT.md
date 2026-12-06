@@ -198,7 +198,9 @@ The volume is global. Switching modes never merges history.
 Rules: unique sequential ids starting at 0, ids < 32768 (15-bit packed field),
 one prompt and at least one non-empty answer, UTF-8, CRLF, one-space indent.
 Each `en`/`answers` element is exactly one definition; never pack
-comma-separated glosses into one string. English infinitives use `(to) ...` and
+comma-separated glosses into one string. Keep each definition to a short
+gloss (roughly 40 characters or fewer) rather than an explanatory sentence;
+use parentheses only for a brief disambiguating note. English infinitives use `(to) ...` and
 German noun articles use `(der)/(die)/(das) ...`; the parentheses make the text
 optional for checking. Required articles in fixed phrases (`die Nase voll
 haben`, `die ganze Zeit`) stay bare. German principal parts in a prompt (`sich
