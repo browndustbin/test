@@ -64218,7 +64218,9 @@
   "answer_language": "English",
   "prompt": "(das) Obdachlosenheim",
   "answers": [
-   "hostel for homeless people"
+   "hostel for homeless people",
+   "homeless shelter",
+   "shelter for homeless people"
   ],
   "source_mode": "de_en",
   "source_id": 2627,

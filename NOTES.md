@@ -3,6 +3,20 @@
 Full internal reference: `PROJECT.md` (files, scheduler, formats, tests,
 tooling and deploy path).
 
+## 2026-12-06 - Due cards before new and first-try cards
+
+- `SchedulerEngine.nextId(now)` now serves a ready card whose retention
+  interval has elapsed before forced new intake and before first-try returns.
+  `Trainer._nextCard()` passes `clock.minutes()`, so the Due counter drives
+  selection; the per-card `readyAt` cooldown still wins, so the wrong/learning
+  gaps are never collapsed. Calls without a clock keep the old order.
+- Suggestion 2627 `(das) Obdachlosenheim` now also accepts **homeless
+  shelter** and **shelter for homeless people** in `de_en` and the DE -> EN
+  `de_multi` mirror 5254. The typed "hostel" alone remains a learner error:
+  *Hostel* is a hostel, not specifically a shelter for homeless people.
+- Cleared 1 `de_en` row; a follow-up export reports 0 suggestions.
+- Tests: 93/93.
+
 ## 2026-12-06 - Short definitions and suggestion review
 
 - Shortened every definition over 45 characters. `(das) Stehcafé` is now

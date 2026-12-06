@@ -381,6 +381,22 @@ export class SchedulerEngine {
         return deadline !== null && deadline !== undefined && deadline <= this.V;
     }
 
+    _dueByTime(state, now) {
+        if (
+            state.state === UNSEEN
+            || state.lastTs === null
+            || state.stability <= 0
+        ) {
+            return false;
+        }
+        const elapsed = Math.max(0, now - state.lastTs);
+        const left = 81n * BigInt(state.stability) * 1000000n;
+        const right = BigInt(this.config.retention)
+            * BigInt(this.config.retention)
+            * (81n * BigInt(state.stability) + 19n * BigInt(elapsed));
+        return left < right;
+    }
+
     _barrier() {
         let barrier = 0;
         while (barrier < this.order.length && this._overdue(this.order[barrier])) {
@@ -394,9 +410,23 @@ export class SchedulerEngine {
         return Math.max(1, barrier);
     }
 
-    _selectIndex() {
+    _selectIndex(now = null) {
         if (!this.order.length) return null;
         const last = this.last;
+        // A card whose retention interval has elapsed is due.  Serve it before
+        // any new or first-try card so the due count actually drives the
+        // queue; the cooldown still wins, so gaps are never collapsed.
+        if (Number.isFinite(now)) {
+            for (let index = 0; index < this.order.length; index += 1) {
+                const wordId = this.order[index];
+                if (wordId === last || this.readyAt.get(wordId) > this.V) {
+                    continue;
+                }
+                if (this._dueByTime(this.states.get(wordId), now)) {
+                    return index;
+                }
+            }
+        }
         // The minimum learning amount gates new intake: once lapsed learning
         // cards reach it, only cards already in rotation may be shown.
         const gate = this.learning < this.config.l_max;
@@ -492,8 +522,8 @@ export class SchedulerEngine {
         return best;
     }
 
-    nextId() {
-        const index = this._selectIndex();
+    nextId(now = null) {
+        const index = this._selectIndex(now);
         return index === null ? null : this.order[index];
     }
 
@@ -836,18 +866,7 @@ export class SchedulerEngine {
                 learning += 1;
             }
             if (state.state === STRONG) strong += 1;
-            if (
-                state.state !== UNSEEN
-                && state.lastTs !== null
-                && state.stability > 0
-            ) {
-                const elapsed = Math.max(0, now - state.lastTs);
-                const left = 81n * BigInt(state.stability) * 1000000n;
-                const rightSide = BigInt(this.config.retention)
-                    * BigInt(this.config.retention)
-                    * (81n * BigInt(state.stability) + 19n * BigInt(elapsed));
-                if (left < rightSide) due += 1;
-            }
+            if (this._dueByTime(state, now)) due += 1;
             if (
                 state.firstTs !== null
                 && today <= state.firstTs

@@ -284,17 +284,22 @@ settings never loses progress.
 
 Priority order:
 
-1. **Forced new card:** if below the minimum learning amount (`gate`, i.e.
+1. **Due card:** when `nextId(now)` receives the clock time (the trainer
+   always passes it), the first non-`last`, ready card whose retention interval
+   has elapsed is returned. This makes the Due stat drive selection: due cards
+   come before new cards and first-try returns. The cooldown still wins, so a
+   due card is never pulled forward before `readyAt`.
+2. **Forced new card:** if below the minimum learning amount (`gate`, i.e.
    `learning < l_max`) and there is an unseen, ready, non-`last` card, and
    `V - lastIntake >= s_new`, return its index.
-2. **Barrier:** `barrier` = length of the contiguous overdue prefix.
-3. **Normal position:** first index ≥ barrier that is non-`last`, `readyAt <= V`,
+3. **Barrier:** `barrier` = length of the contiguous overdue prefix.
+4. **Normal position:** first index ≥ barrier that is non-`last`, `readyAt <= V`,
    and (`due !== null` OR `gate`). When the gate is open, unseen cards qualify;
    this is how new cards normally arrive even between forced intakes.
-4. **Overdue:** first index < barrier that is non-`last` and ready. It wins
+5. **Overdue:** first index < barrier that is non-`last` and ready. It wins
    unless it was shown too recently (`sinceOd < od_every - 1`) and a normal
    position exists.
-5. **Fallback (queue starved):**
+6. **Fallback (queue starved):**
    - prefer any candidate that is ready;
    - otherwise **use an unseen card as filler**, even if the minimum learning
      amount is already met. This is what preserves wrong/learning gaps when no
@@ -387,7 +392,8 @@ positions.
 `new`, `first_try`, `learning`, `due`, `strong`, `learnt` (alias of strong),
 `stale` (barrier length), `today_right`, `today_wrong`, `today_total`,
 `review_answers_today`, `new_today`, `active` (alias of learning),
-`total_words`.
+`total_words`. `due` uses the same `_dueByTime` predicate as selection, so
+those are exactly the cards `nextId(now)` serves first.
 
 `due` is computed from elapsed time and stability, not from `due` the map.
 `first_try` uses `isFirstTry`: `LEARNING && lapses===0 && streak===1 &&

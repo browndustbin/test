@@ -450,7 +450,7 @@ export class Trainer {
     }
 
     _nextCard() {
-        const wordId = this.engine.nextId();
+        const wordId = this.engine.nextId(this.clock.minutes());
         return wordId === null ? null : this._card(wordId);
     }
 

@@ -534,7 +534,9 @@ presentations.
 
 These gaps are counted in actual presentations, with a per-card cooldown, so
 skipping unseen cards or inserting new cards cannot make a learning card return
-early. When every reviewed card is still cooling down, an unseen card fills the
+early. A card whose review interval has elapsed (the Due count) is served before
+new cards and first-try returns, except while its cooldown is still running.
+When every reviewed card is still cooling down, an unseen card fills the
 wait rather than pulling a reviewed card forward; only a fully-seen deck falls
 back to the earliest-ready card. Cards with identical prompts share a cooldown. Strong cards are placed
 uniformly in the last 75% of the deck using a deterministic SHA-256 draw, and

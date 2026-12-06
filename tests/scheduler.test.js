@@ -197,6 +197,44 @@ test("the minimum learning amount pauses new cards while a reviewed card is read
     assert.ok(newWhileStarved > 0, "new cards fill a starved queue");
 });
 
+test("a due card is served before new and first-try cards", () => {
+    const config = SchedulerConfig.fromMapping({
+        seed: "12345",
+        l_max: 50,
+        s_new: 5,
+        g_wrong: 2,
+        g_step1: 15,
+        g_step1_jitter: 0,
+    });
+    const engine = new SchedulerEngine([...Array(60).keys()], config);
+    const due = engine.nextId();
+    engine.apply(Event.answer(due, true, 0, 1000, 1100, 0));
+    // Answer fresh cards directly so only the first card is due by wall clock.
+    for (let wordId = 0; wordId < 60 && engine.V < 46; wordId += 1) {
+        if (wordId === due) continue;
+        engine.apply(Event.answer(wordId, true, 20000, 1000, 1100, 0));
+    }
+    const now = 20000;
+    assert.equal(engine.stats(now).due, 1);
+    assert.ok(engine._dueByTime(engine.states.get(due), now));
+    const firstTry = engine.order.find((wordId) => (
+        wordId !== engine.last
+        && wordId !== due
+        && SchedulerEngine.isFirstTry(engine.states.get(wordId))
+        && engine.readyAt.get(wordId) <= engine.V
+    ));
+    assert.notEqual(firstTry, undefined);
+    // Put the first-try card first and the due card last.  Without the clock
+    // the queue serves the first-try card; with it the due card wins.
+    engine.order = [
+        firstTry,
+        ...engine.order.filter((wordId) => wordId !== firstTry && wordId !== due),
+        due,
+    ];
+    assert.equal(engine.nextId(), firstTry);
+    assert.equal(engine.nextId(now), due);
+});
+
 test("a wrong card keeps its return gap when intake is paused", () => {
     const size = 400;
     const config = SchedulerConfig.fromMapping({ seed: "12345" });
