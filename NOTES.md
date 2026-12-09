@@ -3,6 +3,15 @@
 Full internal reference: `PROJECT.md` (files, scheduler, formats, tests,
 tooling and deploy path).
 
+## 2026-12-09 - Suggestion review
+
+- `(das) Kleingeld` (102) now also accepts **loose change** and **pocket
+  change**; `völlig` (280) also accepts **totally**, **entirely** and
+  **fully**. The DE -> EN `de_multi` cards 204 and 560 mirror the new arrays.
+- Cleared 2 `de_en` rows from one account; a follow-up export reports 0
+  suggestions.
+- Tests: 93/93.
+
 ## 2026-12-06 - Due cards before new and first-try cards
 
 - `SchedulerEngine.nextId(now)` now serves a ready card whose retention

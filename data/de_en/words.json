@@ -731,7 +731,9 @@
   "id": 102,
   "de": "(das) Kleingeld",
   "en": [
-   "(the) small change"
+   "(the) small change",
+   "(the) loose change",
+   "(the) pocket change"
   ]
  },
  {
@@ -2102,7 +2104,10 @@
   "id": 280,
   "de": "völlig",
   "en": [
-   "completely"
+   "completely",
+   "totally",
+   "entirely",
+   "fully"
   ]
  },
  {

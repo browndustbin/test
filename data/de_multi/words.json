@@ -2490,7 +2490,9 @@
   "answer_language": "English",
   "prompt": "(das) Kleingeld",
   "answers": [
-   "(the) small change"
+   "(the) small change",
+   "(the) loose change",
+   "(the) pocket change"
   ],
   "source_mode": "de_en",
   "source_id": 102,
@@ -6941,7 +6943,10 @@
   "answer_language": "English",
   "prompt": "völlig",
   "answers": [
-   "completely"
+   "completely",
+   "totally",
+   "entirely",
+   "fully"
   ],
   "source_mode": "de_en",
   "source_id": 280,
