@@ -16332,7 +16332,9 @@
   "answer_language": "English",
   "prompt": "sich amüsieren, amüsierte mich, sich amüsiert",
   "answers": [
-   "(to) have fun"
+   "(to) have fun",
+   "(to) enjoy oneself",
+   "(to) have a good time"
   ],
   "source_mode": "de_en",
   "source_id": 661,
@@ -18141,7 +18143,8 @@
   "prompt": "bekannt",
   "answers": [
    "known",
-   "famous"
+   "famous",
+   "well known"
   ],
   "source_mode": "de_en",
   "source_id": 735,
@@ -20301,7 +20304,8 @@
   "answer_language": "English",
   "prompt": "aufstehen, stand auf, aufgestanden",
   "answers": [
-   "get up"
+   "get up",
+   "(to) stand up"
   ],
   "source_mode": "de_en",
   "source_id": 824,
@@ -35434,7 +35438,8 @@
   "answer_language": "English",
   "prompt": "(die) Gleichberechtigung, (die) Gleichberechtigungen",
   "answers": [
-   "(the) equal rights"
+   "(the) equal rights",
+   "(the) equality"
   ],
   "source_mode": "de_en",
   "source_id": 1444,
@@ -46379,7 +46384,8 @@
   "answer_language": "English",
   "prompt": "(die) Badehose",
   "answers": [
-   "swimming trunks"
+   "swimming trunks",
+   "swimming shorts"
   ],
   "source_mode": "de_en",
   "source_id": 1893,
@@ -48465,7 +48471,8 @@
   "answer_language": "English",
   "prompt": "(das) Tagesmenü",
   "answers": [
-   "menu of the day"
+   "menu of the day",
+   "daily menu"
   ],
   "source_mode": "de_en",
   "source_id": 1979,
@@ -50418,7 +50425,8 @@
   "answer_language": "English",
   "prompt": "(die) Drogerie",
   "answers": [
-   "chemist’s"
+   "chemist’s",
+   "drugstore"
   ],
   "source_mode": "de_en",
   "source_id": 2059,

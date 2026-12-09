@@ -3,6 +3,27 @@
 Full internal reference: `PROJECT.md` (files, scheduler, formats, tests,
 tooling and deploy path).
 
+## 2026-12-09 - Second suggestion review
+
+- Applied valid alternatives to `de_en` and the DE -> EN `de_multi` mirrors:
+  `sich amüsieren` (661) accepts **(to) enjoy oneself** and **(to) have a good
+  time**; `bekannt` (735) accepts **well known** (spacing is ignored, so the
+  typed "wellknown" matches); `aufstehen` (824) accepts **(to) stand up**;
+  `Gleichberechtigung` (1444) accepts **equality**; `Badehose` (1893) accepts
+  **swimming shorts**; `Tagesmenü` (1979) accepts **daily menu**; `Drogerie`
+  (2059) accepts **drugstore**. Mirrors 1322, 1470, 1648, 2888, 3786, 3958
+  and 4118 updated.
+- Learner errors: "bt" for `doch`; "to visit" for `suchen` (*besuchen*);
+  "1 euro note" for the 1/2/5 euro coin (it is a coin, and euro notes start
+  at 5); "moving restaurant" for `Speisewagen`; "drug advice delivery" for
+  `Drogenberatungsstelle`.
+- `Stehcafé` (1974): "standing cafe" is one accent edit from **standing
+  café (no seating)**. The first attempt received the typo retry and the
+  identical retry counted wrong, so no deck change was needed.
+- Cleared 13 `de_en` rows from one account; a follow-up export reports 0
+  suggestions.
+- Tests: 93/93.
+
 ## 2026-12-09 - Suggestion review
 
 - `(das) Kleingeld` (102) now also accepts **loose change** and **pocket
